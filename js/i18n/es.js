@@ -1,0 +1,598 @@
+/* Español interface strings. Keys are TK.key(English); the English is in the comment.
+ * List the strings with: node tools/i18n-strings.js es */
+window.TK_I18N = window.TK_I18N || {};
+TK_I18N.es = {
+  "1jsxhz2": "Ajuste predefinido", // Preset
+  "ndei90": "Elija un ajuste predefinido…", // Choose a preset…
+  "kqoxa5": "Restablecer valores por defecto", // Reset to defaults
+  "51i0on": "Descargar las entradas de todos los módulos como un único archivo JSON", // Download the inputs of every module as one JSON file
+  "1k42zny": "Guardar diseño", // Save design
+  "101b115": "Cargar un archivo de diseño guardado antes", // Load a design file saved earlier
+  "2xofo9": "Abrir diseño", // Open design
+  "thnxru": "Vista general", // Overview
+  "cms19o": "Sección", // Section
+  "kzs3eg": "Compartir enlace", // Share link
+  "uwo24i": "Imprimir informe", // Print report
+  "p4774m": "Copie este enlace:", // Copy this link:
+  "foo2qb": "Enlace copiado", // Link copied
+  "jka5fv": "Informe", // Report
+  "17s6ks8": "Entradas", // Inputs
+  "1s3nrrb": "Abrir de nuevo estas entradas:", // Open these inputs again:
+  "1l0xxoj": "Cerrar", // Close
+  "16us7mj": "Idioma", // Language
+  "1n8cxuc": "Comparar", // Compare
+  "clqlz2": "Añadir el diseño actual como referencia", // Add the current design as a reference
+  "mh796d": "Añadir una referencia desde un archivo de diseño…", // Add a reference from a design file…
+  "w4nn9": "Quitar las referencias", // Clear the references
+  "1ndknwo": "Hasta tres referencias. Una cuarta sustituye a la más antigua.", // Up to three references. Adding a fourth replaces the oldest.
+  "1c7vrcq": "Referencia", // Reference
+  "eumzzr": "Referencia #", // Reference #
+  "6cub1w": "Guardar estas entradas como referencia: los gráficos y resultados la mostrarán junto a tus cambios", // Keep these inputs as a reference: plots and results then show it next to your changes
+  "7vkoqj": "Este no es un archivo de las Calculadoras de diseño EMI/EMC.", // This is not an EMI/EMC Design Calculators file.
+  "10yndjw": "Este archivo no tiene entradas para este módulo.", // This file has no inputs for this module.
+  "1524bs3": "No se pudo abrir el archivo.", // Could not open this file.
+  "iswzke": "Elige al menos un módulo.", // Choose at least one module.
+  "14f44q1": "Las curvas punteadas y las líneas «Referencia» muestran el diseño de referencia.", // Dotted curves and the “Reference” lines show the reference design.
+  "gykjr6": "Descargar los datos del gráfico como CSV", // Download the plotted data as CSV
+  "bk85tv": "Reproducir", // Play
+  "j4z771": "Pausa", // Pause
+  "6k4ohi": "Tiempo de la animación", // Animation time
+  "gbxw42": "Velocidad de la animación", // Animation speed
+  "17305b4": "Qué muestra la animación", // What the animation shows
+  "qctlas": "Presupuesto de diseño: área de bucle y pista de masa", // Layout budget: loop area and ground track
+  "1yox5n4": "Presupuesto de diseño", // Layout budget
+  "1i3048b": "El mayor bucle de señal y la pista de masa más larga que puede tener una familia lógica a un reloj dado antes de superar el límite. Reproduce las tablas 12.1 y 12.2 del libro con los límites actuales.", // The largest signal loop and the longest ground track a logic family can have at a given clock before it exceeds the limit. Reproduces the book's Tables 12.1 and 12.2 with today's limits.
+  "5jl211": "La estimación de emisiones al revés: para una familia lógica y una frecuencia de reloj, ¿qué tamaño puede tener un bucle y qué longitud el camino de masa hasta un cable?", // Run the emission estimate backwards: for a logic family and a clock frequency, how big may a loop be, and how long may the ground path to a cable be?
+  "5o0ey8": "Diseño de PCB", // PCB layout
+  "13nnq0z": "Familia lógica", // Logic family
+  "drn7as": "Circuito", // Circuit
+  "pg31b3": "Flanco y corriente propios", // Custom edge and current
+  "86amvy": "Propio: tiempo de subida y bajada", // Custom: rise and fall time
+  "1r71328": "Propia: corriente de conmutación ΔI", // Custom: switching current ΔI
+  "9jq44f": "Frecuencia de reloj", // Clock frequency
+  "1o3fems": "Límite", // Limit
+  "dbbxmt": "Ensayo", // Test
+  "cfqnda": "CISPR 32 / EN 55032 Clase B", // CISPR 32 / EN 55032 Class B
+  "c5r1ob": "CISPR 32 / EN 55032 Clase A", // CISPR 32 / EN 55032 Class A
+  "i7yjzw": "FCC Part 15 Clase B", // FCC Part 15 Class B
+  "j1xd2t": "FCC Part 15 Clase A", // FCC Part 15 Class A
+  "fuwmj7": "Distancia de medida", // Measuring distance
+  "df9j0m": "Longitud del cable", // Cable length
+  "17sgoop": "Modelo de modo común", // Common-mode model
+  "1x8zkl3": "Inductancia de la pista de masa", // Ground track inductance
+  "cskbzw": "Pérdida de acoplamiento al cable", // Coupling loss to the cable
+  "37l3lv": "Impedancia de modo común del cable", // Common-mode impedance of the cable
+  "lyhuag": "Cable más largo que λ/4", // Cable longer than λ/4
+  "1m66rnn": "Contarlo como λ/4 (cable resonante)", // Count it as λ/4 (resonant cable)
+  "13zje28": "Mantener la fórmula de cable corto (libro, tabla 12.2)", // Keep the short-cable formula (book Table 12.2)
+  "1sbhbf0": "Libro, tablas 12.1 y 12.2 (fórmula de cable corto)", // Book Tables 12.1 and 12.2 (short-cable formula)
+  "6p9nrb": "74HC a 10 MHz (ejemplo de la tabla 12.2)", // 74HC at 10 MHz (Table 12.2 working)
+  "9runyu": "E/S rápida de MCU: 1 ns, 40 mA a 50 MHz", // Fast MCU I/O: 1 ns, 40 mA at 50 MHz
+  "103t6kt": "Producto industrial, Clase A a 10 m", // Industrial product, Class A at 10 m
+  "ia6c6h": "Cómo se obtiene el presupuesto", // How the budget is found
+  "1chg272": "Para cada armónico del reloj entre 30 MHz y 1 GHz, las fórmulas de emisión se resuelven para el área de bucle, o para la inductancia de masa, que alcanza justo el límite. La menor respuesta sobre todos los armónicos es el presupuesto, y se muestra el armónico que lo fija. El reloj es un trapecio con un ciclo de trabajo del 50 %, el tiempo de flanco de la familia y su corriente de conmutación dinámica ΔI (la corriente que carga la capacidad de carga, no la corriente de salida estática).", // For each harmonic of the clock between 30 MHz and 1 GHz, the emission formulas are solved for the loop area, or for the ground inductance, that would just reach the limit. The smallest answer over all harmonics is the budget, and the harmonic that sets it is shown. The clock is a trapezoid with 50 % duty cycle, the family's edge time and its dynamic switching current ΔI (the current that charges the load capacitance, not the static output current).
+  "x6kcw1": "L′ es la inductancia por unidad de longitud de la pista de masa: 2,8 nH/cm para una pista de 0,5 mm a 0,5 mm de su pista de señal, como en el libro. Un plano de masa da mucho menos (véase el módulo de PCB).", // L′ is the inductance per length of the ground track: 2.8 nH/cm for a 0.5 mm track 0.5 mm from its signal track, as in the book. A ground plane gives far less (see the PCB module).
+  "1uj7brq": "Las tablas del libro usan la fórmula de cable corto a todas las frecuencias. Por encima de la frecuencia de cuarto de onda del cable (75 MHz para 1 m), esa fórmula sigue subiendo y un cable real no; aquí la opción por defecto es «Contarlo como λ/4». La tabla de modo diferencial vale para un bucle; n bucles similares se suman como √n.", // The book's tables use the short-cable formula at every frequency. Above the cable's quarter-wave frequency (75 MHz for 1 m), that formula keeps rising while a real cable does not; "Count it as λ/4" is the default here. The differential-mode table holds for one loop; n similar loops add as √n.
+  "1pwew6x": "Cómo leer el resultado", // Reading the result
+  "1912ez6": "Si su diseño no puede cumplir el área de bucle, hace falta un plano de masa. Con lógica rápida por encima de unos 30 MHz incluso el bucle del propio encapsulado es demasiado grande, y el blindaje se vuelve inevitable.", // If your layout cannot meet the loop area, a ground plane is needed. With fast logic above about 30 MHz even the package's own loop is too large, and shielding becomes unavoidable.
+  "1xoj4p7": "La longitud de pista suele ser el presupuesto más difícil: la emisión de modo común de los cables, no la de los bucles, es normalmente la dominante. Mantenga las corrientes de retorno de la lógica fuera de la masa entre el circuito y los conectores de los cables, o filtre los cables en el conector contra una masa limpia.", // The track length is usually the harder budget: common-mode emission from cables, not the loops, normally dominates. Keep logic return currents out of the ground between the circuit and the cable connectors, or filter the cables to a clean ground at the connector.
+  "z1y3k7": "Cumplir estos presupuestos es necesario, no suficiente: otros caminos pueden radiar igualmente.", // Passing these budgets is necessary, not sufficient: other paths can still radiate.
+  "1t8lu4w": "Libro: 12.1.2.1 (radiación en modo diferencial, tabla 12.1), 12.1.2.2 (radiación en modo común, tabla 12.2), 11.2 (diseño de PCB).", // Book: 12.1.2.1 (differential mode radiation, Table 12.1), 12.1.2.2 (common mode radiation, Table 12.2), 11.2 (PCB layout).
+  "1jnf5xb": "Modo diferencial", // Differential mode
+  "xkwz0j": "Frecuencia de reloj [Hz]", // Clock frequency [Hz]
+  "1m4zwgg": "Área de bucle permitida [cm²]", // Allowed loop area [cm²]
+  "xzrkfz": "Modo común", // Common mode
+  "1qyi39b": "Pista de masa permitida [cm]", // Allowed ground track [cm]
+  "9r0das": "Área de bucle [cm²] al reloj", // Loop area [cm²] at the clock
+  "768bdh": "Pista de masa [cm] al reloj", // Ground track [cm] at the clock
+  "1wqx223": "Con el límite, la distancia y el modelo de cable elegidos a la izquierda. «—»: los flancos no caben en el periodo del reloj.", // With the limit, distance and cable model chosen on the left. "—": the edges do not fit in the clock period.
+  "10szlmc": "Área de bucle permitida", // Allowed loop area
+  "7ll8se": "fijada por el armónico # a #", // set by harmonic # at #
+  "vr9xn1": "Pista de masa permitida", // Allowed ground track
+  "s2xuh0": "En ese armónico", // At that harmonic
+  "3m6yaa": "Longitud crítica de línea", // Critical line length
+  "zi1brb": "a #/cm (stripline en FR#, tabla #)", // at #/cm (FR# stripline, Table #)
+  "15dsham": "Propio", // Custom
+  "1eyqfee": "Condensadores de desacoplo", // Decoupling capacitors
+  "16nc89": "Desacoplo", // Decoupling
+  "1l07kdh": "Capacidad mínima para una caída de alimentación, la impedancia de los condensadores locales y de reserva con su ESR, ESL e inductancia de montaje frente a la impedancia objetivo, y las resonancias entre ellos.", // Minimum capacitance for a supply droop, the impedance of local and bulk capacitors with their ESR, ESL and mounting inductance against the target impedance, and the resonances between them.
+  "9tahwk": "Un condensador de desacoplo solo funciona hasta la frecuencia en que domina su propia inductancia y la de sus conexiones. Dimensione la capacidad y luego compruebe la impedancia que realmente ve el CI.", // A decoupling capacitor only works up to the frequency where its own inductance and that of its connections takes over. Size the capacitance, then check the impedance the IC really sees.
+  "sluomj": "Escalón de corriente ΔI", // Current step ΔI
+  "t1oh6x": "Carga", // Load
+  "1fuba8n": "Duración del escalón Δt", // Duration of the step Δt
+  "192voks": "Caída de alimentación permitida ΔV", // Allowed supply droop ΔV
+  "1qp16l": "Capacidad", // Capacitance
+  "1vyh53x": "Condensadores locales", // Local capacitors
+  "oouyc8": "ESL del componente", // ESL of the part
+  "1d55pkb": "Inductancia de montaje (pistas y vías)", // Mounting inductance (tracks and vias)
+  "18usssq": "Número en paralelo", // Number in parallel
+  "ph6iky": "Condensadores de reserva", // Bulk capacitors
+  "1x2c132": "Driver de bus serie 74: 1 A en 3 ns, caída de 0,25 V", // 74-series bus driver: 1 A in 3 ns, 0.25 V droop
+  "x7qx07": "Microcontrolador en una placa de 4 capas", // Microcontroller on a 4-layer board
+  "tc1p9s": "Núcleo de FPGA: muchos condensadores pequeños bajo el encapsulado", // FPGA core: many small capacitors under the package
+  "1ylm044": "Dos preguntas", // Two questions
+  "15kdyb3": "<b>¿Cuánta capacidad?</b> Durante un escalón de corriente ΔI que dura Δt, los condensadores deben aportar la carga mientras la tensión baja no más de ΔV:", // <b>How much capacitance?</b> During a current step ΔI lasting Δt, the capacitors must supply the charge while the voltage drops by no more than ΔV:
+  "hzxhig": "<b>¿Hasta qué frecuencia funciona?</b> Un condensador real es un R-L-C en serie. Su impedancia baja como 1/(ωC) hasta su autorresonancia y luego sube como ωL. La L es la ESL propia del componente más la inductancia de las pistas y vías que lo conectan, que suele ser mayor:", // <b>Up to what frequency does it work?</b> A real capacitor is a series R-L-C. Its impedance falls as 1/(ωC) down to its self-resonance, then rises as ωL. The L is the part's own ESL plus the inductance of the tracks and vias that connect it, which is usually larger:
+  "omppty": "Dos condensadores distintos en paralelo forman entre sí una resonancia paralelo, donde la inductancia del de reserva se encuentra con la capacidad del local: ahí la impedancia tiene un pico. Una ESR baja hace el pico más agudo.", // Two different capacitors in parallel form a parallel resonance between them, where the inductance of the bulk part meets the capacitance of the local part: the impedance has a peak there. Low ESR makes the peak sharper.
+  "qidsmh": "Consejos de diseño", // Design hints
+  "18tnohy": "Coloque cada condensador junto a los pines de alimentación del CI, con las conexiones más cortas y anchas a los planos. Reducir a la mitad la inductancia de montaje vale más que duplicar la capacidad.", // Place each capacitor right at the IC's supply pins, with the shortest and widest connections to the planes. Halving the mounting inductance is worth more than doubling the capacitance.
+  "uyj5tu": "Varios condensadores iguales en paralelo reducen tanto la impedancia de la capacidad como la de la inductancia, sin añadir una resonancia paralelo.", // Several equal capacitors in parallel lower both the capacitance's and the inductance's impedance, without adding a parallel resonance.
+  "8z9jjp": "Con los planos de alimentación y masa juntos, el propio par de planos es un condensador de baja inductancia a las frecuencias más altas.", // With power and ground planes close together, the plane pair itself is a low-inductance capacitor at the highest frequencies.
+  "1o46wpk": "Una ferrita en serie con la alimentación de un CI ruidoso, después de su condensador local, mantiene su corriente de conmutación fuera de la alimentación de la placa.", // A ferrite bead in series with the supply of a noisy IC, after its local capacitor, keeps its switching current off the board's supply.
+  "ni18ra": "Libro: 12.1.3 (desacoplo de circuitos digitales, ec. 12.3; colocación de condensadores, resonancia, ferritas), 11.2.2 (planos de alimentación y masa).", // Book: 12.1.3 (digital circuit decoupling, eq. 12.3; capacitor placement, resonance, ferrites), 11.2.2 (power and ground planes).
+  "iscrvd": "Frecuencia [Hz]", // Frequency [Hz]
+  "eumt0n": "Impedancia vista por el CI [Ω]", // Impedance seen by the IC [Ω]
+  "1rkmtmp": "Todos los condensadores", // All capacitors
+  "c17rbw": "Locales: # × # nF", // Local: # × # nF
+  "wdrc6i": "De reserva: # × # µF", // Bulk: # × # µF
+  "3zy9s1": "objetivo #", // target #
+  "3ralu5": "Capacidad mínima", // Minimum capacitance
+  "7islrm": "montada: # µF", // fitted: # µF
+  "tthrrc": "Impedancia objetivo", // Target impedance
+  "1o8n0sq": "Por debajo del objetivo", // Below the target
+  "13h4wfb": "el escalón la necesita hasta aproximadamente #/πΔt = #", // the step needs it up to about #/πΔt = #
+  "abah2t": "Autorresonancia, local", // Self-resonance, local
+  "1t0s3fb": "L = # nH por condensador", // L = # nH per capacitor
+  "eyxxct": "Pico de la resonancia paralelo", // Parallel resonance peak
+  "t38uo1": "a #", // at #
+  "126sq6p": "L = # pH por condensador", // L = # pH per capacitor
+  "1uqtn6c": "Estimación de la emisión radiada", // Radiated emission estimate
+  "15l08us": "Estimación de emisiones", // Emission estimate
+  "onpo8z": "Una corriente de reloj o de conmutación por un bucle de la PCB (modo diferencial) y a través del ruido de masa hacia un cable (modo común): el campo a 3 o 10 m frente al límite, armónico a armónico, y las soluciones.", // A clock or switching current through a PCB loop (differential mode) and through ground noise onto a cable (common mode): the field at 3 or 10 m against the limit, harmonic by harmonic, and the fixes.
+  "tjwymq": "Siga un reloj desde sus flancos hasta el campo en la antena de ensayo. Cambie el área de bucle, la pista de masa o el cable, añada un blindaje o un choque de modo común y observe el margen hasta el límite.", // Follow a clock from its edges to the field at the test antenna. Change the loop area, the ground track or the cable, add a shield or a common-mode choke, and watch the margin to the limit.
+  "1ji98iv": "Emisiones", // Emissions
+  "r5qyuw": "Fuente", // Source
+  "eh3rt7": "Ciclo de trabajo", // Duty cycle
+  "d6dj4p": "Tiempo de subida", // Rise time
+  "1iyq93t": "Tiempo de bajada", // Fall time
+  "1aikpbr": "Corriente de conmutación ΔI (pico a pico)", // Switching current ΔI (peak-to-peak)
+  "16lwlnc": "Área de bucle de señal y retorno", // Loop area of signal and return
+  "wa8q71": "Modo diferencial (bucle de la PCB)", // Differential mode (PCB loop)
+  "1xtnwyo": "Bucles similares a esta frecuencia", // Similar loops at this frequency
+  "1ra8zm6": "Pista de masa entre el circuito y el cable", // Ground track between the circuit and the cable
+  "k0b1wf": "Modo común (cable)", // Common mode (cable)
+  "r8nzd1": "Inductancia de ese camino de masa", // Inductance of that ground path
+  "7gqn73": "Blindaje de la caja (modo diferencial)", // Enclosure shielding (differential mode)
+  "uagl7g": "Soluciones", // Fixes
+  "14g8oi1": "Filtro de cable o ferrita (modo común)", // Cable filter or ferrite (common mode)
+  "1ly7msp": "Placa con microcontrolador: 25 MHz, 2 ns, cable de 1 m", // Microcontroller board: 25 MHz, 2 ns, 1 m cable
+  "1qpzgz": "Ejemplo de la tabla 12.1: 74ALS a 30 MHz, bucle en el límite", // Table 12.1 working: 74ALS at 30 MHz, loop at the limit
+  "vwtgx3": "Ejemplo de la tabla 12.2: 74HC a 10 MHz, pista de masa en el límite", // Table 12.2 working: 74HC at 10 MHz, ground track at the limit
+  "1lcf08m": "Lógica rápida: 100 MHz, 1 ns, 50 mA", // Fast logic: 100 MHz, 1 ns, 50 mA
+  "r6gg13": "Misma placa, corregida: plano, masa corta, ferrita", // Same board, fixed: plane, short ground, ferrite
+  "1q5jl6a": "Dos formas en que radia un circuito", // Two ways a circuit radiates
+  "u11932": "<b>Modo diferencial.</b> La corriente de señal y su retorno forman un bucle en la PCB. Un bucle mucho menor que un cuarto de longitud de onda radia un campo proporcional a su área, a la corriente y al cuadrado de la frecuencia. A 10 m, con reflexión en el suelo y la peor orientación:", // <b>Differential mode.</b> The signal current and its return form a loop on the PCB. A loop much smaller than a quarter wavelength radiates a field proportional to its area, the current and the square of the frequency. At 10 m, with ground reflection and the worst orientation:
+  "16bklev": "<b>Modo común.</b> La corriente de retorno también crea una pequeña tensión V<sub>N</sub> en la inductancia de la pista de masa entre la referencia del circuito y el punto donde se conecta el cable. Esa tensión impulsa una corriente de modo común por el cable, que radia como una antena monopolo:", // <b>Common mode.</b> The return current also develops a small voltage V<sub>N</sub> across the inductance of the ground track between the circuit's reference and the point where the cable connects. That voltage drives a common-mode current along the cable, which radiates like a monopole antenna:
+  "p0ul7m": "Aquí f está en MHz, la longitud del cable L en m e I<sub>CM</sub> en mA, a 10 m. La pérdida de acoplamiento k (20 dB en el libro) representa el camino incierto a través de la capacidad parásita hasta la masa de referencia. Z<sub>CM</sub> es una impedancia media del cable de unos 150 Ω. Ambos campos caen como 1/d. Cada armónico I<sub>n</sub> procede del espectro trapezoidal, y los dos campos se suman en potencia.", // Here f is in MHz, the cable length L in m and I<sub>CM</sub> in mA, at 10 m. The coupling loss k (20 dB in the book) stands for the uncertain path through stray capacitance to the ground reference. Z<sub>CM</sub> is an average cable impedance of about 150 Ω. Both fields fall as 1/d. Each harmonic I<sub>n</sub> comes from the trapezoid spectrum, and the two fields are added as a power sum.
+  "1ddo9mv": "Son estimaciones del peor caso para una placa desnuda en una caja de plástico, con las incertidumbres del modelo del libro: las resonancias del cable, el camino de acoplamiento parásito y la impedancia real del cable pueden desplazar el resultado ±10 dB o más. Úselas para encontrar qué armónicos y qué mecanismo necesitan atención y para comparar soluciones. No las use para predecir el resultado de un ensayo.", // These are worst-case estimates for a bare board in a plastic enclosure, with the uncertainties of the book's model: cable resonances, the stray coupling path and the real cable impedance can move the result by ±10 dB or more. Use them to find which harmonics and which mechanism will need attention, and to compare fixes. Do not use them to predict a test result.
+  "1vxcfux": "bucle de señal", // signal loop
+  "1wtmsre": "cable, I_CM", // cable, I_CM
+  "cdgu4s": "antena, 3 o 10 m", // antenna, 3 or 10 m
+  "1lpx9qq": "PCB", // PCB
+  "7258v0": "Qué hacen las soluciones", // What the fixes do
+  "13prbnv": "<b>Bucles más pequeños</b> (un plano de masa bajo cada pista rápida) reducen directamente el modo diferencial: la mitad del área son 6 dB.", // <b>Smaller loops</b> (a ground plane under every fast track) lower the differential mode directly: half the area is 6 dB.
+  "vyz06r": "<b>Menos inductancia de masa</b> entre el circuito y el conector del cable, o una masa limpia en el conector, elimina la tensión que excita el cable.", // <b>Less ground inductance</b> between the circuit and the cable connector, or a clean ground at the connector, removes the voltage that drives the cable.
+  "ftwka7": "<b>Un blindaje</b> solo ayuda contra el modo diferencial. Un cable que sale del blindaje sigue radiando si no se filtra o su pantalla no se conecta en la entrada.", // <b>A shield</b> helps against the differential mode only. A cable that leaves the shield still radiates unless it is filtered or its screen is bonded at the entry.
+  "1j5qf2e": "<b>Una ferrita o un filtro</b> en el cable reduce la corriente de modo común. Su atenuación real depende de las impedancias que lo rodean.", // <b>A ferrite or a filter</b> on the cable lowers the common-mode current. Its real attenuation depends on the impedances around it.
+  "1vujnvr": "<b>Un flanco más lento</b> reduce los armónicos altos de ambos.", // <b>A slower edge</b> lowers the high harmonics of both.
+  "15cjegp": "Libro: 10.2.1 (emisiones radiadas, ec. 10.12, 10.13), 12.1.2 (radiación de circuitos lógicos, ec. 12.1, tablas 12.1 y 12.2), apéndice D.3.5–D.3.6 (bucle pequeño, monopolo, cable resonante).", // Book: 10.2.1 (radiated emissions, eqs. 10.12, 10.13), 12.1.2 (radiation from logic circuits, eq. 12.1, Tables 12.1 and 12.2), App. D.3.5–D.3.6 (small loop, monopole, resonant cable).
+  "28l6wz": "E a # [dBµV/m]", // E at # [dBµV/m]
+  "1l5nk": "Límite CISPR # B", // CISPR # B limit
+  "9a0rvx": "peor #", // worst #
+  "1y2esly": "Armónico", // Harmonic
+  "13a3v6p": "Frecuencia", // Frequency
+  "t57sb": "Margen [dB]", // Margin [dB]
+  "vjj11f": "Los ocho armónicos más cercanos al límite (o que más lo superan), #–#. Margen = límite − campo total; negativo significa por encima del límite.", // The eight harmonics closest to (or furthest over) the limit, #–#. Margin = limit − total field; negative means over the limit.
+  "1kzunqb": "Peor margen hasta el límite", // Worst margin to the limit
+  "1bsfcrc": "a # (armónico #) · # armónicos por encima del límite", // at # (harmonic #) · # harmonics over the limit
+  "1iq067n": "Margen en modo diferencial", // Differential mode margin
+  "5yowjm": "a # (armónico #); el bucle cuenta como pequeño hasta #", // at # (harmonic #); the loop counts as small up to #
+  "ra6ewj": "Margen en modo común", // Common mode margin
+  "b6zaax": "a # (armónico #), I_CM = #; cable λ/# a #", // at # (harmonic #), I_CM = #; cable λ/# at #
+  "bqiojx": "Blindaje necesario", // Shielding needed
+  "122p02y": "para el modo diferencial, antes de cualquier margen de seguridad", // for the differential mode, before any safety margin
+  "11nv0fz": "Atenuación de cable necesaria", // Cable attenuation needed
+  "1vgi7mq": "para el modo común, antes de cualquier margen de seguridad", // for the common mode, before any safety margin
+  "tw8e1l": "sin pista de masa entre el circuito y el cable", // no ground track between circuit and cable
+  "au9kfa": "Límite CISPR #", // CISPR # limit
+  "95w9y2": "Límite FCC B", // FCC B limit
+  "lyg6f": "Límite FCC A", // FCC A limit
+  "1x6iw2y": "Diseño de filtros y pérdida de inserción", // Filter design and insertion loss
+  "345x4c": "Filtros", // Filters
+  "rifmtj": "Un filtro paso bajo LC de segundo orden a partir de la atenuación que necesita, con su respuesta entre la fuente y la carga reales; y lo que da en su circuito un filtro de catálogo especificado entre 50 Ω.", // A second-order LC low-pass filter from the attenuation you need, with its response between the real source and load; and what a catalogue filter rated between 50 Ω gives in your circuit.
+  "1798zd1": "Un filtro atenúa solo lo que le permiten las impedancias que lo rodean. Diseñe un filtro LC para una atenuación requerida, compruebe su amortiguamiento en el circuito real y traslade un valor de catálogo de 50 Ω a sus impedancias.", // A filter attenuates only as much as the impedances around it let it. Design an LC filter for a required attenuation, check its damping in the real circuit, and translate a catalogue 50 Ω figure to your impedances.
+  "107mwgx": "Filtrado", // Filtering
+  "ke41ag": "Atenuación requerida", // Required attenuation
+  "qbodcu": "Diseño del paso bajo LC", // LC low-pass design
+  "mjofd2": "A la frecuencia", // At frequency
+  "zvb91u": "Resistencia de carga de diseño", // Design load resistance
+  "1vt4zb6": "Factor de amortiguamiento ζ", // Damping factor ζ
+  "1pcs6ao": "Redondear a", // Round to
+  "dbgqde": "Valores exactos", // Exact values
+  "1a5fiyn": "Serie E6", // E6 series
+  "uea7j8": "Serie E12", // E12 series
+  "1g44iuj": "Serie E24", // E24 series
+  "zycqa5": "Resistencia de fuente", // Source resistance
+  "8dilqu": "Circuito real", // Real circuit
+  "h8lswa": "Resistencia de carga", // Load resistance
+  "hz3agw": "Pérdida de inserción del catálogo (50 Ω / 50 Ω)", // Catalogue insertion loss (50 Ω / 50 Ω)
+  "u207vg": "Filtro de catálogo", // Catalogue filter
+  "1d0qj93": "Su impedancia de fuente", // Your source impedance
+  "17xd6by": "Su impedancia de carga", // Your load impedance
+  "1hlo86h": "Entrada de CC de una fuente conmutada: 40 dB a 150 kHz", // DC input of a switching supply: 40 dB at 150 kHz
+  "ffsmm2": "Línea de señal: 30 dB a 100 MHz sobre 1 kΩ", // Signal line: 30 dB at 100 MHz into 1 kΩ
+  "g5w1vx": "Amortiguamiento bajo: ganancia de inserción cerca del corte", // Light damping: insertion gain near the corner
+  "1y85g38": "Filtro de red: especificación en 50 Ω frente a 1 Ω de impedancia de red", // Mains filter: 50 Ω rating against 1 Ω supply impedance
+  "1ixida9": "Diseño del paso bajo LC", // Designing the LC low-pass
+  "1wyxrll": "Un filtro de segundo orden cae 40 dB por década por encima de su corte, así que una atenuación A a la frecuencia F sitúa el corte en", // A second-order filter falls at 40 dB per decade above its corner, so an attenuation A at frequency F puts the corner at
+  "7bwi2i": "ζ entre 0,7 y 1 es una buena elección cuando se conoce la carga. Mucho menos de 0,7 hace oscilar al filtro y da <i>ganancia</i> de inserción alrededor de la frecuencia de corte; mucho más de 1 cuesta atenuación por debajo del corte. La curva «circuito real» usa los valores de componentes redondeados con las resistencias de fuente y carga que introduzca:", // ζ between 0.7 and 1 is a good choice when the load is known. Much less than 0.7 makes the filter ring and gives insertion <i>gain</i> around the corner frequency; much more than 1 costs attenuation below the corner. The curve "real circuit" uses the rounded component values with the source and load resistances you enter:
+  "1pcrn9b": "El mismo procedimiento diseña las partes de modo diferencial y de modo común de un filtro de red; el circuito de modo común es simétrico respecto a tierra y puede tratarse como dos mitades separadas.", // The same procedure designs the differential-mode and the common-mode parts of a mains filter; the common-mode circuit is symmetrical about earth and can be treated as two separate halves.
+  "16dlurw": "Filtros de catálogo en su circuito", // Catalogue filters in your circuit
+  "u9ok02": "Los filtros se especifican entre fuente y carga de 50 Ω. Si sus impedancias son resistivas pero distintas, la impedancia de transferencia Z<sub>T</sub> del filtro se deduce del valor en 50 Ω, y de ella la pérdida de inserción entre Z<sub>S</sub> y Z<sub>L</sub>:", // Filters are rated between 50 Ω source and load. If your impedances are resistive but different, the filter's transfer impedance Z<sub>T</sub> follows from the 50 Ω figure, and from it the insertion loss between Z<sub>S</sub> and Z<sub>L</sub>:
+  "vcxmzj": "Una fuente o carga de baja impedancia (una red eléctrica suele estar por debajo de 1 Ω a las frecuencias bajas) puede restar decenas de dB al valor del catálogo. Las impedancias reactivas lo cambian de nuevo, en cualquier sentido; entonces solo una medida en el circuito real lo aclara.", // A low-impedance source or load (a mains supply is often below 1 Ω at the lower frequencies) can take tens of dB off the catalogue figure. Reactive impedances change it again, in either direction; then only a measurement in the real circuit tells.
+  "1qmp3mb": "Libro: apéndice D.6.1 (filtro paso bajo de segundo orden), D.6.2 (pérdida de inserción frente a impedancia), 13.2.1 (configuración de filtros), 13.2.3 (filtros de red).", // Book: App. D.6.1 (second-order low-pass filter), D.6.2 (insertion loss against impedance), 13.2.1 (filter configuration), 13.2.3 (mains filters).
+  "ffxcc2": "Transferencia respecto a sin filtro [dB]", // Transfer relative to no filter [dB]
+  "2rua5t": "Diseño, ζ = #", // Design, ζ = #
+  "1n4zpl5": "Circuito real: # µH, # nF", // Real circuit: # µH, # nF
+  "15v2d9": "# dB requeridos", // # dB required
+  "1tq2yzn": "Filtro de catálogo de # dB en #", // Catalogue filter rated # dB in #
+  "19f25av": "Impedancia de fuente Z_S [Ω]", // Source impedance Z_S [Ω]
+  "w4lfip": "Pérdida de inserción [dB]", // Insertion loss [dB]
+  "1e2cy6f": "especificación en #", // # rating
+  "nddc4b": "el suyo", // yours
+  "9uhohz": "Bobina L", // Inductor L
+  "nlqlvp": "valor E#; exacto # µH", // E# value; exact # µH
+  "1yxf7qa": "Condensador C", // Capacitor C
+  "neufs4": "valor E#; exacto # nF", // E# value; exact # nF
+  "aiha5q": "Frecuencia de corte", // Corner frequency
+  "i53yi3": "diseñada #", // designed #
+  "11dskhq": "Amortiguamiento en el circuito real", // Damping in the real circuit
+  "uktxvq": "con R_S = #, R_L = #", // with R_S = #, R_L = #
+  "3os2ws": "Atenuación en el requisito", // Attenuation at the requirement
+  "1x6buu1": "a #; ganancia de pico # dB", // at #; peak gain # dB
+  "1704sj1": "Filtro de catálogo en su circuito", // Catalogue filter in your circuit
+  "1mp47oo": "especificado # dB; Z_T = #", // rated # dB; Z_T = #
+  "1d5qvie": "Circuito real: # µH, # µF", // Real circuit: # µH, # µF
+  "o5pt9n": "valor E#; exacto # µF", // E# value; exact # µF
+  "1intiaf": "Circuito real: # µH, # pF", // Real circuit: # µH, # pF
+  "19m4y9u": "valor E#; exacto # pF", // E# value; exact # pF
+  "156et9g": "exacto", // exact
+  "14tj4yr": "subamortiguado: ganancia de inserción y oscilación", // underdamped: insertion gain and ringing
+  "9e6ce6": "Límites de emisión", // Emission limits
+  "1765wbp": "Límites", // Limits
+  "1t3ub16": "Límites de emisión radiada de CISPR 32 / EN 55032 y FCC Part 15, Clase A y B, a cualquier distancia de medida, y los límites conducidos en el puerto de red.", // Radiated limits of CISPR 32 / EN 55032 and FCC Part 15, Class A and B, at any measuring distance, and the conducted limits on the mains port.
+  "1g1rk3m": "Las líneas de límite con las que se mide cada producto. Los límites radiados se convierten a su distancia de medida con la regla 1/d que usan las normas.", // The limit lines every product is measured against. Radiated limits are converted to your measuring distance with the 1/d rule the standards use.
+  "he556p": "Normas", // Standards
+  "1sbajif": "Radiada", // Radiated
+  "gmo3ls": "Representar hasta", // Plot up to
+  "1649hbs": "Frecuencia de interés", // Frequency of interest
+  "17b2vz": "Consultar", // Look up
+  "15vepc6": "Por encima de 1 GHz", // Above 1 GHz
+  "1xgy8ob": "Límite de promedio", // Average limit
+  "1pqo2lx": "Límite de pico", // Peak limit
+  "mkdb5h": "Qué significan los límites", // What the limits mean
+  "4fw0i2": "Las emisiones radiadas se miden con una antena a una distancia fija del producto (3 m o 10 m), en un emplazamiento con un plano de suelo reflectante, variando la altura de la antena y girando el producto para encontrar el máximo. Por debajo de 1 GHz se usa el detector de cuasi-pico; por encima de 1 GHz, los detectores de promedio y de pico.", // Radiated emissions are measured with an antenna at a set distance from the product (3 m or 10 m), on a site with a reflecting ground plane, scanning the antenna height and turning the product to find the maximum. Below 1 GHz the quasi-peak detector is used; above 1 GHz the average and peak detectors.
+  "qm6veq": "Las emisiones conducidas en el puerto de red se miden como una tensión sobre una red de estabilización de impedancia de línea (LISN) de 50 Ω / 50 µH entre 150 kHz y 30 MHz, con un límite de cuasi-pico y uno de promedio. El límite de Clase B entre 150 y 500 kHz cae linealmente con el logaritmo de la frecuencia.", // Conducted emissions on the mains port are measured as a voltage across a 50 Ω / 50 µH line impedance stabilisation network (LISN) between 150 kHz and 30 MHz, with a quasi-peak and an average limit. The Class B limit between 150 and 500 kHz falls linearly with the logarithm of frequency.
+  "l0omys": "La conversión 1/d es lo que permiten las normas para una medida a otra distancia. Supone campo lejano, por lo que es optimista cerca de un producto grande a bajas frecuencias.", // The 1/d conversion is what the standards allow for a measurement at another distance. It assumes the far field, so it is optimistic close to a large product at low frequencies.
+  "1ywxmxn": "Clase A y Clase B", // Class A and Class B
+  "1koa619": "La Clase B es para equipos que pueden usarse en viviendas, cerca de receptores de radio y televisión; la Clase A es solo para locales comerciales e industriales y es unos 10 dB más permisiva. Las clases de la FCC cumplen el mismo papel en EE. UU.", // Class B is for equipment that may be used in homes, close to radio and TV receivers; Class A is for commercial and industrial places only, and is about 10 dB more relaxed. The FCC classes play the same role in the USA.
+  "195ydw1": "Fuentes", // Sources
+  "oc7qxc": "CISPR 32:2015+A1:2019 / EN 55032:2015+A11:2020, anexo A: límites radiados 30 MHz–6 GHz, límites conducidos en el puerto de red de CA.", // CISPR 32:2015+A1:2019 / EN 55032:2015+A11:2020, Annex A: radiated limits 30 MHz–6 GHz, conducted limits on the AC mains port.
+  "shs6e7": "FCC 47 CFR Part 15: §15.109 radiada, §15.107 conducida, §15.35 límite de pico 20 dB por encima del límite de promedio por encima de 1 GHz.", // FCC 47 CFR Part 15: §15.109 radiated, §15.107 conducted, §15.35 peak limit 20 dB above the average limit above 1 GHz.
+  "aw9upw": "Las normas de producto para otros equipos (CISPR 11, CISPR 14-1, CISPR 25, MIL-STD-461) tienen sus propios límites. Compruebe la edición que se aplica a su producto.", // Product standards for other equipment (CISPR 11, CISPR 14-1, CISPR 25, MIL-STD-461) have their own limits. Check the edition that applies to your product.
+  "6caj0": "Libro: 4.8 (límites de emisiones de RF), 6.4 (métodos de ensayo), 6.4.3 (ensayos por encima de 1 GHz).", // Book: 4.8 (RF emissions limits), 6.4 (test methods), 6.4.3 (tests above 1 GHz).
+  "1iurf27": "Límite radiado a # [dBµV/m]", // Radiated limit at # [dBµV/m]
+  "yq720e": "Conducida, puerto de red (CISPR # y FCC #)", // Conducted, mains port (CISPR # and FCC #)
+  "5ld74k": "Límite conducido [dBµV]", // Conducted limit [dBµV]
+  "12e4sf0": "Clase B cuasi-pico", // Class B quasi-peak
+  "1hdpi4q": "Clase B promedio", // Class B average
+  "h7rygv": "Clase A cuasi-pico", // Class A quasi-peak
+  "22fosr": "Clase A promedio", // Class A average
+  "vuco": "Norma", // Standard
+  "exlx5t": "Radiada a #", // Radiated at #
+  "sm7czz": "Detector", // Detector
+  "14zyber": "Conducida QP", // Conducted QP
+  "1p2plt5": "Conducida promedio", // Conducted average
+  "fjn6iq": "cuasi-pico", // quasi-peak
+  "fjasoy": "A #. En una frecuencia donde el límite cambia de escalón, se aplica el límite inferior.", // At #. At a frequency where the limit steps, the lower limit applies.
+  "1xbd7et": "Clase B radiada", // Class B radiated
+  "9qtgd0": "CISPR # a #, #", // CISPR # at #, #
+  "23fmie": "Clase A radiada", // Class A radiated
+  "smzfx": "Clase B conducida QP", // Class B conducted QP
+  "2hk4xu": "solo #–#", // #–# only
+  "iuv52a": "Corrección de distancia", // Distance correction
+  "dty49k": "de # a la distancia de medida", // from # to the measuring distance
+  "gyg2gp": "Radiada (por encima de #: promedio)", // Radiated (above #: average)
+  "zz60yb": "Inductancia de PCB e impedancia de línea", // PCB inductance and line impedance
+  "k2prt2": "PCB L y Z₀", // PCB L & Z₀
+  "crwd0j": "Inductancia de un hilo, una pista, un par de ida y vuelta y un conductor sobre un plano de masa; impedancia y retardo de microstrip y stripline, también cargadas con la capacidad de los componentes.", // Inductance of a wire, a track, a go-and-return pair and a conductor over a ground plane; microstrip and stripline impedance and delay, also when loaded with device capacitance.
+  "1k08civ": "Por encima de unos pocos kHz una conexión de masa es una inductancia, no una resistencia. Vea cómo la cambian la longitud, la distancia al retorno y un plano de masa, y qué impedancia y retardo tiene una pista.", // Above a few kHz a ground connection is an inductor, not a resistor. See how length, spacing to the return and a ground plane change it, and what impedance and delay a track has.
+  "1kpdcfp": "Longitud", // Length
+  "11t7v1y": "Conductor", // Conductor
+  "14lzgtf": "Diámetro del hilo", // Wire diameter
+  "1cla13k": "Ancho de pista", // Track width
+  "1f3g9q": "Espesor del cobre", // Copper thickness
+  "16dljf": "Distancia al conductor de retorno", // Distance to the return conductor
+  "1chux38": "Altura sobre un plano de masa", // Height over a ground plane
+  "1vnje9p": "Frecuencia para la impedancia", // Frequency for the impedance
+  "1p85nlc": "Microstrip: altura del dieléctrico h", // Microstrip: dielectric height h
+  "1lc55el": "Línea de transmisión", // Transmission line
+  "r2bxf5": "Stripline: separación entre planos b", // Stripline: plane-to-plane spacing b
+  "gkuyhl": "Permitividad relativa", // Relative permittivity
+  "75ad0b": "Capacidad de carga de los componentes", // Device load capacitance
+  "1ww9vfc": "Longitud de la línea cargada", // Length of the loaded line
+  "lm56mb": "Libro D.5.3: placa de 1,6 mm, pista de 0,3 mm", // Book D.5.3: 1.6 mm board, 0.3 mm track
+  "1phi027": "Placa de cuatro capas: 0,2 mm al plano", // Four-layer board: 0.2 mm to the plane
+  "101ad1t": "Hilo de masa de 10 cm, 1 mm, a 2 cm de su retorno", // Ground wire 10 cm, 1 mm, 2 cm from its return
+  "1fmrisw": "Inductancia de conductores", // Inductance of conductors
+  "10dfq97": "L en µH con la longitud l en metros; las relaciones solo necesitan l, d, D, w y t en la misma unidad:", // L in µH with the length l in metres; the ratios only need l, d, D, w and t in the same unit:
+  "1vm1lzl": "La inductancia de un conductor depende sobre todo de su longitud y solo débilmente (logarítmicamente) de su anchura. Lo que ayuda es acercar la corriente de retorno: la inductancia mutua M de los caminos de ida y vuelta cancela la mayor parte de su autoinductancia. Un plano de masa lo hace para todas las pistas a la vez, porque la corriente de retorno circula por el plano justo debajo de la pista.", // A conductor's inductance depends mostly on its length and only weakly (logarithmically) on its width. What helps is bringing the return current close: the mutual inductance M of the go and return paths cancels most of their self inductance. A ground plane does this for every track at once, because the return current flows in the plane right under the track.
+  "wa0igj": "Líneas en una PCB", // Lines on a PCB
+  "tdavmt": "La fórmula de microstrip se usa mucho pero pierde precisión con pistas anchas (w/h por encima de 2 aproximadamente) e impedancias bajas; para trabajos con impedancia controlada use un solucionador de campos. La fórmula de la pista es de Grover; las demás, del apéndice D del libro.", // The microstrip formula is widely used but loses accuracy for wide tracks (w/h above about 2) and low impedances; use a field solver for controlled-impedance work. The track formula is Grover's; the others are from Appendix D of the book.
+  "3ukosz": "microstrip", // microstrip
+  "mvj93f": "stripline", // stripline
+  "1txhqye": "Regla práctica: unos 8 nH/cm (20 nH por pulgada) para un hilo o una pista aislados. A 100 MHz son 5 Ω por cm, así que 10 mA de corriente armónica dan 50 mV de ruido por cm de pista de masa.", // Rule of thumb: about 8 nH/cm (20 nH per inch) for an isolated wire or track. At 100 MHz that is 5 Ω per cm, so 10 mA of harmonic current gives 50 mV of noise per cm of ground track.
+  "2iqt89": "Lleve cada señal rápida sobre un plano continuo y mantenga delgado el dieléctrico hasta el plano. Una ranura en el plano bajo una pista obliga a la corriente de retorno a rodearla y forma un bucle grande.", // Run every fast signal over an unbroken plane, and keep the dielectric to the plane thin. A slot in the plane under a track forces the return current around it and makes a large loop.
+  "xcd0g9": "Mantenga los planos de alimentación y masa adyacentes y juntos, y las pistas críticas lejos del borde de la placa.", // Keep power and ground planes adjacent and close together, and critical tracks away from the board edge.
+  "1mbmo2n": "Libro: 11.2.1 (impedancia de pista, ec. 11.2), 11.2.2 (plano de masa, ec. 11.3, 11.4), apéndice D.5.2 (inductancia), D.5.3 (retardo de propagación e impedancia). Autoinductancia de pistas: F. W. Grover, Inductance Calculations.", // Book: 11.2.1 (track impedance, eq. 11.2), 11.2.2 (ground plane, eqs. 11.3, 11.4), App. D.5.2 (inductance), D.5.3 (propagation delay and impedance). Track self-inductance: F. W. Grover, Inductance Calculations.
+  "y0yh6o": "Conductor único", // Single conductor
+  "w1zzqw": "Hilo", // Wire
+  "12mkiah": "Hilo, por longitud", // Wire, per length
+  "95ckws": "Pista", // Track
+  "1m0swxk": "Resistencia en CC, pista", // DC resistance, track
+  "19z63h0": "Reactancia de la pista a #", // Reactance of the track at #
+  "lde24g": "El camino de retorno está lejos: este es el peor caso.", // The return path is far away: this is the worst case.
+  "1gkjumj": "Par de ida y vuelta (dos hilos)", // Go-and-return pair (two wires)
+  "lo9kdh": "Inductancia del bucle", // Loop inductance
+  "12eza3s": "Inductancia mutua M", // Mutual inductance M
+  "vw34rq": "Ahorro al acercar el retorno", // Saved by bringing the return close
+  "15ms2sd": "Sobre un plano de masa", // Over a ground plane
+  "1vt66lr": "Hilo sobre el plano", // Wire over the plane
+  "19m2ow": "Por longitud", // Per length
+  "1vqpioc": "Camino de retorno en el plano ≈ #·h/w", // Plane return path ≈ #·h/w
+  "18g1dwh": "Reactancia a #", // Reactance at #
+  "gsvcdk": "La corriente de retorno circula por el plano justo debajo del conductor.", // The return current flows in the plane right under the conductor.
+  "62ml16": "Microstrip y stripline", // Microstrip and stripline
+  "1m3sxnv": "Microstrip Z₀", // Microstrip Z₀
+  "1p6m570": "Retardo de microstrip", // Microstrip delay
+  "c5fn7n": "Stripline Z₀", // Stripline Z₀
+  "1ewvmh0": "Retardo de stripline", // Stripline delay
+  "14ewohm": "Microstrip cargada Z₀ · retardo", // Loaded microstrip Z₀ · delay
+  "gcqng8": "Stripline cargada Z₀ · retardo", // Loaded stripline Z₀ · delay
+  "rdlztr": "w/h = #. Dentro del rango habitual de la fórmula. Capacidad de línea C₀ = # pF/cm (microstrip).", // w/h = #. Within the usual range of the formula. Line capacitance C₀ = # pF/cm (microstrip).
+  "1dgnnky": "Impedancia de la conexión [Ω]", // Impedance of the connection [Ω]
+  "8cslqr": "Pista, retorno lejano", // Track, return far away
+  "1qeeoxc": "Par de ida y vuelta", // Go-and-return pair
+  "drgw4y": "Hilo sobre un plano de masa", // Wire over a ground plane
+  "p49gvc": "Inductancia de la pista", // Track inductance
+  "8542gf": "# de largo, # a #", // # long, # at #
+  "gsvd12": "# % menos que la pista sola", // # % less than the track alone
+  "17cwjz6": "retardo #/cm", // delay #/cm
+  "c746nu": "Eficacia de blindaje", // Shielding effectiveness
+  "102na0o": "Blindaje", // Shielding
+  "11hv3yk": "Profundidad de penetración, pérdidas por reflexión y absorción de una chapa metálica para campos eléctricos, magnéticos y de onda plana, la fuga de ranuras y matrices de agujeros, y lo que queda del blindaje en la práctica.", // Skin depth, reflection and absorption loss of a metal sheet for electric, magnetic and plane-wave fields, the leakage of slots and hole arrays, and what is left of the shield in practice.
+  "oui6j8": "Una chapa metálica puede atenuar mucho más de 100 dB; sus ranuras y juntas deciden lo que realmente obtiene. Compare el material con sus aberturas en frecuencia.", // A sheet of metal can attenuate by well over 100 dB; its slots and seams decide what you actually get. Compare the material with its apertures over frequency.
+  "1kk17cw": "Material", // Material
+  "1bq4xu0": "Chapa", // Sheet
+  "3pkg6o": "Cobre · σr 1 · µr 1", // Copper · σr 1 · µr 1
+  "1qpuxqy": "Aluminio · σr 0.61 · µr 1", // Aluminium · σr 0.61 · µr 1
+  "nuomig": "Plata · σr 1.08 · µr 1", // Silver · σr 1.08 · µr 1
+  "14vy5ub": "Oro · σr 0.7 · µr 1", // Gold · σr 0.7 · µr 1
+  "8k8xw9": "Latón · σr 0.26 · µr 1", // Brass · σr 0.26 · µr 1
+  "17den4r": "Zinc · σr 0.3 · µr 1", // Zinc · σr 0.3 · µr 1
+  "12jm8q1": "Estaño · σr 0.15 · µr 1", // Tin · σr 0.15 · µr 1
+  "qwna49": "Níquel · σr 0.22 · µr 55", // Nickel · σr 0.22 · µr 55
+  "159ohtw": "Acero dulce · σr 0.1 · µr 450", // Mild steel · σr 0.1 · µr 450
+  "li0jk0": "Acero inoxidable 304 · σr 0.024 · µr 1", // Stainless steel 304 · σr 0.024 · µr 1
+  "og3q5i": "Mu-metal · σr 0.03 · µr 20000", // Mu-metal · σr 0.03 · µr 20000
+  "w064a2": "Propia: conductividad σr (cobre = 1)", // Custom: conductivity σr (copper = 1)
+  "1w7unxk": "Propia: permeabilidad relativa µr", // Custom: relative permeability µr
+  "gav0s6": "Permeabilidad con la frecuencia", // Permeability with frequency
+  "1ygmwoo": "Cae hacia 1 por encima de 100 kHz (típico)", // Falls towards 1 above 100 kHz (typical)
+  "smk3p": "Constante", // Constant
+  "1l8hu45": "Espesor", // Thickness
+  "4d0paf": "Campo", // Field
+  "k0t1iw": "Eléctrico (alta impedancia: hilos, dv/dt)", // Electric (high impedance: wires, dv/dt)
+  "1yst5uf": "Magnético (baja impedancia: bucles, di/dt)", // Magnetic (low impedance: loops, di/dt)
+  "wkbqgm": "Onda plana (campo lejano)", // Plane wave (far field)
+  "1rol2u1": "Distancia de la fuente al blindaje", // Distance from the source to the shield
+  "11vdmw6": "Abertura o junta más larga", // Longest aperture or seam gap
+  "gbgjqm": "Aberturas", // Apertures
+  "14vi9gz": "Número de agujeros así cercanos entre sí", // Number of such holes close together
+  "1udwbxe": "Representar desde", // Plot from
+  "1c650m6": "Libro fig. 14.2: chapa de cobre de 0,25 mm", // Book Fig. 14.2: copper sheet 0.25 mm
+  "1k5b7dk": "Caja de acero con una ranura de 10 cm", // Steel case with a 10 cm slot
+  "1qivrh5": "Ventilación: 100 agujeros de 4 mm", // Vent: 100 holes of 4 mm
+  "19er8rk": "Campo magnético de baja frecuencia: aluminio frente a mu-metal", // Low-frequency magnetic field: aluminium against mu-metal
+  "1a97xbb": "Recubrimiento conductor: 2 µm de cobre sobre plástico", // Conductive coating: 2 µm of copper on plastic
+  "1ctmm4o": "Una chapa de extensión infinita", // A sheet of infinite extent
+  "lxqks2": "Una onda incidente se refleja en parte en la superficie de un conductor, y lo que entra se absorbe al atravesar el espesor. La eficacia de blindaje es la suma de la pérdida por reflexión R, la pérdida por absorción A y una corrección (negativa) B por las reflexiones múltiples en chapas delgadas:", // An incoming wave is partly reflected at the surface of a conductor, and what enters is absorbed as it travels through the thickness. Shielding effectiveness is the sum of the reflection loss R, the absorption loss A and a (negative) correction B for re-reflections inside thin sheets:
+  "108kgd8": "f en Hz, r en m, σ<sub>r</sub> y µ<sub>r</sub> relativas al cobre y al vacío. La reflexión depende de la impedancia de onda: un campo eléctrico (alta impedancia) se refleja bien, un campo magnético (baja impedancia) mal, y ambos se convierten en onda plana más allá de λ/2π. La absorción solo depende del espesor en profundidades de penetración. Por eso los campos magnéticos de baja frecuencia son los más difíciles de blindar: necesitan material grueso y permeable.", // f in Hz, r in m, σ<sub>r</sub> and µ<sub>r</sub> relative to copper and to free space. Reflection depends on the wave impedance: an electric field (high impedance) is reflected well, a magnetic field (low impedance) badly, and both become a plane wave beyond λ/2π. Absorption depends only on the thickness in skin depths. Low-frequency magnetic fields are therefore the hardest to shield: they need thick, permeable material.
+  "15i9k1k": "Una ranura de longitud L no detiene nada útil cuando L = λ/2, y por debajo atenúa 6 dB más cada vez que la frecuencia se reduce a la mitad. Los agujeros cercanos entre sí se suman como √n. El material y la abertura fugan en paralelo, así que decide el peor de los dos.", // A slot of length L leaks nothing useful to stop at L = λ/2, and 6 dB less per halving of frequency below that. Close-together holes add as √n. The material and the aperture leak in parallel, so the worse of the two decides.
+  "103g9y0": "Las juntas entre paneles actúan como ranuras del tamaño de la separación entre fijaciones: fijaciones poco separadas, juntas solapadas o juntas conductoras las mantienen cortas.", // Seams between panels act as slots of the fastener spacing: close fastener spacing, overlapping joints or conductive gaskets keep them short.
+  "8pxlwg": "Para la ventilación, muchos agujeros pequeños son mejores que unos pocos grandes con la misma área abierta. Un panal (una guía de onda por debajo del corte) da más, a costa de profundidad.", // For ventilation, many small holes are better than a few large ones with the same open area. Honeycomb (a waveguide below cut-off) gives more, at the cost of depth.
+  "14mug28": "Un recubrimiento conductor delgado sobre plástico basta por encima de unos 30 MHz, donde la absorción en pocos µm ya es grande.", // A thin conductive coating on plastic is enough above about 30 MHz, where absorption in a few µm is already large.
+  "1ndt13k": "Un blindaje no detiene las corrientes de modo común de los cables que lo atraviesan: fíltrelas o conecte sus pantallas en la entrada.", // A shield does not stop common-mode currents on cables that pass through it: filter them or bond their screens at the entry.
+  "xac6ym": "Las resonancias de la caja (la primera cerca de 150/l MHz para una caja de tamaño l m) pueden hacer el campo interior mayor que el exterior.", // Enclosure resonances (the first one near 150/l MHz for a box of size l m) can make the field inside larger than outside.
+  "1195vqm": "La opción «cae hacia 1» es un modelo aproximado: µr = 1 + (µr0 − 1)/√(1 + (f/100 kHz)²). Los datos reales de su material y espesor pueden diferir mucho, y la saturación en campos intensos reduce aún más µr.", // The "falls towards 1" option is a rough model: µr = 1 + (µr0 − 1)/√(1 + (f/100 kHz)²). Real data for your material and thickness may differ a lot, and saturation in strong fields lowers µr further.
+  "1hzrght": "Libro: 14.1.1 (teoría del blindaje para una barrera infinita, ec. 14.1), 14.1.2 (campos magnéticos de BF), 14.1.3 (aberturas, juntas), 14.2.3 (ventanas y ventilación, fig. 14.14), apéndice D.4 (fórmulas), D.5.1 (propiedades de los conductores).", // Book: 14.1.1 (shielding theory for an infinite barrier, eq. 14.1), 14.1.2 (LF magnetic fields), 14.1.3 (apertures, seams), 14.2.3 (windows and ventilation, Fig. 14.14), App. D.4 (formulas), D.5.1 (conductor properties).
+  "clydrz": "Atenuación [dB]", // Attenuation [dB]
+  "tpnifb": "SE práctica (chapa con aberturas)", // Practical SE (sheet with apertures)
+  "rfnu7g": "Chapa, fuente eléctrica", // Sheet, electric source
+  "1peq71l": "Pérdida por reflexión R", // Reflection loss R
+  "1jcdpxg": "Pérdida por absorción A", // Absorption loss A
+  "jnxnpz": "Blindaje práctico", // Practical shielding
+  "1c1y24k": "a #; deciden las aberturas", // at #; the apertures decide
+  "1n11avz": "Chapa sola", // Sheet alone
+  "1rjujal": "Profundidad de penetración", // Skin depth
+  "1au244c": "espesor = # profundidades de penetración; µr = #", // thickness = # skin depths; µr = #
+  "j221zl": "L = λ/# a #", // L = λ/# at #
+  "m3wst2": "Región del campo en el blindaje", // Field region at the shield
+  "1niqc8y": "límite a # para r = #", // boundary at # for r = #
+  "k0louo": "campo lejano (onda plana)", // far field (plane wave)
+  "cjc938": "Chapa, onda plana", // Sheet, plane wave source
+  "1lvf2rv": "onda plana (según lo elegido)", // plane wave (as chosen)
+  "1oukx2j": "Chapa, fuente magnética", // Sheet, magnetic source
+  "17h8tyl": "campo cercano, magnético", // near field, magnetic
+  "1cuar0j": "Espectro de reloj y conmutación", // Clock and switching spectrum
+  "vwifbe": "Espectro", // Spectrum
+  "mhwvm": "Armónicos exactos de una onda trapezoidal de reloj o conmutación con cualquier ciclo de trabajo y flancos desiguales, la envolvente de 20/40 dB por década y el efecto de un flanco más lento.", // Exact harmonics of a trapezoidal clock or switching wave with any duty cycle and unequal edges, the 20/40 dB-per-decade envelope, and the effect of a slower edge.
+  "127arwz": "Cada flanco de reloj y de conmutación es un peine de armónicos. Su nivel a las frecuencias donde radian cables y ranuras lo fija el tiempo de flanco, no la frecuencia de reloj.", // Every clock and switching edge is a comb of harmonics. Their level at the frequencies where cables and slots radiate is set by the edge time, not by the clock frequency.
+  "xmk21q": "Frecuencia fundamental", // Fundamental frequency
+  "tjavw2": "Forma de onda", // Waveform
+  "1occjl": "Ciclo de trabajo (a media amplitud)", // Duty cycle (at half amplitude)
+  "1x8srmh": "Amplitud pico a pico", // Peak-to-peak amplitude
+  "fhdsxc": "Unidad de amplitud", // Amplitude unit
+  "pa971j": "mA (corriente)", // mA (current)
+  "1x0bpqg": "V (tensión)", // V (voltage)
+  "jnj69x": "Comparar con otro tiempo de flanco", // Compare with another edge time
+  "1tvj71g": "Comparación", // Comparison
+  "1dudzcg": "Sí", // Yes
+  "r5wqai": "No", // No
+  "mfssh3": "Tiempo de flanco a comparar (ambos flancos)", // Edge time to compare (both edges)
+  "yl7avs": "Permitividad relativa de la PCB", // PCB relative permittivity
+  "plr5t5": "Comprobación como línea de transmisión", // Transmission line check
+  "fumnlq": "Microstrip en superficie", // Surface microstrip
+  "1igm22r": "Stripline interna", // Embedded stripline
+  "g8x7bg": "Libro fig. 12.1: reloj de 15 MHz, 1 ns frente a 7 ns", // Book Fig. 12.1: 15 MHz clock, 1 ns against 7 ns
+  "5wzkjt": "Ejemplo de la tabla 12.1: 74ALS a 30 MHz, 50 mA", // Table 12.1 working: 74ALS at 30 MHz, 50 mA
+  "dzhp02": "Ejemplo de la tabla 12.2: 74HC a 10 MHz, 20 mA", // Table 12.2 working: 74HC at 10 MHz, 20 mA
+  "ducr43": "Ciclo de trabajo del 33 %: sin tercer armónico", // Duty cycle 33 %: no third harmonic
+  "1nwm2jr": "Flancos desiguales: aparecen armónicos pares", // Unequal edges: even harmonics appear
+  "1m5mbvn": "Fuente conmutada: 200 kHz, 20 ns, 1 A", // Switching power supply: 200 kHz, 20 ns, 1 A
+  "1go1xac": "De los flancos a los armónicos", // From edges to harmonics
+  "vv7d9i": "Una onda periódica es una suma de senoides a múltiplos enteros de su frecuencia fundamental. Para un trapecio con tiempos de subida y bajada iguales t<sub>r</sub>, ancho de pulso τ = d·T a media amplitud y amplitud pico a pico I, el n-ésimo armónico tiene la amplitud", // A periodic wave is a sum of sine waves at whole multiples of its fundamental frequency. For a trapezoid with equal rise and fall times t<sub>r</sub>, pulse width τ = d·T at half amplitude and peak-to-peak amplitude I, the n-th harmonic has the amplitude
+  "168sfp8": "La envolvente es plana hasta 1/(πτ), cae 20 dB por década hasta 1/(πt<sub>r</sub>) y 40 dB por década más allá. Por eso el tiempo de flanco decide cuánto queda a cientos de MHz.", // The envelope is flat up to 1/(πτ), falls at 20 dB per decade up to 1/(πt<sub>r</sub>) and at 40 dB per decade beyond. The edge time therefore decides how much is left at hundreds of MHz.
+  "1rzbb42": "Esta calculadora no usa la fórmula anterior sino los coeficientes de Fourier exactos de la onda lineal a tramos, de modo que admite flancos desiguales y cualquier ciclo de trabajo. Con flancos iguales da exactamente la fórmula anterior. Su segunda derivada es una fila de impulsos en las esquinas t<sub>k</sub>, con pesos iguales al cambio de pendiente Δs<sub>k</sub>:", // This calculator does not use the formula above but the exact Fourier coefficients of the piecewise-linear wave, so unequal edges and any duty cycle are handled. With equal edges it gives exactly the formula above. Its second derivative is a row of impulses at the corners t<sub>k</sub>, with weights equal to the change of slope Δs<sub>k</sub>:
+  "gw9okq": "Líneas de transmisión", // Transmission lines
+  "15imh87": "Una pista debe diseñarse como línea de transmisión (impedancia adaptada, terminación) cuando la reflexión vuelve después de que el flanco ha terminado:", // A track needs to be designed as a transmission line (matched impedance, termination) when the reflection returns after the edge is complete:
+  "zj9h4k": "−20 dB/década", // −20 dB/decade
+  "10grfnu": "−40 dB/década", // −40 dB/decade
+  "1ie8ti7": "log f", // log f
+  "1m2sh7o": "Use la familia lógica y la velocidad de flanco más lentas que cumplan la temporización. Entre flancos de 1 ns y 7 ns, la envolvente de un reloj de 15 MHz baja unos 17 dB a 400 MHz (el libro: «cerca de 20 dB»).", // Use the slowest logic family and edge rate that meets the timing. Between 1 ns and 7 ns edges, the envelope of a 15 MHz clock drops by about 17 dB at 400 MHz (the book: &ldquo;approaching 20 dB&rdquo;).
+  "ovtpw5": "Un ciclo de trabajo distinto del 50 % y tiempos de subida y bajada desiguales añaden armónicos pares. Un ciclo de trabajo de exactamente 1/3 elimina uno de cada tres armónicos.", // A duty cycle away from 50 % and unequal rise and fall times add even harmonics. A duty cycle of exactly 1/3 removes every third harmonic.
+  "1su8wuw": "Una resistencia en serie de 22–47 Ω o una ferrita en el driver ralentiza el flanco en la línea sin cargar al driver.", // A series resistor of 22–47 Ω or a ferrite at the driver slows the edge on the line without loading the driver.
+  "4tg856": "El reloj de espectro ensanchado reduce el nivel en un ancho de banda de medida de 120 kHz, pero no la energía total.", // Spread-spectrum clocking lowers the level in a 120 kHz measuring bandwidth, but not the total energy.
+  "mbv9r5": "Libro: 12.1.1 (el espectro de Fourier, familias lógicas), apéndice D.7 (series de Fourier), 12.1.2.4 (oscilaciones en líneas de transmisión, ec. 12.2, tabla 12.3), apéndice D.5.3 (retardo de propagación).", // Book: 12.1.1 (the Fourier spectrum, logic families), App. D.7 (Fourier series), 12.1.2.4 (ringing on transmission lines, eq. 12.2, Table 12.3), App. D.5.3 (propagation delay).
+  "9w25pd": "Amplitud del armónico [dBµA]", // Harmonic amplitude [dBµA]
+  "pb5nje": "Armónicos, flancos #", // Harmonics, edges #
+  "p2r8c4": "Armónicos, flancos #/#", // Harmonics, edges #/#
+  "kbmtmd": "Envolvente", // Envelope
+  "11y9how": "Envolvente, comparación", // Envelope, comparison
+  "n8zedf": "#/πtr", // #/πtr
+  "1o46ljx": "Tiempo [s]", // Time [s]
+  "kg37l4": "Corriente [mA]", // Current [mA]
+  "ijmkv4": "Fundamental", // Fundamental
+  "kbiw6y": "# dBµA a #", // # dBµA at #
+  "105095b": "Esquinas de la envolvente", // Envelope corners
+  "1vw2mjz": "#/πτ · #/πtr (flanco más rápido)", // #/πτ · #/πtr (faster edge)
+  "10fmwwt": "Armónico # a #", // Harmonic # at #
+  "1fq5l92": "La comparación es menor en", // Comparison is lower by
+  "1u4kxli": "en el armónico #, flancos de # en lugar de #", // at harmonic #, edges of # instead of #
+  "1u4gc04": "t_pd = #/cm; las pistas más largas necesitan una línea adaptada", // t_pd = #/cm; longer tracks need a matched line
+  "1r7q6l2": "Amplitud del armónico [dBµV]", // Harmonic amplitude [dBµV]
+  "e35d61": "Tensión [V]", // Voltage [V]
+  "s65d41": "# dBµV a #", // # dBµV at #
+  "n0d3f8": "active la comparación", // switch the comparison on
+  "19kk365": "cero: un nulo del ciclo de trabajo", // zero: a null of the duty cycle
+  "10ohy1": "cero: los armónicos pares desaparecen con un ciclo de trabajo del # % y flancos iguales", // zero: even harmonics vanish at # % duty with equal edges
+  "1we84sb": "Unidades, campos y líneas", // Units, fields and lines
+  "hd0z9r": "Unidades y campos", // Units & fields
+  "q1nbcw": "dBµV, dBm y voltios en cualquier impedancia, unidades de intensidad de campo, longitud de onda, campo cercano y lejano, impedancia de onda, ROE e incertidumbre por desadaptación.", // dBµV, dBm and volts in any impedance, field strength units, wavelength, near and far field, wave impedance, VSWR and mismatch uncertainty.
+  "hwmut4": "Las conversiones que necesita a diario en el trabajo de CEM. Introduzca un nivel en cualquier unidad y léalo en todas las demás.", // The conversions you need every day in EMC work. Type a level in any unit and read it in all the others.
+  "ugswyy": "Fundamentos", // Basics
+  "i4lhtp": "Nivel", // Level
+  "tneesx": "Tensión y potencia", // Voltage and power
+  "t3mdrb": "Unidad", // Unit
+  "mzjpw": "dBmV", // dBmV
+  "1wpbtin": "dBV", // dBV
+  "1wfc7to": "dBW", // dBW
+  "xwfgu5": "mW", // mW
+  "y8f2pf": "Impedancia", // Impedance
+  "1rt1xsg": "Intensidad de campo", // Field strength
+  "1costy5": "dBµA/m (campo lejano)", // dBµA/m (far field)
+  "db1t9g": "W/m² (campo lejano)", // W/m² (far field)
+  "1x7dkjj": "Longitud de onda y región del campo", // Wavelength and field region
+  "1nuu3f0": "Mayor dimensión de la fuente", // Largest dimension of the source
+  "1ms3o1u": "Distancia", // Distance
+  "n1q32s": "Permitividad relativa del medio", // Relative permittivity of the medium
+  "1v5ruq0": "ROE en la fuente", // VSWR at the source
+  "1h8ef8x": "Desadaptación", // Mismatch
+  "e0p7zt": "ROE en la carga", // VSWR at the load
+  "1bk65oa": "Las relaciones usadas", // The relations used
+  "l3h1si": "Las conversiones de campo H y de densidad de potencia solo valen en campo lejano, donde E/H = 377 Ω. En campo cercano, E y H deben medirse o calcularse por separado.", // The H-field and power-density conversions hold only in the far field, where E/H = 377 Ω. In the near field, E and H must be measured or calculated separately.
+  "1cumyfb": "Campo cercano y campo lejano", // Near field and far field
+  "dybwu9": "Cerca de una fuente el campo depende de qué es la fuente. Una fuente de alta tensión y baja corriente (un hilo corto, un dipolo) produce sobre todo un campo eléctrico con una impedancia de onda alta. Una fuente de alta corriente y baja tensión (un bucle) produce sobre todo un campo magnético con una impedancia de onda baja. Más allá de unos λ/2π ambos se convierten en una onda plana con E/H = 377 Ω.", // Close to a source the field depends on what the source is. A high-voltage, low-current source (a short wire, a dipole) makes mainly an electric field with a high wave impedance. A high-current, low-voltage source (a loop) makes mainly a magnetic field with a low wave impedance. Beyond about λ/2π both settle to a plane wave with E/H = 377 Ω.
+  "1krb9pb": "La distancia de Rayleigh 2D²/λ es un segundo criterio. Se aplica a fuentes (y antenas) grandes respecto a la longitud de onda: más cerca, el diagrama de radiación aún no se ha formado.", // The Rayleigh distance 2D²/λ is a second criterion. It applies to sources (and antennas) that are large compared with the wavelength: closer than that, the radiation pattern is not yet formed.
+  "k4rtsr": "Donde un cable se conecta a una antena o a un receptor que no es exactamente de 50 Ω, parte de la señal se refleja. La calibración elimina el efecto medio pero no la parte que depende de la fase, que queda como incertidumbre de la medida.", // Where a cable meets an antenna or a receiver that is not exactly 50 Ω, part of the signal is reflected. Calibration removes the average effect but not the phase-dependent part, which stays as an uncertainty of the measurement.
+  "7eeery": "Libro: apéndice D.1 (el decibelio), D.2.4 (ROE), D.3 (campos), 10.1.4 (impedancia de onda, criterio de Rayleigh), 6.5 (incertidumbre por desadaptación).", // Book: App. D.1 (the deciBel), D.2.4 (VSWR), D.3 (fields), 10.1.4 (wave impedance, Rayleigh criterion), 6.5 (mismatch uncertainty).
+  "525amd": "Tensión", // Voltage
+  "bmcb9l": "dBmV · dBV", // dBmV · dBV
+  "1jamndy": "Potencia", // Power
+  "zziqow": "dBm · dBW", // dBm · dBW
+  "15bphvi": "Corriente en Z", // Current into Z
+  "1ns6h98": "En #: # dBm = # dBµV.", // In #: # dBm = # dBµV.
+  "1omxskj": "H (campo lejano)", // H (far field)
+  "el8wcl": "B (campo lejano)", // B (far field)
+  "3zltbg": "# fT", // # fT
+  "14caauu": "Densidad de potencia", // Power density
+  "12otlhv": "E y H solo están ligados por # en campo lejano.", // E and H are linked by # only in the far field.
+  "59kxvl": "Longitud de onda en el vacío", // Wavelength in free space
+  "tyj723": "Longitud de onda en el medio", // Wavelength in the medium
+  "uurp2l": "λ/# (monopolo resonante, ranura λ/# = # dB)", // λ/# (resonant monopole, slot λ/# = # dB)
+  "1nxpksq": "Límite campo cercano/lejano λ/#π", // Near/far boundary λ/#π
+  "driu6m": "Distancia de Rayleigh #D²/λ", // Rayleigh distance #D²/λ
+  "biob9i": "A la distancia", // At the distance
+  "t57rpa": "campo lejano", // far field
+  "14oifmw": "Impedancia de onda, fuente eléctrica", // Wave impedance, electric source
+  "ywiwin": "Impedancia de onda, fuente magnética", // Wave impedance, magnetic source
+  "uyrrpt": "Γ fuente · Γ carga", // Γ source · Γ load
+  "1odlndw": "Pérdida de retorno en la carga", // Return loss at the load
+  "1fqjnle": "Pérdida por desadaptación en la carga", // Mismatch loss at the load
+  "15hsbpn": "Incertidumbre", // Uncertainty
+  "1t4too3": "La incertidumbre es lo que la calibración no puede eliminar: depende de la fase entre las dos reflexiones.", // The uncertainty is what calibration cannot remove: it depends on the phase between the two reflections.
+  "1s0ijnd": "Distancia a la fuente [m]", // Distance from the source [m]
+  "1v78ngz": "Impedancia de onda [Ω]", // Wave impedance [Ω]
+  "j4m89y": "Fuente eléctrica (hilo, dipolo)", // Electric source (wire, dipole)
+  "1myhs29": "Fuente magnética (bucle)", // Magnetic source (loop)
+  "ndmy4s": "# dBµV · # dBm en #", // # dBµV · # dBm in #
+  "18j0oqt": "Límite campo cercano/lejano", // Near/far boundary
+  "630fb0": "λ = # a #", // λ = # at #
+  "1i0846d": "Incertidumbre por desadaptación", // Mismatch uncertainty
+  "1pq2l78": "# nT", // # nT
+  "52mhhu": "# pT", // # pT
+  "onrqou": "Acerca de", // About
+  "1cizito": "Informe combinado", // Combined report
+  "13n0icz": "Elige los módulos que quieres incluir. Cada uno se ejecuta con sus entradas actuales y se imprime con sus entradas, resultados y gráficos, uno tras otro. Al principio se seleccionan los módulos con entradas propias.", // Choose the modules to include. Each one runs with its current inputs and is printed with its inputs, results and plots, one after the other. Modules with inputs of your own are selected at the start.
+  "1m7skbo": "Incluir las explicaciones", // Include the explanations
+  "to8z8y": "Seleccionar todo", // Select all
+  "mobjyh": "No seleccionar nada", // Select none
+  "auazde": "Generar el informe", // Build the report
+  "1b3jy34": "Basado en <b>EMC for Product Designers</b>, 4.ª ed., con los límites actuales", // Built on <b>EMC for Product Designers</b>, 4th ed., with current limits
+  "qpbscj": "Calculadoras de diseño para compatibilidad electromagnética", // Design calculators for electromagnetic compatibility
+  "hvc9kw": "Estime las emisiones antes del primer ensayo: desde el flanco del reloj hasta el campo a 10 m y el margen hasta el límite, y luego las soluciones. Cada calculadora muestra su modelo y las ecuaciones que lo sostienen. Los datos se guardan en este navegador. Pase el ratón por cualquier gráfica para leer valores.", // Estimate emissions before the first test: from the clock edge to the field at 10 m and the margin to the limit, then the fixes. Each calculator shows its model and the equations behind it. Inputs are remembered in this browser. Hover over any plot to read values.
+  "bqgxho": "Sus entradas se guardan en este navegador. Guárdelas como un archivo de diseño para archivar un diseño, compartirlo con un colega o llevarlo a otro ordenador.", // Your inputs are kept in this browser. Save them as one design file to archive a design, share it with a colleague or move to another computer.
+  "t19zw8": "Reglas principales de diseño CEM", // Main EMC design rules
+  "v64x14": "Parafraseadas de los capítulos de diseño y la lista de comprobación de <i>EMC for Product Designers</i>.", // Paraphrased from the design chapters and the checklist of <i>EMC for Product Designers</i>.
+  "1lbfp3j": "<b>Estime pronto</b>Calcule las emisiones de sus relojes y bucles antes del diseño de la placa. Si necesita un blindaje es una decisión de la primera semana, no del laboratorio de ensayos.", // <b>Estimate early</b>Work out the emissions of your clocks and loops before layout. Whether you need a shield is a decision for the first week, not the test lab.
+  "1o8obti": "<b>El modo común gana</b>Microamperios de corriente de modo común en un cable radian tanto como miliamperios en un bucle de la PCB. Mantenga las corrientes de retorno ruidosas lejos del lugar donde se conectan los cables.", // <b>Common mode wins</b>Microamps of common-mode current on a cable radiate as much as milliamps in a PCB loop. Keep noisy return currents away from the place where cables connect.
+  "wfkxyr": "<b>Bucles pequeños, planos continuos</b>Lleve cada señal rápida sobre un plano de masa continuo, para que su corriente de retorno circule justo debajo.", // <b>Small loops, solid planes</b>Route every fast signal over an unbroken ground plane, so its return current flows right under it.
+  "g1z2kl": "<b>Flancos lentos</b>Use la lógica y la velocidad de flanco más lentas que cumplan su función. Un flanco más lento elimina los armónicos donde mejor radian cables y ranuras.", // <b>Slow edges</b>Use the slowest logic and edge rate that does the job. A slower edge removes the harmonics where cables and slots radiate best.
+  "1281sof": "<b>Filtre en el límite</b>Filtre o blinde cada cable donde sale de la caja, contra una masa limpia, no en algún punto del interior.", // <b>Filter at the boundary</b>Filter or shield every cable where it leaves the enclosure, against a clean ground, not somewhere inside.
+  "1c8btv9": "<b>Desacople de cerca</b>Cada CI necesita su condensador con las conexiones más cortas posibles: la inductancia de los terminales y vías decide la impedancia a alta frecuencia.", // <b>Decouple close</b>Each IC needs its capacitor with the shortest possible connections: the inductance of the leads and vias decides the high-frequency impedance.
+  "10279yf": "<b>Agujeros, no metal</b>Un blindaje es tan bueno como su mayor ranura o junta. Muchos agujeros pequeños fugan menos que uno grande con la misma área.", // <b>Holes, not metal</b>A shield is as good as its largest slot or seam. Many small holes leak less than one big one with the same area.
+  "1m9vfiv": "<b>Conozca las impedancias</b>La atenuación de catálogo de un filtro se mide entre 50 Ω. En su circuito puede ser mucho menor: calcúlela entre la fuente y la carga reales.", // <b>Know the impedances</b>A filter's catalogue attenuation is measured between 50 Ω. In your circuit it can be much less: work it out between the real source and load.
+  "1pzrhoe": "Estimaciones de diseño a partir de modelos simplificados, pensadas para encontrar problemas pronto y comparar soluciones. No sustituyen un ensayo de conformidad. Los números de sección remiten a <i>EMC for Product Designers</i>, 4.ª ed. (2007); las líneas de límite proceden de las normas actuales citadas en cada módulo.", // Design estimates from simplified models, meant to find problems early and compare fixes. They do not replace a compliance test. Section numbers refer to <i>EMC for Product Designers</i>, 4th ed. (2007); limit lines come from the current standards named in each module.
+  "2ap0kw": "Más herramientas de ingeniería", // More engineering tools
+  "dpmjo6": "Licencia MIT", // MIT License
+  "kr13ll": "Versión 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
+  "1vlw2hc": "Un conjunto gratuito de calculadoras de diseño para compatibilidad electromagnética en el navegador, para ingenieros, diseñadores y estudiantes: conversiones de dB y de campo, límites de emisión, el espectro de flancos de reloj y conmutación, estimaciones de emisión radiada de bucles de PCB y cables, área de bucle y longitud de pista permitidas, inductancia de PCB e impedancia de línea, desacoplo, filtros LC y blindaje. Todos los cálculos se ejecutan en su navegador y cada calculadora muestra sus ecuaciones. Los diseños pueden guardarse en un archivo y abrirse desde él. Cada calculadora tiene un enlace para compartir y un informe imprimible, y la interfaz está disponible en inglés, alemán, neerlandés, turco y español.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters and shielding. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "n6jtdk": "Los modelos siguen la literatura pública sobre diseño CEM, principalmente <i>EMC for Product Designers</i>, 4.ª edición, de Tim Williams (Newnes/Elsevier, 2007). Los números de sección remiten a ese libro. Las líneas de límite proceden de las ediciones actuales de CISPR 32 / EN 55032 y FCC Part 15. Las figuras están redibujadas y el texto parafraseado. Sin afiliación ni respaldo del autor, la editorial ni los organismos de normalización.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
+  "vtlv41": "Hecho por E. Tozlu. Más herramientas de ingeniería en <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> y <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
+  "1dbvl7a": "Código abierto bajo la <a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">licencia MIT</a>; el código fuente está en <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a>.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
+  "hpuf1r": "<strong>¿Le resulta útil?</strong> La herramienta es gratuita para todos y la desarrollo en mi tiempo libre. Puede apoyar su desarrollo en Patreon.", // <strong>Finding it useful?</strong> The tool is free for everyone and I build it in my spare time. You can support its development on Patreon.
+  "59qaop": "<span aria-hidden=\"true\">♥</span> Apóyeme en Patreon", // <span aria-hidden="true">♥</span> Support me on Patreon
+  "k4ap7z": "Los resultados son estimaciones de diseño a partir de modelos simplificados. Confirme un diseño con medidas y un ensayo de conformidad.", // Results are design estimates from simplified models. Confirm a design with measurements and a compliance test.
+  "124xhhi": "onda plana", // plane wave
+  "b9tmnj": "campo cercano", // near field
+};

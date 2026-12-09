@@ -1,0 +1,251 @@
+/* EMI/EMC Design Calculators — shared EMC physics and standards data (TK.emc).
+   Formulas follow T. Williams, "EMC for Product Designers", 4th ed. (2007); section and equation numbers in comments.
+   Limit lines are taken from the current standards (see LIMITS), not from the book. */
+(function () {
+  'use strict';
+  const TK = window.TK, TAU = 2 * Math.PI;
+  const c0 = 299792458, Z0 = 119.9169832 * Math.PI; // speed of light, impedance of free space (≈ 377 Ω)
+  const log10 = Math.log10, sq = (x) => x * x;
+  const E = (TK.emc = { c0, Z0 });
+
+  /* ---------- dB helpers (App. D.1) ---------- */
+  E.dB = (ratio) => 20 * log10(ratio);
+  E.dBuV = (V) => 20 * log10(V / 1e-6); // also dBµV/m from V/m and dBµA from A
+  E.fromdBuV = (dB) => 1e-6 * Math.pow(10, dB / 20);
+  /* V(dBµV) = 90 + 10·log Z + P(dBm) */
+  E.dBm2dBuV = (dBm, Z) => dBm + 90 + 10 * log10(Z);
+  E.dBuV2dBm = (dBuV, Z) => dBuV - 90 - 10 * log10(Z);
+
+  /* ---------- waves and fields (App. D.2–D.3, §10.1.4) ---------- */
+  E.lambda = (f, er = 1) => c0 / (f * Math.sqrt(er));
+  E.nearFar = (f) => c0 / (TAU * f); // λ/2π
+  E.rayleigh = (f, D) => (2 * D * D * f) / c0; // 2D²/λ (eq. 10.10)
+  /* wave impedance magnitude in the near field (D.3.2): electric dipole 1/(2πf ε0 d), current loop 2πf µ0 d, never past Z0 in the far field */
+  E.waveZ = (f, d, src) => {
+    if (src === 'P') return Z0;
+    const near = src === 'E' ? 1 / (TAU * f * 8.8541878128e-12 * d) : TAU * f * 4e-7 * Math.PI * d;
+    return d >= E.nearFar(f) ? Z0 : src === 'E' ? Math.max(near, Z0) : Math.min(near, Z0);
+  };
+  /* VSWR, reflection coefficient, return loss; mismatch uncertainty 20·log(1 ± ΓL·ΓS) (D.2.4, eq. 6.8) */
+  E.gammaFromVSWR = (s) => (s - 1) / (s + 1);
+  E.vswrFromGamma = (g) => (1 + g) / (1 - g);
+  E.mismatch = (gs, gl) => ({ plus: 20 * log10(1 + gs * gl), minus: 20 * log10(1 - gs * gl) });
+
+  /* ---------- spectrum of a trapezoid (App. D.7, §12.1.1) ----------
+     One period: rise in tr from 0 to amp, flat top, fall in tf, flat bottom. duty = width at half amplitude / T.
+     The second derivative of a piecewise-linear wave is a row of impulses (the slope changes Δs_k at t_k), so the exact
+     complex Fourier coefficient is c_n = −(1/(T·ω_n²))·Σ Δs_k·e^(−jω_n t_k); the harmonic's peak amplitude is 2|c_n|. */
+  E.trapezoid = (f0, duty, tr, tf, amp) => {
+    const T = 1 / f0, th = duty * T - (tr + tf) / 2;
+    const fits = th >= -1e-15 && T - (tr + th + tf) >= -1e-15 && tr > 0 && tf > 0;
+    return { T, tr, tf, th: Math.max(0, th), amp, duty, fits };
+  };
+  E.harmonic = (w, n) => {
+    const om = (TAU * n) / w.T, t1 = w.tr, t2 = w.tr + w.th, t3 = t2 + w.tf;
+    const ds = [[w.amp / w.tr, 0], [-w.amp / w.tr, t1], [-w.amp / w.tf, t2], [w.amp / w.tf, t3]];
+    let re = 0, im = 0;
+    for (const [s, t] of ds) { re += s * Math.cos(om * t); im -= s * Math.sin(om * t); }
+    return (2 * Math.hypot(re, im)) / (w.T * om * om);
+  };
+  /* the book's closed form for equal edges, (t + tr)/T = duty: I(n) = 2I·d·|sinc(nπd)|·|sinc(nπ tr/T)| */
+  E.harmonicBook = (n, amp, duty, tr, T) => {
+    const sinc = (x) => (x === 0 ? 1 : Math.sin(x) / x);
+    return 2 * amp * duty * Math.abs(sinc(Math.PI * n * duty)) * Math.abs(sinc((Math.PI * n * tr) / T));
+  };
+  /* all harmonics up to fmax: [{n, f, a}] */
+  E.spectrum = (w, fmax) => {
+    const out = [], N = Math.min(200000, Math.floor(fmax * w.T + 1e-9));
+    for (let n = 1; n <= N; n++) out.push({ n, f: n / w.T, a: E.harmonic(w, n) });
+    return out;
+  };
+  /* straight-line envelope (Fig. 12.1): 2·amp·d, then −20 dB/dec from 1/(π·d·T), then −40 dB/dec from 1/(π·tr) (faster edge) */
+  E.envelope = (w, f) => {
+    const tau = Math.max(w.duty, 1e-9) * w.T, te = Math.min(w.tr, w.tf), f1 = 1 / (Math.PI * tau), f2 = 1 / (Math.PI * te);
+    let a = 2 * w.amp * w.duty;
+    if (f > f1) a *= f1 / f;
+    if (f > f2) a *= f2 / f;
+    return a;
+  };
+  E.corners = (w) => ({ f1: 1 / (Math.PI * w.duty * w.T), f2: 1 / (Math.PI * Math.min(w.tr, w.tf)) });
+
+  /* ---------- radiated emission models (§10.2.1, §12.1.2, App. D.3.5) ----------
+     Small loop over a ground plane, worst orientation, ground reflection included, far field, at 10 m:
+       E = 263·10⁻¹² · f[MHz]² · A[cm²] · I[mA]  V/m        (eq. 10.12)
+     Short cable as a monopole driven by common-mode current, same conditions:
+       E = 1.26·10⁻⁴ · f[MHz] · L[m] · I_CM[mA]  V/m       (eq. 10.13)
+     Both fall as 1/d in the far field. The cable model holds for L < λ/4. With cap (the default) a longer cable counts as λ/4:
+     that gives 9.5·I V/m at 10 m, close to the 12·I V/m of a resonant half-wave cable with ground reflection (D.3.6);
+     without it the formula keeps rising with f, as in the book's Table 12.2. */
+  E.eLoop = (f, A_cm2, I_mA, d = 10) => 263e-12 * sq(f / 1e6) * A_cm2 * I_mA * (10 / d);
+  E.eCable = (f, L_m, Icm_mA, d = 10, cap = true) => 1.26e-4 * (f / 1e6) * (cap ? Math.min(L_m, E.lambda(f) / 4) : L_m) * Icm_mA * (10 / d);
+  /* common-mode drive (Table 12.2 model): the harmonic current I(n) flows through ground inductance L and develops
+     V_N = 2πf·L·I(n); after a coupling loss k (dB) it drives the cable's common-mode impedance Zc */
+  E.icmFromGround = (f, I_A, L_H, lossdB, Zc) => (TAU * f * L_H * I_A * Math.pow(10, -lossdB / 20)) / Zc;
+
+  /* ---------- emission limits ----------
+     Radiated: [f from, f to, dBµV/m, measuring distance m, detector]. Conducted (mains port): [f from, f to, dBµV at f from, at f to]
+     (a falling limit is linear in log f). At a boundary frequency the lower limit applies. */
+  const LIMITS = (E.LIMITS = {
+    c32b: { name: 'CISPR 32 / EN 55032 Class B', short: 'CISPR 32 B', ref: 'CISPR 32:2015+A1:2019 (EN 55032:2015+A11:2020), Tables A.4–A.5 and A.10',
+      rad: [[30e6, 230e6, 30, 10, 'QP'], [230e6, 1e9, 37, 10, 'QP'], [1e9, 3e9, 50, 3, 'AV'], [3e9, 6e9, 54, 3, 'AV']],
+      peak: [[1e9, 3e9, 70, 3], [3e9, 6e9, 74, 3]],
+      qp: [[150e3, 500e3, 66, 56], [500e3, 5e6, 56, 56], [5e6, 30e6, 60, 60]], av: [[150e3, 500e3, 56, 46], [500e3, 5e6, 46, 46], [5e6, 30e6, 50, 50]] },
+    c32a: { name: 'CISPR 32 / EN 55032 Class A', short: 'CISPR 32 A', ref: 'CISPR 32:2015+A1:2019 (EN 55032:2015+A11:2020), Tables A.2–A.3 and A.8',
+      rad: [[30e6, 230e6, 40, 10, 'QP'], [230e6, 1e9, 47, 10, 'QP'], [1e9, 3e9, 56, 3, 'AV'], [3e9, 6e9, 60, 3, 'AV']],
+      peak: [[1e9, 3e9, 76, 3], [3e9, 6e9, 80, 3]],
+      qp: [[150e3, 500e3, 79, 79], [500e3, 30e6, 73, 73]], av: [[150e3, 500e3, 66, 66], [500e3, 30e6, 60, 60]] },
+    fccb: { name: 'FCC Part 15 Class B', short: 'FCC B', ref: '47 CFR 15.109(a) and 15.107(a); above 1 GHz average, peak 20 dB higher (15.35)',
+      rad: [[30e6, 88e6, 40, 3, 'QP'], [88e6, 216e6, 43.5, 3, 'QP'], [216e6, 960e6, 46, 3, 'QP'], [960e6, 1e9, 54, 3, 'QP'], [1e9, 6e9, 54, 3, 'AV']],
+      peak: [[1e9, 6e9, 74, 3]],
+      qp: [[150e3, 500e3, 66, 56], [500e3, 5e6, 56, 56], [5e6, 30e6, 60, 60]], av: [[150e3, 500e3, 56, 46], [500e3, 5e6, 46, 46], [5e6, 30e6, 50, 50]] },
+    fcca: { name: 'FCC Part 15 Class A', short: 'FCC A', ref: '47 CFR 15.109(b) and 15.107(b); above 1 GHz average, peak 20 dB higher (15.35)',
+      rad: [[30e6, 88e6, 39.1, 10, 'QP'], [88e6, 216e6, 43.5, 10, 'QP'], [216e6, 960e6, 46.4, 10, 'QP'], [960e6, 1e9, 49.5, 10, 'QP'], [1e9, 6e9, 49.5, 10, 'AV']],
+      peak: [[1e9, 6e9, 69.5, 10]],
+      qp: [[150e3, 500e3, 79, 79], [500e3, 30e6, 73, 73]], av: [[150e3, 500e3, 66, 66], [500e3, 30e6, 60, 60]] },
+  });
+  E.LIMIT_IDS = ['c32b', 'c32a', 'fccb', 'fcca'];
+  E.limitOptions = E.LIMIT_IDS.map((k) => [k, LIMITS[k].name]);
+  /* radiated limit at f, converted to distance d by 20·log(d₀/d) (far-field 1/d, as the standards do); null outside 30 MHz–6 GHz */
+  E.radLimit = (id, f, d = 10, peak) => {
+    const L = LIMITS[id], rows = peak ? L.peak : L.rad;
+    const r = rows.find((x) => f >= x[0] && f < x[1]) || (f === rows[rows.length - 1][1] ? rows[rows.length - 1] : null);
+    if (!r) return null;
+    // at a boundary the lower limit applies
+    const prev = rows.find((x) => x[1] === f);
+    const v = prev ? Math.min(prev[2] + 20 * log10(prev[3] / d), r[2] + 20 * log10(r[3] / d)) : r[2] + 20 * log10(r[3] / d);
+    return v;
+  };
+  E.radDetector = (id, f) => { const r = LIMITS[id].rad.find((x) => f >= x[0] && f < x[1]) || LIMITS[id].rad[LIMITS[id].rad.length - 1]; return r[4]; };
+  E.condLimit = (id, f, kind = 'qp') => {
+    const rows = LIMITS[id][kind];
+    let best = null;
+    for (const r of rows) if (f >= r[0] && f <= r[1]) {
+      const v = r[2] === r[3] ? r[2] : r[2] + ((r[3] - r[2]) * log10(f / r[0])) / log10(r[1] / r[0]);
+      best = best === null ? v : Math.min(best, v);
+    }
+    return best;
+  };
+  /* step curve of a radiated limit for plotting (x, y arrays), from f0 to f1 */
+  E.radCurve = (id, d, f0 = 30e6, f1 = 1e9, peak) => {
+    const x = [], y = [];
+    for (const r of peak ? LIMITS[id].peak : LIMITS[id].rad) {
+      const a = Math.max(r[0], f0), b = Math.min(r[1], f1);
+      if (a >= b) continue;
+      const v = r[2] + 20 * log10(r[3] / d);
+      x.push(a, b); y.push(v, v);
+    }
+    return { x, y };
+  };
+  E.condCurve = (id, kind) => {
+    const x = [], y = [];
+    for (const r of LIMITS[id][kind]) {
+      const n = r[2] === r[3] ? 2 : 24;
+      for (let i = 0; i < n; i++) { const f = r[0] * Math.pow(r[1] / r[0], i / (n - 1)); x.push(f); y.push(r[2] + ((r[3] - r[2]) * log10(f / r[0])) / log10(r[1] / r[0])); }
+    }
+    return { x, y };
+  };
+
+  /* ---------- logic families (Tables 12.1–12.3): [id, name, tr = tf (s), ΔI (A)] ---------- */
+  E.FAMILIES = [
+    ['4000b', '4000B CMOS, 5 V', 40e-9, 6e-3], ['hc', '74HC', 6e-9, 20e-3], ['ls', '74LS', 6e-9, 50e-3], ['als', '74ALS', 3.5e-9, 50e-3],
+    ['ac', '74AC', 3e-9, 80e-3], ['f', '74F', 3e-9, 80e-3], ['as', '74AS', 1.4e-9, 120e-3],
+  ];
+  E.family = (id) => { const r = E.FAMILIES.find((x) => x[0] === id); return r && { id: r[0], name: r[1], tr: r[2], dI: r[3] }; };
+
+  /* ---------- layout budget (Tables 12.1 and 12.2): run the emission models backwards over every harmonic ----------
+     o: {fclk, tr, tf, dI, duty, lim, d, fmax, cableL, nHcm, lossdB, Zc, cap}. Returns the smallest allowed loop area (cm²)
+     and ground-track length (cm), with the harmonic that sets each. fits = false when the edges do not fit in the period. */
+  E.budget = (o) => {
+    const w = E.trapezoid(o.fclk, o.duty ?? 0.5, o.tr, o.tf ?? o.tr, o.dI * 1e3); // amplitude in mA
+    const res = { fits: w.fits, area: Infinity, fA: null, nA: null, len: Infinity, fL: null, nL: null };
+    if (!w.fits) return res;
+    for (const h of E.spectrum(w, o.fmax ?? 1e9)) {
+      if (h.f < 30e6 || h.a < 1e-9 * o.dI * 1e3) continue;
+      const lim = E.radLimit(o.lim, h.f, o.d ?? 10);
+      if (lim === null) continue;
+      const Elim = E.fromdBuV(lim);
+      const A = Elim / E.eLoop(h.f, 1, h.a, o.d ?? 10);
+      if (A < res.area) Object.assign(res, { area: A, fA: h.f, nA: h.n });
+      if (o.cableL > 0) {
+        const icm = (Elim / E.eCable(h.f, o.cableL, 1, o.d ?? 10, o.cap ?? true)) * 1e-3; // A
+        const vn = icm * o.Zc * Math.pow(10, o.lossdB / 20);
+        const L = vn / (TAU * h.f * h.a * 1e-3), len = L / (o.nHcm * 1e-9);
+        if (len < res.len) Object.assign(res, { len, fL: h.f, nL: h.n, icm, vn, Lh: L, ih: h.a * 1e-3 });
+      }
+    }
+    return res;
+  };
+
+  /* ---------- inductance, capacitance and lines (App. D.5, §11.2), SI units ---------- */
+  E.Lwire = (l, d) => 2e-7 * l * (Math.log((4 * l) / d) - 0.75); // round wire, length l, diameter d (eq. 11.2)
+  E.Ltrack = (l, w, t) => 2e-7 * l * (Math.log((2 * l) / (w + t)) + 0.5 + (0.2235 * (w + t)) / l); // flat track (Grover)
+  E.Lpair = (l, d, D) => 4e-7 * l * (Math.log((2 * D) / d) - D / l + 0.25); // go-and-return pair, D/l << 1
+  E.Mpair = (l, D) => 2e-7 * l * (Math.log((2 * l) / D) - 1 + D / l); // mutual inductance, two parallel wires
+  E.LoverPlane = (h, d) => 2e-7 * Math.log((4 * h) / d); // per metre, wire at height h over its return plane
+  E.LplaneReturn = (h, w) => 5e-7 * (h / w); // per metre, ≈ 5·(h/w) nH/cm (eq. 11.3)
+  const FT = 0.3048;
+  E.microstrip = (h, w, t, er) => ({ Z0: (87 / Math.sqrt(er + 1.41)) * Math.log((5.98 * h) / (0.8 * w + t)), tpd: (1.017e-9 * Math.sqrt(0.475 * er + 0.67)) / FT });
+  E.stripline = (b, w, t, er) => ({ Z0: (60 / Math.sqrt(er)) * Math.log((4 * b) / (0.67 * Math.PI * (0.8 * w + t))), tpd: (1.017e-9 * Math.sqrt(er)) / FT });
+  /* a line loaded with device capacitance CD per metre: Tpd' = Tpd·√(1 + CD/C0), Z0' = Z0/√(1 + CD/C0), C0 = Tpd/Z0 */
+  E.loaded = (line, CDperM) => { const C0 = line.tpd / line.Z0, k = Math.sqrt(1 + CDperM / C0); return { Z0: line.Z0 / k, tpd: line.tpd * k, C0 }; };
+  /* a line needs transmission-line treatment when 2·tpd·length > transition time (eq. 12.2) */
+  E.criticalLength = (tr, tpd) => tr / (2 * tpd);
+
+  /* ---------- decoupling (§12.1.3) ---------- */
+  E.Cmin = (dI, dt, dV) => (dI * dt) / dV; // eq. 12.3
+  /* impedance of n identical capacitors in parallel: (ESR + jω(ESL + Lmount) + 1/(jωC)) / n, as [re, im] */
+  E.Zcap = (f, C, esr, esl, n = 1) => { const w = TAU * f; return [esr / n, (w * esl - 1 / (w * C)) / n]; };
+
+  /* ---------- filters (App. D.6) ---------- */
+  /* second-order LC low-pass for attenuation A dB at frequency F: ωn = 2πF / 10^(A/40), L = 2·Zout·ζ/ωn, C = 1/(L·ωn²) */
+  E.lcDesign = (AdB, F, Zout, zeta) => { const wn = (TAU * F) / Math.pow(10, AdB / 40), L = (2 * Zout * zeta) / wn; return { wn, fn: wn / TAU, L, C: 1 / (L * wn * wn) }; };
+  /* actual response of series L, shunt C between source Rs and load RL: transfer and insertion loss (dB) */
+  E.lcResponse = (f, L, C, Rs, RL) => {
+    const w = TAU * f, Cx = TK.C;
+    const Zp = Cx.div([RL, 0], [1, w * C * RL]); // RL ∥ 1/(jωC)
+    const H = Cx.div(Zp, Cx.add([Rs, w * L], Zp)), H0 = RL / (Rs + RL);
+    return { H, IL: 20 * log10(H0 / Cx.abs(H)) };
+  };
+  /* filter insertion loss between other resistive impedances from the published 50 Ω figure (D.6.2) */
+  E.filterZT = (IL50) => 25 / (Math.pow(10, IL50 / 20) - 1);
+  E.filterIL = (IL50, Zs, Zl) => 20 * log10(1 + (Zs * Zl) / (E.filterZT(IL50) * (Zs + Zl)));
+  /* E-series rounding (E6, E12, E24) */
+  const ES = { E6: [1, 1.5, 2.2, 3.3, 4.7, 6.8], E12: [1, 1.2, 1.5, 1.8, 2.2, 2.7, 3.3, 3.9, 4.7, 5.6, 6.8, 8.2],
+    E24: [1, 1.1, 1.2, 1.3, 1.5, 1.6, 1.8, 2, 2.2, 2.4, 2.7, 3, 3.3, 3.6, 3.9, 4.3, 4.7, 5.1, 5.6, 6.2, 6.8, 7.5, 8.2, 9.1] };
+  E.eSeries = (v, s = 'E12') => {
+    if (!(v > 0) || !ES[s]) return v;
+    const e = Math.floor(log10(v)), m = v / Math.pow(10, e);
+    let best = 10, bd = Infinity;
+    for (const x of [...ES[s], 10]) { const dd = Math.abs(Math.log(m / x)); if (dd < bd) { bd = dd; best = x; } }
+    return +(best * Math.pow(10, e)).toPrecision(3);
+  };
+
+  /* ---------- shielding (§14.1, App. D.4) ---------- */
+  /* [id, name, σr (copper = 1), µr at 1 kHz]: App. D.5.1 table; stainless steel and brass from handbook conductivities */
+  E.METALS = [
+    ['cu', 'Copper', 1, 1], ['al', 'Aluminium', 0.61, 1], ['ag', 'Silver', 1.08, 1], ['au', 'Gold', 0.7, 1], ['brass', 'Brass', 0.26, 1],
+    ['zn', 'Zinc', 0.3, 1], ['sn', 'Tin', 0.15, 1], ['ni', 'Nickel', 0.22, 55], ['steel', 'Mild steel', 0.1, 450], ['ss', 'Stainless steel 304', 0.024, 1],
+    ['mu', 'Mu-metal', 0.03, 20000],
+  ];
+  E.metal = (id) => { const m = E.METALS.find((x) => x[0] === id) || E.METALS[0]; return { id: m[0], name: m[1], sr: m[2], mr: m[3] }; };
+  /* permeability against frequency: constant, or falling as 1/f above 100 kHz (rough: most materials reach µr ≈ 1 by 1–10 MHz) */
+  E.muAt = (mu0, f, roll) => (roll ? 1 + (mu0 - 1) / Math.sqrt(1 + sq(f / 1e5)) : mu0);
+  E.skinDepth = (f, mr, sr) => 0.0661 / Math.sqrt(f * mr * sr); // m (D.4.1)
+  E.absorption = (t, delta) => 8.69 * (t / delta); // dB (D.4.3)
+  E.rereflection = (t, delta) => 20 * log10(1 - Math.exp(-2 * Math.SQRT2 * (t / delta))); // dB, ≤ 0 (D.4.4)
+  /* reflection loss (D.4.2), f in Hz, r in m; E and H forms hold in the near field (r < λ/2π), the plane-wave form beyond */
+  E.reflection = (f, mr, sr, r, src) => {
+    const P = 168 - 10 * log10((mr / sr) * f);
+    if (src === 'P' || r >= E.nearFar(f)) return P;
+    if (src === 'E') return Math.max(P, 322 - 10 * log10((mr / sr) * f * f * f * r * r));
+    return Math.max(0, Math.min(P, 14.6 - 10 * log10(mr / (sr * f * r * r))));
+  };
+  E.sheetSE = (f, mr, sr, t, r, src) => {
+    const dl = E.skinDepth(f, mr, sr), A = E.absorption(t, dl), B = E.rereflection(t, dl), R = E.reflection(f, mr, sr, r, src);
+    return { delta: dl, A, B, R, SE: Math.max(0, R + A + B) };
+  };
+  /* aperture: SE = 20·log(λ/2L) for the longest dimension L, less 20·log√n for n similar holes closer than λ/2 (§14.1.3, Fig. 14.14) */
+  E.apertureSE = (f, L, n = 1) => Math.max(0, 20 * log10(E.lambda(f) / (2 * L)) - 10 * log10(Math.max(1, n)));
+  /* sheet and apertures together: the leaking fields add */
+  E.combineSE = (...se) => -20 * log10(se.reduce((s, x) => s + Math.pow(10, -x / 20), 0));
+})();

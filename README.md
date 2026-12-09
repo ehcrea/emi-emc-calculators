@@ -1,0 +1,70 @@
+# EMI/EMC Design Calculators
+
+**Live page:** https://ehcrea.github.io/emi-emc-calculators/
+
+Free, browser-based design calculators for **electromagnetic compatibility**. Each module pairs a live calculator (inputs, readouts, spectrum and impedance plots) with the model behind it: the key equations, the design rules and the book section. The aim is to estimate emissions before the first test, from the clock edge to the field at 10 m and the margin to the limit, and to compare fixes. Everything runs in the browser, with no server and no build step. Inputs and results stay on your device; **Save design / Open design** store the inputs of all modules in one JSON file. **Share link** copies a link that opens a module with your inputs, **Print report** gives a one-module report (or PDF), **Compare** keeps up to three reference designs, every plot has a **CSV** button, and the **combined report** prints any set of modules in one document. The interface and the explanations are available in English, German, Dutch, Turkish and Spanish. It also works **offline** and can be installed as an app.
+
+The models follow *EMC for Product Designers*, 4th edition (Tim Williams, Newnes/Elsevier, 2007). Section numbers in the tool refer to that book. Limit lines come from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased; the book itself is not part of this repository. This project is not affiliated with or endorsed by the author, the publisher or the standards bodies.
+
+## Modules
+
+| Module | Book | What it gives you |
+|---|---|---|
+| Units, fields and lines | D.1–D.3, 10.1.4, 6.5 | dBµV, dBm, V and W in any impedance; V/m, dBµV/m, A/m, T and W/m²; wavelength, near/far boundary λ/2π, Rayleigh distance; wave impedance against distance; VSWR, return loss and mismatch uncertainty |
+| Emission limits | 4.8, 6.4 | CISPR 32 / EN 55032 and FCC Part 15, Class A and B: radiated limits at any measuring distance (1/d), above 1 GHz average and peak; conducted QP and average limits on the mains port |
+| Clock and switching spectrum | 12.1.1, D.7 | exact harmonics of a trapezoid with any duty cycle and unequal edges, the 20/40 dB-per-decade envelope, comparison with another edge time, critical line length |
+| Radiated emission estimate | 10.2.1, 12.1.2 | differential mode from a PCB loop and common mode from ground noise onto a cable, harmonic by harmonic against the limit; shielding and cable attenuation needed |
+| Layout budget | 12.1.2, Tables 12.1–12.2 | the largest loop area and the longest ground track a logic family may have at a given clock; all families at 4/10/30/100 MHz |
+| PCB inductance and line impedance | 11.2, D.5 | wire, track, go-and-return pair and conductor over a plane; microstrip and stripline Z₀ and delay, also loaded with device capacitance |
+| Decoupling capacitors | 12.1.3 | minimum capacitance and target impedance from ΔI, Δt and ΔV; impedance of local and bulk capacitors with ESR, ESL and mounting inductance; self- and parallel resonance |
+| Filter design and insertion loss | 13.2, D.6 | second-order LC low-pass from the required attenuation, rounded to an E-series, with its response between the real source and load; a 50 Ω catalogue figure translated to your impedances |
+| Shielding effectiveness | 14.1, D.4 | skin depth, reflection, absorption and re-reflection loss of a sheet for E, H and plane-wave sources; slots, seams and hole arrays; the practical shielding of the combination |
+
+## Validation
+
+`tests/calc.test.js` runs the real module code headless in Node (`tests/harness.js` stands in for the browser) and checks it against the book's worked examples and tables, the limits of the standards and closed-form results. It runs on every push (GitHub Actions). Run it locally with:
+
+```
+node tests/calc.test.js
+```
+
+Examples of what is checked:
+
+- Section 10.2.1: a 10 cm² loop with 20 mA at 50 MHz gives 42 dBµV/m at 10 m, 12 dB over Class B; 20 µA of common-mode current on 1 m of cable gives 42 dBµV/m, 5 µA meets 30 dBµV/m.
+- Table 12.1 working: 74ALS at 30 MHz, the 5th harmonic is 3.83 mA at 150 MHz and the allowed loop area 1.395 cm². Table 12.2 working: 74HC at 10 MHz, I<sub>CM</sub> 2.8 µA, V<sub>N</sub> 4.18 mV, I(9) 0.826 mA, 8.95 nH, 3.19 cm. Every entry of both tables is reproduced within the book's rounding.
+- Exact Fourier coefficients equal the book's formula for equal edges; unequal edges give even harmonics; a 1/3 duty cycle removes the 3rd; Fig. 12.1's 1 ns against 7 ns edges differ by 20·log 7 ≈ 17 dB in the envelope.
+- Appendix D.5.3: microstrip 130 Ω and stripline 74 Ω on 1.6 mm FR4 with a 0.3 mm track, 56 and 69 ps/cm; Table 12.3 critical lengths.
+- Appendix D.4: skin depth 66 µm in copper at 1 MHz, re-reflection −0.53 dB at t = δ, plane-wave reflection 108 dB; a λ/2 slot gives 0 dB and 100 holes cost 20 dB.
+- Limits of CISPR 32 and FCC 15 at 3 and 10 m, the step rule and the conducted slope; LC filter design meets the required attenuation; a filter rated in 50 Ω gives its rating in 50 Ω.
+- Every module runs with its defaults, presets and options without non-finite results; design files and share links round-trip; every interface string is translated in each language with the same HTML tags and placeholders.
+
+## Files
+
+```
+index.html            shell, hash router (#emission, #shield, …), About dialog
+css/style.css         shared ehcrea tools palette, light/dark theme
+js/lib.js             complex maths, SVG plots, input UI, design files, share links, reports
+js/emc.js             EMC models (TK.emc): dB, fields, spectrum, emission, limits, inductance, lines, filters, shielding
+js/m-*.js             one file per module (TK.register → inputs, update, explainer)
+js/i18n/*.js          interface strings per language (keys are TK.key(English); list them with node tools/i18n-strings.js de)
+tests/                calculation tests (node tests/calc.test.js) and the headless harness
+js/pwa.js             service-worker registration and the "Install app" button / About section
+js/analytics.js       Google Analytics (page address and module only, ehcrea.github.io only, off with Do Not Track / GPC or the About-page switch)
+sw.js                 offline cache, GENERATED by tools/build-sw.js from tools/sw.template.js
+icons/, manifest.webmanifest, sitemap.xml
+PLAN.md               build plan and roadmap
+```
+
+After changing, adding or removing any site file, run `node tools/build-sw.js` and commit the new `sw.js` (CI checks this with `--check`).
+
+To change an interface text, edit the English in the module or `index.html`, then run `node tools/i18n-strings.js de` (and nl, tr, es): it lists the strings each language file is missing. Until a translation is added the English text is shown. The tests fail while a string is untranslated.
+
+Run locally by opening `index.html` through any static server, for example `python3 -m http.server`.
+
+## Caveats
+
+Design estimates from simplified models, meant to find problems early and compare fixes. Radiated-emission estimates in particular carry the book's ±10 dB uncertainty (cable resonances, stray coupling, real cable impedance). They do not replace a compliance test.
+
+## License
+
+MIT © 2026 E. Tozlu. More engineering tools at [tools.ehcrea.com](https://tools.ehcrea.com).

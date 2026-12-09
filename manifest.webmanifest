@@ -1,0 +1,19 @@
+{
+  "id": "/emi-emc-calculators/",
+  "name": "EMI/EMC Design Calculators",
+  "short_name": "EMI/EMC",
+  "description": "Design calculators for electromagnetic compatibility: spectra, radiated emission estimates, limits, PCB layout, decoupling, filters and shielding.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#1f5ea8",
+  "icons": [
+    { "src": "icons/app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "lang": "en",
+  "categories": ["productivity", "utilities", "education"],
+  "orientation": "any"
+}
