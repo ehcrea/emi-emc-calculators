@@ -413,7 +413,6 @@ TK_I18N.es = {
   "8pxlwg": "Para la ventilación, muchos agujeros pequeños son mejores que unos pocos grandes con la misma área abierta. Un panal (una guía de onda por debajo del corte) da más, a costa de profundidad.", // For ventilation, many small holes are better than a few large ones with the same open area. Honeycomb (a waveguide below cut-off) gives more, at the cost of depth.
   "14mug28": "Un recubrimiento conductor delgado sobre plástico basta por encima de unos 30 MHz, donde la absorción en pocos µm ya es grande.", // A thin conductive coating on plastic is enough above about 30 MHz, where absorption in a few µm is already large.
   "1ndt13k": "Un blindaje no detiene las corrientes de modo común de los cables que lo atraviesan: fíltrelas o conecte sus pantallas en la entrada.", // A shield does not stop common-mode currents on cables that pass through it: filter them or bond their screens at the entry.
-  "xac6ym": "Las resonancias de la caja (la primera cerca de 150/l MHz para una caja de tamaño l m) pueden hacer el campo interior mayor que el exterior.", // Enclosure resonances (the first one near 150/l MHz for a box of size l m) can make the field inside larger than outside.
   "1195vqm": "La opción «cae hacia 1» es un modelo aproximado: µr = 1 + (µr0 − 1)/√(1 + (f/100 kHz)²). Los datos reales de su material y espesor pueden diferir mucho, y la saturación en campos intensos reduce aún más µr.", // The "falls towards 1" option is a rough model: µr = 1 + (µr0 − 1)/√(1 + (f/100 kHz)²). Real data for your material and thickness may differ a lot, and saturation in strong fields lowers µr further.
   "1hzrght": "Libro: 14.1.1 (teoría del blindaje para una barrera infinita, ec. 14.1), 14.1.2 (campos magnéticos de BF), 14.1.3 (aberturas, juntas), 14.2.3 (ventanas y ventilación, fig. 14.14), apéndice D.4 (fórmulas), D.5.1 (propiedades de los conductores).", // Book: 14.1.1 (shielding theory for an infinite barrier, eq. 14.1), 14.1.2 (LF magnetic fields), 14.1.3 (apertures, seams), 14.2.3 (windows and ventilation, Fig. 14.14), App. D.4 (formulas), D.5.1 (conductor properties).
   "clydrz": "Atenuación [dB]", // Attenuation [dB]
@@ -586,7 +585,7 @@ TK_I18N.es = {
   "2ap0kw": "Más herramientas de ingeniería", // More engineering tools
   "dpmjo6": "Licencia MIT", // MIT License
   "kr13ll": "Versión 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
-  "1vlw2hc": "Un conjunto gratuito de calculadoras de diseño para compatibilidad electromagnética en el navegador, para ingenieros, diseñadores y estudiantes: conversiones de dB y de campo, límites de emisión, el espectro de flancos de reloj y conmutación, estimaciones de emisión radiada de bucles de PCB y cables, área de bucle y longitud de pista permitidas, inductancia de PCB e impedancia de línea, desacoplo, filtros LC y blindaje. Todos los cálculos se ejecutan en su navegador y cada calculadora muestra sus ecuaciones. Los diseños pueden guardarse en un archivo y abrirse desde él. Cada calculadora tiene un enlace para compartir y un informe imprimible, y la interfaz está disponible en inglés, alemán, neerlandés, turco y español.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters and shielding. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "lzc6st": "Un conjunto gratuito de calculadoras de diseño para compatibilidad electromagnética en el navegador, para ingenieros, diseñadores y estudiantes: conversiones de dB y de campo, límites de emisión, el espectro de flancos de reloj y conmutación, estimaciones de emisión radiada de bucles de PCB y cables, área de bucle y longitud de pista permitidas, inductancia de PCB e impedancia de línea, desacoplo, filtros LC, blindaje, y rejillas de ventilación con las resonancias de la caja. Todos los cálculos se ejecutan en su navegador y cada calculadora muestra sus ecuaciones. Los diseños pueden guardarse en un archivo y abrirse desde él. Cada calculadora tiene un enlace para compartir y un informe imprimible, y la interfaz está disponible en inglés, alemán, neerlandés, turco y español.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters, shielding, and ventilation grilles with the resonances of the case. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
   "n6jtdk": "Los modelos siguen la literatura pública sobre diseño CEM, principalmente <i>EMC for Product Designers</i>, 4.ª edición, de Tim Williams (Newnes/Elsevier, 2007). Los números de sección remiten a ese libro. Las líneas de límite proceden de las ediciones actuales de CISPR 32 / EN 55032 y FCC Part 15. Las figuras están redibujadas y el texto parafraseado. Sin afiliación ni respaldo del autor, la editorial ni los organismos de normalización.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "Hecho por E. Tozlu. Más herramientas de ingeniería en <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> y <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "Código abierto bajo la <a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">licencia MIT</a>; el código fuente está en <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a>.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
@@ -595,4 +594,121 @@ TK_I18N.es = {
   "k4ap7z": "Los resultados son estimaciones de diseño a partir de modelos simplificados. Confirme un diseño con medidas y un ensayo de conformidad.", // Results are design estimates from simplified models. Confirm a design with measurements and a compliance test.
   "124xhhi": "onda plana", // plane wave
   "b9tmnj": "campo cercano", // near field
+  "k89slz": "Las resonancias de la caja (la más baja cerca de 212/l MHz para un cubo de lado l m, ec. 14.4) pueden hacer el campo interior mayor que el exterior. El <a href=\"#vent\">diseño de rejillas de ventilación</a> las calcula para su caja.", // Enclosure resonances (the lowest near 212/l MHz for a cube of side l m, eq. 14.4) can make the field inside larger than outside. The <a href="#vent">vent and grille designer</a> lists them for your case.
+  "li4vx3": "Diseño de rejillas de ventilación", // Vent and grille designer
+  "qg79tj": "Ventilación", // Vents
+  "17h2z2l": "Apantallamiento de rejillas de chapa perforada, malla y panal según el tamaño de agujero, el paso y el espesor, la pérdida de presión que cuestan, una búsqueda del patrón más abierto que cumple un objetivo y las resonancias de la caja que las rodea.", // Shielding of perforated sheet, mesh and honeycomb vents with hole size, pitch and thickness, the airflow they cost, a search for the most open pattern that meets a target, and the resonances of the case around them.
+  "1hvkzu2": "Muchos agujeros pequeños apantallan mejor que unos pocos grandes, y una chapa gruesa mejor que una fina. Encuentre la rejilla más abierta que aún cumple su objetivo y vea dónde resuena la propia caja.", // Many small holes shield better than a few large ones, and a thick sheet better than a thin one. Find the most open grille that still meets your target, and see where the case itself resonates.
+  "1z00iq0": "Agujeros", // Holes
+  "1uh5oxq": "Rejilla", // Grille
+  "1vx0wyj": "Redondos", // Round
+  "1xl1lk6": "Cuadrados", // Square
+  "z1nwar": "Hexagonales (panal)", // Hexagonal (honeycomb)
+  "1qws152": "Ranuras", // Slots
+  "10wd74b": "Disposición", // Arrangement
+  "jli0bk": "Al tresbolillo (60°)", // Staggered (60°)
+  "1s6adi0": "En línea", // In line
+  "1thy96w": "Tamaño del agujero: diámetro, lado, entre caras o ancho de ranura", // Hole size: diameter, side, across flats or slot width
+  "1trgihx": "Longitud de ranura (solo ranuras)", // Slot length (slots only)
+  "s0gvt2": "Paso, de centro a centro", // Pitch, centre to centre
+  "1ouzrih": "Espesor de la chapa (profundidad de celda en panal)", // Sheet thickness (cell depth for honeycomb)
+  "18ov8li": "Ancho de la rejilla", // Grille width
+  "1r4lkux": "Alto de la rejilla", // Grille height
+  "12ohkdk": "Objetivo", // Target
+  "gm91ef": "Frecuencia más alta a bloquear", // Highest frequency to block
+  "8064lr": "Agujeros que se suman", // Holes that add up
+  "5xtcor": "Los que están a menos de λ/2 entre sí (libro)", // Those within λ/2 of each other (book)
+  "br3vnr": "Todos los agujeros de la rejilla (peor caso)", // Every hole in the grille (worst case)
+  "tecfji": "Caudal del ventilador", // Fan airflow
+  "ze8wtv": "Flujo de aire", // Airflow
+  "12oeacb": "Presión estática máxima del ventilador", // Maximum static pressure of the fan
+  "eoqghl": "Puente mínimo entre agujeros", // Smallest web between holes
+  "1219ydv": "Búsqueda de patrón", // Pattern search
+  "1lwqxld": "Agujero mínimo, como múltiplo del espesor", // Smallest hole, as a multiple of the thickness
+  "1dukhwl": "Ancho de la caja (cara con la rejilla)", // Case width (face with the grille)
+  "7kvjkh": "Caja", // Case
+  "1l0sa0c": "Alto de la caja", // Case height
+  "m13gvg": "Fondo de la caja", // Case depth
+  "eqbhrf": "Ranura o junta en esa cara: longitud (0 = ninguna)", // Slot or seam in that face: length (0 = none)
+  "1igpecs": "Alto de la ranura", // Slot height
+  "1gz3fff": "Profundidad del punto dentro de la caja", // Depth of the point inside the case
+  "1ypkxr7": "Libro: 100 agujeros de 4 mm", // Book: 100 holes of 4 mm
+  "1ai0jex": "PC de sobremesa: rejilla trasera del ventilador de 120 mm, Rv 5-6 en acero de 0,8 mm", // Desktop PC: rear 120 mm fan grille, Rv 5-6 in 0.8 mm steel
+  "yldz8a": "Servidor 1U: frontal con hexágonos de 3 mm en acero de 1 mm", // 1U server: front bezel with 3 mm hexagons in 1 mm steel
+  "eq7r99": "Panel de panal: celdas de 3,2 mm, 12,7 mm de profundidad", // Honeycomb panel: 3.2 mm cells, 12.7 mm deep
+  "9hrmk2": "Libro fig. 14.3: caja de 480 × 400 × 133 mm, ranura de 100 × 20 mm", // Book Fig. 14.3: 480 × 400 × 133 mm box, slot 100 × 20 mm
+  "79698v": "Robinson 1998: caja de 300 × 120 × 300 mm, ranura de 100 × 5 mm", // Robinson 1998: 300 × 120 × 300 mm box, slot 100 × 5 mm
+  "jupy93": "Agujeros en una chapa", // Holes in a sheet
+  "11u8iyi": "Un agujero deja pasar como una ranura de su mayor dimensión L: nada útil con L = λ/2, y 6 dB más de apantallamiento por cada mitad de frecuencia por debajo. Los agujeros cercanos dejan pasar juntos, según la raíz cuadrada de su número. Una chapa gruesa añade un tercer término: cada agujero es entonces un tubo corto, una guía de onda por debajo de su frecuencia de corte, y el campo se extingue a lo largo de él.", // A hole leaks like a slot of its longest dimension L: nothing useful at L = λ/2, and 6 dB more shielding for every halving of frequency below that. Close-together holes leak together, as the square root of their number. A thick sheet adds a third term: each hole is then a short tube, a waveguide below its cut-off frequency, and the field dies away along it.
+  "1r22b33": "Para un agujero redondo de diámetro d, la longitud de onda de corte es λ<sub>c</sub> = πd/1,841 (f<sub>c</sub> = 176 GHz·mm / d), lo que da unos 32 dB por cada diámetro de profundidad; para un agujero cuadrado de lado w, λ<sub>c</sub> = 2w y unos 27 dB por lado. Un hexágono cuenta como el agujero redondo de igual área, y una ranura como un rectángulo de su longitud, por lo que una ranura gana poco con la profundidad. La regla del libro t/w ≥ 4 para panal da más de 100 dB solo por la profundidad.", // For a round hole of diameter d the cut-off wavelength is λ<sub>c</sub> = πd/1.841 (f<sub>c</sub> = 176 GHz·mm / d), which gives about 32 dB for every diameter of depth; for a square hole of side w, λ<sub>c</sub> = 2w and about 27 dB per side. A hexagon counts as the round hole of the same area, and a slot as a rectangle of its length, so a slot gains little from depth. The book's rule t/w ≥ 4 for honeycomb gives over 100 dB from depth alone.
+  "1rfaywk": "Los agujeros separados más de λ/2 no se suman a la fuga de los demás. Aquí n es el número de agujeros en una zona de λ/2 × λ/2 de la rejilla, o todos si elige el peor caso. A bajas frecuencias la zona cubre toda la rejilla. El apantallamiento nunca se toma peor que el de la abertura desnuda.", // Holes further apart than λ/2 do not add to the leakage of each other. Here n is the number of holes in a λ/2 × λ/2 patch of the grille, or all of them if you choose the worst case. At low frequencies the patch covers the whole grille. The shielding is never taken as worse than that of the bare opening.
+  "sste27": "Área abierta y flujo de aire", // Open area and airflow
+  "12ccvfk": "v es el caudal dividido por el área de la rejilla. El coeficiente de pérdida es el de Idelchik para una placa perforada delgada; una chapa más gruesa pierde algo menos. Reducir el área abierta a la mitad multiplica aproximadamente por cuatro la pérdida de presión, por eso conviene el patrón más abierto que aún cumple el objetivo.", // v is the airflow divided by the area of the grille. The loss coefficient is Idelchik's for a thin perforated plate; a thicker sheet loses somewhat less. Halving the open area roughly quadruples the pressure drop, which is why the most open pattern that still meets the target is the one to look for.
+  "18wuiw8": "La búsqueda", // The search
+  "rnemjn": "La búsqueda prueba en cada forma tamaños normalizados de agujero de 0,5 a 10 mm, y pasos de 0,1 mm desde el tamaño del agujero más el puente mínimo hasta tres veces el tamaño del agujero. Para cada forma y tamaño conserva el paso más ajustado que cumple el objetivo y lista los cinco con más área abierta. Los agujeros menores que el espesor de la chapa son difíciles de punzonar; cambie el múltiplo si su proveedor puede hacerlo mejor.", // The search tries standard hole sizes from 0.5 to 10 mm in each shape, and pitches in 0.1 mm steps from the hole size plus the smallest web up to three hole sizes. For each shape and size it keeps the tightest pitch that meets the target, and lists the five with the most open area. Holes smaller than the sheet thickness are hard to punch; change the multiple if your supplier can do better.
+  "re1gzx": "La caja alrededor de la rejilla", // The case around the grille
+  "v5n5v1": "Una caja metálica es una cavidad. En sus resonancias el campo interior crece, y el apantallamiento de cualquier abertura puede hacerse negativo: el campo dentro es mayor que fuera.", // A metal case is a cavity. At its resonances the field inside builds up, and the shielding of any aperture can become negative: the field inside is larger than outside.
+  "d6qmyx": "con las dimensiones en metros y como mucho uno de k, m, n igual a cero. Para un cubo de lado l la más baja es 212/l MHz.", // with the dimensions in metres and at most one of k, m, n zero. For a cube of side l the lowest is 212/l MHz.
+  "tomiq": "Con una ranura en la cara, la caja se modela como la línea de transmisión de Robinson: la ranura como una línea coplanar corta, la caja como una guía de onda cortocircuitada al fondo. Esto da el apantallamiento en un punto interior en función de la frecuencia y reproduce la fig. 14.3(c) del libro. Cubre una ranura (una ventana de pantalla, una junta entre paneles) y un modo de guía de onda, por lo que se dibuja hasta 2,5 veces la resonancia más baja; una rejilla no se modela dentro de la caja, así que tome las resonancias como aviso de que el valor de la rejilla puede ser optimista cerca de ellas.", // With a slot in the face, the case is modelled as Robinson's transmission line: the slot as a short coplanar strip line, the box as a waveguide shorted at the back. This gives the shielding at a point inside against frequency, and reproduces the book's Fig. 14.3(c). It covers one slot (a display window, a seam between panels) and one waveguide mode, so it is drawn up to 2.5 times the lowest resonance; a grille is not modelled inside the box, so use the resonances as a warning that the grille figure can be optimistic near them.
+  "1z119ji": "Con la misma área abierta, los agujeros más pequeños apantallan mejor: reducir el agujero a la mitad gana 6 dB para un agujero pero cuesta 6 dB por cuatro veces más agujeros en la zona, así que la ganancia viene de la profundidad. Haga la chapa al menos tan gruesa como anchos son los agujeros.", // For the same open area, smaller holes shield better: halving the hole size gains 6 dB for one hole but costs 6 dB for four times as many holes in the patch, so the gain comes from depth. Make the sheet at least as thick as the holes are wide.
+  "iz9rtb": "Cuando una chapa perforada no alcanza el objetivo, un panel de panal sí: cambia profundidad por apantallamiento.", // When a perforated sheet cannot reach the target, a honeycomb panel can: it trades depth for shielding.
+  "f148q7": "Una la rejilla a la caja en todo su contorno. Una rejilla sujeta en pocos puntos deja pasar por las juntas a su alrededor, que son ranuras del largo de la separación entre tornillos.", // Bond the grille to the case all round. A grille held at a few points leaks through the seams around it, which are slots of the screw spacing.
+  "fswekp": "La malla de alambre solo funciona como chapa perforada si los hilos hacen contacto en cada cruce.", // Wire mesh works like perforated sheet only if the wires make contact at every crossing.
+  "1boyjgz": "Mantenga los cables lejos de la rejilla y fíltrelos o conéctelos donde entran: un blindaje no detiene la corriente en modo común de un cable que lo atraviesa.", // Keep cables away from the vent, and filter or bond them where they enter: a shield does not stop common-mode current on a cable that passes through it.
+  "1yxsdx0": "Son estimaciones para una onda plana con incidencia normal sobre un panel plano. Las rejillas reales cerca de cables, ranuras y juntas pueden ser peores; una medición lo decide.", // These are estimates for a plane wave at normal incidence on a flat panel. Real grilles near cables, slots and seams can do worse; a measurement settles it.
+  "vspsg0": "Libro: 14.2.3.2 (malla y panal, fig. 14.14), 14.1.3.1 (caja con ranura, fig. 14.3), ec. 14.3–14.4 (resonancia de la caja). Modelo de la caja: M. P. Robinson et al., IEEE Trans. EMC 40(3), 1998. Pérdida de presión: I. E. Idelchik, Handbook of Hydraulic Resistance, diagrama 8-1.", // Book: 14.2.3.2 (mesh and honeycomb, Fig. 14.14), 14.1.3.1 (box with a slot, Fig. 14.3), eqs. 14.3–14.4 (enclosure resonance). Box model: M. P. Robinson et al., IEEE Trans. EMC 40(3), 1998. Pressure drop: I. E. Idelchik, Handbook of Hydraulic Resistance, diagram 8-1.
+  "1alk8s6": "Apantallamiento [dB]", // Shielding [dB]
+  "1qhum6r": "Un agujero", // One hole
+  "arzhnx": "Resonancia más baja de la caja", // Lowest case resonance
+  "1l82lv9": "Objetivo # dB", // Target # dB
+  "1stz3z9": "Área abierta [%]", // Open area [%]
+  "i5ravm": "Apantallamiento a # [dB]", // Shielding at # [dB]
+  "p7c792": "Área abierta", // Open area
+  "fy3zor": "Redondos, al tresbolillo", // Round, staggered
+  "jknq1q": "Redondos, en línea", // Round, in line
+  "16olggt": "Cuadrados, en línea", // Square, in line
+  "b9195y": "Hexagonales", // Hexagonal
+  "gqolzd": "Su rejilla", // Your grille
+  "1fn0bdg": "Usar", // Use
+  "1arurnb": "Patrones más abiertos que cumplen el objetivo", // Most open patterns that meet the target
+  "1vuws7d": "Patrón", // Pattern
+  "d0y2y3": "Agujero", // Hole
+  "xe6ekx": "Paso", // Pitch
+  "1ucdvcr": "Pérdida de presión", // Pressure drop
+  "2nvmex": "Pulse el botón de una fila, o un punto del gráfico, para cargar ese patrón. Rv y Rg son agujeros redondos al tresbolillo o en línea, Qg agujeros cuadrados en línea (nombres DIN 24041: agujero-paso en mm).", // Click a row’s button, or a point on the chart, to load that pattern. Rv and Rg are round holes staggered or in line, Qg square holes in line (DIN 24041 names: hole-pitch in mm).
+  "13770do": "# × #, # agujeros", // # × #, # holes
+  "1nqy4yi": "λ/2 es mayor que la rejilla: cuenta cada agujero", // λ/2 is larger than the grille: every hole counts
+  "1qbkx34": "puente #", // web #
+  "1opx71s": "La rejilla a escala, un detalle y un corte a través de la chapa", // The grille to scale, a close-up and a cross-section through the sheet
+  "47tynt": "Frente: la rejilla (discontinua) y la ranura; punto: el punto interior", // Front: the grille (dashed) and the slot; dot: the point inside
+  "1svvjl4": "Frente: la rejilla (discontinua)", // Front: the grille (dashed)
+  "11r5qoi": "Campo eléctrico, visto desde arriba", // Electric field, seen from above
+  "lvhqcb": "Campo eléctrico, visto de frente", // Electric field, seen from the front
+  "1vozlc7": "Campo eléctrico, visto de lado", // Electric field, seen from the side
+  "w5vfgn": "Resonancia más baja #, modo (#, #, #)", // Lowest resonance #, mode (#, #, #)
+  "1avq5ez": "La caja con su rejilla, y el campo eléctrico de su resonancia más baja", // The case with its vent, and the electric field of its lowest resonance
+  "12o48zr": "Resonancias de la caja (ec. 14.3)", // Case resonances (eq. 14.3)
+  "pksa7r": "Modo (k, m, n)", // Mode (k, m, n)
+  "6havir": "por debajo de su frecuencia más alta", // below your highest frequency
+  "12s6xdm": "k, m y n cuentan las semiondas a lo ancho, a lo alto y en profundidad.", // k, m and n count half-waves across the width, the height and the depth.
+  "f28ahi": "área abierta", // open area
+  "462yi9": "Apantallamiento de la rejilla", // Grille shielding
+  "6hmg7w": "a #; margen respecto al objetivo # dB", // at #; margin to the target # dB
+  "l4kov8": "# agujeros, # de ellos en una zona de λ/#", // # holes, # of them in a λ/# patch
+  "1nz9bs6": "dimensión mayor #; el número de agujeros cuesta # dB", // longest dimension #; the number of holes costs # dB
+  "15pa5mf": "Profundidad (guía de onda bajo el corte)", // Depth (waveguide below cut-off)
+  "1ly3tgz": "t/d = #: una chapa fina aporta poco; corte #", // t/d = #: a thin sheet adds little; cut-off #
+  "1fmacd": "velocidad frontal #; # % de la presión máxima del ventilador", // face velocity #; # % of the fan’s maximum pressure
+  "19eukf3": "Patrón más abierto que cumple el objetivo", // Most open pattern that meets the target
+  "4z0lsd": "modo (#, #, #); # de los primeros # por debajo de la frecuencia más alta", // mode (#, #, #); # of the first # below the highest frequency
+  "1v6rkzs": "λ/# a #", // λ/# at #
+  "vqelau": "t/d = #; corte #", // t/d = #; cut-off #
+  "oei0d4": "Dentro de la caja, a través de la ranura", // Inside the case, through the slot
+  "164cdf2": "a #, # de profundidad; mínimo # dB a #", // at #, # deep; lowest # dB at #
+  "1nxio3v": "ninguno", // none found
+  "v5ae0q": "el más fuerte encontrado", // strongest found
+  "1buixrc": "Ningún patrón en esta chapa cumple el objetivo a esta frecuencia. Use una chapa más gruesa, agujeros más pequeños con un paso mayor o un panel de panal.", // No pattern in this sheet meets the target at this frequency. Use a thicker sheet, smaller holes on a wider pitch, or a honeycomb panel.
+  "nsqqah": "El paso debe ser mayor que el agujero.", // The pitch must be larger than the hole.
+  "yql6dl": "Agujeros demasiado pequeños para dibujarlos a esta escala", // Holes too small to draw at this scale
+  "16nqwj2": "el modelo vale hasta #; mínimo # dB a #", // the model holds up to #; lowest # dB at #
 };

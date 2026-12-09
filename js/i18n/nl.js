@@ -413,7 +413,6 @@ TK_I18N.nl = {
   "8pxlwg": "Voor ventilatie zijn veel kleine gaten beter dan een paar grote met hetzelfde open oppervlak. Honingraat (een golfgeleider onder de afsnijfrequentie) geeft meer, ten koste van diepte.", // For ventilation, many small holes are better than a few large ones with the same open area. Honeycomb (a waveguide below cut-off) gives more, at the cost of depth.
   "14mug28": "Een dunne geleidende coating op kunststof is genoeg boven ongeveer 30 MHz, waar de absorptie in enkele µm al groot is.", // A thin conductive coating on plastic is enough above about 30 MHz, where absorption in a few µm is already large.
   "1ndt13k": "Een afscherming houdt geen common-modestromen tegen op kabels die erdoorheen gaan: filter ze of verbind hun mantels bij de doorvoer.", // A shield does not stop common-mode currents on cables that pass through it: filter them or bond their screens at the entry.
-  "xac6ym": "Resonanties van de behuizing (de eerste rond 150/l MHz voor een kast van l m) kunnen het veld binnen groter maken dan buiten.", // Enclosure resonances (the first one near 150/l MHz for a box of size l m) can make the field inside larger than outside.
   "1195vqm": "De optie „daalt naar 1\" is een grof model: µr = 1 + (µr0 − 1)/√(1 + (f/100 kHz)²). Echte gegevens voor uw materiaal en dikte kunnen sterk afwijken, en verzadiging in sterke velden verlaagt µr verder.", // The "falls towards 1" option is a rough model: µr = 1 + (µr0 − 1)/√(1 + (f/100 kHz)²). Real data for your material and thickness may differ a lot, and saturation in strong fields lowers µr further.
   "1hzrght": "Boek: 14.1.1 (afschermingstheorie voor een oneindige wand, vgl. 14.1), 14.1.2 (LF-magneetvelden), 14.1.3 (openingen, naden), 14.2.3 (vensters en ventilatie, fig. 14.14), bijl. D.4 (formules), D.5.1 (eigenschappen van geleiders).", // Book: 14.1.1 (shielding theory for an infinite barrier, eq. 14.1), 14.1.2 (LF magnetic fields), 14.1.3 (apertures, seams), 14.2.3 (windows and ventilation, Fig. 14.14), App. D.4 (formulas), D.5.1 (conductor properties).
   "clydrz": "Demping [dB]", // Attenuation [dB]
@@ -586,7 +585,7 @@ TK_I18N.nl = {
   "2ap0kw": "Meer engineeringtools", // More engineering tools
   "dpmjo6": "MIT-licentie", // MIT License
   "kr13ll": "Versie 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
-  "1vlw2hc": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, LC-filters en afscherming. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters and shielding. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "lzc6st": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, LC-filters, afscherming, en ventilatieroosters met de resonanties van de behuizing. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters, shielding, and ventilation grilles with the resonances of the case. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
   "n6jtdk": "De modellen volgen de openbare literatuur over EMC-ontwerp, vooral <i>EMC for Product Designers</i>, 4e druk, door Tim Williams (Newnes/Elsevier, 2007). Paragraafnummers verwijzen naar dat boek. De limietlijnen komen uit de huidige edities van CISPR 32 / EN 55032 en FCC Part 15. Figuren zijn opnieuw getekend en de tekst is in eigen woorden weergegeven. Niet verbonden aan of goedgekeurd door de auteur, de uitgever of de normalisatie-instellingen.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "Gemaakt door E. Tozlu. Meer engineeringtools op <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> en <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "Open source onder de <a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT-licentie</a>; de broncode staat op <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a>.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
@@ -595,4 +594,121 @@ TK_I18N.nl = {
   "k4ap7z": "De resultaten zijn ontwerpschattingen uit vereenvoudigde modellen. Bevestig een ontwerp met metingen en een conformiteitstest.", // Results are design estimates from simplified models. Confirm a design with measurements and a compliance test.
   "124xhhi": "vlakke golf", // plane wave
   "b9tmnj": "nabij veld", // near field
+  "k89slz": "Resonanties van de behuizing (de laagste rond 212/l MHz voor een kubus met zijde l m, vgl. 14.4) kunnen het veld binnen groter maken dan buiten. Het <a href=\"#vent\">ontwerp van ventilatieroosters</a> geeft ze voor uw behuizing.", // Enclosure resonances (the lowest near 212/l MHz for a cube of side l m, eq. 14.4) can make the field inside larger than outside. The <a href="#vent">vent and grille designer</a> lists them for your case.
+  "li4vx3": "Ontwerp van ventilatieroosters", // Vent and grille designer
+  "qg79tj": "Ventilatie", // Vents
+  "17h2z2l": "Afscherming van ventilatieopeningen in geperforeerde plaat, gaas en honingraat naar gatgrootte, steek en dikte, de luchtweerstand die ze kosten, een zoektocht naar het meest open gatpatroon dat een doel haalt, en de resonanties van de behuizing eromheen.", // Shielding of perforated sheet, mesh and honeycomb vents with hole size, pitch and thickness, the airflow they cost, a search for the most open pattern that meets a target, and the resonances of the case around them.
+  "1hvkzu2": "Veel kleine gaten schermen beter af dan een paar grote, en een dikke plaat beter dan een dunne. Vind het meest open rooster dat uw doel nog haalt, en zie waar de behuizing zelf resoneert.", // Many small holes shield better than a few large ones, and a thick sheet better than a thin one. Find the most open grille that still meets your target, and see where the case itself resonates.
+  "1z00iq0": "Gaten", // Holes
+  "1uh5oxq": "Rooster", // Grille
+  "1vx0wyj": "Rond", // Round
+  "1xl1lk6": "Vierkant", // Square
+  "z1nwar": "Zeshoekig (honingraat)", // Hexagonal (honeycomb)
+  "1qws152": "Sleuven", // Slots
+  "10wd74b": "Rangschikking", // Arrangement
+  "jli0bk": "Verspringend (60°)", // Staggered (60°)
+  "1s6adi0": "In lijn", // In line
+  "1thy96w": "Gatgrootte: diameter, zijde, sleutelwijdte of sleufbreedte", // Hole size: diameter, side, across flats or slot width
+  "1trgihx": "Sleuflengte (alleen sleuven)", // Slot length (slots only)
+  "s0gvt2": "Steek, hart op hart", // Pitch, centre to centre
+  "1ouzrih": "Plaatdikte (celdiepte bij honingraat)", // Sheet thickness (cell depth for honeycomb)
+  "18ov8li": "Breedte van het rooster", // Grille width
+  "1r4lkux": "Hoogte van het rooster", // Grille height
+  "12ohkdk": "Doel", // Target
+  "gm91ef": "Hoogste te blokkeren frequentie", // Highest frequency to block
+  "8064lr": "Gaten die optellen", // Holes that add up
+  "5xtcor": "Die binnen λ/2 van elkaar liggen (boek)", // Those within λ/2 of each other (book)
+  "br3vnr": "Elk gat in het rooster (slechtste geval)", // Every hole in the grille (worst case)
+  "tecfji": "Luchtdebiet van de ventilator", // Fan airflow
+  "ze8wtv": "Luchtstroom", // Airflow
+  "12oeacb": "Maximale statische druk van de ventilator", // Maximum static pressure of the fan
+  "eoqghl": "Kleinste stijl tussen gaten", // Smallest web between holes
+  "1219ydv": "Zoeken naar een gatpatroon", // Pattern search
+  "1lwqxld": "Kleinste gat, als veelvoud van de dikte", // Smallest hole, as a multiple of the thickness
+  "1dukhwl": "Breedte van de behuizing (zijde met het rooster)", // Case width (face with the grille)
+  "7kvjkh": "Behuizing", // Case
+  "1l0sa0c": "Hoogte van de behuizing", // Case height
+  "m13gvg": "Diepte van de behuizing", // Case depth
+  "eqbhrf": "Sleuf of naad in die zijde: lengte (0 = geen)", // Slot or seam in that face: length (0 = none)
+  "1igpecs": "Sleufhoogte", // Slot height
+  "1gz3fff": "Diepte van het punt in de behuizing", // Depth of the point inside the case
+  "1ypkxr7": "Boek: 100 gaten van 4 mm", // Book: 100 holes of 4 mm
+  "1ai0jex": "Desktop-pc: achterste ventilatorrooster van 120 mm, Rv 5-6 in 0,8 mm staal", // Desktop PC: rear 120 mm fan grille, Rv 5-6 in 0.8 mm steel
+  "yldz8a": "1U-server: frontpaneel met zeshoeken van 3 mm in 1 mm staal", // 1U server: front bezel with 3 mm hexagons in 1 mm steel
+  "eq7r99": "Honingraatpaneel: cellen van 3,2 mm, 12,7 mm diep", // Honeycomb panel: 3.2 mm cells, 12.7 mm deep
+  "9hrmk2": "Boek fig. 14.3: kast van 480 × 400 × 133 mm, sleuf 100 × 20 mm", // Book Fig. 14.3: 480 × 400 × 133 mm box, slot 100 × 20 mm
+  "79698v": "Robinson 1998: kast van 300 × 120 × 300 mm, sleuf 100 × 5 mm", // Robinson 1998: 300 × 120 × 300 mm box, slot 100 × 5 mm
+  "jupy93": "Gaten in een plaat", // Holes in a sheet
+  "11u8iyi": "Een gat lekt als een sleuf van zijn grootste afmeting L: niets bruikbaars bij L = λ/2, en 6 dB meer afscherming voor elke halvering van de frequentie daaronder. Gaten dicht bij elkaar lekken samen, met de wortel van hun aantal. Een dikke plaat voegt een derde term toe: elk gat is dan een korte buis, een golfpijp onder zijn grensfrequentie, en het veld sterft daarin uit.", // A hole leaks like a slot of its longest dimension L: nothing useful at L = λ/2, and 6 dB more shielding for every halving of frequency below that. Close-together holes leak together, as the square root of their number. A thick sheet adds a third term: each hole is then a short tube, a waveguide below its cut-off frequency, and the field dies away along it.
+  "1r22b33": "Voor een rond gat met diameter d is de grensgolflengte λ<sub>c</sub> = πd/1,841 (f<sub>c</sub> = 176 GHz·mm / d), wat ongeveer 32 dB geeft per diameter diepte; voor een vierkant gat met zijde w is λ<sub>c</sub> = 2w, ongeveer 27 dB per zijde. Een zeshoek telt als het ronde gat met dezelfde oppervlakte, een sleuf als een rechthoek van zijn lengte, dus een sleuf wint weinig door diepte. De regel uit het boek t/w ≥ 4 voor honingraat geeft alleen door de diepte al meer dan 100 dB.", // For a round hole of diameter d the cut-off wavelength is λ<sub>c</sub> = πd/1.841 (f<sub>c</sub> = 176 GHz·mm / d), which gives about 32 dB for every diameter of depth; for a square hole of side w, λ<sub>c</sub> = 2w and about 27 dB per side. A hexagon counts as the round hole of the same area, and a slot as a rectangle of its length, so a slot gains little from depth. The book's rule t/w ≥ 4 for honeycomb gives over 100 dB from depth alone.
+  "1rfaywk": "Gaten die verder dan λ/2 uit elkaar liggen, versterken elkaars lekkage niet. Hier is n het aantal gaten in een vlak van λ/2 × λ/2 van het rooster, of alle gaten als u het slechtste geval kiest. Bij lage frequenties beslaat dat vlak het hele rooster. De afscherming wordt nooit slechter genomen dan die van de open opening.", // Holes further apart than λ/2 do not add to the leakage of each other. Here n is the number of holes in a λ/2 × λ/2 patch of the grille, or all of them if you choose the worst case. At low frequencies the patch covers the whole grille. The shielding is never taken as worse than that of the bare opening.
+  "sste27": "Open oppervlak en luchtstroom", // Open area and airflow
+  "12ccvfk": "v is de luchtstroom gedeeld door het oppervlak van het rooster. De weerstandscoëfficiënt is die van Idelchik voor een dunne geperforeerde plaat; een dikkere plaat verliest iets minder. Een halvering van het open oppervlak verviervoudigt ongeveer het drukverlies, daarom zoekt u het meest open patroon dat het doel nog haalt.", // v is the airflow divided by the area of the grille. The loss coefficient is Idelchik's for a thin perforated plate; a thicker sheet loses somewhat less. Halving the open area roughly quadruples the pressure drop, which is why the most open pattern that still meets the target is the one to look for.
+  "18wuiw8": "De zoektocht", // The search
+  "rnemjn": "De zoektocht probeert in elke vorm standaard gatgroottes van 0,5 tot 10 mm, en steken in stappen van 0,1 mm van de gatgrootte plus de kleinste stijl tot drie keer de gatgrootte. Voor elke vorm en grootte houdt hij de kleinste steek die het doel haalt, en toont de vijf met het grootste open oppervlak. Gaten kleiner dan de plaatdikte zijn moeilijk te ponsen; verander het veelvoud als uw leverancier meer kan.", // The search tries standard hole sizes from 0.5 to 10 mm in each shape, and pitches in 0.1 mm steps from the hole size plus the smallest web up to three hole sizes. For each shape and size it keeps the tightest pitch that meets the target, and lists the five with the most open area. Holes smaller than the sheet thickness are hard to punch; change the multiple if your supplier can do better.
+  "re1gzx": "De behuizing rond het rooster", // The case around the grille
+  "v5n5v1": "Een metalen behuizing is een trilholte. Bij haar resonanties bouwt het veld binnen zich op, en de afscherming van elke opening kan negatief worden: het veld binnen is groter dan buiten.", // A metal case is a cavity. At its resonances the field inside builds up, and the shielding of any aperture can become negative: the field inside is larger than outside.
+  "d6qmyx": "met de afmetingen in meter en hoogstens één van k, m, n nul. Voor een kubus met zijde l is de laagste 212/l MHz.", // with the dimensions in metres and at most one of k, m, n zero. For a cube of side l the lowest is 212/l MHz.
+  "tomiq": "Met een sleuf in de zijde wordt de behuizing gemodelleerd als Robinsons transmissielijn: de sleuf als een korte coplanaire striplijn, de kast als een golfpijp die achteraan is kortgesloten. Dat geeft de afscherming in een punt binnenin tegen de frequentie, en reproduceert fig. 14.3(c) uit het boek. Het geldt voor één sleuf (een displayvenster, een naad tussen panelen) en één golfpijpmode, dus het wordt getekend tot 2,5 keer de laagste resonantie; een rooster wordt binnen de kast niet gemodelleerd, dus neem de resonanties als waarschuwing dat het roostercijfer in hun buurt te optimistisch kan zijn.", // With a slot in the face, the case is modelled as Robinson's transmission line: the slot as a short coplanar strip line, the box as a waveguide shorted at the back. This gives the shielding at a point inside against frequency, and reproduces the book's Fig. 14.3(c). It covers one slot (a display window, a seam between panels) and one waveguide mode, so it is drawn up to 2.5 times the lowest resonance; a grille is not modelled inside the box, so use the resonances as a warning that the grille figure can be optimistic near them.
+  "1z119ji": "Bij hetzelfde open oppervlak schermen kleinere gaten beter af: een halvering van de gatgrootte wint 6 dB voor één gat maar kost 6 dB door vier keer zoveel gaten in het vlak, dus de winst komt uit de diepte. Maak de plaat minstens zo dik als de gaten breed zijn.", // For the same open area, smaller holes shield better: halving the hole size gains 6 dB for one hole but costs 6 dB for four times as many holes in the patch, so the gain comes from depth. Make the sheet at least as thick as the holes are wide.
+  "iz9rtb": "Als een geperforeerde plaat het doel niet haalt, kan een honingraatpaneel het wel: het ruilt diepte in voor afscherming.", // When a perforated sheet cannot reach the target, a honeycomb panel can: it trades depth for shielding.
+  "f148q7": "Verbind het rooster rondom met de behuizing. Een rooster dat op een paar punten vastzit, lekt door de naden eromheen, die sleuven zijn ter grootte van de schroefafstand.", // Bond the grille to the case all round. A grille held at a few points leaks through the seams around it, which are slots of the screw spacing.
+  "fswekp": "Draadgaas werkt alleen als geperforeerde plaat als de draden bij elke kruising contact maken.", // Wire mesh works like perforated sheet only if the wires make contact at every crossing.
+  "1boyjgz": "Houd kabels weg van de ventilatieopening, en filter of verbind ze waar ze binnenkomen: een afscherming houdt geen common-modestroom tegen op een kabel die erdoorheen gaat.", // Keep cables away from the vent, and filter or bond them where they enter: a shield does not stop common-mode current on a cable that passes through it.
+  "1yxsdx0": "Dit zijn schattingen voor een vlakke golf die loodrecht invalt op een vlak paneel. Echte roosters bij kabels, sleuven en naden kunnen slechter zijn; een meting beslist.", // These are estimates for a plane wave at normal incidence on a flat panel. Real grilles near cables, slots and seams can do worse; a measurement settles it.
+  "vspsg0": "Boek: 14.2.3.2 (gaas en honingraat, fig. 14.14), 14.1.3.1 (kast met sleuf, fig. 14.3), vgl. 14.3–14.4 (resonantie van de behuizing). Kastmodel: M. P. Robinson et al., IEEE Trans. EMC 40(3), 1998. Drukverlies: I. E. Idelchik, Handbook of Hydraulic Resistance, diagram 8-1.", // Book: 14.2.3.2 (mesh and honeycomb, Fig. 14.14), 14.1.3.1 (box with a slot, Fig. 14.3), eqs. 14.3–14.4 (enclosure resonance). Box model: M. P. Robinson et al., IEEE Trans. EMC 40(3), 1998. Pressure drop: I. E. Idelchik, Handbook of Hydraulic Resistance, diagram 8-1.
+  "1alk8s6": "Afscherming [dB]", // Shielding [dB]
+  "1qhum6r": "Eén gat", // One hole
+  "arzhnx": "Laagste resonantie van de behuizing", // Lowest case resonance
+  "1l82lv9": "Doel # dB", // Target # dB
+  "1stz3z9": "Open oppervlak [%]", // Open area [%]
+  "i5ravm": "Afscherming bij # [dB]", // Shielding at # [dB]
+  "p7c792": "Open oppervlak", // Open area
+  "fy3zor": "Rond, verspringend", // Round, staggered
+  "jknq1q": "Rond, in lijn", // Round, in line
+  "16olggt": "Vierkant, in lijn", // Square, in line
+  "b9195y": "Zeshoekig", // Hexagonal
+  "gqolzd": "Uw rooster", // Your grille
+  "1fn0bdg": "Gebruiken", // Use
+  "1arurnb": "Meest open patronen die het doel halen", // Most open patterns that meet the target
+  "1vuws7d": "Patroon", // Pattern
+  "d0y2y3": "Gat", // Hole
+  "xe6ekx": "Steek", // Pitch
+  "1ucdvcr": "Drukverlies", // Pressure drop
+  "2nvmex": "Klik op de knop van een rij of op een punt in de grafiek om dat patroon te laden. Rv en Rg zijn ronde gaten verspringend of in lijn, Qg vierkante gaten in lijn (namen volgens DIN 24041: gat-steek in mm).", // Click a row’s button, or a point on the chart, to load that pattern. Rv and Rg are round holes staggered or in line, Qg square holes in line (DIN 24041 names: hole-pitch in mm).
+  "13770do": "# × #, # gaten", // # × #, # holes
+  "1nqy4yi": "λ/2 is groter dan het rooster: elk gat telt", // λ/2 is larger than the grille: every hole counts
+  "1qbkx34": "stijl #", // web #
+  "1opx71s": "Het rooster op schaal, een detail en een doorsnede door de plaat", // The grille to scale, a close-up and a cross-section through the sheet
+  "47tynt": "Voorzijde: het rooster (gestippeld) en de sleuf; stip: het punt binnenin", // Front: the grille (dashed) and the slot; dot: the point inside
+  "1svvjl4": "Voorzijde: het rooster (gestippeld)", // Front: the grille (dashed)
+  "11r5qoi": "Elektrisch veld, van boven gezien", // Electric field, seen from above
+  "lvhqcb": "Elektrisch veld, van voren gezien", // Electric field, seen from the front
+  "1vozlc7": "Elektrisch veld, van opzij gezien", // Electric field, seen from the side
+  "w5vfgn": "Laagste resonantie #, mode (#, #, #)", // Lowest resonance #, mode (#, #, #)
+  "1avq5ez": "De behuizing met haar ventilatieopening, en het elektrische veld van haar laagste resonantie", // The case with its vent, and the electric field of its lowest resonance
+  "12o48zr": "Resonanties van de behuizing (vgl. 14.3)", // Case resonances (eq. 14.3)
+  "pksa7r": "Mode (k, m, n)", // Mode (k, m, n)
+  "6havir": "onder uw hoogste frequentie", // below your highest frequency
+  "12s6xdm": "k, m en n tellen de halve golven over de breedte, de hoogte en de diepte.", // k, m and n count half-waves across the width, the height and the depth.
+  "f28ahi": "open oppervlak", // open area
+  "462yi9": "Afscherming van het rooster", // Grille shielding
+  "6hmg7w": "bij #; marge tot het doel # dB", // at #; margin to the target # dB
+  "l4kov8": "# gaten, waarvan # in een vlak van λ/#", // # holes, # of them in a λ/# patch
+  "1nz9bs6": "grootste afmeting #; het aantal gaten kost # dB", // longest dimension #; the number of holes costs # dB
+  "15pa5mf": "Diepte (golfpijp onder de grensfrequentie)", // Depth (waveguide below cut-off)
+  "1ly3tgz": "t/d = #: een dunne plaat voegt weinig toe; grensfrequentie #", // t/d = #: a thin sheet adds little; cut-off #
+  "1fmacd": "aanstroomsnelheid #; # % van de maximale druk van de ventilator", // face velocity #; # % of the fan’s maximum pressure
+  "19eukf3": "Meest open patroon dat het doel haalt", // Most open pattern that meets the target
+  "4z0lsd": "mode (#, #, #); # van de eerste # onder de hoogste frequentie", // mode (#, #, #); # of the first # below the highest frequency
+  "1v6rkzs": "λ/# bij #", // λ/# at #
+  "vqelau": "t/d = #; grensfrequentie #", // t/d = #; cut-off #
+  "oei0d4": "In de behuizing, door de sleuf", // Inside the case, through the slot
+  "164cdf2": "bij #, # diep; laagste # dB bij #", // at #, # deep; lowest # dB at #
+  "1nxio3v": "geen gevonden", // none found
+  "v5ae0q": "sterkste gevonden", // strongest found
+  "1buixrc": "Geen patroon in deze plaat haalt het doel bij deze frequentie. Gebruik een dikkere plaat, kleinere gaten met een grotere steek, of een honingraatpaneel.", // No pattern in this sheet meets the target at this frequency. Use a thicker sheet, smaller holes on a wider pitch, or a honeycomb panel.
+  "nsqqah": "De steek moet groter zijn dan het gat.", // The pitch must be larger than the hole.
+  "yql6dl": "Gaten te klein om op deze schaal te tekenen", // Holes too small to draw at this scale
+  "16nqwj2": "het model geldt tot #; laagste # dB bij #", // the model holds up to #; lowest # dB at #
 };

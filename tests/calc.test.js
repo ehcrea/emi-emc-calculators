@@ -228,6 +228,79 @@ test('Shielding, §14.1.3: a slot of λ/2 gives 0 dB, 100 holes cost 20 dB, the 
 });
 
 /* ---------------- framework ---------------- */
+/* ---------------- vents and enclosures (§14.2.3.2, Fig. 14.14, §14.1.3.1, eqs. 14.3–14.4) ---------------- */
+const grille = (shape, grid, d, p, t = 1, W = 100, H = 100, sl) => E.grille({ shape, grid, d: d * 1e-3, p: p * 1e-3, t: t * 1e-3, W: W * 1e-3, H: H * 1e-3, sl: sl && sl * 1e-3 });
+test('Vents: open area of Rv 3-5 is 32.6 %, Rg 3-5 28.3 %, Qg 4-5 64 %; hexagons on their own grid (s/p)²', () => {
+  close(grille('r', 'v', 3, 5).oa, 0.3265, 5e-4, 'Rv 3-5');
+  close(grille('r', 'g', 3, 5).oa, 0.2827, 5e-4, 'Rg 3-5');
+  close(grille('q', 'g', 4, 5).oa, 0.64, 1e-9, 'Qg 4-5');
+  close(grille('h', 'v', 3, 4).oa, 0.5625, 1e-9, 'hex 3-4');
+});
+
+test('Vents, Fig. 14.14: cut-off 58.6 GHz for a 3 mm hole and 37.5 GHz for 4 mm square; 32 dB per diameter of depth; t/w = 4 gives over 100 dB', () => {
+  near(grille('r', 'v', 3, 5).fc, 58.6e9, 2e-3, 'round 3 mm');
+  near(grille('q', 'g', 4, 5).fc, 37.47e9, 2e-3, 'square 4 mm');
+  near(E.depthLoss(1e6, grille('r', 'v', 3, 5, 3)), 32, 0.01, 't = d, round');
+  near(E.depthLoss(1e6, grille('q', 'g', 4, 5, 4)), 27.3, 0.01, 't = w, square');
+  assert.ok(E.depthLoss(1e9, grille('h', 'v', 3.2, 3.25, 12.8)) > 100, 'honeycomb t/w = 4');
+  assert.equal(E.depthLoss(70e9, grille('r', 'v', 3, 5)), 0, 'nothing above cut-off');
+  close(E.lambda(1e9) / 2, 0.15, 1e-3, 'below 1 GHz a 15 cm tube is below cut-off');
+});
+
+test('Vents, §14.2.3.2: 100 holes of 4 mm are 20 dB worse than one; holes beyond λ/2 of each other add nothing', () => {
+  const g = grille('r', 'g', 4, 6, 0.5, 60, 60);
+  assert.equal(g.nTot, 100);
+  close(E.holeSE(1e9, g) - E.grilleSE(1e9, g, true), 20, 1e-9, '100 holes');
+  const big = grille('r', 'v', 4, 6, 1, 1000, 1000);
+  close(E.nEff(10e9, big), Math.pow(E.lambda(10e9) / 2, 2) / big.cell, 1e-9, 'patch of λ/2 at 10 GHz');
+  assert.ok(E.grilleSE(10e9, big) > 10 && E.grilleSE(10e9, big, true) === 0, 'the far holes do not count');
+  const { ro } = h.run('vent', 'Book: 100');
+  close(dB(ro['One hole']) - dB(ro['Grille shielding']), 20, 0.1, 'module, worst case');
+});
+
+test('Vents: Idelchik ζ = 4.0 at 50 % open area; the pressure drop rises as the open area falls', () => {
+  close(E.perfZeta(0.5), 4.0, 0.01);
+  assert.ok(E.perfDP(0.25, 2) > 3.5 * E.perfDP(0.5, 2));
+});
+
+test('Vents: the pattern search returns patterns that meet the target, most open first, and none more open that also does', () => {
+  const o = { t: 1e-3, W: 0.12, H: 0.12, f: 1e9, target: 30, web: 1e-3, dmin: 1, all: false };
+  const r = E.ventOptimize(o);
+  assert.ok(r.best.length === 5);
+  for (let i = 0; i < r.best.length; i++) {
+    assert.ok(r.best[i].se >= 30 && r.best[i].p - r.best[i].d >= 1e-3 - 1e-9 && r.best[i].d >= 1e-3 - 1e-12, r.best[i].name);
+    if (i) assert.ok(r.best[i].oa <= r.best[i - 1].oa);
+  }
+  // brute force over the same grid: nothing more open meets the target
+  for (const [shape, grid] of E.VENT_SHAPES) for (const d of E.HOLES) if (d >= 1e-3) for (let p = d + 1e-3; p <= 3 * d; p += 1e-4) {
+    const g = E.grille({ shape, grid, d, p, t: 1e-3, W: 0.12, H: 0.12 });
+    if (E.grilleSE(1e9, g) >= 30) assert.ok(g.oa <= r.best[0].oa + 1e-9, `${E.grilleName(g)} is more open`);
+  }
+  assert.equal(E.grilleName({ shape: 'r', grid: 'v', d: 3e-3, p: 5e-3 }), 'Rv 3-5');
+  assert.equal(E.ventOptimize({ ...o, target: 300 }).best.length, 0, 'an impossible target finds nothing');
+});
+
+test('Case resonances, eqs. 14.3–14.4: 480 × 133 × 400 mm box at 488 MHz, a cube of side l at 212/l MHz', () => {
+  const m = E.cavityModes(0.48, 0.133, 0.4, 3);
+  near(m[0].f, 488e6, 3e-3, 'lowest');
+  assert.deepEqual([m[0].k, m[0].m, m[0].n], [1, 0, 1]);
+  near(E.cavityModes(1, 1, 1, 1)[0].f, 212e6, 3e-3, 'cube of 1 m');
+  assert.ok(E.cavityModes(0.3, 0.2, 0.25, 10).every((x) => (x.k === 0) + (x.m === 0) + (x.n === 0) <= 1));
+});
+
+test('Box with a slot, book Fig. 14.3(c): negative SE at 488 and 812 MHz, about 37 dB at 200 MHz for p = 120 mm; Robinson 1998 box at 707 MHz', () => {
+  const o = { a: 0.48, b: 0.133, d: 0.4, l: 0.1, w: 0.02, t: 1.5e-3, p: 0.12 };
+  const minIn = (oo, f0, f1) => { let m = [Infinity, 0]; for (let f = f0; f <= f1; f += 0.25e6) { const s = E.boxSlotSE(f, oo); if (s < m[0]) m = [s, f]; } return m; };
+  for (const [f0, f1, fr] of [[450e6, 530e6, 488e6], [780e6, 840e6, 812e6]]) { const [s, f] = minIn(o, f0, f1); assert.ok(s < 0, `negative near ${fr}`); near(f, fr, 0.01, 'dip'); }
+  close(E.boxSlotSE(200e6, o), 37, 4, 'p = 120 mm at 200 MHz');
+  close(E.boxSlotSE(100e6, o), 45, 4, 'p = 120 mm at 100 MHz');
+  assert.ok(E.boxSlotSE(200e6, { ...o, p: 0.03 }) < E.boxSlotSE(200e6, o), 'closer to the slot leaks more');
+  assert.ok(E.boxSlotSE(200e6, { ...o, w: 0.002 }) > E.boxSlotSE(200e6, o), 'a narrower slot leaks less, not by much');
+  near(minIn({ a: 0.3, b: 0.12, d: 0.3, l: 0.1, w: 0.005, t: 1.5e-3, p: 0.15 }, 600e6, 800e6)[1], 707e6, 0.01, 'Robinson box');
+  const { ro } = h.run('vent', 'Book Fig. 14.3');
+  assert.ok(ro['Inside the case, through the slot'] !== undefined); near(parse(ro['Lowest case resonance']), 488e6, 3e-3, 'module');
+});
+
 test('every module runs with its defaults, every preset and every option, with finite readouts', () => {
   for (const m of TK.modules) {
     const runs = [[null], ...(m.presets || []).map((_, i) => [i])];

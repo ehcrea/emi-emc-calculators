@@ -55,9 +55,9 @@ function strings() {
   // a template that only stands for a fixed name with a number in it ("Invar #" for "Invar 36") is not needed
   for (const x of [...out]) if (!x.includes('#')) { const tp = TK.tpl(x); if (tp !== x) out.delete(tp); }
   // number-and-unit strings ("# dB", "#/√Hz") and bare symbols ("II", "Re") have nothing to translate
-  const UNIT = /^(?:dB|dBm|dBµV|dBµA|fF|nF|pF|µF|mF|F|nH|pH|µH|mH|H|ns|ps|µs|ms|mA|µA|mV|µV|kV|mΩ|kΩ|MΩ|cm|nm|µm|mm|km|Hz|kHz|MHz|GHz|ppm|min|rad|kg|g|s|m|K|V|A|W|N|T|mT|Ω)$/;
+  const UNIT = /^(?:dB|dBm|dBµV|dBµA|fF|nF|pF|µF|mF|F|nH|pH|µH|mH|H|ns|ps|µs|ms|mA|µA|mV|µV|kV|mΩ|kΩ|MΩ|cm|nm|µm|mm|km|Hz|kHz|MHz|GHz|ppm|min|rad|kg|g|s|m|K|V|A|W|N|T|mT|Ω|Pa)$/;
   // proper names and symbols that stay as they are in every language (logic families, standards, variables)
-  const NAME = /^(?:CMOS|HC|LS|ALS|AC|AS|B|CISPR|EN|FCC|FR|I|CM|DM|N|L|R|S|T|Z|fn|Q|QP|E|ESR|ESL|f|n|r|t|d|h|w|b|lambda)$/;
+  const NAME = /^(?:CMOS|HC|LS|ALS|AC|AS|B|CISPR|EN|FCC|FR|I|CM|DM|N|L|R|S|T|Z|fn|Q|QP|E|ESR|ESL|f|n|r|t|d|h|w|b|lambda|Rv|Rg|Qg|Qv|Hex|Lg)$/;
   const words = (x) => (x.replace(/<[^>]+>/g, ' ').match(/[A-Za-zµΩ]+/g) || []);
   return [...out].filter((x) => typeof x === 'string' && /[A-Za-z]{2}/.test(x.replace(/<[^>]+>/g, ''))
     && !words(x).every((w) => UNIT.test(w) || NAME.test(w)) && !/^\s*(?:[IVX]+|Im|Re)\s*$/.test(x));

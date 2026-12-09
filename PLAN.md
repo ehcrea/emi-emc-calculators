@@ -35,11 +35,61 @@ Source: Tim Williams, *EMC for Product Designers*, 4th ed. (Newnes/Elsevier, 200
 - dB: 0 dBm = 107 dBµV in 50 Ω; E = H + 51.5 dB. Limits: 10 m → 3 m adds 10.5 dB.
 - Every module runs with defaults, presets and every select option without non-finite results; design files and share links round-trip; every string is translated.
 
+## v1.1: Vent and grille designer (built 2026-12-10)
+
+A tenth module, `vent`, for ventilation grilles in metal enclosures, with a computer case as the running example. It brings forward G4 (waveguide below cut-off), G5 (cavity resonances) and G6 (box with a slot) and adds two things the book does not: an airflow model and an optimizer. The `shield` module keeps its quick aperture estimate and links to this one.
+
+### Model (book first, public literature where the book stops)
+- **Hole pattern.** Round, square or hexagonal holes, or slots, on a staggered (60°) or in-line grid: hole size d, pitch p, sheet thickness t, panel width and height. Longest dimension L_max = d (round), d·√2 (square), 2d/√3 (hex, d across flats), slot length (slots).
+- **Grille shielding (Fig. 14.14, §14.2.3.2):** SE = 20·log(λ/2L_max) − 20·log√n_eff + A_depth.
+  - n_eff = holes within a λ/2 × λ/2 patch, capped at the total; the book says apertures more than λ/2 apart add nothing. A switch gives the conservative "all holes" count.
+  - A_depth = 32·t/d (round) or 27·t/w (rectangular), the waveguide below cut-off. The exact form 8.686·(2π/λc)·√(1−(f/fc)²)·t is used, so it fades out towards cut-off. fc = 175.7/d GHz·mm (round, TE11) and 150/w GHz·mm (square).
+  - Above L_max = λ/2 the grille gives 0 dB. Thin sheets (t/d < 0.3) are flagged: the depth term is then small.
+- **Honeycomb:** the same with t/w ≥ 4 and the book's −10·log n for many cells in parallel.
+- **Open area:** π/(2√3)·(d/p)² for round staggered (0.907), π/4·(d/p)² for round in-line, (d/p)² for square in-line, (d/p)² for hex on a hex grid.
+- **Airflow:** the face velocity from the fan airflow (m³/h or CFM) and the panel area. Pressure drop ΔP = ζ·½ρv², with Idelchik's thin perforated plate ζ = (1 + 0.707·√(1−φ) − φ)²/φ² (φ = open area). The result is shown against the fan's maximum static pressure.
+- **Enclosure resonances (eq. 14.3):** f = 150·√((k/l)² + (m/h)² + (n/w)²) MHz. A table of the first ten modes, marked on the frequency plot.
+- **Box with a slot (G6):** the Robinson et al. transmission-line model (IEEE Trans. EMC 40(3), 1998). It gives the SE at depth p inside the box, against frequency, and reproduces the book's Fig. 14.3(c). In v1.1 it covers a single slot or rectangular aperture. A grille is shown as its free-space SE plus the resonance warnings; a hole-array version of the box model goes to Phase 3 (it needs a validated published method first).
+- **Optimizer:** inputs are a target SE, a top frequency, a minimum open area or a maximum ΔP, the thickness, and punching rules (hole ≥ t and web ≥ t by default, editable). It searches standard hole sizes (0.5–10 mm) and pitches (0.1 mm steps) and lists the five best patterns with their DIN 24041-style names (Rv 3-5 = round 3 mm, staggered, 5 mm pitch). If no hole pattern meets the target at the needed open area, it says how much thickness or which honeycomb would.
+
+### Visuals
+1. **The grille to scale:** an SVG of the panel with its holes, a zoomed inset with d, p, web and a cross-section showing t. The panel edge is coloured by the margin to the target. Hovering shows the λ/2 patch that sets n_eff at the frequency of interest.
+2. **SE against frequency:** the grille, the target, the solid sheet (from `shield`), the resonances as vertical markers and, with the box model on, the SE inside the box.
+3. **Trade-off chart:** open area against SE at the top frequency for every candidate, with the Pareto front, the target line and the current design. Clicking a point loads that pattern.
+4. **The case and its lowest mode:** an isometric box with the vent face, and a heat map of the lowest mode's electric field on a cut through the middle (the field is strongest in the middle and zero at the walls, Fig. 14.4).
+
+### Presets
+- Book: 100 holes of 4 mm (20 dB worse than one hole).
+- Desktop PC rear 120 mm fan grille: steel 0.8 mm, Rv 5-6, 50 CFM.
+- 1U server front bezel: steel 1 mm, hex 3 mm, against 3 GHz.
+- Honeycomb panel: 3.2 mm cells, 12.7 mm deep (t/w = 4, over 100 dB).
+- Book Fig. 14.3(c): box 480 × 400 × 133 mm, slot 100 × 20 mm, p = 30 / 120 / 200 mm.
+- Robinson 1998: box 300 × 120 × 300 mm, slot 100 × 5 mm, first resonance at 707 MHz.
+
+### Tests
+- Open area: Rv 3-5 → 32.6 %, Rg 3-5 → 28.3 %, Qg 4-5 → 64 %.
+- Cut-off: round 3 mm → 58.6 GHz, square 4 mm → 37.5 GHz. Depth at t/d = 4 (round) → 128 dB, matching the book's "over 100 dB". A 15 cm tube is at λ/2 at 1 GHz.
+- 100 holes of 4 mm cost 20 dB against one; holes spaced beyond λ/2 add nothing.
+- Eq. 14.3: 480 × 400 × 133 mm → lowest mode 488 MHz; a cube of side l → 212/l MHz (eq. 14.4).
+- Robinson: 300 × 120 × 300 mm → 707 MHz, SE negative at resonance; the Fig. 14.3(c) curves match to within a few dB of the redrawn figure.
+- Idelchik: φ = 0.5 → ζ = 4.0.
+- The optimizer's answer meets the target, and no candidate with more open area does.
+- The new module runs with defaults, presets and every option without non-finite results, and every new string is translated.
+
+### Also in v1.1
+- Fix the `shield` hint "first resonance near 150/l MHz" to the book's 212/l MHz (eq. 14.4).
+- Translations DE/NL/TR/ES, home card, nav, README, sitemap, service worker rebuild, version 1.1.0.
+- After the user's OK: commit and push, then change "Nine calculators" to "Ten" on ehcrea.github.io and on tools.ehcrea.com (Carrd, in Chrome).
+
+## Later: MIL-STD-461H
+
+The user added MIL-STD-461H (`../A965EB2F84FC4926829C7780659A4341.pdf`, ignored by git like every PDF). Candidates for a later version: its emission limits next to CISPR and FCC (RE102 radiated electric field and CE102 conducted on power leads, per platform), the susceptibility levels (RS103, CS114) as targets for the shielding and filter modules, and the measurement set-ups (LISN, 1 m distance) where they change the estimate. Read the standard before planning; take the numbers from it, not from memory.
+
 ## Phase 2
-P1 rest: cavity resonances (G5), crosstalk and coupling (E1, E2, E5), transient waveforms and induced voltage (H1, H2), ferrite divider and Y-capacitor leakage (F3, F4), measurement chain (I1), flicker inrush (H4), capacitance formulas (D4), ground bounce (D6).
+P1 rest (G5 moved to v1.1): crosstalk and coupling (E1, E2, E5), transient waveforms and induced voltage (H1, H2), ferrite divider and Y-capacitor leakage (F3, F4), measurement chain (I1), flicker inrush (H4), capacitance formulas (D4), ground bounce (D6).
 
 ## Phase 3
-P2: field equations (A7), slotted-box model (G6), waveguide below cut-off (G4), field-to-line coupling (E6), DFT of a pasted waveform (B3), resonant cable (C5), mains filter DM/CM (F5), transient suppressors (F6), mains harmonics (H5), 80/80 rule (I4), noise floor and scan time (I2, I3).
+P2 (G4 and G6 moved to v1.1; the hole-array box model stays here): field equations (A7), field-to-line coupling (E6), DFT of a pasted waveform (B3), resonant cable (C5), mains filter DM/CM (F5), transient suppressors (F6), mains harmonics (H5), 80/80 rule (I4), noise floor and scan time (I2, I3).
 
 ## Phase 4
 P3, the interactive design checklist (Appendix A), animations (a pulse becoming a spectrum, a wave hitting a shield, a cable resonating).

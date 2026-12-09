@@ -413,7 +413,6 @@ TK_I18N.de = {
   "8pxlwg": "Für die Lüftung sind viele kleine Löcher besser als wenige große mit derselben offenen Fläche. Wabengitter (ein Hohlleiter unterhalb der Grenzfrequenz) bringen mehr, auf Kosten der Bautiefe.", // For ventilation, many small holes are better than a few large ones with the same open area. Honeycomb (a waveguide below cut-off) gives more, at the cost of depth.
   "14mug28": "Eine dünne leitfähige Beschichtung auf Kunststoff genügt oberhalb von etwa 30 MHz, wo die Absorption in wenigen µm schon groß ist.", // A thin conductive coating on plastic is enough above about 30 MHz, where absorption in a few µm is already large.
   "1ndt13k": "Ein Schirm hält keine Gleichtaktströme auf Kabeln auf, die ihn durchdringen: Filtern Sie sie oder kontaktieren Sie ihre Schirme an der Durchführung.", // A shield does not stop common-mode currents on cables that pass through it: filter them or bond their screens at the entry.
-  "xac6ym": "Gehäuseresonanzen (die erste nahe 150/l MHz für einen Kasten der Größe l m) können das Feld innen größer machen als außen.", // Enclosure resonances (the first one near 150/l MHz for a box of size l m) can make the field inside larger than outside.
   "1195vqm": "Die Option „fällt gegen 1\" ist ein grobes Modell: µr = 1 + (µr0 − 1)/√(1 + (f/100 kHz)²). Echte Daten für Ihr Material und Ihre Dicke können stark abweichen, und Sättigung in starken Feldern senkt µr weiter.", // The "falls towards 1" option is a rough model: µr = 1 + (µr0 − 1)/√(1 + (f/100 kHz)²). Real data for your material and thickness may differ a lot, and saturation in strong fields lowers µr further.
   "1hzrght": "Buch: 14.1.1 (Schirmtheorie für eine unendliche Wand, Gl. 14.1), 14.1.2 (NF-Magnetfelder), 14.1.3 (Öffnungen, Fugen), 14.2.3 (Fenster und Lüftung, Abb. 14.14), Anh. D.4 (Formeln), D.5.1 (Leitereigenschaften).", // Book: 14.1.1 (shielding theory for an infinite barrier, eq. 14.1), 14.1.2 (LF magnetic fields), 14.1.3 (apertures, seams), 14.2.3 (windows and ventilation, Fig. 14.14), App. D.4 (formulas), D.5.1 (conductor properties).
   "clydrz": "Dämpfung [dB]", // Attenuation [dB]
@@ -586,7 +585,7 @@ TK_I18N.de = {
   "2ap0kw": "Weitere Ingenieurwerkzeuge", // More engineering tools
   "dpmjo6": "MIT-Lizenz", // MIT License
   "kr13ll": "Version 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
-  "1vlw2hc": "Ein kostenloser, browserbasierter Satz von Designrechnern für elektromagnetische Verträglichkeit, für Ingenieure, Konstrukteure und Studierende: dB- und Feldumrechnungen, Emissionsgrenzwerte, das Spektrum von Takt- und Schaltflanken, Abschätzungen der Abstrahlung von Leiterplattenschleifen und Kabeln, zulässige Schleifenfläche und Leiterbahnlänge, Leiterplatten-Induktivität und Leitungsimpedanz, Abblockung, LC-Filter und Schirmung. Alle Berechnungen laufen in Ihrem Browser, und jeder Rechner zeigt seine Gleichungen. Entwürfe lassen sich in einer Datei speichern und daraus öffnen. Jeder Rechner hat einen Teilen-Link und einen druckbaren Bericht, und die Oberfläche gibt es auf Englisch, Deutsch, Niederländisch, Türkisch und Spanisch.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters and shielding. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "lzc6st": "Ein kostenloser, browserbasierter Satz von Designrechnern für elektromagnetische Verträglichkeit, für Ingenieure, Konstrukteure und Studierende: dB- und Feldumrechnungen, Emissionsgrenzwerte, das Spektrum von Takt- und Schaltflanken, Abschätzungen der Abstrahlung von Leiterplattenschleifen und Kabeln, zulässige Schleifenfläche und Leiterbahnlänge, Leiterplatten-Induktivität und Leitungsimpedanz, Abblockung, LC-Filter, Schirmung sowie Lüftungsgitter mit den Resonanzen des Gehäuses. Alle Berechnungen laufen in Ihrem Browser, und jeder Rechner zeigt seine Gleichungen. Entwürfe lassen sich in einer Datei speichern und daraus öffnen. Jeder Rechner hat einen Teilen-Link und einen druckbaren Bericht, und die Oberfläche gibt es auf Englisch, Deutsch, Niederländisch, Türkisch und Spanisch.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters, shielding, and ventilation grilles with the resonances of the case. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
   "n6jtdk": "Die Modelle folgen der öffentlichen Literatur zum EMV-Entwurf, hauptsächlich <i>EMC for Product Designers</i>, 4. Auflage, von Tim Williams (Newnes/Elsevier, 2007). Abschnittsnummern beziehen sich auf dieses Buch. Die Grenzwertlinien stammen aus den aktuellen Ausgaben von CISPR 32 / EN 55032 und FCC Part 15. Abbildungen sind neu gezeichnet und der Text ist sinngemäß wiedergegeben. Nicht mit dem Autor, dem Verlag oder den Normungsgremien verbunden oder von ihnen unterstützt.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "Erstellt von E. Tozlu. Weitere Ingenieurwerkzeuge auf <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> und <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "Open Source unter der <a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT-Lizenz</a>; der Quellcode liegt auf <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a>.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
@@ -595,4 +594,121 @@ TK_I18N.de = {
   "k4ap7z": "Die Ergebnisse sind Entwurfsabschätzungen aus vereinfachten Modellen. Bestätigen Sie einen Entwurf durch Messungen und eine Konformitätsprüfung.", // Results are design estimates from simplified models. Confirm a design with measurements and a compliance test.
   "124xhhi": "ebene Welle", // plane wave
   "b9tmnj": "Nahfeld", // near field
+  "k89slz": "Gehäuseresonanzen (die tiefste bei etwa 212/l MHz für einen Würfel der Kantenlänge l m, Gl. 14.4) können das Feld innen größer machen als außen. Die <a href=\"#vent\">Lüftungsgitter-Auslegung</a> listet sie für Ihr Gehäuse.", // Enclosure resonances (the lowest near 212/l MHz for a cube of side l m, eq. 14.4) can make the field inside larger than outside. The <a href="#vent">vent and grille designer</a> lists them for your case.
+  "li4vx3": "Lüftungsgitter-Auslegung", // Vent and grille designer
+  "qg79tj": "Lüftung", // Vents
+  "17h2z2l": "Schirmwirkung von Lochblech-, Gewebe- und Wabenlüftungen nach Lochgröße, Teilung und Dicke, der Strömungswiderstand, den sie kosten, eine Suche nach dem offensten Lochbild, das ein Ziel erreicht, und die Resonanzen des Gehäuses darum.", // Shielding of perforated sheet, mesh and honeycomb vents with hole size, pitch and thickness, the airflow they cost, a search for the most open pattern that meets a target, and the resonances of the case around them.
+  "1hvkzu2": "Viele kleine Löcher schirmen besser als wenige große, und ein dickes Blech besser als ein dünnes. Finden Sie das offenste Gitter, das Ihr Ziel noch erreicht, und sehen Sie, wo das Gehäuse selbst in Resonanz gerät.", // Many small holes shield better than a few large ones, and a thick sheet better than a thin one. Find the most open grille that still meets your target, and see where the case itself resonates.
+  "1z00iq0": "Löcher", // Holes
+  "1uh5oxq": "Gitter", // Grille
+  "1vx0wyj": "Rund", // Round
+  "1xl1lk6": "Quadratisch", // Square
+  "z1nwar": "Sechseckig (Wabe)", // Hexagonal (honeycomb)
+  "1qws152": "Schlitze", // Slots
+  "10wd74b": "Anordnung", // Arrangement
+  "jli0bk": "Versetzt (60°)", // Staggered (60°)
+  "1s6adi0": "In Reihe", // In line
+  "1thy96w": "Lochgröße: Durchmesser, Seite, Schlüsselweite oder Schlitzbreite", // Hole size: diameter, side, across flats or slot width
+  "1trgihx": "Schlitzlänge (nur Schlitze)", // Slot length (slots only)
+  "s0gvt2": "Teilung, Mitte zu Mitte", // Pitch, centre to centre
+  "1ouzrih": "Blechdicke (Zellentiefe bei Waben)", // Sheet thickness (cell depth for honeycomb)
+  "18ov8li": "Gitterbreite", // Grille width
+  "1r4lkux": "Gitterhöhe", // Grille height
+  "12ohkdk": "Ziel", // Target
+  "gm91ef": "Höchste zu sperrende Frequenz", // Highest frequency to block
+  "8064lr": "Löcher, die sich addieren", // Holes that add up
+  "5xtcor": "Die innerhalb von λ/2 zueinander (Buch)", // Those within λ/2 of each other (book)
+  "br3vnr": "Alle Löcher des Gitters (ungünstigster Fall)", // Every hole in the grille (worst case)
+  "tecfji": "Luftstrom des Lüfters", // Fan airflow
+  "ze8wtv": "Luftstrom", // Airflow
+  "12oeacb": "Maximaler statischer Druck des Lüfters", // Maximum static pressure of the fan
+  "eoqghl": "Kleinster Steg zwischen Löchern", // Smallest web between holes
+  "1219ydv": "Lochbildsuche", // Pattern search
+  "1lwqxld": "Kleinstes Loch als Vielfaches der Dicke", // Smallest hole, as a multiple of the thickness
+  "1dukhwl": "Gehäusebreite (Seite mit dem Gitter)", // Case width (face with the grille)
+  "7kvjkh": "Gehäuse", // Case
+  "1l0sa0c": "Gehäusehöhe", // Case height
+  "m13gvg": "Gehäusetiefe", // Case depth
+  "eqbhrf": "Schlitz oder Fuge in dieser Seite: Länge (0 = keiner)", // Slot or seam in that face: length (0 = none)
+  "1igpecs": "Schlitzhöhe", // Slot height
+  "1gz3fff": "Tiefe des Punkts im Gehäuse", // Depth of the point inside the case
+  "1ypkxr7": "Buch: 100 Löcher von 4 mm", // Book: 100 holes of 4 mm
+  "1ai0jex": "Desktop-PC: hinteres 120-mm-Lüftergitter, Rv 5-6 in 0,8 mm Stahl", // Desktop PC: rear 120 mm fan grille, Rv 5-6 in 0.8 mm steel
+  "yldz8a": "1U-Server: Frontblende mit 3-mm-Sechsecken in 1 mm Stahl", // 1U server: front bezel with 3 mm hexagons in 1 mm steel
+  "eq7r99": "Wabenpaneel: 3,2-mm-Zellen, 12,7 mm tief", // Honeycomb panel: 3.2 mm cells, 12.7 mm deep
+  "9hrmk2": "Buch Abb. 14.3: Gehäuse 480 × 400 × 133 mm, Schlitz 100 × 20 mm", // Book Fig. 14.3: 480 × 400 × 133 mm box, slot 100 × 20 mm
+  "79698v": "Robinson 1998: Gehäuse 300 × 120 × 300 mm, Schlitz 100 × 5 mm", // Robinson 1998: 300 × 120 × 300 mm box, slot 100 × 5 mm
+  "jupy93": "Löcher in einem Blech", // Holes in a sheet
+  "11u8iyi": "Ein Loch lässt durch wie ein Schlitz seiner größten Abmessung L: bei L = λ/2 schirmt es nichts Nennenswertes, darunter je Halbierung der Frequenz 6 dB mehr. Nahe beieinander liegende Löcher lassen gemeinsam durch, mit der Wurzel ihrer Anzahl. Ein dickes Blech bringt einen dritten Term: jedes Loch ist dann ein kurzes Rohr, ein Hohlleiter unterhalb seiner Grenzfrequenz, und das Feld klingt darin ab.", // A hole leaks like a slot of its longest dimension L: nothing useful at L = λ/2, and 6 dB more shielding for every halving of frequency below that. Close-together holes leak together, as the square root of their number. A thick sheet adds a third term: each hole is then a short tube, a waveguide below its cut-off frequency, and the field dies away along it.
+  "1r22b33": "Für ein rundes Loch mit Durchmesser d ist die Grenzwellenlänge λ<sub>c</sub> = πd/1,841 (f<sub>c</sub> = 176 GHz·mm / d); das ergibt etwa 32 dB je Durchmesser Tiefe. Für ein quadratisches Loch der Seite w ist λ<sub>c</sub> = 2w, etwa 27 dB je Seitenlänge. Ein Sechseck zählt wie das runde Loch gleicher Fläche, ein Schlitz wie ein Rechteck seiner Länge, daher gewinnt ein Schlitz durch Tiefe wenig. Die Regel des Buchs t/w ≥ 4 für Waben ergibt allein aus der Tiefe über 100 dB.", // For a round hole of diameter d the cut-off wavelength is λ<sub>c</sub> = πd/1.841 (f<sub>c</sub> = 176 GHz·mm / d), which gives about 32 dB for every diameter of depth; for a square hole of side w, λ<sub>c</sub> = 2w and about 27 dB per side. A hexagon counts as the round hole of the same area, and a slot as a rectangle of its length, so a slot gains little from depth. The book's rule t/w ≥ 4 for honeycomb gives over 100 dB from depth alone.
+  "1rfaywk": "Löcher, die weiter als λ/2 auseinanderliegen, verstärken die Durchlässigkeit der anderen nicht. Hier ist n die Zahl der Löcher in einem Feld von λ/2 × λ/2 des Gitters, oder alle, wenn Sie den ungünstigsten Fall wählen. Bei tiefen Frequenzen deckt das Feld das ganze Gitter ab. Die Schirmwirkung wird nie schlechter angesetzt als die der offenen Öffnung.", // Holes further apart than λ/2 do not add to the leakage of each other. Here n is the number of holes in a λ/2 × λ/2 patch of the grille, or all of them if you choose the worst case. At low frequencies the patch covers the whole grille. The shielding is never taken as worse than that of the bare opening.
+  "sste27": "Offene Fläche und Luftstrom", // Open area and airflow
+  "12ccvfk": "v ist der Luftstrom geteilt durch die Fläche des Gitters. Der Widerstandsbeiwert ist der von Idelchik für ein dünnes Lochblech; ein dickeres Blech verliert etwas weniger. Halbiert man die offene Fläche, vervierfacht sich der Druckverlust ungefähr; deshalb sucht man das offenste Lochbild, das das Ziel noch erreicht.", // v is the airflow divided by the area of the grille. The loss coefficient is Idelchik's for a thin perforated plate; a thicker sheet loses somewhat less. Halving the open area roughly quadruples the pressure drop, which is why the most open pattern that still meets the target is the one to look for.
+  "18wuiw8": "Die Suche", // The search
+  "rnemjn": "Die Suche probiert in jeder Form genormte Lochgrößen von 0,5 bis 10 mm und Teilungen in Schritten von 0,1 mm, von der Lochgröße plus kleinstem Steg bis zur dreifachen Lochgröße. Für jede Form und Größe behält sie die engste Teilung, die das Ziel erreicht, und listet die fünf mit der größten offenen Fläche. Löcher kleiner als die Blechdicke lassen sich schwer stanzen; ändern Sie das Vielfache, wenn Ihr Lieferant mehr kann.", // The search tries standard hole sizes from 0.5 to 10 mm in each shape, and pitches in 0.1 mm steps from the hole size plus the smallest web up to three hole sizes. For each shape and size it keeps the tightest pitch that meets the target, and lists the five with the most open area. Holes smaller than the sheet thickness are hard to punch; change the multiple if your supplier can do better.
+  "re1gzx": "Das Gehäuse um das Gitter", // The case around the grille
+  "v5n5v1": "Ein Metallgehäuse ist ein Hohlraumresonator. Bei seinen Resonanzen baut sich das Feld innen auf, und die Schirmwirkung jeder Öffnung kann negativ werden: das Feld innen ist größer als außen.", // A metal case is a cavity. At its resonances the field inside builds up, and the shielding of any aperture can become negative: the field inside is larger than outside.
+  "d6qmyx": "mit den Abmessungen in Metern und höchstens einem von k, m, n gleich null. Für einen Würfel der Kantenlänge l ist die tiefste 212/l MHz.", // with the dimensions in metres and at most one of k, m, n zero. For a cube of side l the lowest is 212/l MHz.
+  "tomiq": "Mit einem Schlitz in der Seite wird das Gehäuse als Robinsons Leitungsmodell beschrieben: der Schlitz als kurze koplanare Streifenleitung, das Gehäuse als hinten kurzgeschlossener Hohlleiter. Das ergibt die Schirmwirkung an einem Punkt innen über der Frequenz und gibt Abb. 14.3(c) des Buchs wieder. Es deckt einen Schlitz ab (ein Anzeigefenster, eine Fuge zwischen Blechen) und eine Hohlleitermode, daher wird es bis zum 2,5-Fachen der tiefsten Resonanz gezeichnet; ein Gitter wird im Gehäuse nicht modelliert, nehmen Sie die Resonanzen also als Warnung, dass der Gitterwert in ihrer Nähe zu optimistisch sein kann.", // With a slot in the face, the case is modelled as Robinson's transmission line: the slot as a short coplanar strip line, the box as a waveguide shorted at the back. This gives the shielding at a point inside against frequency, and reproduces the book's Fig. 14.3(c). It covers one slot (a display window, a seam between panels) and one waveguide mode, so it is drawn up to 2.5 times the lowest resonance; a grille is not modelled inside the box, so use the resonances as a warning that the grille figure can be optimistic near them.
+  "1z119ji": "Bei gleicher offener Fläche schirmen kleinere Löcher besser: halbiert man die Lochgröße, gewinnt ein Loch 6 dB, aber viermal so viele Löcher im Feld kosten 6 dB, der Gewinn kommt also aus der Tiefe. Machen Sie das Blech mindestens so dick, wie die Löcher breit sind.", // For the same open area, smaller holes shield better: halving the hole size gains 6 dB for one hole but costs 6 dB for four times as many holes in the patch, so the gain comes from depth. Make the sheet at least as thick as the holes are wide.
+  "iz9rtb": "Wenn ein Lochblech das Ziel nicht erreicht, schafft es ein Wabenpaneel: es tauscht Tiefe gegen Schirmwirkung.", // When a perforated sheet cannot reach the target, a honeycomb panel can: it trades depth for shielding.
+  "f148q7": "Verbinden Sie das Gitter ringsum mit dem Gehäuse. Ein nur an wenigen Punkten gehaltenes Gitter lässt durch die Fugen um es herum durch, die Schlitze im Schraubenabstand sind.", // Bond the grille to the case all round. A grille held at a few points leaks through the seams around it, which are slots of the screw spacing.
+  "fswekp": "Drahtgewebe wirkt wie Lochblech nur, wenn die Drähte an jeder Kreuzung Kontakt haben.", // Wire mesh works like perforated sheet only if the wires make contact at every crossing.
+  "1boyjgz": "Halten Sie Kabel von der Lüftung fern und filtern oder verbinden Sie sie an der Einführung: ein Schirm hält keinen Gleichtaktstrom auf einem Kabel auf, das durch ihn hindurchgeht.", // Keep cables away from the vent, and filter or bond them where they enter: a shield does not stop common-mode current on a cable that passes through it.
+  "1yxsdx0": "Dies sind Schätzungen für eine ebene Welle bei senkrechtem Einfall auf eine ebene Platte. Reale Gitter in der Nähe von Kabeln, Schlitzen und Fugen können schlechter sein; eine Messung entscheidet.", // These are estimates for a plane wave at normal incidence on a flat panel. Real grilles near cables, slots and seams can do worse; a measurement settles it.
+  "vspsg0": "Buch: 14.2.3.2 (Gewebe und Waben, Abb. 14.14), 14.1.3.1 (Gehäuse mit Schlitz, Abb. 14.3), Gl. 14.3–14.4 (Gehäuseresonanz). Gehäusemodell: M. P. Robinson et al., IEEE Trans. EMC 40(3), 1998. Druckverlust: I. E. Idelchik, Handbook of Hydraulic Resistance, Diagramm 8-1.", // Book: 14.2.3.2 (mesh and honeycomb, Fig. 14.14), 14.1.3.1 (box with a slot, Fig. 14.3), eqs. 14.3–14.4 (enclosure resonance). Box model: M. P. Robinson et al., IEEE Trans. EMC 40(3), 1998. Pressure drop: I. E. Idelchik, Handbook of Hydraulic Resistance, diagram 8-1.
+  "1alk8s6": "Schirmwirkung [dB]", // Shielding [dB]
+  "1qhum6r": "Ein Loch", // One hole
+  "arzhnx": "Tiefste Gehäuseresonanz", // Lowest case resonance
+  "1l82lv9": "Ziel # dB", // Target # dB
+  "1stz3z9": "Offene Fläche [%]", // Open area [%]
+  "i5ravm": "Schirmwirkung bei # [dB]", // Shielding at # [dB]
+  "p7c792": "Offene Fläche", // Open area
+  "fy3zor": "Rund, versetzt", // Round, staggered
+  "jknq1q": "Rund, in Reihe", // Round, in line
+  "16olggt": "Quadratisch, in Reihe", // Square, in line
+  "b9195y": "Sechseckig", // Hexagonal
+  "gqolzd": "Ihr Gitter", // Your grille
+  "1fn0bdg": "Übernehmen", // Use
+  "1arurnb": "Offenste Lochbilder, die das Ziel erreichen", // Most open patterns that meet the target
+  "1vuws7d": "Lochbild", // Pattern
+  "d0y2y3": "Loch", // Hole
+  "xe6ekx": "Teilung", // Pitch
+  "1ucdvcr": "Druckverlust", // Pressure drop
+  "2nvmex": "Klicken Sie auf die Schaltfläche einer Zeile oder auf einen Punkt im Diagramm, um dieses Lochbild zu laden. Rv und Rg sind runde Löcher versetzt oder in Reihe, Qg quadratische Löcher in Reihe (Bezeichnungen nach DIN 24041: Loch-Teilung in mm).", // Click a row’s button, or a point on the chart, to load that pattern. Rv and Rg are round holes staggered or in line, Qg square holes in line (DIN 24041 names: hole-pitch in mm).
+  "13770do": "# × #, # Löcher", // # × #, # holes
+  "1nqy4yi": "λ/2 ist größer als das Gitter: jedes Loch zählt", // λ/2 is larger than the grille: every hole counts
+  "1qbkx34": "Steg #", // web #
+  "1opx71s": "Das Gitter maßstäblich, eine Nahansicht und ein Schnitt durch das Blech", // The grille to scale, a close-up and a cross-section through the sheet
+  "47tynt": "Vorderseite: das Gitter (gestrichelt) und der Schlitz; Punkt: der Messpunkt innen", // Front: the grille (dashed) and the slot; dot: the point inside
+  "1svvjl4": "Vorderseite: das Gitter (gestrichelt)", // Front: the grille (dashed)
+  "11r5qoi": "Elektrisches Feld, von oben gesehen", // Electric field, seen from above
+  "lvhqcb": "Elektrisches Feld, von vorn gesehen", // Electric field, seen from the front
+  "1vozlc7": "Elektrisches Feld, von der Seite gesehen", // Electric field, seen from the side
+  "w5vfgn": "Tiefste Resonanz #, Mode (#, #, #)", // Lowest resonance #, mode (#, #, #)
+  "1avq5ez": "Das Gehäuse mit seiner Lüftung und das elektrische Feld seiner tiefsten Resonanz", // The case with its vent, and the electric field of its lowest resonance
+  "12o48zr": "Gehäuseresonanzen (Gl. 14.3)", // Case resonances (eq. 14.3)
+  "pksa7r": "Mode (k, m, n)", // Mode (k, m, n)
+  "6havir": "unter Ihrer höchsten Frequenz", // below your highest frequency
+  "12s6xdm": "k, m und n zählen die Halbwellen über Breite, Höhe und Tiefe.", // k, m and n count half-waves across the width, the height and the depth.
+  "f28ahi": "offene Fläche", // open area
+  "462yi9": "Schirmwirkung des Gitters", // Grille shielding
+  "6hmg7w": "bei #; Reserve zum Ziel # dB", // at #; margin to the target # dB
+  "l4kov8": "# Löcher, davon # in einem Feld von λ/#", // # holes, # of them in a λ/# patch
+  "1nz9bs6": "größte Abmessung #; die Zahl der Löcher kostet # dB", // longest dimension #; the number of holes costs # dB
+  "15pa5mf": "Tiefe (Hohlleiter unterhalb der Grenzfrequenz)", // Depth (waveguide below cut-off)
+  "1ly3tgz": "t/d = #: ein dünnes Blech bringt wenig; Grenzfrequenz #", // t/d = #: a thin sheet adds little; cut-off #
+  "1fmacd": "Anströmgeschwindigkeit #; # % des maximalen Lüfterdrucks", // face velocity #; # % of the fan’s maximum pressure
+  "19eukf3": "Offenstes Lochbild, das das Ziel erreicht", // Most open pattern that meets the target
+  "4z0lsd": "Mode (#, #, #); # der ersten # unter der höchsten Frequenz", // mode (#, #, #); # of the first # below the highest frequency
+  "1v6rkzs": "λ/# bei #", // λ/# at #
+  "vqelau": "t/d = #; Grenzfrequenz #", // t/d = #; cut-off #
+  "oei0d4": "Im Gehäuse, durch den Schlitz", // Inside the case, through the slot
+  "164cdf2": "bei #, # tief; am tiefsten # dB bei #", // at #, # deep; lowest # dB at #
+  "1nxio3v": "keines gefunden", // none found
+  "v5ae0q": "stärkstes gefundenes", // strongest found
+  "1buixrc": "Kein Lochbild in diesem Blech erreicht das Ziel bei dieser Frequenz. Nehmen Sie ein dickeres Blech, kleinere Löcher mit größerer Teilung oder ein Wabenpaneel.", // No pattern in this sheet meets the target at this frequency. Use a thicker sheet, smaller holes on a wider pitch, or a honeycomb panel.
+  "nsqqah": "Die Teilung muss größer sein als das Loch.", // The pitch must be larger than the hole.
+  "yql6dl": "Löcher zu klein für diesen Maßstab", // Holes too small to draw at this scale
+  "16nqwj2": "das Modell gilt bis #; am tiefsten # dB bei #", // the model holds up to #; lowest # dB at #
 };

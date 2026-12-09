@@ -248,4 +248,116 @@
   E.apertureSE = (f, L, n = 1) => Math.max(0, 20 * log10(E.lambda(f) / (2 * L)) - 10 * log10(Math.max(1, n)));
   /* sheet and apertures together: the leaking fields add */
   E.combineSE = (...se) => -20 * log10(se.reduce((s, x) => s + Math.pow(10, -x / 20), 0));
+
+  /* ---------- ventilation grilles (§14.2.3.2, Fig. 14.14) ----------
+     g: {shape: 'r' round | 'q' square | 'h' hexagon | 's' slot, grid: 'v' staggered 60° | 'g' in line, d (diameter, side,
+     across flats or slot width), p (pitch, centre to centre), sl (slot length), t (thickness), W, H (panel)}, all in metres.
+     Hexagons always sit on a staggered grid; slots in line, with the same web at their ends as at their sides. */
+  const SQ3 = Math.sqrt(3);
+  E.grille = (g) => {
+    const { shape, d, p } = g, grid = shape === 'h' ? 'v' : shape === 's' ? 'g' : g.grid;
+    const sl = Math.max(g.sl || d, d);
+    const cell = shape === 's' ? p * (sl + Math.max(0, p - d)) : grid === 'v' ? (p * p * SQ3) / 2 : p * p;
+    const hole = shape === 'r' ? (Math.PI * d * d) / 4 : shape === 'q' ? d * d : shape === 'h' ? (SQ3 / 2) * d * d : d * (sl - d) + (Math.PI * d * d) / 4;
+    const Lmax = shape === 'r' ? d : shape === 'q' ? d * Math.SQRT2 : shape === 'h' ? (2 * d) / SQ3 : sl;
+    // cut-off of the hole as a waveguide: round TE11 λc = πd/1.841; square and slot TE10 λc = 2 × the long side;
+    // a hexagon counts as the round hole of the same area
+    const deq = shape === 'h' ? d * Math.sqrt((2 * SQ3) / Math.PI) : d;
+    const lc = shape === 'r' || shape === 'h' ? (Math.PI * deq) / 1.8412 : shape === 'q' ? 2 * d : 2 * sl;
+    return { ...g, grid, sl, cell, hole, oa: Math.min(1, hole / cell), Lmax, deq, lc, fc: c0 / lc, nTot: Math.max(1, Math.floor((g.W * g.H) / cell)), fits: p > d };
+  };
+  /* waveguide below cut-off: 8.686·(2π/λc)·√(1 − (f/fc)²)·t dB; about 32·t/d for round and 27.3·t/w for square holes */
+  E.depthLoss = (f, g) => (f >= g.fc ? 0 : 8.686 * (TAU / g.lc) * Math.sqrt(1 - sq(f / g.fc)) * g.t);
+  /* holes that count: those within a λ/2 × λ/2 patch (apertures further apart add nothing), or all of them */
+  E.nEff = (f, g, all) => (all ? g.nTot : Math.max(1, Math.min(g.nTot, sq(E.lambda(f) / 2) / g.cell)));
+  /* one hole, and the grille: 20·log(λ/2L) − 20·log√n + depth, never worse than the bare panel opening */
+  E.holeSE = (f, g) => Math.max(0, 20 * log10(E.lambda(f) / (2 * g.Lmax))) + E.depthLoss(f, g);
+  E.grilleSE = (f, g, all) => {
+    const open = Math.max(0, 20 * log10(E.lambda(f) / (2 * Math.hypot(g.W, g.H))));
+    const se = Math.max(0, 20 * log10(E.lambda(f) / (2 * g.Lmax))) - 10 * log10(E.nEff(f, g, all)) + E.depthLoss(f, g);
+    return Math.max(open, se, 0);
+  };
+  /* pressure loss of a thin perforated plate (I. E. Idelchik, Handbook of Hydraulic Resistance, diagram 8-1), on the face velocity */
+  E.perfZeta = (phi) => sq(1 + 0.707 * Math.sqrt(1 - phi) - phi) / sq(phi);
+  E.perfDP = (phi, v, rho = 1.2) => E.perfZeta(phi) * 0.5 * rho * v * v;
+  /* name of a perforation, DIN 24041 style where one exists (Rv 3-5 = round 3 mm, staggered, 5 mm pitch) */
+  const mmTxt = (x) => String(+(x * 1e3).toFixed(2));
+  E.grilleName = (g) => g.shape === 's' ? `Lg ${mmTxt(g.d)}×${mmTxt(g.sl)}-${mmTxt(g.p)}` : g.shape === 'h' ? `Hex ${mmTxt(g.d)}-${mmTxt(g.p)}`
+    : `${g.shape === 'r' ? 'R' : 'Q'}${g.grid === 'v' ? 'v' : 'g'} ${mmTxt(g.d)}-${mmTxt(g.p)}`;
+  /* search standard hole sizes and pitches (0.1 mm steps) for the most open grille that meets a target at f.
+     o: {t, W, H, f, target, web (smallest web), dmin (smallest hole as a multiple of t), all}. Returns the five best
+     patterns (most open area first, one per shape and hole size), the strongest pattern found, and per shape the front
+     of open area against shielding. */
+  E.HOLES = [0.5, 0.6, 0.8, 1, 1.2, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 6, 8, 10].map((x) => x * 1e-3);
+  E.VENT_SHAPES = [['r', 'v'], ['r', 'g'], ['q', 'g'], ['h', 'v']];
+  E.ventOptimize = (o) => {
+    const best = [], front = {};
+    let top = null;
+    for (const [shape, grid] of E.VENT_SHAPES) {
+      const pts = [];
+      for (const d of E.HOLES) {
+        if (d < o.dmin * o.t - 1e-12) continue;
+        let first = null;
+        const p0 = Math.ceil((d + o.web) * 1e4 - 1e-6) / 1e4, p1 = Math.max(3 * d, p0 + 2e-3);
+        for (let i = 0, p = p0; p <= p1 + 1e-9; i++, p = p0 + i * 1e-4) {
+          const g = E.grille({ shape, grid, d, p, t: o.t, W: o.W, H: o.H });
+          const se = E.grilleSE(o.f, g, o.all);
+          pts.push([g.oa, se]);
+          if (!top || se > top.se) top = { ...g, se, name: E.grilleName(g) };
+          if (!first && se >= o.target) first = { ...g, se, name: E.grilleName(g) };
+        }
+        if (first) best.push(first);
+      }
+      // front: for each open area, the best shielding any pattern of this shape gives at that open area or more
+      pts.sort((a, b) => b[0] - a[0]);
+      const fx = [], fy = [];
+      let m = -Infinity;
+      for (const [oa, se] of pts) if (se > m + 0.05) { m = se; fx.push(oa); fy.push(se); }
+      front[shape + grid] = { x: fx, y: fy };
+    }
+    best.sort((a, b) => b.oa - a.oa);
+    return { best: best.slice(0, 5), all: best, front, top };
+  };
+
+  /* ---------- enclosure resonances (eq. 14.3): f = 150·√((k/l)² + (m/h)² + (n/w)²) MHz, at most one index zero ---------- */
+  E.cavityModes = (a, b, d, N = 10) => {
+    const out = [];
+    for (let k = 0; k <= 6; k++) for (let m = 0; m <= 6; m++) for (let n = 0; n <= 6; n++) {
+      if ((k === 0) + (m === 0) + (n === 0) > 1) continue;
+      out.push({ k, m, n, f: (c0 / 2) * Math.sqrt(sq(k / a) + sq(m / b) + sq(n / d)) });
+    }
+    return out.sort((x, y) => x.f - y.f).slice(0, N);
+  };
+
+  /* ---------- box with a slot (§14.1.3.1, Fig. 14.3): M. P. Robinson et al., "Analytical formulation for the shielding
+     effectiveness of enclosures with apertures", IEEE Trans. EMC 40(3), 1998 ----------
+     Box a wide, b high, d deep; slot l wide and w high, centred in the front wall of thickness t; plane wave at normal
+     incidence, E vertical; electric-field SE at depth p on the axis. TE10 mode only (good up to the next waveguide mode). */
+
+  const ccos = (z) => [Math.cos(z[0]) * Math.cosh(z[1]), -Math.sin(z[0]) * Math.sinh(z[1])];
+  const csin = (z) => [Math.sin(z[0]) * Math.cosh(z[1]), Math.cos(z[0]) * Math.sinh(z[1])];
+  const ctan = (z) => TK.C.div(csin(z), ccos(z));
+  /* slot as a coplanar strip line: effective width for wall thickness t, then Z0s from the elliptic-integral approximation */
+  E.slotZ0s = (w, b, t) => {
+    const we = t > 0 ? Math.max(0.05 * w, w - ((5 * t) / (4 * Math.PI)) * (1 + Math.log((4 * Math.PI * w) / t))) : w;
+    const k = Math.min(0.999999, we / b);
+    if (k <= Math.SQRT1_2) { const kp = Math.sqrt(Math.sqrt(1 - k * k)); return (120 * Math.PI * Math.PI) / Math.log((2 * (1 + kp)) / (1 - kp)); }
+    const r = Math.sqrt(k); return 120 * Math.log((2 * (1 + r)) / (1 - r));
+  };
+  E.boxSlotSE = (f, o) => {
+    const C = TK.C, j = (z) => [-z[1], z[0]], k0 = (TAU * f) / c0, lam = c0 / f;
+    const Zap = [0, 0.5 * (o.l / o.a) * E.slotZ0s(o.w, o.b, o.t) * Math.tan((k0 * o.l) / 2)];
+    const V1 = C.div(Zap, C.add([Z0, 0], Zap)), Z1 = C.div(C.scale(Zap, Z0), C.add([Z0, 0], Zap));
+    // TE10 waveguide: propagating above c/2a, evanescent below (kg = −jα, Zg = jZ0/√((λ/2a)² − 1))
+    const q = 1 - sq(lam / (2 * o.a)), rq = Math.sqrt(Math.abs(q));
+    const kg = q >= 0 ? [k0 * rq, 0] : [0, -k0 * rq];
+    const Zg = q >= 0 ? [Z0 / rq, 0] : [0, Z0 / rq];
+    const kp = C.scale(kg, o.p), kr = C.scale(kg, o.d - o.p), ZZ = C.div(Z1, Zg);
+    const V2 = C.div(V1, C.add(ccos(kp), j(C.mul(ZZ, csin(kp)))));
+    const Z2 = C.div(C.add(Z1, j(C.mul(Zg, ctan(kp)))), C.add([1, 0], j(C.mul(ZZ, ctan(kp)))));
+    const Z3 = j(C.mul(Zg, ctan(kr)));
+    const V3 = C.div(C.mul(V2, Z3), C.add(Z2, Z3));
+    return -20 * log10(2 * C.abs(V3));
+  };
+
 })();

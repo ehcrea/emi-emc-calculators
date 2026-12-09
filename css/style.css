@@ -240,3 +240,6 @@ table.t td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
 }
 .table-wrap{overflow-x:auto;margin-top:12px}
 .table-wrap table.t th{white-space:nowrap}
+
+.vt-cap{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}.vt-cap small{color:var(--mute);font-size:13px;line-height:1.4}
+.vt-holes{pointer-events:none}

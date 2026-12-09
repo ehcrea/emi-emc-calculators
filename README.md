@@ -19,6 +19,7 @@ The models follow *EMC for Product Designers*, 4th edition (Tim Williams, Newnes
 | Decoupling capacitors | 12.1.3 | minimum capacitance and target impedance from ΔI, Δt and ΔV; impedance of local and bulk capacitors with ESR, ESL and mounting inductance; self- and parallel resonance |
 | Filter design and insertion loss | 13.2, D.6 | second-order LC low-pass from the required attenuation, rounded to an E-series, with its response between the real source and load; a 50 Ω catalogue figure translated to your impedances |
 | Shielding effectiveness | 14.1, D.4 | skin depth, reflection, absorption and re-reflection loss of a sheet for E, H and plane-wave sources; slots, seams and hole arrays; the practical shielding of the combination |
+| Vent and grille designer | 14.2.3.2, 14.1.3.1, eqs. 14.3–14.4 | shielding of round, square, hexagonal and slotted perforations and honeycomb with hole size, pitch and thickness (waveguide below cut-off, holes within λ/2); open area and pressure drop at the fan airflow; a search for the most open pattern that meets a target; case resonances and the field inside a box with a slot (Robinson model) |
 
 ## Validation
 
@@ -35,6 +36,8 @@ Examples of what is checked:
 - Exact Fourier coefficients equal the book's formula for equal edges; unequal edges give even harmonics; a 1/3 duty cycle removes the 3rd; Fig. 12.1's 1 ns against 7 ns edges differ by 20·log 7 ≈ 17 dB in the envelope.
 - Appendix D.5.3: microstrip 130 Ω and stripline 74 Ω on 1.6 mm FR4 with a 0.3 mm track, 56 and 69 ps/cm; Table 12.3 critical lengths.
 - Appendix D.4: skin depth 66 µm in copper at 1 MHz, re-reflection −0.53 dB at t = δ, plane-wave reflection 108 dB; a λ/2 slot gives 0 dB and 100 holes cost 20 dB.
+- Vents: open areas of Rv 3-5, Rg 3-5 and Qg 4-5; cut-off 58.6 GHz for a 3 mm hole and 32 dB per diameter of depth; 100 holes of 4 mm 20 dB worse than one; Idelchik ζ = 4 at 50 % open area; the pattern search checked against a brute-force sweep.
+- Case resonances: the 480 × 400 × 133 mm box of Fig. 14.3 at 488 MHz, a cube at 212/l MHz. The box-with-slot model reproduces Fig. 14.3(c): dips below 0 dB at 488 and 812 MHz and about 37 dB at 200 MHz 120 mm inside; Robinson's 300 × 120 × 300 mm box resonates at 707 MHz.
 - Limits of CISPR 32 and FCC 15 at 3 and 10 m, the step rule and the conducted slope; LC filter design meets the required attenuation; a filter rated in 50 Ω gives its rating in 50 Ω.
 - Every module runs with its defaults, presets and options without non-finite results; design files and share links round-trip; every interface string is translated in each language with the same HTML tags and placeholders.
 

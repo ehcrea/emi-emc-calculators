@@ -413,7 +413,6 @@ TK_I18N.tr = {
   "8pxlwg": "Havalandırma için aynı açık alana sahip birkaç büyük delikten çok sayıda küçük delik daha iyidir. Bal peteği (kesim frekansının altındaki bir dalga kılavuzu) derinlik pahasına daha fazlasını verir.", // For ventilation, many small holes are better than a few large ones with the same open area. Honeycomb (a waveguide below cut-off) gives more, at the cost of depth.
   "14mug28": "Plastik üzerinde ince bir iletken kaplama, birkaç µm'deki soğurmanın zaten büyük olduğu yaklaşık 30 MHz'in üzerinde yeterlidir.", // A thin conductive coating on plastic is enough above about 30 MHz, where absorption in a few µm is already large.
   "1ndt13k": "Bir ekran, içinden geçen kablolardaki ortak mod akımlarını durdurmaz: onları filtreleyin ya da ekranlarını girişte bağlayın.", // A shield does not stop common-mode currents on cables that pass through it: filter them or bond their screens at the entry.
-  "xac6ym": "Kutu rezonansları (l m boyutundaki bir kutu için ilki 150/l MHz civarında) içerideki alanı dışarıdakinden büyük yapabilir.", // Enclosure resonances (the first one near 150/l MHz for a box of size l m) can make the field inside larger than outside.
   "1195vqm": "\"1'e doğru düşer\" seçeneği kaba bir modeldir: µr = 1 + (µr0 − 1)/√(1 + (f/100 kHz)²). Malzemeniz ve kalınlığınız için gerçek veriler çok farklı olabilir ve güçlü alanlardaki doyma µr'yi daha da düşürür.", // The "falls towards 1" option is a rough model: µr = 1 + (µr0 − 1)/√(1 + (f/100 kHz)²). Real data for your material and thickness may differ a lot, and saturation in strong fields lowers µr further.
   "1hzrght": "Kitap: 14.1.1 (sonsuz bir engel için ekranlama teorisi, denk. 14.1), 14.1.2 (AF manyetik alanlar), 14.1.3 (açıklıklar, ek yerleri), 14.2.3 (pencereler ve havalandırma, Şekil 14.14), Ek D.4 (formüller), D.5.1 (iletken özellikleri).", // Book: 14.1.1 (shielding theory for an infinite barrier, eq. 14.1), 14.1.2 (LF magnetic fields), 14.1.3 (apertures, seams), 14.2.3 (windows and ventilation, Fig. 14.14), App. D.4 (formulas), D.5.1 (conductor properties).
   "clydrz": "Zayıflatma [dB]", // Attenuation [dB]
@@ -586,7 +585,7 @@ TK_I18N.tr = {
   "2ap0kw": "Daha fazla mühendislik aracı", // More engineering tools
   "dpmjo6": "MIT Lisansı", // MIT License
   "kr13ll": "Sürüm 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
-  "1vlw2hc": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, LC filtreler ve ekranlama. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters and shielding. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "lzc6st": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, LC filtreler, ekranlama ve kasa rezonanslarıyla birlikte havalandırma ızgaraları. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters, shielding, and ventilation grilles with the resonances of the case. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
   "n6jtdk": "Modeller EMC tasarımı üzerine açık literatürü, esas olarak Tim Williams'ın <i>EMC for Product Designers</i> kitabının 4. baskısını (Newnes/Elsevier, 2007) izler. Bölüm numaraları bu kitaba atıfta bulunur. Sınır çizgileri CISPR 32 / EN 55032 ve FCC Part 15'in güncel baskılarından alınmıştır. Şekiller yeniden çizilmiş ve metin yeniden ifade edilmiştir. Yazar, yayıncı veya standart kuruluşlarıyla bağlantılı değildir ve onlar tarafından onaylanmamıştır.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "E. Tozlu tarafından yapılmıştır. Daha fazla mühendislik aracı: <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> ve <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "<a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT Lisansı</a> altında açık kaynak; kaynak kodu <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a> üzerinde.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
@@ -595,4 +594,121 @@ TK_I18N.tr = {
   "k4ap7z": "Sonuçlar basitleştirilmiş modellerden elde edilen tasarım tahminleridir. Bir tasarımı ölçümler ve bir uygunluk testiyle doğrulayın.", // Results are design estimates from simplified models. Confirm a design with measurements and a compliance test.
   "124xhhi": "düzlem dalga", // plane wave
   "b9tmnj": "yakın alan", // near field
+  "k89slz": "Kasa rezonansları (kenarı l m olan bir küp için en düşüğü yaklaşık 212/l MHz, Denk. 14.4) içerideki alanı dışarıdakinden büyük yapabilir. <a href=\"#vent\">Havalandırma ızgarası tasarımı</a> bunları kasanız için listeler.", // Enclosure resonances (the lowest near 212/l MHz for a cube of side l m, eq. 14.4) can make the field inside larger than outside. The <a href="#vent">vent and grille designer</a> lists them for your case.
+  "li4vx3": "Havalandırma ızgarası tasarımı", // Vent and grille designer
+  "qg79tj": "Havalandırma", // Vents
+  "17h2z2l": "Delikli sac, tel örgü ve petek havalandırmaların delik boyutu, adım ve kalınlığa göre ekranlaması, getirdikleri hava direnci, bir hedefi karşılayan en açık delik deseninin aranması ve çevreleyen kasanın rezonansları.", // Shielding of perforated sheet, mesh and honeycomb vents with hole size, pitch and thickness, the airflow they cost, a search for the most open pattern that meets a target, and the resonances of the case around them.
+  "1hvkzu2": "Çok sayıda küçük delik birkaç büyük delikten, kalın sac da inceden daha iyi ekranlar. Hedefinizi hâlâ karşılayan en açık ızgarayı bulun ve kasanın kendisinin nerede rezonansa girdiğini görün.", // Many small holes shield better than a few large ones, and a thick sheet better than a thin one. Find the most open grille that still meets your target, and see where the case itself resonates.
+  "1z00iq0": "Delikler", // Holes
+  "1uh5oxq": "Izgara", // Grille
+  "1vx0wyj": "Yuvarlak", // Round
+  "1xl1lk6": "Kare", // Square
+  "z1nwar": "Altıgen (petek)", // Hexagonal (honeycomb)
+  "1qws152": "Yarıklar", // Slots
+  "10wd74b": "Dizilim", // Arrangement
+  "jli0bk": "Şaşırtmalı (60°)", // Staggered (60°)
+  "1s6adi0": "Sıralı", // In line
+  "1thy96w": "Delik boyutu: çap, kenar, karşılıklı yüzler arası veya yarık genişliği", // Hole size: diameter, side, across flats or slot width
+  "1trgihx": "Yarık uzunluğu (yalnız yarıklar)", // Slot length (slots only)
+  "s0gvt2": "Adım, merkezden merkeze", // Pitch, centre to centre
+  "1ouzrih": "Sac kalınlığı (petekte hücre derinliği)", // Sheet thickness (cell depth for honeycomb)
+  "18ov8li": "Izgara genişliği", // Grille width
+  "1r4lkux": "Izgara yüksekliği", // Grille height
+  "12ohkdk": "Hedef", // Target
+  "gm91ef": "Engellenecek en yüksek frekans", // Highest frequency to block
+  "8064lr": "Toplanan delikler", // Holes that add up
+  "5xtcor": "Birbirine λ/2 içinde olanlar (kitap)", // Those within λ/2 of each other (book)
+  "br3vnr": "Izgaradaki tüm delikler (en kötü durum)", // Every hole in the grille (worst case)
+  "tecfji": "Fan hava debisi", // Fan airflow
+  "ze8wtv": "Hava akışı", // Airflow
+  "12oeacb": "Fanın en yüksek statik basıncı", // Maximum static pressure of the fan
+  "eoqghl": "Delikler arası en küçük köprü", // Smallest web between holes
+  "1219ydv": "Desen arama", // Pattern search
+  "1lwqxld": "En küçük delik, kalınlığın katı olarak", // Smallest hole, as a multiple of the thickness
+  "1dukhwl": "Kasa genişliği (ızgaralı yüz)", // Case width (face with the grille)
+  "7kvjkh": "Kasa", // Case
+  "1l0sa0c": "Kasa yüksekliği", // Case height
+  "m13gvg": "Kasa derinliği", // Case depth
+  "eqbhrf": "O yüzdeki yarık veya ek yeri: uzunluk (0 = yok)", // Slot or seam in that face: length (0 = none)
+  "1igpecs": "Yarık yüksekliği", // Slot height
+  "1gz3fff": "Kasa içindeki noktanın derinliği", // Depth of the point inside the case
+  "1ypkxr7": "Kitap: 4 mm'lik 100 delik", // Book: 100 holes of 4 mm
+  "1ai0jex": "Masaüstü PC: arka 120 mm fan ızgarası, 0,8 mm çelikte Rv 5-6", // Desktop PC: rear 120 mm fan grille, Rv 5-6 in 0.8 mm steel
+  "yldz8a": "1U sunucu: 1 mm çelikte 3 mm altıgenli ön panel", // 1U server: front bezel with 3 mm hexagons in 1 mm steel
+  "eq7r99": "Petek panel: 3,2 mm hücreler, 12,7 mm derin", // Honeycomb panel: 3.2 mm cells, 12.7 mm deep
+  "9hrmk2": "Kitap Şekil 14.3: 480 × 400 × 133 mm kutu, 100 × 20 mm yarık", // Book Fig. 14.3: 480 × 400 × 133 mm box, slot 100 × 20 mm
+  "79698v": "Robinson 1998: 300 × 120 × 300 mm kutu, 100 × 5 mm yarık", // Robinson 1998: 300 × 120 × 300 mm box, slot 100 × 5 mm
+  "jupy93": "Bir sacdaki delikler", // Holes in a sheet
+  "11u8iyi": "Bir delik, en büyük boyutu L olan bir yarık gibi sızdırır: L = λ/2'de işe yarar bir şey yapmaz, bunun altında frekansın her yarıya inişinde 6 dB daha fazla ekranlar. Birbirine yakın delikler birlikte, sayılarının karekökü kadar sızdırır. Kalın bir sac üçüncü bir terim ekler: her delik kısa bir boru, kesim frekansının altındaki bir dalga kılavuzu olur ve alan içinde söner.", // A hole leaks like a slot of its longest dimension L: nothing useful at L = λ/2, and 6 dB more shielding for every halving of frequency below that. Close-together holes leak together, as the square root of their number. A thick sheet adds a third term: each hole is then a short tube, a waveguide below its cut-off frequency, and the field dies away along it.
+  "1r22b33": "Çapı d olan yuvarlak bir delik için kesim dalga boyu λ<sub>c</sub> = πd/1,841'dir (f<sub>c</sub> = 176 GHz·mm / d); bu, her çap kadar derinlik için yaklaşık 32 dB verir. Kenarı w olan kare bir delikte λ<sub>c</sub> = 2w ve her kenar boyu için yaklaşık 27 dB'dir. Altıgen, aynı alandaki yuvarlak delik gibi; yarık ise uzunluğundaki bir dikdörtgen gibi sayılır, bu yüzden yarık derinlikten az kazanır. Kitabın petek için t/w ≥ 4 kuralı yalnızca derinlikten 100 dB'in üzerinde verir.", // For a round hole of diameter d the cut-off wavelength is λ<sub>c</sub> = πd/1.841 (f<sub>c</sub> = 176 GHz·mm / d), which gives about 32 dB for every diameter of depth; for a square hole of side w, λ<sub>c</sub> = 2w and about 27 dB per side. A hexagon counts as the round hole of the same area, and a slot as a rectangle of its length, so a slot gains little from depth. The book's rule t/w ≥ 4 for honeycomb gives over 100 dB from depth alone.
+  "1rfaywk": "Birbirinden λ/2'den uzak delikler birbirlerinin sızıntısına eklenmez. Burada n, ızgaranın λ/2 × λ/2'lik bir bölgesindeki delik sayısıdır; en kötü durumu seçerseniz tüm deliklerdir. Düşük frekanslarda bu bölge tüm ızgarayı kaplar. Ekranlama hiçbir zaman açık boşluğunkinden kötü alınmaz.", // Holes further apart than λ/2 do not add to the leakage of each other. Here n is the number of holes in a λ/2 × λ/2 patch of the grille, or all of them if you choose the worst case. At low frequencies the patch covers the whole grille. The shielding is never taken as worse than that of the bare opening.
+  "sste27": "Açık alan ve hava akışı", // Open area and airflow
+  "12ccvfk": "v, hava debisinin ızgara alanına bölümüdür. Kayıp katsayısı, Idelchik'in ince delikli levha için verdiğidir; daha kalın bir sac biraz daha az kaybettirir. Açık alanı yarıya indirmek basınç kaybını yaklaşık dört katına çıkarır; bu yüzden aranan, hedefi hâlâ karşılayan en açık desendir.", // v is the airflow divided by the area of the grille. The loss coefficient is Idelchik's for a thin perforated plate; a thicker sheet loses somewhat less. Halving the open area roughly quadruples the pressure drop, which is why the most open pattern that still meets the target is the one to look for.
+  "18wuiw8": "Arama", // The search
+  "rnemjn": "Arama, her şekilde 0,5 ile 10 mm arası standart delik boyutlarını ve delik boyutu artı en küçük köprüden delik boyutunun üç katına kadar 0,1 mm adımlarla adımları dener. Her şekil ve boyut için hedefi karşılayan en sık adımı tutar ve en büyük açık alanlı beşini listeler. Sac kalınlığından küçük delikler zor zımbalanır; tedarikçiniz daha iyisini yapabiliyorsa katsayıyı değiştirin.", // The search tries standard hole sizes from 0.5 to 10 mm in each shape, and pitches in 0.1 mm steps from the hole size plus the smallest web up to three hole sizes. For each shape and size it keeps the tightest pitch that meets the target, and lists the five with the most open area. Holes smaller than the sheet thickness are hard to punch; change the multiple if your supplier can do better.
+  "re1gzx": "Izgaranın çevresindeki kasa", // The case around the grille
+  "v5n5v1": "Metal bir kasa bir oyuktur. Rezonanslarında içerideki alan büyür ve her açıklığın ekranlaması negatif olabilir: içerideki alan dışarıdakinden büyüktür.", // A metal case is a cavity. At its resonances the field inside builds up, and the shielding of any aperture can become negative: the field inside is larger than outside.
+  "d6qmyx": "boyutlar metre cinsinden ve k, m, n'den en fazla biri sıfır olmak üzere. Kenarı l olan bir küp için en düşüğü 212/l MHz'dir.", // with the dimensions in metres and at most one of k, m, n zero. For a cube of side l the lowest is 212/l MHz.
+  "tomiq": "Yüzde bir yarık olduğunda kasa, Robinson'un iletim hattı modeliyle ele alınır: yarık kısa bir eş düzlemli şerit hat, kutu ise arkası kısa devre edilmiş bir dalga kılavuzu olarak. Bu, içerideki bir noktada ekranlamayı frekansa göre verir ve kitaptaki Şekil 14.3(c)'yi yeniden üretir. Tek bir yarığı (bir gösterge penceresi, paneller arası bir ek yeri) ve tek bir dalga kılavuzu modunu kapsar, bu yüzden en düşük rezonansın 2,5 katına kadar çizilir; ızgara kutu içinde modellenmez, bu yüzden rezonansları, yakınlarında ızgara değerinin iyimser olabileceğine dair bir uyarı olarak kullanın.", // With a slot in the face, the case is modelled as Robinson's transmission line: the slot as a short coplanar strip line, the box as a waveguide shorted at the back. This gives the shielding at a point inside against frequency, and reproduces the book's Fig. 14.3(c). It covers one slot (a display window, a seam between panels) and one waveguide mode, so it is drawn up to 2.5 times the lowest resonance; a grille is not modelled inside the box, so use the resonances as a warning that the grille figure can be optimistic near them.
+  "1z119ji": "Aynı açık alanda küçük delikler daha iyi ekranlar: delik boyutunu yarıya indirmek tek delik için 6 dB kazandırır ama bölgedeki dört kat fazla delik 6 dB kaybettirir; kazanç derinlikten gelir. Sacı en az delikler kadar kalın yapın.", // For the same open area, smaller holes shield better: halving the hole size gains 6 dB for one hole but costs 6 dB for four times as many holes in the patch, so the gain comes from depth. Make the sheet at least as thick as the holes are wide.
+  "iz9rtb": "Delikli sac hedefe ulaşamadığında petek panel ulaşabilir: derinliği ekranlamayla takas eder.", // When a perforated sheet cannot reach the target, a honeycomb panel can: it trades depth for shielding.
+  "f148q7": "Izgarayı kasaya her tarafından bağlayın. Birkaç noktadan tutturulan bir ızgara, çevresindeki ek yerlerinden sızdırır; bunlar vida aralığı uzunluğunda yarıklardır.", // Bond the grille to the case all round. A grille held at a few points leaks through the seams around it, which are slots of the screw spacing.
+  "fswekp": "Tel örgü, ancak teller her kesişimde temas ederse delikli sac gibi çalışır.", // Wire mesh works like perforated sheet only if the wires make contact at every crossing.
+  "1boyjgz": "Kabloları havalandırmadan uzak tutun ve girdikleri yerde filtreleyin veya bağlayın: ekran, içinden geçen bir kablodaki ortak mod akımını durdurmaz.", // Keep cables away from the vent, and filter or bond them where they enter: a shield does not stop common-mode current on a cable that passes through it.
+  "1yxsdx0": "Bunlar, düz bir panele dik gelen düzlem dalga için tahminlerdir. Kablolara, yarıklara ve ek yerlerine yakın gerçek ızgaralar daha kötü olabilir; son sözü ölçüm söyler.", // These are estimates for a plane wave at normal incidence on a flat panel. Real grilles near cables, slots and seams can do worse; a measurement settles it.
+  "vspsg0": "Kitap: 14.2.3.2 (tel örgü ve petek, Şekil 14.14), 14.1.3.1 (yarıklı kutu, Şekil 14.3), Denk. 14.3–14.4 (kasa rezonansı). Kutu modeli: M. P. Robinson ve ark., IEEE Trans. EMC 40(3), 1998. Basınç kaybı: I. E. Idelchik, Handbook of Hydraulic Resistance, diyagram 8-1.", // Book: 14.2.3.2 (mesh and honeycomb, Fig. 14.14), 14.1.3.1 (box with a slot, Fig. 14.3), eqs. 14.3–14.4 (enclosure resonance). Box model: M. P. Robinson et al., IEEE Trans. EMC 40(3), 1998. Pressure drop: I. E. Idelchik, Handbook of Hydraulic Resistance, diagram 8-1.
+  "1alk8s6": "Ekranlama [dB]", // Shielding [dB]
+  "1qhum6r": "Tek delik", // One hole
+  "arzhnx": "En düşük kasa rezonansı", // Lowest case resonance
+  "1l82lv9": "Hedef # dB", // Target # dB
+  "1stz3z9": "Açık alan [%]", // Open area [%]
+  "i5ravm": "# frekansında ekranlama [dB]", // Shielding at # [dB]
+  "p7c792": "Açık alan", // Open area
+  "fy3zor": "Yuvarlak, şaşırtmalı", // Round, staggered
+  "jknq1q": "Yuvarlak, sıralı", // Round, in line
+  "16olggt": "Kare, sıralı", // Square, in line
+  "b9195y": "Altıgen", // Hexagonal
+  "gqolzd": "Izgaranız", // Your grille
+  "1fn0bdg": "Kullan", // Use
+  "1arurnb": "Hedefi karşılayan en açık desenler", // Most open patterns that meet the target
+  "1vuws7d": "Desen", // Pattern
+  "d0y2y3": "Delik", // Hole
+  "xe6ekx": "Adım", // Pitch
+  "1ucdvcr": "Basınç kaybı", // Pressure drop
+  "2nvmex": "O deseni yüklemek için bir satırın düğmesine veya grafikteki bir noktaya tıklayın. Rv ve Rg şaşırtmalı veya sıralı yuvarlak delikler, Qg sıralı kare deliklerdir (DIN 24041 adları: delik-adım, mm).", // Click a row’s button, or a point on the chart, to load that pattern. Rv and Rg are round holes staggered or in line, Qg square holes in line (DIN 24041 names: hole-pitch in mm).
+  "13770do": "# × #, # delik", // # × #, # holes
+  "1nqy4yi": "λ/2 ızgaradan büyük: her delik sayılır", // λ/2 is larger than the grille: every hole counts
+  "1qbkx34": "köprü #", // web #
+  "1opx71s": "Ölçekli ızgara, yakın görünüm ve sacdan kesit", // The grille to scale, a close-up and a cross-section through the sheet
+  "47tynt": "Ön yüz: ızgara (kesikli) ve yarık; nokta: içerideki nokta", // Front: the grille (dashed) and the slot; dot: the point inside
+  "1svvjl4": "Ön yüz: ızgara (kesikli)", // Front: the grille (dashed)
+  "11r5qoi": "Elektrik alanı, üstten görünüm", // Electric field, seen from above
+  "lvhqcb": "Elektrik alanı, önden görünüm", // Electric field, seen from the front
+  "1vozlc7": "Elektrik alanı, yandan görünüm", // Electric field, seen from the side
+  "w5vfgn": "En düşük rezonans #, mod (#, #, #)", // Lowest resonance #, mode (#, #, #)
+  "1avq5ez": "Havalandırmasıyla kasa ve en düşük rezonansının elektrik alanı", // The case with its vent, and the electric field of its lowest resonance
+  "12o48zr": "Kasa rezonansları (Denk. 14.3)", // Case resonances (eq. 14.3)
+  "pksa7r": "Mod (k, m, n)", // Mode (k, m, n)
+  "6havir": "en yüksek frekansınızın altında", // below your highest frequency
+  "12s6xdm": "k, m ve n; genişlik, yükseklik ve derinlik boyunca yarım dalgaları sayar.", // k, m and n count half-waves across the width, the height and the depth.
+  "f28ahi": "açık alan", // open area
+  "462yi9": "Izgara ekranlaması", // Grille shielding
+  "6hmg7w": "# frekansında; hedefe pay # dB", // at #; margin to the target # dB
+  "l4kov8": "# delik, bunların # tanesi λ/# bölgesinde", // # holes, # of them in a λ/# patch
+  "1nz9bs6": "en büyük boyut #; delik sayısı # dB kaybettirir", // longest dimension #; the number of holes costs # dB
+  "15pa5mf": "Derinlik (kesim altındaki dalga kılavuzu)", // Depth (waveguide below cut-off)
+  "1ly3tgz": "t/d = #: ince sac az katkı sağlar; kesim #", // t/d = #: a thin sheet adds little; cut-off #
+  "1fmacd": "yüz hızı #; fanın en yüksek basıncının % #'i", // face velocity #; # % of the fan’s maximum pressure
+  "19eukf3": "Hedefi karşılayan en açık desen", // Most open pattern that meets the target
+  "4z0lsd": "mod (#, #, #); en yüksek frekansın altında: # / ilk #", // mode (#, #, #); # of the first # below the highest frequency
+  "1v6rkzs": "λ/#, # frekansında", // λ/# at #
+  "vqelau": "t/d = #; kesim #", // t/d = #; cut-off #
+  "oei0d4": "Kasa içinde, yarıktan", // Inside the case, through the slot
+  "164cdf2": "#, # derinlikte; en düşük # dB, # frekansında", // at #, # deep; lowest # dB at #
+  "1nxio3v": "bulunamadı", // none found
+  "v5ae0q": "bulunan en güçlü", // strongest found
+  "1buixrc": "Bu sacda hiçbir desen bu frekansta hedefi karşılamıyor. Daha kalın bir sac, daha geniş adımlı daha küçük delikler veya bir petek panel kullanın.", // No pattern in this sheet meets the target at this frequency. Use a thicker sheet, smaller holes on a wider pitch, or a honeycomb panel.
+  "nsqqah": "Adım delikten büyük olmalıdır.", // The pitch must be larger than the hole.
+  "yql6dl": "Delikler bu ölçekte çizilemeyecek kadar küçük", // Holes too small to draw at this scale
+  "16nqwj2": "model # frekansına kadar geçerli; en düşük # dB, # frekansında", // the model holds up to #; lowest # dB at #
 };
