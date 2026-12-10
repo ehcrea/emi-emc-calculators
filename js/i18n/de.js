@@ -585,7 +585,7 @@ TK_I18N.de = {
   "2ap0kw": "Weitere Ingenieurwerkzeuge", // More engineering tools
   "dpmjo6": "MIT-Lizenz", // MIT License
   "kr13ll": "Version 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
-  "lzc6st": "Ein kostenloser, browserbasierter Satz von Designrechnern für elektromagnetische Verträglichkeit, für Ingenieure, Konstrukteure und Studierende: dB- und Feldumrechnungen, Emissionsgrenzwerte, das Spektrum von Takt- und Schaltflanken, Abschätzungen der Abstrahlung von Leiterplattenschleifen und Kabeln, zulässige Schleifenfläche und Leiterbahnlänge, Leiterplatten-Induktivität und Leitungsimpedanz, Abblockung, LC-Filter, Schirmung sowie Lüftungsgitter mit den Resonanzen des Gehäuses. Alle Berechnungen laufen in Ihrem Browser, und jeder Rechner zeigt seine Gleichungen. Entwürfe lassen sich in einer Datei speichern und daraus öffnen. Jeder Rechner hat einen Teilen-Link und einen druckbaren Bericht, und die Oberfläche gibt es auf Englisch, Deutsch, Niederländisch, Türkisch und Spanisch.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters, shielding, and ventilation grilles with the resonances of the case. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "gxy47v": "Ein kostenloser, browserbasierter Satz von Designrechnern für elektromagnetische Verträglichkeit, für Ingenieure, Konstrukteure und Studierende: dB- und Feldumrechnungen, Emissionsgrenzwerte, das Spektrum von Takt- und Schaltflanken, Abschätzungen der Abstrahlung von Leiterplattenschleifen und Kabeln, zulässige Schleifenfläche und Leiterbahnlänge, Leiterplatten-Induktivität und Leitungsimpedanz, Abblockung, Übersprechen, LC-Filter, Ferrite, Schirmung, Lüftungsgitter mit den Resonanzen des Gehäuses, Ableitstrom und Flicker am Netz, ESD-, Burst- und Surge-Impulse sowie die Messkette. Alle Berechnungen laufen in Ihrem Browser, und jeder Rechner zeigt seine Gleichungen. Entwürfe lassen sich in einer Datei speichern und daraus öffnen. Jeder Rechner hat einen Teilen-Link und einen druckbaren Bericht, und die Oberfläche gibt es auf Englisch, Deutsch, Niederländisch, Türkisch und Spanisch.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, mains leakage and flicker, ESD, burst and surge pulses, and the measurement chain. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
   "n6jtdk": "Die Modelle folgen der öffentlichen Literatur zum EMV-Entwurf, hauptsächlich <i>EMC for Product Designers</i>, 4. Auflage, von Tim Williams (Newnes/Elsevier, 2007). Abschnittsnummern beziehen sich auf dieses Buch. Die Grenzwertlinien stammen aus den aktuellen Ausgaben von CISPR 32 / EN 55032 und FCC Part 15. Abbildungen sind neu gezeichnet und der Text ist sinngemäß wiedergegeben. Nicht mit dem Autor, dem Verlag oder den Normungsgremien verbunden oder von ihnen unterstützt.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "Erstellt von E. Tozlu. Weitere Ingenieurwerkzeuge auf <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> und <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "Open Source unter der <a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT-Lizenz</a>; der Quellcode liegt auf <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a>.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
@@ -711,4 +711,323 @@ TK_I18N.de = {
   "nsqqah": "Die Teilung muss größer sein als das Loch.", // The pitch must be larger than the hole.
   "yql6dl": "Löcher zu klein für diesen Maßstab", // Holes too small to draw at this scale
   "16nqwj2": "das Modell gilt bis #; am tiefsten # dB bei #", // the model holds up to #; lowest # dB at #
+  "iaeaa2": "Messkette", // Measurement chain
+  "12vj743": "Messung", // Measurement
+  "1yaeo4r": "Von der Empfängeranzeige zur Feldstärke mit Antennenfaktor, Kabeldämpfung und Vorverstärker; der Abstand zum Grenzwert und ob das Grundrauschen des Systems niedrig genug ist, um ihn zu messen.", // From the receiver reading to the field strength with the antenna factor, cable loss and preamplifier; the margin to the limit, and whether the system noise floor is low enough to measure it.
+  "bs39kh": "Eine Feldstärke ist die Empfängeranzeige plus Antennenfaktor und Kabeldämpfung, minus eine Vorverstärkung. Dieselbe Kette bestimmt das kleinste messbare Feld: Prüfen Sie, dass es deutlich unter dem Grenzwert liegt, bevor Sie einem Bestanden trauen.", // A field-strength result is the receiver reading plus the antenna factor and cable loss, minus any preamplifier gain. The same chain sets the lowest field you can measure: check it is well below the limit before you trust a pass.
+  "13cynp0": "Empfängeranzeige", // Receiver reading
+  "1dyfxmb": "Antennenfaktor", // Antenna factor
+  "2h4cja": "Kette", // Chain
+  "1yvpmsl": "Kabeldämpfung", // Cable loss
+  "11px94q": "Vorverstärkung (0 = keine)", // Preamplifier gain (0 = none)
+  "1n7prr5": "Rauschzahl des Vorverstärkers", // Preamplifier noise figure
+  "meo6gw": "Rauschzahl des Empfängers oder Analysators", // Receiver or analyser noise figure
+  "1hqwxpm": "Auflösebandbreite", // Resolution bandwidth
+  "1lqf34h": "1 MHz (über 1 GHz)", // 1 MHz (above 1 GHz)
+  "zpyuze": "Buch Abb. 6.7: Analysator allein bei 1 GHz, 10 m, Klasse B", // Book Fig. 6.7: analyser alone at 1 GHz, 10 m, Class B
+  "q3uei5": "Ebenso, mit 25 dB Vorverstärker (NF 5 dB)", // Same, with a 25 dB preamplifier (NF 5 dB)
+  "azyvfe": "BiLog bei 100 MHz, 3 m, Messempfänger", // BiLog at 100 MHz, 3 m, test receiver
+  "14tdwoq": "Horn bei 3 GHz, 3 m, Vorverstärker, 1 MHz Bandbreite", // Horn at 3 GHz, 3 m, preamplifier, 1 MHz bandwidth
+  "ipqqgn": "Von der Anzeige zur Feldstärke", // From reading to field strength
+  "iewdv5": "Der Antennenfaktor setzt das Feld an der Antenne in die Spannung an ihren Klemmen um (Anh. D.2.1); jede kalibrierte Antenne hat eine Tabelle davon über der Frequenz. Mit dem Gewinn hängt er zusammen über G = 20 log f<sub>MHz</sub> − 29,79 − AF (dBi, 50 Ω).", // The antenna factor converts the field at the antenna into the voltage at its terminals (App. D.2.1); each calibrated antenna comes with a table of it against frequency. It is related to the gain by G = 20 log f<sub>MHz</sub> − 29.79 − AF (dBi, 50 Ω).
+  "aj00rg": "Grundrauschen des Systems", // System noise floor
+  "17n5yi8": "Die Rauschzahl der Kette folgt Friis: die Dämpfung L<sub>c</sub> des Kabels addiert sich zur Rauschzahl von allem dahinter, und ein Vorverstärker mit genug Verstärkung verdeckt das Rauschen des Empfängers hinter seiner eigenen, niedrigeren Rauschzahl. Auf die Antenne bezogen ist das Grundrauschen als Feldstärke N + AF. Ein Analysator allein (etwa +13 dBµV in 120 kHz) mit 25 dB/m und 3 dB Kabel liegt bei 1 GHz bei 41 dBµV/m, 4 dB über dem Grenzwert Klasse B in 10 m (Abb. 6.7).", // The noise figure of the chain follows Friis: the cable's loss L<sub>c</sub> adds to the noise figure of everything after it, and a preamplifier with enough gain hides the noise of the receiver behind its own, lower noise figure. Referred to the antenna, the noise floor in field strength is N + AF. An analyser alone (about +13 dBµV in 120 kHz) with 25 dB/m and 3 dB of cable sits at 41 dBµV/m at 1 GHz, 4 dB above the Class B limit at 10 m (Fig. 6.7).
+  "1pelr4s": "CISPR 16-1-1 verlangt, dass das Rauschen eine konforme Messung um weniger als 1 dB verfälscht; das Grundrauschen sollte daher mindestens 6 dB unter dem gemessenen Pegel liegen und damit unter dem Grenzwert.", // CISPR 16-1-1 asks that the noise affect a compliant measurement by less than 1 dB, so the noise floor should be at least 6 dB below the level you measure, and therefore below the limit.
+  "oap2ry": "Praktische Hinweise", // Practical hints
+  "1fv5b2v": "Um das in 10 m nötige Grundrauschen zu erreichen: in 3 m messen (der Grenzwert steigt um etwa 10 dB), einen Vorverstärker hinzufügen (er gewinnt seine Verstärkung abzüglich seiner Rauschzahl) oder einen Messempfänger nehmen.", // To reach the floor needed at 10 m: measure at 3 m (the limit rises by about 10 dB), add a preamplifier (it gains its gain less its noise figure), or use a test receiver.
+  "ubqg0t": "Setzen Sie den Vorverstärker an das Antennenende eines langen Kabels: die Kabeldämpfung davor addiert sich direkt zur Rauschzahl.", // Put the preamplifier at the antenna end of a long cable: the cable loss in front of it adds directly to the noise figure.
+  "fudogu": "Ein Vorverstärker kann bei starken breitbandigen Signalen übersteuern; prüfen Sie seinen Kompressionspunkt oder nehmen Sie eine Vorselektion.", // A preamplifier can overload on strong broadband signals; check its compression point, or use a preselector.
+  "1nh77g1": "Nehmen Sie Antennenfaktor und Kabeldämpfung bei jeder Frequenz aus ihren Kalibriertabellen; beide ändern sich mit der Frequenz.", // Use the antenna factor and cable loss at each frequency, from their calibration tables; both change with frequency.
+  "1e8jycy": "Die Rauschzahlen gelten für ein 50-Ω-System bei Raumtemperatur. Der Detektor (Quasispitze, Mittelwert) und seine Bewertung ändern das Grundrauschen für Dauerrauschen wenig, wohl aber für impulsartige Signale.", // The noise figures are those of a 50 Ω system at room temperature. The detector (quasi-peak, average) and its weighting do not change the noise floor much for continuous noise, but they matter for impulsive signals.
+  "9zdkng": "Buch: 6.1.3 (Empfindlichkeit und Grundrauschen), 6.2 (Antennen, Abb. 6.5–6.7), Anh. D.2.1–D.2.2 (Antennenfaktor und Gewinn). Grenzwerte wie im Modul Emissionsgrenzwerte.", // Book: 6.1.3 (sensitivity and noise floor), 6.2 (antennas, Figs. 6.5–6.7), App. D.2.1–D.2.2 (antenna factor and gain). Limits as in the emission-limits module.
+  "dvnnxg": "Feld an der Antenne", // Field at the antenna
+  "1su5x8d": "Antennenausgang", // Antenna output
+  "5u06tz": "Nach dem Kabel", // After the cable
+  "z5i05l": "Pegeldiagramm der Messkette: Signal, Grundrauschen und Grenzwert an jeder Stufe", // Level diagram of the measurement chain: signal, noise floor and limit at each stage
+  "1h76xr1": "Balken: Ihr Signal; grüne Linie: das Grundrauschen der Kette, auf jeden Punkt bezogen; gestrichelt: der Grenzwert.", // Bars: your signal; green line: the noise floor of the chain referred to each point; dashed: the limit.
+  "19txgvp": "CISPR # B in #", // CISPR # B at #
+  "hm24jr": "Feldstärke [dBµV/m]", // Field strength [dBµV/m]
+  "1qgj90c": "Grundrauschen des Systems (dieser AF und diese Dämpfung)", // System noise floor (this AF and loss)
+  "y6e9c6": "Kleinster auf # dB genau messbarer Pegel", // Lowest level measurable within # dB
+  "7bxji8": "Abstand zum Grenzwert", // Margin to the limit
+  "8x9vp6": "Grenzwert # dBµV/m in # (QP)", // limit # dBµV/m at # (QP)
+  "y3a41f": "# dB unter dem Grenzwert; mindestens # dB nötig (CISPR ###)", // # dB below the limit; at least # dB needed (CISPR ###)
+  "16hy35i": "Rauschzahl der Kette", // Noise figure of the chain
+  "zvte1w": "der Empfänger allein: # dBµV in #", // the receiver alone: # dBµV in #
+  "uh8x84": "Anzeige am Grenzwert", // Reading at the limit
+  "7oge94": "was der Empfänger für ein Feld genau am Grenzwert anzeigt", // what the receiver shows for a field exactly at the limit
+  "1po4vjn": "Antennengewinn", // Antenna gain
+  "qs1vjn": "aus dem Antennenfaktor (Anh. D.#)", // from the antenna factor (App. D.#)
+  "r6twen": "# dBi", // # dBi
+  "1hq63ug": "Grenzwert # dBµV/m in # (AV)", // limit # dBµV/m at # (AV)
+  "y9wr2e": "Nach dem Vorverstärker", // After the preamplifier
+  "11b9wdn": "CISPR # in #", // CISPR # at #
+  "1ndi6xj": "FCC B in #", // FCC B at #
+  "ry58gg": "FCC A in #", // FCC A at #
+  "mmts9p": "Kopplung und Übersprechen", // Coupling and crosstalk
+  "8cdhnd": "Übersprechen", // Crosstalk
+  "spdrqf": "Kapazitive und induktive Kopplung zwischen zwei Leitern über einer Massefläche, Nah- und Fernübersprechen einer schnellen Flanke und die Störspannung über einer gemeinsamen Masseverbindung.", // Capacitive and inductive coupling between two conductors over a ground plane, near-end and far-end crosstalk from a fast edge, and the noise across a shared ground connection.
+  "1p9znf6": "Eine schnelle Flanke auf einem Leiter induziert eine Spannung in seinem Nachbarn, über das elektrische Feld (C·dV/dt) und das magnetische Feld (M·dI/dt). Sehen Sie, welches überwiegt, wie sie sich am nahen Ende addieren und am fernen aufheben, und was Abstand bringt.", // A fast edge on one wire induces a voltage on its neighbour, through the electric field (C·dV/dt) and the magnetic field (M·dI/dt). See which one dominates, how they add at the near end and cancel at the far end, and what spacing buys you.
+  "111aap2": "Kopplung", // Coupling
+  "1kwdhvu": "Leiterdurchmesser (oder Leiterbahnbreite)", // Conductor diameter (or track width)
+  "a21os1": "Geometrie", // Geometry
+  "1k1s3h5": "Abstand, Mitte zu Mitte", // Spacing, centre to centre
+  "oc3d64": "Höhe über der Massefläche", // Height over the ground plane
+  "1vidx7n": "Parallel geführte Länge", // Length run side by side
+  "jaenzh": "Relative Permittivität der Isolierung", // Relative permittivity of the insulation
+  "x3cx60": "Spannungssprung der Quelle", // Source voltage step
+  "e9ajfv": "Quellkreis", // Source circuit
+  "118j6qe": "Anstiegszeit der Flanke", // Rise time of the edge
+  "b4c0oo": "Quellimpedanz", // Source impedance
+  "hsujcl": "Lastimpedanz", // Load impedance
+  "2w108c": "Gestörter Kreis: Impedanz am nahen Ende", // Victim: impedance at the near end
+  "p52xu6": "Gestörter Kreis", // Victim circuit
+  "1b0wqb1": "Gestörter Kreis: Impedanz am fernen Ende", // Victim: impedance at the far end
+  "1179m11": "Gemeinsame Masseleitung: Länge (0 = getrennte Massen)", // Shared ground track: length (0 = separate grounds)
+  "9yfizg": "Gemeinsame Impedanz", // Common impedance
+  "w2ik0q": "Gemeinsame Masseleitung: Breite", // Shared ground track: width
+  "1gd0y1g": "Buch: zwei isolierte Drähte 0,1 in auseinander (etwa 50 pF/m)", // Book: two insulated wires 0.1 in apart (about 50 pF/m)
+  "grcbwg": "Leiterbahnen: 0,2 mm breit, 0,4 mm Abstand, 0,2 mm über der Fläche", // PCB tracks: 0.2 mm wide, 0.4 mm apart, 0.2 mm over the plane
+  "1t6ah7a": "Flachbandkabel: Signal neben einer 5-V-Taktleitung", // Ribbon cable: signal next to a 5 V clock line
+  "1jryxni": "Niederohmiger gestörter Kreis: induktive Kopplung überwiegt", // Low-impedance victim: inductive coupling dominates
+  "xpfk6d": "Hochohmiger Sensoreingang neben einem Schaltknoten", // High-impedance sensor input next to a switching node
+  "rj20pw": "Zwei Wege, auf denen ein Leiter seinen Nachbarn koppelt", // Two ways a conductor couples to its neighbour
+  "1eft5dm": "Ein sich ändernder Strom in der Quelle erzeugt ein Magnetfeld; es induziert eine Spannung in Reihe mit dem gestörten Kreis (Gl. 10.2). Eine sich ändernde Spannung erzeugt ein elektrisches Feld; es speist einen Strom in die Impedanz des gestörten Kreises gegen Masse (Gl. 10.3). Eine gemeinsame Impedanz, etwa eine gemeinsame Masseleitung, fügt einen dritten Weg hinzu (Gl. 10.1).", // A changing current in the source sets up a magnetic field; it induces a voltage in series with the victim (eq. 10.2). A changing voltage sets up an electric field; it injects a current into the victim's impedance to ground (eq. 10.3). A common impedance, such as a shared ground track, adds a third path (eq. 10.1).
+  "bhufqi": "Nahes und fernes Ende", // Near and far end
+  "119ollk": "Über eine kurze Länge (viel kleiner als eine Wellenlänge) addieren sich beide Anteile durch Überlagerung. Der kapazitive Strom teilt sich mit gleichem Vorzeichen auf beide Enden auf; die magnetisch induzierte Spannung liegt in Reihe mit dem gestörten Kreis und erscheint daher an beiden Enden mit entgegengesetztem Vorzeichen:", // Over a short length (much less than a wavelength) the two parts add by superposition. The capacitive current divides between both ends with the same sign; the magnetically induced voltage is in series with the victim, so it appears with opposite signs at the two ends:
+  "x4jhrs": "Kapazitive Kopplung wächst mit der Impedanz des gestörten Kreises, induktive nicht: hochohmige Kreise fangen elektrische Felder auf, niederohmige magnetische. Ändern Sie die Impedanz des gestörten Kreises und beobachten Sie die Störung, dann wissen Sie, welche Sie haben.", // Capacitive coupling grows with the victim's impedance, inductive coupling does not: high-impedance circuits pick up electric fields, low-impedance circuits magnetic ones. Varying the victim's impedance while watching the noise tells you which one you have.
+  "1yq09kb": "Kopplung je Länge", // Coupling per length
+  "1vdpl95": "Die Kapazität ist die zweier Drähte im freien Raum, skaliert mit der Permittivität der Isolierung; die Gegeninduktivität ist die zweier Leiter über einer Massefläche, die den Rückstrom führt (Anh. D.5). Das Diagramm gibt Abb. 10.4 wieder: beide fallen steil mit wachsendem Abstand, die Induktivität schneller, wenn die Leiter nahe an der Fläche liegen.", // The capacitance is that of two wires in free space, scaled by the permittivity of the insulation; the mutual inductance is that of two conductors over a ground plane that carries the return current (App. D.5). The chart reproduces Fig. 10.4: both fall steeply as the spacing grows, the inductance faster when the conductors are close to the plane.
+  "19y3q4r": "Abstand wirkt am besten, wenn er groß gegenüber der Höhe über der Fläche ist: D von h auf 2h zu verdoppeln senkt M um mehr als die Hälfte.", // Spacing works best when it is large compared with the height over the plane: doubling D from h to 2h cuts M by more than half.
+  "mfmska": "Führen Sie jeden Rückleiter nahe an seinem Signal: eine Massefläche unter dem Kabel oder den Leiterbahnen senkt M für alle zugleich.", // Bring every return close to its signal: a ground plane under the cable or tracks lowers M for all of them at once.
+  "1m9ljvv": "Verlangsamen Sie die Flanken, wo Sie können. Beide Kopplungsarten skalieren mit dV/dt oder dI/dt.", // Slow the edges where you can. Both kinds of coupling scale with dV/dt or dI/dt.
+  "mon3or": "Ein niederohmiger gestörter Kreis (abgeschlossen, gepuffert) ist vor kapazitiver Kopplung sicher; ein hochohmiger (Sensoreingänge, Reset- und Enable-Leitungen) braucht eine Schirmung oder ein Filter am Eingang.", // A low-impedance victim (terminated, buffered) is safe from capacitive coupling; a high-impedance one (sensor inputs, reset and enable lines) needs screening or a filter at the input.
+  "yjm6pz": "Halten Sie die Masserückleitungen von störenden und empfindlichen Kreisen getrennt und verbinden Sie sie an einem Punkt: eine gemeinsame Leiterbahn von wenigen cm hat einige zehn nH.", // Keep separate ground returns for noisy and quiet circuits, joined at one point: a shared track of a few cm has tens of nH.
+  "rniomm": "Dies ist das Niederfrequenzmodell des Buchs: gültig, solange die gekoppelte Länge deutlich unter einem Zehntel der Wellenlänge im Kabel liegt (das schattierte Band im Frequenzdiagramm). Darüber geraten die Leitungen in Resonanz und die Kopplung erreicht ein Maximum mit Spitzen und Nullstellen (Abb. 10.6); dort hilft ein Leitungssimulator. Das Zeitdiagramm setzt eine lineare Flanke voraus: die gekoppelte Spannung ist ein Impuls für die Dauer der Flanke.", // This is the book's low-frequency model: valid while the coupled length is well below a tenth of a wavelength in the cable (the shaded band in the frequency chart). Above that the lines resonate and the coupling reaches a maximum with peaks and nulls (Fig. 10.6); use a transmission-line solver there. The time chart assumes a linear edge: the coupled voltage is a pulse for the duration of the edge.
+  "37h33i": "Buch: 10.1.1 (leitungsgebundene, magnetische und elektrische Kopplung, Gl. 10.1–10.3), 10.1.1.5 (Abstand, Abb. 10.4), 10.1.2.1 (verteilte Kopplung, Gl. 10.4–10.8), Anh. D.5.1–D.5.2 (Kapazität und Induktivität).", // Book: 10.1.1 (conducted, magnetic and electric coupling, eqs. 10.1–10.3), 10.1.1.5 (spacing, Fig. 10.4), 10.1.2.1 (distributed coupling, eqs. 10.4–10.8), App. D.5.1–D.5.2 (capacitance and inductance).
+  "11a2jeb": "Querschnitt der Quell- und Störleiter über der Massefläche", // Cross-section of the source and victim conductors over the ground plane
+  "19bof44": "Massefläche (Rückweg)", // Ground plane (return path)
+  "5mm7rp": "Gestört", // Victim
+  "x111g2": "Der Querschnitt der beiden Leiter (bei extremen Verhältnissen nicht maßstäblich)", // The cross-section of the two conductors (not to scale when the ratios are extreme)
+  "a1dhes": "Quellflanke (skaliert; # auf der Leitung)", // Source edge (scaled; # on the line)
+  "1yj16i5": "Nahübersprechen", // Near-end crosstalk
+  "11j9xac": "Fernübersprechen", // Far-end crosstalk
+  "5yhb4o": "Übersprechen bezogen auf die Quellleitung [dB]", // Crosstalk relative to the source line [dB]
+  "1hl912a": "Nahes Ende", // Near end
+  "188ea3b": "Fernes Ende", // Far end
+  "1sioh65": "Kapazitiver Anteil", // Capacitive part
+  "lhd57h": "Induktiver Anteil (nahes Ende)", // Inductive part (near end)
+  "4pwyg1": "Abstand D [m]", // Spacing D [m]
+  "3gmnyx": "Je cm: C [pF] · M [nH]", // Per cm: C [pF] · M [nH]
+  "1xvsd9s": "Gegenkapazität [pF/cm]", // Mutual capacitance [pF/cm]
+  "9dz0ek": "Gegeninduktivität [nH/cm]", // Mutual inductance [nH/cm]
+  "uao2vo": "# % der Flanke, für #; kapazitiv # + induktiv #", // # % of the edge, for #; capacitive # + inductive #
+  "1x7hue1": "# % der Flanke; der induktive Anteil zieht hier ab", // # % of the edge; the inductive part subtracts here
+  "wfld64": "Koppelkapazität", // Coupling capacitance
+  "1a2qabu": "# pF/m; I = C·dV/dt = #", // # pF/m; I = C·dV/dt = #
+  "vk0a47": "Gegeninduktivität", // Mutual inductance
+  "1rvwwet": "# nH/cm; V = M·dI/dt = #", // # nH/cm; V = M·dI/dt = #
+  "ed00xo": "Überwiegende Kopplung", // Dominant coupling
+  "1jc36wd": "Impedanz des gestörten Kreises senken, ihn schirmen oder den Abstand vergrößern", // lower the victim impedance, screen it, or increase the spacing
+  "1g93juw": "kapazitiv", // capacitive
+  "ox029d": "Gemeinsame Masseverbindung", // Shared ground connection
+  "15qvjqr": "L = # nH, V = L·dI/dt mit # in #", // L = # nH, V = L·dI/dt with # in #
+  "1h2kcqb": "Niederfrequenzmodell gilt bis", // Low-frequency model holds up to
+  "ojf2u5": "die gekoppelte Länge ist dort λ/#; der Flankeninhalt reicht bis etwa #", // the coupled length is λ/# there; edge content reaches about #
+  "y3lzlk": "Rückwege näher heranführen (eine Massefläche) oder den Abstand vergrößern", // bring the return paths closer (a ground plane), or increase the spacing
+  "bmznl8": "induktiv", // inductive
+  "nn1yn4": "Ferrite und Gleichtaktdrosseln", // Ferrites and common-mode chokes
+  "1b6f5ld": "Ferrite", // Ferrites
+  "18622z1": "Dämpfung eines Klappferrits oder einer Gleichtaktdrossel als Impedanzteiler zwischen Quell- und Lastimpedanz des Kabels, über der Frequenz.", // Attenuation of a clip-on ferrite or a common-mode choke as an impedance divider between the source and load impedances of the cable, against frequency.
+  "xnoig8": "Ein Ferrit wirkt nur gegen etwas: er fügt einige hundert Ohm in Reihe ein, dämpft also gut in einem niederohmigen Kreis und kaum in einem hochohmigen.", // A ferrite only works against something: it adds a few hundred ohms in series, so it attenuates well in a low-impedance circuit and hardly at all in a high-impedance one.
+  "bvqo3k": "Bauteil", // Component
+  "1ygzi5f": "Ferrithülse oder -perle", // Ferrite sleeve or bead
+  "19vbxzw": "Gleichtaktdrossel", // Common-mode choke
+  "bfkwcj": "Ferrit: Impedanz im Maximum (Datenblatt, eine Windung)", // Ferrite: impedance at its peak (datasheet, one turn)
+  "m0v68f": "Ferrit: Windungen durch den Kern", // Ferrite: turns through the core
+  "8cyug0": "Drossel: Gleichtaktinduktivität", // Choke: common-mode inductance
+  "tdwlqa": "Drossel: Güte Q bei ihrer Eigenresonanz", // Choke: Q at its self-resonance
+  "9eqali": "Frequenz des Maximums (Eigenresonanz)", // Frequency of the peak (self-resonance)
+  "181amv": "Quellimpedanz (Gleichtakt)", // Source impedance (common mode)
+  "hj7a76": "Lastimpedanz (Gleichtakt)", // Load impedance (common mode)
+  "1mia31c": "Buch Gl. 13.2: 100 Ω zwischen 10 Ω", // Book eq. 13.2: 100 Ω between 10 Ω
+  "1o8e6b7": "Buch Gl. 13.3: 100 Ω an einem 150-Ω-Kabel", // Book eq. 13.3: 100 Ω on a 150 Ω cable
+  "1fflrh1": "Klappferrit, zwei Windungen, an einem Kabel", // Clip-on ferrite, two turns, on a cable
+  "1c8r151": "Ferrit neben einem Filterkondensator (niedrige Quellimpedanz)", // Ferrite next to a filter capacitor (low source impedance)
+  "elpc5z": "Netz-Gleichtaktdrossel 2 × 4,7 mH", // Mains common-mode choke 2 × 4.7 mH
+  "dr9ncn": "Ein Impedanzteiler", // An impedance divider
+  "203l4a": "Für Gleichtaktstrom auf einem Kabel ist ein Ferrit eine Impedanz in Reihe zwischen der Quellimpedanz Z<sub>S</sub> und der Lastimpedanz Z<sub>L</sub>. Er bewirkt das Verhältnis des Stroms mit und ohne ihn:", // For common-mode current on a cable, a ferrite is an impedance in series between the source impedance Z<sub>S</sub> and the load impedance Z<sub>L</sub>. What it does is the ratio of the current with and without it:
+  "108oyc2": "100 Ω zwischen zwei Impedanzen von 10 Ω ergeben 15,6 dB, zwischen zwei von 150 Ω nur 2,5 dB. Für ein Kabel, dessen fernes Ende Sie nicht kennen, sind 150 Ω der übliche Mittelwert seiner Gleichtaktimpedanz; eine Viertelwellenlänge vor einem offenen Ende kann sie auf wenige Ohm fallen, und dort wirkt der Ferrit viel besser.", // 100 Ω between two 10 Ω impedances gives 15.6 dB; between two 150 Ω impedances only 2.5 dB. For a cable whose far end you do not know, 150 Ω is the usual average for its common-mode impedance; a quarter wavelength from an open end it can drop to a few ohms, and the ferrite works much better there.
+  "dskc2b": "Das Bauteil", // The component
+  "1xcvc8h": "Beide werden als paralleles R, L und C modelliert. Eine Ferrithülse ist verlustreich (Q = 0,5): ihre Impedanz steigt mit der Frequenz, ist in ihrem breiten Maximum ohmsch und fällt darüber langsam. N Windungen vervielfachen ihre Impedanz mit N² und verschieben das Maximum etwa um N nach unten, weil die Wicklungskapazität bleibt. Eine Gleichtaktdrossel hat eine viel größere Induktivität, eine schärfere Eigenresonanz und ist darüber ein Kondensator: sie wirkt bei tiefen Frequenzen und hört über ihrer Resonanz auf zu wirken.", // Both are modelled as a parallel R, L and C. A ferrite sleeve is lossy (Q = 0.5): its impedance rises with frequency, is resistive at its broad peak, and falls slowly above it. N turns multiply its impedance by N² and move the peak down by about N, because the winding capacitance stays. A common-mode choke has a much larger inductance, a sharper self-resonance and above it is a capacitor: it works at low frequency and stops working above its resonance.
+  "19kfyhy": "Setzen Sie den Ferrit dorthin, wo die Impedanz niedrig ist: direkt neben einen Filterkondensator gegen Masse oder neben die Verbindung des Schirms mit dem Gehäuse.", // Put the ferrite where the impedance is low: right next to a filter capacitor to ground, or next to the screen's bond to the case.
+  "1lowmz7": "Erwarten Sie von einem Klappferrit an einem offenen Kabel 6–10 dB, bis zu 20 dB bei den Frequenzen, bei denen das Kabel niederohmig ist.", // Expect 6–10 dB from a clip-on ferrite on an open cable, up to 20 dB at the frequencies where the cable is a low impedance.
+  "9m7ouv": "Wählen Sie das Material nach dem Frequenzband: das Impedanzmaximum sollte auf Ihrer Problemfrequenz liegen.", // Choose the material by the frequency band: the impedance peak should sit on your problem frequency.
+  "ye0k4p": "Große Gleichströme oder niederfrequente Ströme sättigen den Kern; eine Gleichtaktdrossel vermeidet das für den Nutzstrom, weil sich der Fluss von Hin- und Rückleiter aufhebt.", // Large DC or low-frequency currents saturate the core; a common-mode choke avoids this for the wanted current, because its go and return flux cancel.
+  "1x4sv7b": "Über ihrer Eigenresonanz ist eine Drossel ein Kondensator: fügen Sie für den UKW-Bereich einen Ferrit oder eine zweite, kleinere Drossel hinzu.", // Above its self-resonance a choke is a capacitor: add a ferrite or a second, smaller choke for the VHF range.
+  "vw0t60": "Reale Ferritkurven folgen aus der komplexen Permeabilität des Materials; das parallele RLC ist eine Näherung, die das Maximum und die allgemeine Steigung trifft. Nehmen Sie die Datenblattkurve, wo es darauf ankommt. Quell- und Lastimpedanz sind hier ohmsch; die Gleichtaktimpedanz eines realen Kabels ändert sich mit Frequenz und Länge.", // Real ferrite curves are set by the material's complex permeability; the parallel RLC is an approximation that matches the peak and the general slope. Use the datasheet curve where it matters. The source and load impedances here are resistive; a real cable's common-mode impedance varies with frequency and length.
+  "13jun26": "Buch: 13.1.3.2 (Ferrite, Abb. 13.20, Gl. 13.2–13.3, Abb. 13.21), 13.2.3 (Netzfilter, Gleichtaktdrossel).", // Book: 13.1.3.2 (ferrites, Fig. 13.20, eqs. 13.2–13.3, Fig. 13.21), 13.2.3 (mains filter, common-mode choke).
+  "2tas5x": "Ersatzschaltung: die Gleichtaktquelle mit ihrer Impedanz, der Ferrit in Reihe und die Lastimpedanz", // Equivalent circuit: the common-mode source with its impedance, the ferrite in series, and the load impedance
+  "18hcdvc": "Ferrit", // Ferrite
+  "1pttncg": "Impedanz [Ω]", // Impedance [Ω]
+  "1hsa9k9": "R (Verlust)", // R (loss)
+  "1icffs4": "|X| (Blindwiderstand)", // |X| (reactance)
+  "1y128h4": "Ihr Kreis: # und #", // Your circuit: # and #
+  "1g4pjr1": "# auf beiden Seiten", // # both sides
+  "1qy75ab": "# auf beiden Seiten (offenes Kabel)", // # both sides (open cable)
+  "12n8srb": "Dämpfung", // Attenuation
+  "6se3yq": "bei #, zwischen # und #", // at #, between # and #
+  "1v12f4": "Impedanz des Bauteils", // Impedance of the component
+  "gwwqzf": "R #, X # bei #", // R #, X # at #
+  "4yvjju": "Maximale Impedanz", // Peak impedance
+  "129yvqb": "bei #; # Windungen: × #", // at #; # turns: × #
+  "coefgj": "In einem #-Kreis", // In a # circuit
+  "1hwvkl7": "neben einem Filterkondensator oder einer Schirmverbindung", // next to a filter capacitor or a screen bond
+  "wsofzs": "An einem offenen Kabel (#)", // On an open cable (#)
+  "oqir1i": "die übliche mittlere Gleichtaktimpedanz", // the usual average common-mode impedance
+  "1y80ae4": "bei #; darüber ein Kondensator von # pF", // at #; a capacitor of # pF above it
+  "1gii5um": "bei #; darüber ein Kondensator von # fF", // at #; a capacitor of # fF above it
+  "vhbyx5": "Netzanschluss: Ableitstrom und Flicker", // Mains port: leakage and flicker
+  "11mijt8": "Netzanschluss", // Mains port
+  "23fik": "Erdableitstrom der Y-Kondensatoren eines Netzfilters gegenüber den Sicherheitsgrenzwerten und der größte zulässige Y-Kondensator; die Spannungsänderung durch einen Einschaltstrom gegenüber den Flickergrenzwerten der EN 61000-3-3.", // Earth leakage current of the Y capacitors in a mains filter against the safety limits and the largest Y capacitor allowed; the voltage change of an inrush current against the flicker limits of EN 61000-3-3.
+  "1qjiufp": "Zwei Grenzwerte am Netzeingang, die sich früh prüfen lassen: die Y-Kondensatoren, die ein Filter braucht, leiten Strom in den Schutzleiter ab, und ein großer Einschaltstrom senkt die Netzspannung so weit, dass der Flickertest scheitert.", // Two limits at the mains inlet that are easy to check early: the Y capacitors that a filter needs leak current into the protective earth, and a large inrush current dips the supply voltage enough to fail the flicker test.
+  "13oz29t": "Netz", // Mains
+  "11xa6g0": "Höchste Netzspannung", // Highest supply voltage
+  "yyggip": "Erdableitstrom", // Earth leakage
+  "tshywr": "Netzfrequenz", // Mains frequency
+  "1t96u47": "Y-Kondensator, Außenleiter gegen Erde", // Y capacitor, line to earth
+  "x69xxq": "Gemeinsam ableitende Kondensatoren", // Capacitors that leak together
+  "2szhxr": "Einer (normal: der Neutralleiter liegt nahe Erde)", // One (normal: the neutral is near earth)
+  "1loekme": "Beide parallel (Fehler: Neutralleiter offen)", // Both in parallel (fault: neutral open)
+  "1914rlc": "Weiterer Ableitstrom (Überspannungsschutz, Streukapazität)", // Other leakage (suppressors, stray capacitance)
+  "1bb23n5": "Schutzklasse II (EN 60335-1): 0,25 mA", // Class II (EN 60335-1): 0.25 mA
+  "1er2hyb": "EN 61010-1, Normalzustand: 0,5 mA", // EN 61010-1, normal condition: 0.5 mA
+  "qg7x9q": "Schutzklasse I, ortsveränderlich (EN 60335-1): 0,75 mA", // Class I portable (EN 60335-1): 0.75 mA
+  "m8fpae": "Schutzklasse I, ortsfest: 3,5 mA", // Class I stationary: 3.5 mA
+  "1595n5r": "Medizinisch, typisch: 0,1 mA", // Medical, typical: 0.1 mA
+  "1oy2zwu": "Versorgung", // Supply
+  "1g43yo1": "Einschaltstrom und Flicker", // Inrush and flicker
+  "9zzcap": "Einphasig: 0,4 + j0,25 Ω", // Single phase: 0.4 + j0.25 Ω
+  "1tfyjeu": "Dreiphasig: 0,24 + j0,15 Ω je Phase", // Three phase: 0.24 + j0.15 Ω per phase
+  "p86hu": "Nennspannung (Außenleiter gegen Neutralleiter)", // Nominal voltage (line to neutral)
+  "ap6tg1": "Einschaltstrom, erste Halbperiode (Effektivwert)", // Inrush current, first half-period (rms)
+  "kla4o9": "Dauerstrom nach dem Einschalten (Effektivwert)", // Steady current after the inrush (rms)
+  "1e6behl": "Abklingzeitkonstante des Einschaltstroms", // Decay time constant of the inrush
+  "18y82r7": "Leistungsfaktor des Einschaltstroms", // Power factor of the inrush current
+  "1l5hjxb": "Grenzwert für dmax", // Limit for dmax
+  "124lf24": "Allgemein: dmax 4 %", // General: dmax 4 %
+  "meivom": "Von Hand geschaltet oder seltener als zweimal am Tag: 6 %", // Switched manually or less than twice a day: 6 %
+  "1sx4ewl": "Beaufsichtigt während des Betriebs: 7 %", // Attended while in use: 7 %
+  "js1gf3": "Buch: Grenzwert 0,75 mA, 250 V, 50 Hz", // Book: 0.75 mA limit, 250 V, 50 Hz
+  "b6tlf9": "Buch Gl. 8.1: 23 A Einschaltstrom an einer Phase", // Book eq. 8.1: 23 A inrush on a single phase
+  "wfdjsi": "Schaltnetzteil mit NTC: 40 A Spitze, schnelles Abklingen", // Switch-mode supply with an NTC: 40 A peak, fast decay
+  "4ilpfp": "Motoranlauf: 30 A, langsames Abklingen, cos φ 0,5", // Motor start: 30 A, slow decay, cos φ 0.5
+  "1o68o6e": "Medizinisch: zwei Y-Kondensatoren von 1 nF, Neutralleiter offen", // Medical: two 1 nF Y capacitors, neutral open
+  "1sri14b": "Erdableitstrom der Y-Kondensatoren", // Earth leakage of the Y capacitors
+  "9t8cod": "Die Gleichtaktkondensatoren C<sub>Y</sub> eines Netzfilters verbinden die Netzleiter mit dem Schutzleiter, also fließt dort ständig ein Strom mit Netzfrequenz. Mit der höchsten Netzspannung und der Kondensatortoleranz von 20 %:", // The common-mode capacitors C<sub>Y</sub> of a mains filter connect the supply lines to the protective earth, so mains-frequency current flows in the earth conductor continuously. With the maximum supply voltage and the 20 % capacitor tolerance:
+  "1fvd7f0": "Im Normalbetrieb sieht nur der Kondensator am Außenleiter die volle Spannung; bei offenem Neutralleiter leiten beide parallel ab. Jeder weitere Weg zur Erde, etwa Überspannungsschutz, kommt hinzu. Die Grenzwerte hängen von der Sicherheitsnorm, der Schutzklasse und der Verwendung des Geräts ab; die Liste enthält die Werte des Buchs, prüfen Sie also die für Sie gültige Ausgabe der Norm.", // In normal use only the capacitor on the line conductor sees the full voltage; with the neutral open, both leak in parallel. Any other path to earth, such as transient suppressors, adds to the total. The limits depend on the safety standard, the protection class and the use of the apparatus; the list holds the book's values, so check the edition of the standard that applies to you.
+  "1qlux8a": "Spannungsänderung durch Einschaltstrom", // Voltage change from inrush
+  "ftir4n": "EN 61000-3-3 misst die relative Änderung d(t) der Effektivspannung Halbperiode für Halbperiode an einer Referenzimpedanz (0,4 + j0,25 Ω einphasig, Abb. 8.3). Grenzwerte: bleibende Änderung d<sub>c</sub> ≤ 3,3 %, größte Änderung d<sub>max</sub> ≤ 4 % (in manchen Fällen 6 % oder 7 %) und d(t) über 3,3 % höchstens 500 ms lang.", // EN 61000-3-3 measures the relative change d(t) of the rms voltage, half-period by half-period, across a reference impedance (0.4 + j0.25 Ω for a single phase, Fig. 8.3). Limits: steady change d<sub>c</sub> ≤ 3.3 %, maximum change d<sub>max</sub> ≤ 4 % (6 % or 7 % in some cases), and d(t) above 3.3 % for no more than 500 ms.
+  "1c2s2fd": "Der Einschaltstrom wird als exponentiell abklingend vom Wert der ersten Halbperiode bis zum Dauerstrom modelliert. Die grobe Prüfung des Buchs (Gl. 8.1) vernachlässigt den Blindanteil: liegt Ihr Einschaltstrom weit unter 23 A, brauchen Sie sich um d<sub>max</sub> nicht zu sorgen.", // The inrush is modelled as decaying exponentially from its first half-period value to the steady current. The book's rough check (eq. 8.1) ignores the reactance: if your inrush is nowhere near 23 A you need not worry about d<sub>max</sub>.
+  "1ddpscp": "Der größte Teil der Gleichtaktdämpfung sollte von der Drossel kommen, nicht von C<sub>Y</sub>: der Ableitstromgrenzwert begrenzt C<sub>Y</sub> auf wenige nF, was nur 15–20 dB bringt.", // Most of the common-mode attenuation should come from the choke, not from C<sub>Y</sub>: the leakage limit caps C<sub>Y</sub> at a few nF, which gives only 15–20 dB.
+  "xrm3nr": "Medizinische Geräte und Schutzklasse II haben die engsten Grenzwerte; dort ist eine zweite Drosselstufe oft günstiger als mehr C<sub>Y</sub>.", // Medical and Class II equipment have the tightest limits; there a second choke stage is often cheaper than more C<sub>Y</sub>.
+  "1njsas9": "Ein NTC-Thermistor, ein von einem Relais überbrückter Widerstand oder ein aktiver Sanftanlauf hält den Einschaltstrom unter dem Flickergrenzwert.", // An NTC thermistor, a resistor shorted by a relay, or an active soft start keeps the inrush below the flicker limit.
+  "1qkucdb": "dmax wird von der ersten Halbperiode bestimmt: schnelles Abklingen hilft nicht, nur eine niedrigere Spitze.", // dmax is set by the first half-period: a fast decay does not help it, only a lower peak does.
+  "19wmkep": "Geprüft werden d<sub>c</sub>, d<sub>max</sub> und die Zeit über 3,3 %. Der Kurzzeit-Flickerwert P<sub>st</sub> wiederholter Änderungen braucht ein Flickermeter (IEC 61000-4-15) und wird hier nicht berechnet. Die Ableitstromgrenzwerte sind typische Werte; der Berührungsstrom wird mit dem Netzwerk der IEC 60990 gemessen, nicht als reiner Kondensatorstrom.", // This checks d<sub>c</sub>, d<sub>max</sub> and the time above 3.3 %. The short-term flicker P<sub>st</sub> of repeated changes needs a flickermeter (IEC 61000-4-15) and is not calculated here. Leakage limits are typical values; touch current is measured with the network of IEC 60990, not as a plain capacitor current.
+  "w3soay": "Buch: 13.2.3.3 (Sicherheitsaspekte, Gl. 13.4, Tab. 13.1), 8.1.4 (Flicker, Abb. 8.3, Gl. 8.1). Normen: EN 61000-3-3, EN 60335-1, EN 61010-1, IEC 62368-1.", // Book: 13.2.3.3 (safety considerations, eq. 13.4, Table 13.1), 8.1.4 (flicker, Fig. 8.3, eq. 8.1). Standards: EN 61000-3-3, EN 60335-1, EN 61010-1, IEC 62368-1.
+  "ser81o": "Ableitstrom bei #, #", // Leakage at #, #
+  "1e1nhxp": "Grenzwert #", // limit #
+  "vyf66h": "Y-Kondensator, je [F]", // Y capacitor, each [F]
+  "52en3f": "Erdableitstrom [A]", // Earth leakage current [A]
+  "3qm3x6": "Grenzwert dmax # %", // dmax limit # %
+  "9g9fkn": "Relative Spannungsänderung d(t) [%]", // Relative voltage change d(t) [%]
+  "rv76r8": "d(t), je Halbperiode", // d(t), per half-period
+  "azp30": "Erdableitstrom", // Earth leakage current
+  "72szub": "Grenzwert #; eingehalten", // limit #; meets it
+  "9rhf44": "Größter zulässiger Y-Kondensator", // Largest Y capacitor allowed
+  "1gnw3om": "nächster Normwert darunter: # nF", // nearest standard value below: # nF
+  "1yc9udl": "Größte Spannungsänderung dmax", // Maximum voltage change dmax
+  "r440uo": "Grenzwert # %; der größte Einschaltstrom, der ihn einhält, ist #", // limit # %; the largest inrush that meets it is #
+  "14ttqd6": "Bleibende Änderung dc", // Steady change dc
+  "11c5yly": "Grenzwert # %", // limit # %
+  "143t7az": "Zeit über # %", // Time above # %
+  "1s9d2ep": "Wirksame Netzimpedanz", // Effective supply impedance
+  "6rtear": "R cos φ + X sin φ bei Leistungsfaktor #", // R cos φ + X sin φ at power factor #
+  "1s8kjfc": "Grenzwert #; zu hoch", // limit #; too high
+  "8ab0wg": "nächster Normwert darunter: # pF", // nearest standard value below: # pF
+  "c130n9": "Koax: Innendurchmesser des Schirms", // Coax: inner diameter of the screen
+  "1vkh3fh": "Kugel: Radius (grob ein Kühlkörper oder ein Knopf)", // Sphere: radius (a heat sink or a knob, roughly)
+  "1dh00u6": "Buch: 11.2.1 (Leiterbahnimpedanz, Gl. 11.2), 11.2.2 (Massefläche, Gl. 11.3, 11.4), Anh. D.5.1 (Kapazität), D.5.2 (Induktivität), D.5.3 (Laufzeit und Impedanz). Eigeninduktivität der Leiterbahn: F. W. Grover, Inductance Calculations.", // Book: 11.2.1 (track impedance, eq. 11.2), 11.2.2 (ground plane, eqs. 11.3, 11.4), App. D.5.1 (capacitance), D.5.2 (inductance), D.5.3 (propagation delay and impedance). Track self-inductance: F. W. Grover, Inductance Calculations.
+  "r1ojlo": "Kapazität (Anh. D.#)", // Capacitance (App. D.#)
+  "6fskui": "Zwei Drähte, d und D Abstand", // Two wires, d and D apart
+  "yjulvq": "Leiterbahn über der Fläche (Platten, ohne Streufeld)", // Track over the plane (plates, no fringing)
+  "1akuom": "Koax, innen d, Schirm", // Coax, inner d, screen
+  "7bwqrs": "Kugel, allein im Raum", // Sphere, alone in space
+  "1hnpg3": "Über die Leiterlänge, mit εr = #. ε₀ = # pF/cm; eine Kugel mit dem Radius r cm hat etwa #·r pF.", // Over the conductor length, with εr = #. ε₀ = # pF/cm; a sphere of radius r cm has about #·r pF.
+  "1p1jfdc": "ESD, Burst und Surge", // ESD, burst and surge
+  "g5yaqy": "Transienten", // Transients
+  "xt2f49": "Die Prüfimpulse für ESD, schnelle Transienten (Burst) und Stoßspannung (Surge) der IEC 61000-4-2, -4-4 und -4-5: Spitzenstrom, Anstiegszeit, di/dt, Energie und Spektrum, und die Spannung, die sie in einer Schleife neben ihrem Strompfad induzieren.", // The ESD, fast-transient burst and surge test pulses of IEC 61000-4-2, -4-4 and -4-5: peak current, rise time, di/dt, energy and spectrum, and the voltage they induce in a loop next to their current path.
+  "k6m0tr": "Eine Störfestigkeitsprüfung speist irgendwo in oder an Ihrem Produkt einen schnellen, großen Strom ein. Seine Änderungsgeschwindigkeit, nicht seine Größe, bestimmt, wie viel Spannung in den Schaltungsschleifen neben seinem Pfad entsteht.", // An immunity test injects a fast, large current somewhere in or on your product. Its rate of change, not its size, decides how much voltage appears in the circuit loops next to its path.
+  "rb3lpz": "Störfestigkeit", // Immunity
+  "zzjq3s": "Prüfimpuls", // Test pulse
+  "sdftxm": "ESD (IEC 61000-4-2)", // ESD (IEC 61000-4-2)
+  "nxku1": "Burst, EFT (IEC 61000-4-4)", // Burst, EFT (IEC 61000-4-4)
+  "7halbj": "Surge (IEC 61000-4-5)", // Surge (IEC 61000-4-5)
+  "132ufwv": "Prüfpegel (Lade- oder Leerlaufspannung)", // Test level (charge or open-circuit voltage)
+  "1wshdw4": "Surge: Einkopplung", // Surge: coupling
+  "4uvhxp": "Leiter gegen Leiter: 2 Ω", // Line to line: 2 Ω
+  "6epkj2": "Leiter gegen Erde: 12 Ω", // Line to earth: 12 Ω
+  "or4n21": "Signalleitungen: 42 Ω", // Signal lines: 42 Ω
+  "bru1yz": "Abstand vom Strompfad zur Schleife", // Distance from the current path to the loop
+  "1psiocl": "Gestörte Schleife", // Victim loop
+  "17n1oaj": "Schleifenbreite (vom Strompfad weg)", // Loop width (away from the current path)
+  "1exv8hq": "Schleifenlänge (entlang des Strompfads)", // Loop length (along the current path)
+  "1em0fwx": "ESD Kontakt, 4 kV (Stufe 2), 5 cm von einer Schleife 2 × 5 cm", // ESD contact, 4 kV (level 2), 5 cm from a 2 × 5 cm loop
+  "bbtesd": "ESD Kontakt, 8 kV (Stufe 4), 1 cm von einer Leiterbahnschleife", // ESD contact, 8 kV (level 4), 1 cm from a PCB trace loop
+  "117ahqe": "Burst auf einem Netzanschluss, 2 kV (Stufe 3)", // Burst on a power port, 2 kV (level 3)
+  "1iz70r0": "Surge Leiter gegen Erde, 2 kV über 12 Ω", // Surge line to earth, 2 kV through 12 Ω
+  "emwxic": "Surge Leiter gegen Leiter, 1 kV über 2 Ω", // Surge line to line, 1 kV through 2 Ω
+  "18ymhyt": "Die genormten Impulse", // The standard pulses
+  "yqt6tz": "<b>ESD</b> (IEC 61000-4-2): ein auf die Prüfspannung geladener Kondensator von 150 pF entlädt sich über 330 Ω in das Produkt. Der Kontaktentladestrom in das 2-Ω-Target ist durch die Formel der Norm festgelegt: 3,75 A je kV im Maximum, Anstieg in 0,8 ns, 2 A je kV bei 30 ns und 1 A je kV bei 60 ns.", // <b>ESD</b> (IEC 61000-4-2): a 150 pF capacitor charged to the test voltage discharges through 330 Ω into the product. The contact-discharge current into the 2 Ω target is defined by the standard's formula: 3.75 A per kV at the peak, rising in 0.8 ns, 2 A per kV at 30 ns and 1 A per kV at 60 ns.
+  "xg2ar6": "mit τ₁ = 1,1 ns, τ₂ = 2 ns, τ₃ = 12 ns, τ₄ = 37 ns, I₁ = 16,6 A, I₂ = 9,3 A, n = 1,8.", // with τ₁ = 1.1 ns, τ₂ = 2 ns, τ₃ = 12 ns, τ₄ = 37 ns, I₁ = 16.6 A, I₂ = 9.3 A, n = 1.8.
+  "oa46u8": "<b>Burst</b> (IEC 61000-4-4): Impulse von 5 ns Anstieg und 50 ns Dauer aus einem 50-Ω-Generator, in Paketen von 15 ms (75 Impulse mit 5 kHz) alle 300 ms. An einer 50-Ω-Last ist die Spitze halb so groß wie die Leerlauf-Prüfspannung.", // <b>Burst</b> (IEC 61000-4-4): pulses of 5 ns rise and 50 ns duration from a 50 Ω generator, in bursts of 15 ms (75 pulses at 5 kHz) every 300 ms. Into a 50 Ω load the peak is half the open-circuit test voltage.
+  "tvx0xr": "<b>Surge</b> (IEC 61000-4-5): der Hybridgenerator liefert 1,2/50 µs im Leerlauf und 8/20 µs im Kurzschluss aus wirksamen 2 Ω. Die Einkopplung Leiter gegen Erde fügt 10 Ω hinzu (12 Ω insgesamt), Signalleitungen 40 Ω (42 Ω). Die Form 8/20 µs wird für die höheren Impedanzen beibehalten, was eine Näherung ist.", // <b>Surge</b> (IEC 61000-4-5): the combination wave generator gives 1.2/50 µs open circuit and 8/20 µs short circuit from an effective 2 Ω. Line-to-earth coupling adds 10 Ω (12 Ω in all), signal lines 40 Ω (42 Ω). The 8/20 µs shape is kept for the higher impedances, which is approximate.
+  "yjc4bq": "Die Formen von Burst und Surge sind hier an die Stirn- und Rückenhalbwertszeiten der Normen angepasst; die Konstanten der Surge-Spannung ergeben sich dabei genau wie die der Norm (τ₁ = 0,407 µs, τ₂ = 68,2 µs).", // Burst and surge shapes here are fitted to the standards' front and half-value times; the surge voltage constants come out as the standard's own (τ₁ = 0.407 µs, τ₂ = 68.2 µs).
+  "6fa7xx": "Energie", // Energy
+  "qh1pe0": "Wie in Abb. 10.22 ist die Energie die an eine Referenzlast abgegebene: das 2-Ω-Target bei ESD, 50 Ω beim Burst und eine angepasste Last beim Surge, die die halbe Leerlaufspannung und den halben Kurzschlussstrom erhält. Die reale Energie in Ihrem Produkt hängt von seiner Impedanz ab.", // As in Fig. 10.22, the energy is that delivered into a reference load: the 2 Ω target for ESD, 50 Ω for the burst, and a matched load for the surge, which receives half the open-circuit voltage and half the short-circuit current. The real energy in your product depends on its impedance.
+  "1pdpyth": "Induzierte Spannung", // Induced voltage
+  "1lym64g": "Der Strompfad ist ein langer gerader Leiter (ein Masseband, die Gehäusekante, ein Kabel) und der gestörte Kreis eine rechteckige Schleife in derselben Ebene. Die Spannung folgt der Ableitung des Stroms: ein ESD-Impuls von wenigen Ampere induziert mehr als ein Surge von tausend, weil er tausendmal schneller ansteigt.", // The current path is a long straight conductor (a ground strap, the chassis edge, a cable) and the victim a rectangular loop in the same plane. The voltage follows the derivative of the current: an ESD pulse of a few amps induces more than a surge of a thousand, because it rises a thousand times faster.
+  "8yrri7": "Halten Sie empfindliche Schleifen (Reset, Takt, Analogeingänge) klein und fern von den Wegen der Prüfströme: Steckergehäuse, Gehäusekanten, Massebänder.", // Keep sensitive loops (reset, clock, analogue inputs) small and away from the paths that test currents take: connector shells, chassis edges, ground straps.
+  "1jx6h5y": "Geben Sie dem ESD-Strom am Eintrittspunkt einen vorgesehenen Weg zum Gehäuse, damit er die Schaltung nicht durchquert.", // Give the ESD current an intended path to chassis at the point of entry, so it does not cross the circuit.
+  "1q27xlb": "Eine Massefläche unter der Schleife verkleinert ihre Fläche auf die Höhe der Leiterbahnen über der Fläche.", // A ground plane under the loop shrinks its area to the height of the tracks over the plane.
+  "1yuiip7": "Surge-Energie braucht einen Überspannungsschutz am Anschluss; Burst und ESD brauchen Filterung und Layout, weil ihre Energie klein, ihre Flanken aber schnell sind.", // Surge energy needs a suppressor at the port; burst and ESD need filtering and layout, because their energy is small but their edges are fast.
+  "s4i4if": "Die Luftentladung bei ESD ist in der Norm durch keine Kurvenform festgelegt; die Kontaktformel beim Luftentladepegel überschätzt ihre Anstiegsgeschwindigkeit. Reale Strompfade sind nicht unendlich lang und die Schleife liegt vielleicht nicht in ihrer Ebene; nehmen Sie das Ergebnis als obere Abschätzung für die gegebene Geometrie.", // ESD air discharge is not defined by a waveform in the standard; using the contact formula at the air-discharge level overstates its rise rate. Real current paths are not infinitely long and the loop may not lie in their plane; take the result as an upper estimate for the given geometry.
+  "ntfbvz": "Buch: 10.3.2 (Transienten, Abb. 10.22), 10.3.3 (ESD, Abb. 10.24), 10.3.4 (NF-Magnetfelder, Gl. 10.14–10.15), Gl. 10.2. Kurvenformen: IEC 61000-4-2:2008, IEC 61000-4-4:2012, IEC 61000-4-5:2014.", // Book: 10.3.2 (transients, Fig. 10.22), 10.3.3 (ESD, Fig. 10.24), 10.3.4 (LF magnetic fields, eqs. 10.14–10.15), eq. 10.2. Waveforms: IEC 61000-4-2:2008, IEC 61000-4-4:2012, IEC 61000-4-5:2014.
+  "7ofd2e": "Draufsicht: der Entlade- oder Surge-Strompfad und die gestörte Schleife daneben", // Plan view: the discharge or surge current path and the victim loop beside it
+  "nkw189": "Prüfstrompfad (i)", // Test current path (i)
+  "8bofyt": "Strom [A]", // Current [A]
+  "4srmjr": "In der Schleife induzierte Spannung [V]", // Voltage induced in the loop [V]
+  "1ci1vu2": "V = M·di/dt", // V = M·di/dt
+  "1196skh": "Spektrale Dichte [dBµA/MHz]", // Spectral density [dBµA/MHz]
+  "1tuh6zb": "ESD", // ESD
+  "1m6b875": "Burst", // Burst
+  "o7v34p": "Surge", // Surge
+  "icaxsf": "Spitzenstrom", // Peak current
+  "1lxmyae": "bei #, in das #-Target", // at #, into the # target
+  "1mk2bsn": "Anstiegszeit, #–# %", // Rise time, #–# %
+  "1epgqqz": "steilstes di/dt #/s", // steepest di/dt #/s
+  "2b6heb": "In der Schleife induzierte Spannung", // Voltage induced in the loop
+  "bt1zpm": "M = # nH; V = M·di/dt an der steilsten Stelle", // M = # nH; V = M·di/dt at the steepest point
+  "1g6gt5f": "Magnetfeld an der Schleife", // Magnetic field at the loop
+  "4t5j6r": "in #: H = #/m (Gl. #)", // at #: H = #/m (eq. #)
+  "jaob92": "Energie in der Referenzlast", // Energy in the reference load
+  "150tb34": "gespeichert in den # pF: # mJ", // stored in the # pF: # mJ
+  "yzx926": "bei #, in #", // at #, into #
+  "1yix6c2": "je Impuls; # Impulse je Burst", // per pulse; # pulses per burst
+  "bcx7d1": "Leerlaufspannung", // Open-circuit voltage
+  "zr6aio": "#/#; die Hälfte davon an #", // #/#; half of it across #
+  "3mvo97": "bei #, Kurzschluss über die Koppelimpedanz", // at #, short circuit through the coupling impedance
+  "1e8hq5a": "in eine angepasste Last (halbe Spannung, halber Strom)", // into a matched load (half voltage, half current)
+  "rghpd4": "#/#; Kurzschlussstrom #, #/#", // #/#; short-circuit current #, #/#
+  "vgsum4": "# mJ", // # mJ
 };

@@ -243,3 +243,5 @@ table.t td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
 
 .vt-cap{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}.vt-cap small{color:var(--mute);font-size:13px;line-height:1.4}
 .vt-holes{pointer-events:none}
+.schem .dim{stroke:var(--mute);stroke-width:1.2;fill:none}
+.schem .wire{stroke:var(--ink);stroke-width:2;fill:none}

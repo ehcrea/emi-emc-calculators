@@ -585,7 +585,7 @@ TK_I18N.tr = {
   "2ap0kw": "Daha fazla mühendislik aracı", // More engineering tools
   "dpmjo6": "MIT Lisansı", // MIT License
   "kr13ll": "Sürüm 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
-  "lzc6st": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, LC filtreler, ekranlama ve kasa rezonanslarıyla birlikte havalandırma ızgaraları. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters, shielding, and ventilation grilles with the resonances of the case. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "gxy47v": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, karışma, LC filtreler, ferritler, ekranlama, kasa rezonanslarıyla havalandırma ızgaraları, şebeke kaçak akımı ve kırpışma, ESD, burst ve surge darbeleri ve ölçüm zinciri. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, mains leakage and flicker, ESD, burst and surge pulses, and the measurement chain. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
   "n6jtdk": "Modeller EMC tasarımı üzerine açık literatürü, esas olarak Tim Williams'ın <i>EMC for Product Designers</i> kitabının 4. baskısını (Newnes/Elsevier, 2007) izler. Bölüm numaraları bu kitaba atıfta bulunur. Sınır çizgileri CISPR 32 / EN 55032 ve FCC Part 15'in güncel baskılarından alınmıştır. Şekiller yeniden çizilmiş ve metin yeniden ifade edilmiştir. Yazar, yayıncı veya standart kuruluşlarıyla bağlantılı değildir ve onlar tarafından onaylanmamıştır.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "E. Tozlu tarafından yapılmıştır. Daha fazla mühendislik aracı: <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> ve <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "<a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT Lisansı</a> altında açık kaynak; kaynak kodu <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a> üzerinde.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
@@ -711,4 +711,323 @@ TK_I18N.tr = {
   "nsqqah": "Adım delikten büyük olmalıdır.", // The pitch must be larger than the hole.
   "yql6dl": "Delikler bu ölçekte çizilemeyecek kadar küçük", // Holes too small to draw at this scale
   "16nqwj2": "model # frekansına kadar geçerli; en düşük # dB, # frekansında", // the model holds up to #; lowest # dB at #
+  "iaeaa2": "Ölçüm zinciri", // Measurement chain
+  "12vj743": "Ölçüm", // Measurement
+  "1yaeo4r": "Alıcı okumasından anten faktörü, kablo kaybı ve ön yükselteçle alan şiddetine; sınıra kalan pay ve sistemin gürültü tabanının bunu ölçmeye yetecek kadar düşük olup olmadığı.", // From the receiver reading to the field strength with the antenna factor, cable loss and preamplifier; the margin to the limit, and whether the system noise floor is low enough to measure it.
+  "bs39kh": "Bir alan şiddeti sonucu, alıcı okuması artı anten faktörü ve kablo kaybı, eksi ön yükselteç kazancıdır. Aynı zincir ölçebileceğiniz en küçük alanı belirler: bir geçişe güvenmeden önce bunun sınırın epey altında olduğunu kontrol edin.", // A field-strength result is the receiver reading plus the antenna factor and cable loss, minus any preamplifier gain. The same chain sets the lowest field you can measure: check it is well below the limit before you trust a pass.
+  "13cynp0": "Alıcı okuması", // Receiver reading
+  "1dyfxmb": "Anten faktörü", // Antenna factor
+  "2h4cja": "Zincir", // Chain
+  "1yvpmsl": "Kablo kaybı", // Cable loss
+  "11px94q": "Ön yükselteç kazancı (0 = yok)", // Preamplifier gain (0 = none)
+  "1n7prr5": "Ön yükseltecin gürültü faktörü", // Preamplifier noise figure
+  "meo6gw": "Alıcının veya analizörün gürültü faktörü", // Receiver or analyser noise figure
+  "1hqwxpm": "Çözünürlük bant genişliği", // Resolution bandwidth
+  "1lqf34h": "1 MHz (1 GHz üzeri)", // 1 MHz (above 1 GHz)
+  "zpyuze": "Kitap Şekil 6.7: 1 GHz'de yalnız analizör, 10 m, Sınıf B", // Book Fig. 6.7: analyser alone at 1 GHz, 10 m, Class B
+  "q3uei5": "Aynısı, 25 dB ön yükselteçle (NF 5 dB)", // Same, with a 25 dB preamplifier (NF 5 dB)
+  "azyvfe": "100 MHz'de BiLog, 3 m, test alıcısı", // BiLog at 100 MHz, 3 m, test receiver
+  "14tdwoq": "3 GHz'de horn anten, 3 m, ön yükselteç, 1 MHz bant genişliği", // Horn at 3 GHz, 3 m, preamplifier, 1 MHz bandwidth
+  "ipqqgn": "Okumadan alan şiddetine", // From reading to field strength
+  "iewdv5": "Anten faktörü, antendeki alanı uçlarındaki gerilime çevirir (Ek D.2.1); her kalibre anten, frekansa karşı bir tablosuyla gelir. Kazançla ilişkisi G = 20 log f<sub>MHz</sub> − 29,79 − AF'dir (dBi, 50 Ω).", // The antenna factor converts the field at the antenna into the voltage at its terminals (App. D.2.1); each calibrated antenna comes with a table of it against frequency. It is related to the gain by G = 20 log f<sub>MHz</sub> − 29.79 − AF (dBi, 50 Ω).
+  "aj00rg": "Sistemin gürültü tabanı", // System noise floor
+  "17n5yi8": "Zincirin gürültü faktörü Friis'e uyar: kablonun kaybı L<sub>c</sub>, ondan sonraki her şeyin gürültü faktörüne eklenir; yeterli kazançlı bir ön yükselteç alıcının gürültüsünü kendi, daha düşük gürültü faktörünün arkasına gizler. Antene göre alan şiddeti cinsinden gürültü tabanı N + AF'dir. Tek başına bir analizör (120 kHz'de yaklaşık +13 dBµV), 25 dB/m ve 3 dB kabloyla 1 GHz'de 41 dBµV/m'dedir; 10 m'de Sınıf B sınırının 4 dB üzerinde (Şekil 6.7).", // The noise figure of the chain follows Friis: the cable's loss L<sub>c</sub> adds to the noise figure of everything after it, and a preamplifier with enough gain hides the noise of the receiver behind its own, lower noise figure. Referred to the antenna, the noise floor in field strength is N + AF. An analyser alone (about +13 dBµV in 120 kHz) with 25 dB/m and 3 dB of cable sits at 41 dBµV/m at 1 GHz, 4 dB above the Class B limit at 10 m (Fig. 6.7).
+  "1pelr4s": "CISPR 16-1-1, gürültünün uygun bir ölçümü 1 dB'den az etkilemesini ister; bu yüzden gürültü tabanı ölçtüğünüz seviyenin, dolayısıyla sınırın en az 6 dB altında olmalıdır.", // CISPR 16-1-1 asks that the noise affect a compliant measurement by less than 1 dB, so the noise floor should be at least 6 dB below the level you measure, and therefore below the limit.
+  "oap2ry": "Pratik ipuçları", // Practical hints
+  "1fv5b2v": "10 m'de gereken tabana ulaşmak için: 3 m'de ölçün (sınır yaklaşık 10 dB yükselir), bir ön yükselteç ekleyin (kazancı eksi gürültü faktörü kadar kazandırır) veya bir test alıcısı kullanın.", // To reach the floor needed at 10 m: measure at 3 m (the limit rises by about 10 dB), add a preamplifier (it gains its gain less its noise figure), or use a test receiver.
+  "ubqg0t": "Ön yükselteci uzun bir kablonun anten ucuna koyun: önündeki kablo kaybı doğrudan gürültü faktörüne eklenir.", // Put the preamplifier at the antenna end of a long cable: the cable loss in front of it adds directly to the noise figure.
+  "fudogu": "Bir ön yükselteç güçlü geniş bantlı sinyallerde aşırı yüklenebilir; sıkışma noktasını kontrol edin veya bir ön seçici kullanın.", // A preamplifier can overload on strong broadband signals; check its compression point, or use a preselector.
+  "1nh77g1": "Anten faktörünü ve kablo kaybını her frekansta kalibrasyon tablolarından alın; ikisi de frekansla değişir.", // Use the antenna factor and cable loss at each frequency, from their calibration tables; both change with frequency.
+  "1e8jycy": "Gürültü faktörleri oda sıcaklığındaki 50 Ω'luk bir sisteme aittir. Dedektör (yarı tepe, ortalama) ve ağırlığı sürekli gürültüde tabanı pek değiştirmez, ama darbeli sinyallerde önemlidir.", // The noise figures are those of a 50 Ω system at room temperature. The detector (quasi-peak, average) and its weighting do not change the noise floor much for continuous noise, but they matter for impulsive signals.
+  "9zdkng": "Kitap: 6.1.3 (duyarlılık ve gürültü tabanı), 6.2 (antenler, Şekil 6.5–6.7), Ek D.2.1–D.2.2 (anten faktörü ve kazanç). Sınırlar emisyon sınırları modülündeki gibidir.", // Book: 6.1.3 (sensitivity and noise floor), 6.2 (antennas, Figs. 6.5–6.7), App. D.2.1–D.2.2 (antenna factor and gain). Limits as in the emission-limits module.
+  "dvnnxg": "Antendeki alan", // Field at the antenna
+  "1su5x8d": "Anten çıkışı", // Antenna output
+  "5u06tz": "Kablodan sonra", // After the cable
+  "z5i05l": "Ölçüm zincirinin seviye diyagramı: her aşamada sinyal, gürültü tabanı ve sınır", // Level diagram of the measurement chain: signal, noise floor and limit at each stage
+  "1h76xr1": "Çubuklar: sinyaliniz; yeşil çizgi: her noktaya göre zincirin gürültü tabanı; kesikli: sınır.", // Bars: your signal; green line: the noise floor of the chain referred to each point; dashed: the limit.
+  "19txgvp": "#'de CISPR # B", // CISPR # B at #
+  "hm24jr": "Alan şiddeti [dBµV/m]", // Field strength [dBµV/m]
+  "1qgj90c": "Sistem gürültü tabanı (bu AF ve kayıpla)", // System noise floor (this AF and loss)
+  "y6e9c6": "# dB içinde ölçülebilen en düşük seviye", // Lowest level measurable within # dB
+  "7bxji8": "Sınıra kalan pay", // Margin to the limit
+  "8x9vp6": "sınır #'de # dBµV/m (QP)", // limit # dBµV/m at # (QP)
+  "y3a41f": "sınırın # dB altında; en az # dB gerekli (CISPR ###)", // # dB below the limit; at least # dB needed (CISPR ###)
+  "16hy35i": "Zincirin gürültü faktörü", // Noise figure of the chain
+  "zvte1w": "yalnız alıcı: #'de # dBµV", // the receiver alone: # dBµV in #
+  "uh8x84": "Sınırdaki okuma", // Reading at the limit
+  "7oge94": "tam sınırdaki bir alan için alıcının gösterdiği", // what the receiver shows for a field exactly at the limit
+  "1po4vjn": "Anten kazancı", // Antenna gain
+  "qs1vjn": "anten faktöründen (Ek D.#)", // from the antenna factor (App. D.#)
+  "r6twen": "# dBi", // # dBi
+  "1hq63ug": "sınır #'de # dBµV/m (AV)", // limit # dBµV/m at # (AV)
+  "y9wr2e": "Ön yükselteçten sonra", // After the preamplifier
+  "11b9wdn": "#'de CISPR #", // CISPR # at #
+  "1ndi6xj": "#'de FCC B", // FCC B at #
+  "ry58gg": "#'de FCC A", // FCC A at #
+  "mmts9p": "Kuplaj ve karışma", // Coupling and crosstalk
+  "8cdhnd": "Karışma", // Crosstalk
+  "spdrqf": "Bir toprak düzlemi üzerindeki iki iletken arasında kapasitif ve endüktif kuplaj, hızlı bir kenarın yakın ve uzak uç karışması ve ortak bir toprak bağlantısı üzerindeki gürültü.", // Capacitive and inductive coupling between two conductors over a ground plane, near-end and far-end crosstalk from a fast edge, and the noise across a shared ground connection.
+  "1p9znf6": "Bir teldeki hızlı bir kenar, komşusunda elektrik alanı (C·dV/dt) ve manyetik alan (M·dI/dt) üzerinden gerilim indükler. Hangisinin baskın olduğunu, yakın uçta nasıl toplanıp uzak uçta nasıl birbirini götürdüklerini ve aralığın ne kazandırdığını görün.", // A fast edge on one wire induces a voltage on its neighbour, through the electric field (C·dV/dt) and the magnetic field (M·dI/dt). See which one dominates, how they add at the near end and cancel at the far end, and what spacing buys you.
+  "111aap2": "Kuplaj", // Coupling
+  "1kwdhvu": "İletken çapı (veya yol genişliği)", // Conductor diameter (or track width)
+  "a21os1": "Geometri", // Geometry
+  "1k1s3h5": "Aralık, merkezden merkeze", // Spacing, centre to centre
+  "oc3d64": "Toprak düzlemi üzerindeki yükseklik", // Height over the ground plane
+  "1vidx7n": "Yan yana giden uzunluk", // Length run side by side
+  "jaenzh": "Yalıtımın bağıl geçirgenliği", // Relative permittivity of the insulation
+  "x3cx60": "Kaynak gerilim basamağı", // Source voltage step
+  "e9ajfv": "Kaynak devresi", // Source circuit
+  "118j6qe": "Kenarın yükselme süresi", // Rise time of the edge
+  "b4c0oo": "Kaynak empedansı", // Source impedance
+  "hsujcl": "Yük empedansı", // Load impedance
+  "2w108c": "Kurban: yakın uçtaki empedans", // Victim: impedance at the near end
+  "p52xu6": "Kurban devre", // Victim circuit
+  "1b0wqb1": "Kurban: uzak uçtaki empedans", // Victim: impedance at the far end
+  "1179m11": "Ortak toprak yolu: uzunluk (0 = ayrı topraklar)", // Shared ground track: length (0 = separate grounds)
+  "9yfizg": "Ortak empedans", // Common impedance
+  "w2ik0q": "Ortak toprak yolu: genişlik", // Shared ground track: width
+  "1gd0y1g": "Kitap: 0,1 inç aralıklı iki yalıtımlı tel (yaklaşık 50 pF/m)", // Book: two insulated wires 0.1 in apart (about 50 pF/m)
+  "grcbwg": "PCB yolları: 0,2 mm genişlik, 0,4 mm aralık, düzlemden 0,2 mm", // PCB tracks: 0.2 mm wide, 0.4 mm apart, 0.2 mm over the plane
+  "1t6ah7a": "Şerit kablo: 5 V saat hattının yanında sinyal", // Ribbon cable: signal next to a 5 V clock line
+  "1jryxni": "Düşük empedanslı kurban: endüktif kuplaj baskın", // Low-impedance victim: inductive coupling dominates
+  "xpfk6d": "Anahtarlama düğümünün yanında yüksek empedanslı sensör girişi", // High-impedance sensor input next to a switching node
+  "rj20pw": "Bir iletkenin komşusuna kuplajının iki yolu", // Two ways a conductor couples to its neighbour
+  "1eft5dm": "Kaynaktaki değişen akım bir manyetik alan oluşturur; bu, kurbanla seri bir gerilim indükler (Denk. 10.2). Değişen gerilim bir elektrik alanı oluşturur; bu, kurbanın toprağa empedansına bir akım enjekte eder (Denk. 10.3). Ortak bir toprak yolu gibi ortak bir empedans üçüncü bir yol ekler (Denk. 10.1).", // A changing current in the source sets up a magnetic field; it induces a voltage in series with the victim (eq. 10.2). A changing voltage sets up an electric field; it injects a current into the victim's impedance to ground (eq. 10.3). A common impedance, such as a shared ground track, adds a third path (eq. 10.1).
+  "bhufqi": "Yakın ve uzak uç", // Near and far end
+  "119ollk": "Kısa bir uzunlukta (dalga boyundan çok küçük) iki kısım süperpozisyonla toplanır. Kapasitif akım iki uca aynı işaretle bölünür; manyetik olarak indüklenen gerilim kurbanla seridir, bu yüzden iki uçta zıt işaretle görünür:", // Over a short length (much less than a wavelength) the two parts add by superposition. The capacitive current divides between both ends with the same sign; the magnetically induced voltage is in series with the victim, so it appears with opposite signs at the two ends:
+  "x4jhrs": "Kapasitif kuplaj kurbanın empedansıyla artar, endüktif artmaz: yüksek empedanslı devreler elektrik alanlarını, düşük empedanslılar manyetik alanları toplar. Gürültüyü izlerken kurbanın empedansını değiştirmek hangisine sahip olduğunuzu söyler.", // Capacitive coupling grows with the victim's impedance, inductive coupling does not: high-impedance circuits pick up electric fields, low-impedance circuits magnetic ones. Varying the victim's impedance while watching the noise tells you which one you have.
+  "1yq09kb": "Birim uzunluk başına kuplaj", // Coupling per length
+  "1vdpl95": "Kapasitans, serbest uzaydaki iki telinkidir ve yalıtımın geçirgenliğiyle ölçeklenir; karşılıklı endüktans, dönüş akımını taşıyan bir toprak düzlemi üzerindeki iki iletkeninkidir (Ek D.5). Grafik Şekil 10.4'ü yeniden üretir: ikisi de aralık büyüdükçe dik düşer, iletkenler düzleme yakınken endüktans daha hızlı.", // The capacitance is that of two wires in free space, scaled by the permittivity of the insulation; the mutual inductance is that of two conductors over a ground plane that carries the return current (App. D.5). The chart reproduces Fig. 10.4: both fall steeply as the spacing grows, the inductance faster when the conductors are close to the plane.
+  "19y3q4r": "Aralık, düzlem üzerindeki yüksekliğe göre büyük olduğunda en iyi çalışır: D'yi h'den 2h'ye iki katına çıkarmak M'yi yarıdan fazla düşürür.", // Spacing works best when it is large compared with the height over the plane: doubling D from h to 2h cuts M by more than half.
+  "mfmska": "Her dönüşü sinyaline yakın getirin: kablonun veya yolların altındaki bir toprak düzlemi hepsinin M'sini birden düşürür.", // Bring every return close to its signal: a ground plane under the cable or tracks lowers M for all of them at once.
+  "1m9ljvv": "Kenarları yapabildiğiniz yerde yavaşlatın. İki kuplaj türü de dV/dt veya dI/dt ile ölçeklenir.", // Slow the edges where you can. Both kinds of coupling scale with dV/dt or dI/dt.
+  "mon3or": "Düşük empedanslı bir kurban (sonlandırılmış, tamponlanmış) kapasitif kuplajdan güvendedir; yüksek empedanslı olan (sensör girişleri, reset ve enable hatları) ekranlama veya girişte filtre gerektirir.", // A low-impedance victim (terminated, buffered) is safe from capacitive coupling; a high-impedance one (sensor inputs, reset and enable lines) needs screening or a filter at the input.
+  "yjm6pz": "Gürültülü ve hassas devrelerin toprak dönüşlerini ayrı tutun, tek noktada birleştirin: birkaç cm'lik ortak bir yol onlarca nH'dir.", // Keep separate ground returns for noisy and quiet circuits, joined at one point: a shared track of a few cm has tens of nH.
+  "rniomm": "Bu, kitabın düşük frekans modelidir: kuplajlı uzunluk kablodaki dalga boyunun onda birinin epey altında kaldıkça geçerlidir (frekans grafiğindeki gölgeli bant). Bunun üzerinde hatlar rezonansa girer ve kuplaj tepe ve sıfırlarla bir maksimuma ulaşır (Şekil 10.6); orada bir iletim hattı çözücüsü kullanın. Zaman grafiği doğrusal bir kenar varsayar: kuplajlı gerilim kenar süresince bir darbedir.", // This is the book's low-frequency model: valid while the coupled length is well below a tenth of a wavelength in the cable (the shaded band in the frequency chart). Above that the lines resonate and the coupling reaches a maximum with peaks and nulls (Fig. 10.6); use a transmission-line solver there. The time chart assumes a linear edge: the coupled voltage is a pulse for the duration of the edge.
+  "37h33i": "Kitap: 10.1.1 (iletim yoluyla, manyetik ve elektrik kuplaj, Denk. 10.1–10.3), 10.1.1.5 (aralık, Şekil 10.4), 10.1.2.1 (dağıtılmış kuplaj, Denk. 10.4–10.8), Ek D.5.1–D.5.2 (kapasitans ve endüktans).", // Book: 10.1.1 (conducted, magnetic and electric coupling, eqs. 10.1–10.3), 10.1.1.5 (spacing, Fig. 10.4), 10.1.2.1 (distributed coupling, eqs. 10.4–10.8), App. D.5.1–D.5.2 (capacitance and inductance).
+  "11a2jeb": "Toprak düzlemi üzerindeki kaynak ve kurban iletkenlerin kesiti", // Cross-section of the source and victim conductors over the ground plane
+  "19bof44": "Toprak düzlemi (dönüş yolu)", // Ground plane (return path)
+  "5mm7rp": "Kurban", // Victim
+  "x111g2": "İki iletkenin kesiti (oranlar aşırı olduğunda ölçekli değil)", // The cross-section of the two conductors (not to scale when the ratios are extreme)
+  "a1dhes": "Kaynak kenarı (ölçekli; hatta #)", // Source edge (scaled; # on the line)
+  "1yj16i5": "Yakın uç karışması", // Near-end crosstalk
+  "11j9xac": "Uzak uç karışması", // Far-end crosstalk
+  "5yhb4o": "Kaynak hattına göre karışma [dB]", // Crosstalk relative to the source line [dB]
+  "1hl912a": "Yakın uç", // Near end
+  "188ea3b": "Uzak uç", // Far end
+  "1sioh65": "Kapasitif kısım", // Capacitive part
+  "lhd57h": "Endüktif kısım (yakın uç)", // Inductive part (near end)
+  "4pwyg1": "Aralık D [m]", // Spacing D [m]
+  "3gmnyx": "cm başına: C [pF] · M [nH]", // Per cm: C [pF] · M [nH]
+  "1xvsd9s": "Karşılıklı kapasitans [pF/cm]", // Mutual capacitance [pF/cm]
+  "9dz0ek": "Karşılıklı endüktans [nH/cm]", // Mutual inductance [nH/cm]
+  "uao2vo": "kenarın % #'i, # boyunca; kapasitif # + endüktif #", // # % of the edge, for #; capacitive # + inductive #
+  "1x7hue1": "kenarın % #'i; endüktif kısım burada çıkarılır", // # % of the edge; the inductive part subtracts here
+  "wfld64": "Kuplaj kapasitansı", // Coupling capacitance
+  "1a2qabu": "# pF/m; I = C·dV/dt = #", // # pF/m; I = C·dV/dt = #
+  "vk0a47": "Karşılıklı endüktans", // Mutual inductance
+  "1rvwwet": "# nH/cm; V = M·dI/dt = #", // # nH/cm; V = M·dI/dt = #
+  "ed00xo": "Baskın kuplaj", // Dominant coupling
+  "1jc36wd": "kurbanın empedansını düşürün, ekranlayın veya aralığı artırın", // lower the victim impedance, screen it, or increase the spacing
+  "1g93juw": "kapasitif", // capacitive
+  "ox029d": "Ortak toprak bağlantısı", // Shared ground connection
+  "15qvjqr": "L = # nH, V = L·dI/dt, #'de # ile", // L = # nH, V = L·dI/dt with # in #
+  "1h2kcqb": "Düşük frekans modeli geçerli", // Low-frequency model holds up to
+  "ojf2u5": "kuplajlı uzunluk orada λ/#; kenar içeriği yaklaşık #'e ulaşır", // the coupled length is λ/# there; edge content reaches about #
+  "y3lzlk": "dönüş yollarını yaklaştırın (bir toprak düzlemi) veya aralığı artırın", // bring the return paths closer (a ground plane), or increase the spacing
+  "bmznl8": "endüktif", // inductive
+  "nn1yn4": "Ferritler ve ortak mod bobinleri", // Ferrites and common-mode chokes
+  "1b6f5ld": "Ferritler", // Ferrites
+  "18622z1": "Kelepçe ferritin veya ortak mod bobininin, kablonun kaynak ve yük empedansları arasında empedans bölücü olarak frekansa karşı zayıflatması.", // Attenuation of a clip-on ferrite or a common-mode choke as an impedance divider between the source and load impedances of the cable, against frequency.
+  "xnoig8": "Ferrit yalnızca bir şeye karşı çalışır: seriye birkaç yüz ohm ekler, bu yüzden düşük empedanslı bir devrede iyi, yüksek empedanslıda neredeyse hiç zayıflatmaz.", // A ferrite only works against something: it adds a few hundred ohms in series, so it attenuates well in a low-impedance circuit and hardly at all in a high-impedance one.
+  "bvqo3k": "Bileşen", // Component
+  "1ygzi5f": "Ferrit kılıf veya boncuk", // Ferrite sleeve or bead
+  "19vbxzw": "Ortak mod bobini", // Common-mode choke
+  "bfkwcj": "Ferrit: tepedeki empedans (veri sayfası, tek sarım)", // Ferrite: impedance at its peak (datasheet, one turn)
+  "m0v68f": "Ferrit: çekirdekten geçen sarım", // Ferrite: turns through the core
+  "8cyug0": "Bobin: ortak mod endüktansı", // Choke: common-mode inductance
+  "tdwlqa": "Bobin: öz rezonansındaki Q", // Choke: Q at its self-resonance
+  "9eqali": "Tepenin frekansı (öz rezonans)", // Frequency of the peak (self-resonance)
+  "181amv": "Kaynak empedansı (ortak mod)", // Source impedance (common mode)
+  "hj7a76": "Yük empedansı (ortak mod)", // Load impedance (common mode)
+  "1mia31c": "Kitap Denk. 13.2: 10 Ω arasında 100 Ω", // Book eq. 13.2: 100 Ω between 10 Ω
+  "1o8e6b7": "Kitap Denk. 13.3: 150 Ω kabloda 100 Ω", // Book eq. 13.3: 100 Ω on a 150 Ω cable
+  "1fflrh1": "Kelepçe ferrit, iki sarım, bir kabloda", // Clip-on ferrite, two turns, on a cable
+  "1c8r151": "Filtre kondansatörünün yanında ferrit (düşük kaynak empedansı)", // Ferrite next to a filter capacitor (low source impedance)
+  "elpc5z": "Şebeke ortak mod bobini 2 × 4,7 mH", // Mains common-mode choke 2 × 4.7 mH
+  "dr9ncn": "Bir empedans bölücü", // An impedance divider
+  "203l4a": "Bir kablodaki ortak mod akımı için ferrit, kaynak empedansı Z<sub>S</sub> ile yük empedansı Z<sub>L</sub> arasında seri bir empedanstır. Etkisi, onunla ve onsuz akımın oranıdır:", // For common-mode current on a cable, a ferrite is an impedance in series between the source impedance Z<sub>S</sub> and the load impedance Z<sub>L</sub>. What it does is the ratio of the current with and without it:
+  "108oyc2": "İki 10 Ω empedans arasında 100 Ω 15,6 dB, iki 150 Ω arasında yalnızca 2,5 dB verir. Uzak ucunu bilmediğiniz bir kablo için 150 Ω, ortak mod empedansının olağan ortalamasıdır; açık bir uçtan çeyrek dalga boyu uzakta birkaç ohm'a düşebilir ve ferrit orada çok daha iyi çalışır.", // 100 Ω between two 10 Ω impedances gives 15.6 dB; between two 150 Ω impedances only 2.5 dB. For a cable whose far end you do not know, 150 Ω is the usual average for its common-mode impedance; a quarter wavelength from an open end it can drop to a few ohms, and the ferrite works much better there.
+  "dskc2b": "Bileşen", // The component
+  "1xcvc8h": "İkisi de paralel R, L ve C olarak modellenir. Ferrit kılıf kayıplıdır (Q = 0,5): empedansı frekansla artar, geniş tepesinde dirençseldir ve üstünde yavaşça düşer. N sarım empedansını N² ile çarpar ve sargı kapasitansı kaldığı için tepeyi yaklaşık N kat aşağı kaydırır. Ortak mod bobininin endüktansı çok daha büyük, öz rezonansı daha keskindir ve üstünde bir kondansatördür: düşük frekansta çalışır, rezonansının üstünde çalışmayı bırakır.", // Both are modelled as a parallel R, L and C. A ferrite sleeve is lossy (Q = 0.5): its impedance rises with frequency, is resistive at its broad peak, and falls slowly above it. N turns multiply its impedance by N² and move the peak down by about N, because the winding capacitance stays. A common-mode choke has a much larger inductance, a sharper self-resonance and above it is a capacitor: it works at low frequency and stops working above its resonance.
+  "19kfyhy": "Ferriti empedansın düşük olduğu yere koyun: toprağa giden bir filtre kondansatörünün hemen yanına veya ekranın kasaya bağlantısının yanına.", // Put the ferrite where the impedance is low: right next to a filter capacitor to ground, or next to the screen's bond to the case.
+  "1lowmz7": "Açık bir kablodaki kelepçe ferritten 6–10 dB, kablonun düşük empedanslı olduğu frekanslarda 20 dB'e kadar bekleyin.", // Expect 6–10 dB from a clip-on ferrite on an open cable, up to 20 dB at the frequencies where the cable is a low impedance.
+  "9m7ouv": "Malzemeyi frekans bandına göre seçin: empedans tepesi sorunlu frekansınızın üstünde olmalıdır.", // Choose the material by the frequency band: the impedance peak should sit on your problem frequency.
+  "ye0k4p": "Büyük DC veya düşük frekanslı akımlar çekirdeği doyurur; ortak mod bobini istenen akım için bunu önler, çünkü gidiş ve dönüş akıları birbirini götürür.", // Large DC or low-frequency currents saturate the core; a common-mode choke avoids this for the wanted current, because its go and return flux cancel.
+  "1x4sv7b": "Öz rezonansının üstünde bobin bir kondansatördür: VHF aralığı için bir ferrit veya ikinci, daha küçük bir bobin ekleyin.", // Above its self-resonance a choke is a capacitor: add a ferrite or a second, smaller choke for the VHF range.
+  "vw0t60": "Gerçek ferrit eğrileri malzemenin karmaşık geçirgenliğinden gelir; paralel RLC tepeyi ve genel eğimi tutturan bir yaklaşımdır. Önemli olduğu yerde veri sayfası eğrisini kullanın. Kaynak ve yük empedansları burada dirençseldir; gerçek bir kablonun ortak mod empedansı frekans ve uzunlukla değişir.", // Real ferrite curves are set by the material's complex permeability; the parallel RLC is an approximation that matches the peak and the general slope. Use the datasheet curve where it matters. The source and load impedances here are resistive; a real cable's common-mode impedance varies with frequency and length.
+  "13jun26": "Kitap: 13.1.3.2 (ferritler, Şekil 13.20, Denk. 13.2–13.3, Şekil 13.21), 13.2.3 (şebeke filtresi, ortak mod bobini).", // Book: 13.1.3.2 (ferrites, Fig. 13.20, eqs. 13.2–13.3, Fig. 13.21), 13.2.3 (mains filter, common-mode choke).
+  "2tas5x": "Eşdeğer devre: empedansıyla ortak mod kaynağı, seri ferrit ve yük empedansı", // Equivalent circuit: the common-mode source with its impedance, the ferrite in series, and the load impedance
+  "18hcdvc": "Ferrit", // Ferrite
+  "1pttncg": "Empedans [Ω]", // Impedance [Ω]
+  "1hsa9k9": "R (kayıp)", // R (loss)
+  "1icffs4": "|X| (reaktans)", // |X| (reactance)
+  "1y128h4": "Devreniz: # ve #", // Your circuit: # and #
+  "1g4pjr1": "iki tarafta #", // # both sides
+  "1qy75ab": "iki tarafta # (açık kablo)", // # both sides (open cable)
+  "12n8srb": "Zayıflatma", // Attenuation
+  "6se3yq": "#'de, # ile # arasında", // at #, between # and #
+  "1v12f4": "Bileşenin empedansı", // Impedance of the component
+  "gwwqzf": "#'de R #, X #", // R #, X # at #
+  "4yvjju": "Tepe empedansı", // Peak impedance
+  "129yvqb": "#'de; # sarım: × #", // at #; # turns: × #
+  "coefgj": "# devrede", // In a # circuit
+  "1hwvkl7": "bir filtre kondansatörünün veya ekran bağlantısının yanında", // next to a filter capacitor or a screen bond
+  "wsofzs": "Açık kabloda (#)", // On an open cable (#)
+  "oqir1i": "olağan ortalama ortak mod empedansı", // the usual average common-mode impedance
+  "1y80ae4": "#'de; üstünde # pF'lık bir kondansatör", // at #; a capacitor of # pF above it
+  "1gii5um": "#'de; üstünde # fF'lık bir kondansatör", // at #; a capacitor of # fF above it
+  "vhbyx5": "Şebeke girişi: kaçak akım ve kırpışma", // Mains port: leakage and flicker
+  "11mijt8": "Şebeke girişi", // Mains port
+  "23fik": "Bir şebeke filtresindeki Y kondansatörlerinin toprak kaçak akımı güvenlik sınırlarına karşı ve izin verilen en büyük Y kondansatörü; bir ani kalkış akımının gerilim değişimi EN 61000-3-3 kırpışma sınırlarına karşı.", // Earth leakage current of the Y capacitors in a mains filter against the safety limits and the largest Y capacitor allowed; the voltage change of an inrush current against the flicker limits of EN 61000-3-3.
+  "1qjiufp": "Şebeke girişinde erken kontrol edilmesi kolay iki sınır: bir filtrenin gerektirdiği Y kondansatörleri koruma toprağına akım kaçırır ve büyük bir ani kalkış akımı besleme gerilimini kırpışma testini geçemeyecek kadar düşürür.", // Two limits at the mains inlet that are easy to check early: the Y capacitors that a filter needs leak current into the protective earth, and a large inrush current dips the supply voltage enough to fail the flicker test.
+  "13oz29t": "Şebeke", // Mains
+  "11xa6g0": "En yüksek besleme gerilimi", // Highest supply voltage
+  "yyggip": "Toprak kaçağı", // Earth leakage
+  "tshywr": "Şebeke frekansı", // Mains frequency
+  "1t96u47": "Y kondansatörü, faz-toprak", // Y capacitor, line to earth
+  "x69xxq": "Birlikte kaçıran kondansatörler", // Capacitors that leak together
+  "2szhxr": "Bir (normal: nötr toprağa yakın)", // One (normal: the neutral is near earth)
+  "1loekme": "İkisi paralel (arıza: nötr açık)", // Both in parallel (fault: neutral open)
+  "1914rlc": "Diğer kaçak (bastırıcılar, kaçak kapasitans)", // Other leakage (suppressors, stray capacitance)
+  "1bb23n5": "Sınıf II (EN 60335-1): 0,25 mA", // Class II (EN 60335-1): 0.25 mA
+  "1er2hyb": "EN 61010-1, normal koşul: 0,5 mA", // EN 61010-1, normal condition: 0.5 mA
+  "qg7x9q": "Sınıf I taşınabilir (EN 60335-1): 0,75 mA", // Class I portable (EN 60335-1): 0.75 mA
+  "m8fpae": "Sınıf I sabit: 3,5 mA", // Class I stationary: 3.5 mA
+  "1595n5r": "Tıbbi, tipik: 0,1 mA", // Medical, typical: 0.1 mA
+  "1oy2zwu": "Besleme", // Supply
+  "1g43yo1": "Ani kalkış akımı ve kırpışma", // Inrush and flicker
+  "9zzcap": "Tek faz: 0,4 + j0,25 Ω", // Single phase: 0.4 + j0.25 Ω
+  "1tfyjeu": "Üç faz: faz başına 0,24 + j0,15 Ω", // Three phase: 0.24 + j0.15 Ω per phase
+  "p86hu": "Anma gerilimi (faz-nötr)", // Nominal voltage (line to neutral)
+  "ap6tg1": "Ani kalkış akımı, ilk yarım periyot (etkin)", // Inrush current, first half-period (rms)
+  "kla4o9": "Ani akımdan sonraki sürekli akım (etkin)", // Steady current after the inrush (rms)
+  "1e6behl": "Ani akımın sönüm zaman sabiti", // Decay time constant of the inrush
+  "18y82r7": "Ani akımın güç faktörü", // Power factor of the inrush current
+  "1l5hjxb": "dmax sınırı", // Limit for dmax
+  "124lf24": "Genel: dmax % 4", // General: dmax 4 %
+  "meivom": "Elle anahtarlanan veya günde ikiden az: % 6", // Switched manually or less than twice a day: 6 %
+  "1sx4ewl": "Kullanımda başında biri var: % 7", // Attended while in use: 7 %
+  "js1gf3": "Kitap: 0,75 mA sınırı, 250 V, 50 Hz", // Book: 0.75 mA limit, 250 V, 50 Hz
+  "b6tlf9": "Kitap Denk. 8.1: tek fazda 23 A ani akım", // Book eq. 8.1: 23 A inrush on a single phase
+  "wfdjsi": "NTC'li anahtarlamalı güç kaynağı: 40 A tepe, hızlı sönüm", // Switch-mode supply with an NTC: 40 A peak, fast decay
+  "4ilpfp": "Motor kalkışı: 30 A, yavaş sönüm, cos φ 0,5", // Motor start: 30 A, slow decay, cos φ 0.5
+  "1o68o6e": "Tıbbi: iki 1 nF Y kondansatörü, nötr açık", // Medical: two 1 nF Y capacitors, neutral open
+  "1sri14b": "Y kondansatörlerinin toprak kaçağı", // Earth leakage of the Y capacitors
+  "9t8cod": "Bir şebeke filtresinin ortak mod kondansatörleri C<sub>Y</sub> besleme hatlarını koruma toprağına bağlar, bu yüzden toprak iletkeninden sürekli şebeke frekansında akım akar. En yüksek besleme gerilimi ve % 20 kondansatör toleransıyla:", // The common-mode capacitors C<sub>Y</sub> of a mains filter connect the supply lines to the protective earth, so mains-frequency current flows in the earth conductor continuously. With the maximum supply voltage and the 20 % capacitor tolerance:
+  "1fvd7f0": "Normal kullanımda yalnızca faz iletkenindeki kondansatör tam gerilimi görür; nötr açıkken ikisi paralel kaçırır. Bastırıcılar gibi toprağa giden her başka yol toplama eklenir. Sınırlar güvenlik standardına, koruma sınıfına ve cihazın kullanımına bağlıdır; liste kitabın değerlerini içerir, bu yüzden size uygulanan standart baskısını kontrol edin.", // In normal use only the capacitor on the line conductor sees the full voltage; with the neutral open, both leak in parallel. Any other path to earth, such as transient suppressors, adds to the total. The limits depend on the safety standard, the protection class and the use of the apparatus; the list holds the book's values, so check the edition of the standard that applies to you.
+  "1qlux8a": "Ani akımdan gerilim değişimi", // Voltage change from inrush
+  "ftir4n": "EN 61000-3-3, etkin gerilimin bağıl değişimini d(t) yarım periyot yarım periyot bir referans empedans üzerinde ölçer (tek faz için 0,4 + j0,25 Ω, Şekil 8.3). Sınırlar: kalıcı değişim d<sub>c</sub> ≤ % 3,3, en büyük değişim d<sub>max</sub> ≤ % 4 (bazı durumlarda % 6 veya % 7) ve d(t) en fazla 500 ms boyunca % 3,3'ün üzerinde.", // EN 61000-3-3 measures the relative change d(t) of the rms voltage, half-period by half-period, across a reference impedance (0.4 + j0.25 Ω for a single phase, Fig. 8.3). Limits: steady change d<sub>c</sub> ≤ 3.3 %, maximum change d<sub>max</sub> ≤ 4 % (6 % or 7 % in some cases), and d(t) above 3.3 % for no more than 500 ms.
+  "1c2s2fd": "Ani akım, ilk yarım periyottaki değerinden sürekli akıma üstel olarak sönen bir akım olarak modellenir. Kitabın kaba kontrolü (Denk. 8.1) reaktansı yok sayar: ani akımınız 23 A'in çok altındaysa d<sub>max</sub> için endişelenmeniz gerekmez.", // The inrush is modelled as decaying exponentially from its first half-period value to the steady current. The book's rough check (eq. 8.1) ignores the reactance: if your inrush is nowhere near 23 A you need not worry about d<sub>max</sub>.
+  "1ddpscp": "Ortak mod zayıflatmasının çoğu C<sub>Y</sub>'den değil bobinden gelmelidir: kaçak akım sınırı C<sub>Y</sub>'yi birkaç nF ile sınırlar, bu da yalnızca 15–20 dB verir.", // Most of the common-mode attenuation should come from the choke, not from C<sub>Y</sub>: the leakage limit caps C<sub>Y</sub> at a few nF, which gives only 15–20 dB.
+  "xrm3nr": "Tıbbi cihazlar ve Sınıf II en sıkı sınırlara sahiptir; orada ikinci bir bobin katı çoğu zaman daha fazla C<sub>Y</sub>'den ucuzdur.", // Medical and Class II equipment have the tightest limits; there a second choke stage is often cheaper than more C<sub>Y</sub>.
+  "1njsas9": "Bir NTC termistör, bir rölenin kısa devre ettiği bir direnç veya aktif yumuşak yolverme ani akımı kırpışma sınırının altında tutar.", // An NTC thermistor, a resistor shorted by a relay, or an active soft start keeps the inrush below the flicker limit.
+  "1qkucdb": "dmax ilk yarım periyot tarafından belirlenir: hızlı sönüm yardımcı olmaz, yalnızca daha düşük bir tepe olur.", // dmax is set by the first half-period: a fast decay does not help it, only a lower peak does.
+  "19wmkep": "Bu, d<sub>c</sub>, d<sub>max</sub> ve % 3,3 üzerindeki süreyi kontrol eder. Tekrarlanan değişimlerin kısa süreli kırpışması P<sub>st</sub> bir kırpışma ölçer (IEC 61000-4-15) gerektirir ve burada hesaplanmaz. Kaçak akım sınırları tipik değerlerdir; dokunma akımı düz bir kondansatör akımı olarak değil, IEC 60990 ağıyla ölçülür.", // This checks d<sub>c</sub>, d<sub>max</sub> and the time above 3.3 %. The short-term flicker P<sub>st</sub> of repeated changes needs a flickermeter (IEC 61000-4-15) and is not calculated here. Leakage limits are typical values; touch current is measured with the network of IEC 60990, not as a plain capacitor current.
+  "w3soay": "Kitap: 13.2.3.3 (güvenlik, Denk. 13.4, Tablo 13.1), 8.1.4 (kırpışma, Şekil 8.3, Denk. 8.1). Standartlar: EN 61000-3-3, EN 60335-1, EN 61010-1, IEC 62368-1.", // Book: 13.2.3.3 (safety considerations, eq. 13.4, Table 13.1), 8.1.4 (flicker, Fig. 8.3, eq. 8.1). Standards: EN 61000-3-3, EN 60335-1, EN 61010-1, IEC 62368-1.
+  "ser81o": "#, #'de kaçak", // Leakage at #, #
+  "1e1nhxp": "sınır #", // limit #
+  "vyf66h": "Y kondansatörü, her biri [F]", // Y capacitor, each [F]
+  "52en3f": "Toprak kaçak akımı [A]", // Earth leakage current [A]
+  "3qm3x6": "dmax sınırı % #", // dmax limit # %
+  "9g9fkn": "Bağıl gerilim değişimi d(t) [%]", // Relative voltage change d(t) [%]
+  "rv76r8": "d(t), yarım periyot başına", // d(t), per half-period
+  "azp30": "Toprak kaçak akımı", // Earth leakage current
+  "72szub": "sınır #; karşılanıyor", // limit #; meets it
+  "9rhf44": "İzin verilen en büyük Y kondansatörü", // Largest Y capacitor allowed
+  "1gnw3om": "altındaki en yakın standart değer: # nF", // nearest standard value below: # nF
+  "1yc9udl": "En büyük gerilim değişimi dmax", // Maximum voltage change dmax
+  "r440uo": "sınır % #; bunu karşılayan en büyük ani akım #", // limit # %; the largest inrush that meets it is #
+  "14ttqd6": "Kalıcı değişim dc", // Steady change dc
+  "11c5yly": "sınır % #", // limit # %
+  "143t7az": "% # üzerindeki süre", // Time above # %
+  "1s9d2ep": "Etkin besleme empedansı", // Effective supply impedance
+  "6rtear": "# güç faktöründe R cos φ + X sin φ", // R cos φ + X sin φ at power factor #
+  "1s8kjfc": "sınır #; çok yüksek", // limit #; too high
+  "8ab0wg": "altındaki en yakın standart değer: # pF", // nearest standard value below: # pF
+  "c130n9": "Koaksiyel: ekranın iç çapı", // Coax: inner diameter of the screen
+  "1vkh3fh": "Küre: yarıçap (kabaca bir soğutucu veya düğme)", // Sphere: radius (a heat sink or a knob, roughly)
+  "1dh00u6": "Kitap: 11.2.1 (yol empedansı, Denk. 11.2), 11.2.2 (toprak düzlemi, Denk. 11.3, 11.4), Ek D.5.1 (kapasitans), D.5.2 (endüktans), D.5.3 (yayılma gecikmesi ve empedans). Yolun öz endüktansı: F. W. Grover, Inductance Calculations.", // Book: 11.2.1 (track impedance, eq. 11.2), 11.2.2 (ground plane, eqs. 11.3, 11.4), App. D.5.1 (capacitance), D.5.2 (inductance), D.5.3 (propagation delay and impedance). Track self-inductance: F. W. Grover, Inductance Calculations.
+  "r1ojlo": "Kapasitans (Ek D.#)", // Capacitance (App. D.#)
+  "6fskui": "İki tel, d ve D aralıklı", // Two wires, d and D apart
+  "yjulvq": "Düzlem üzerinde yol (plakalar, saçaksız)", // Track over the plane (plates, no fringing)
+  "1akuom": "Koaksiyel, iç d, ekran", // Coax, inner d, screen
+  "7bwqrs": "Küre, uzayda tek başına", // Sphere, alone in space
+  "1hnpg3": "İletken uzunluğu boyunca, εr = # ile. ε₀ = # pF/cm; r cm yarıçaplı bir kürenin yaklaşık #·r pF'ı vardır.", // Over the conductor length, with εr = #. ε₀ = # pF/cm; a sphere of radius r cm has about #·r pF.
+  "1p1jfdc": "ESD, burst ve surge", // ESD, burst and surge
+  "g5yaqy": "Geçici olaylar", // Transients
+  "xt2f49": "IEC 61000-4-2, -4-4 ve -4-5'in ESD, hızlı geçici burst ve surge test darbeleri: tepe akımı, yükselme süresi, di/dt, enerji ve spektrum ile akım yollarının yanındaki bir halkada indükledikleri gerilim.", // The ESD, fast-transient burst and surge test pulses of IEC 61000-4-2, -4-4 and -4-5: peak current, rise time, di/dt, energy and spectrum, and the voltage they induce in a loop next to their current path.
+  "k6m0tr": "Bir bağışıklık testi ürününüzün içine veya üzerine bir yerden hızlı, büyük bir akım enjekte eder. Yolunun yanındaki devre halkalarında ne kadar gerilim oluşacağını büyüklüğü değil değişim hızı belirler.", // An immunity test injects a fast, large current somewhere in or on your product. Its rate of change, not its size, decides how much voltage appears in the circuit loops next to its path.
+  "rb3lpz": "Bağışıklık", // Immunity
+  "zzjq3s": "Test darbesi", // Test pulse
+  "sdftxm": "ESD (IEC 61000-4-2)", // ESD (IEC 61000-4-2)
+  "nxku1": "Burst, EFT (IEC 61000-4-4)", // Burst, EFT (IEC 61000-4-4)
+  "7halbj": "Surge (IEC 61000-4-5)", // Surge (IEC 61000-4-5)
+  "132ufwv": "Test seviyesi (şarj veya açık devre gerilimi)", // Test level (charge or open-circuit voltage)
+  "1wshdw4": "Surge: kuplaj", // Surge: coupling
+  "4uvhxp": "Hat-hat: 2 Ω", // Line to line: 2 Ω
+  "6epkj2": "Hat-toprak: 12 Ω", // Line to earth: 12 Ω
+  "or4n21": "Sinyal hatları: 42 Ω", // Signal lines: 42 Ω
+  "bru1yz": "Akım yolundan halkaya uzaklık", // Distance from the current path to the loop
+  "1psiocl": "Kurban halka", // Victim loop
+  "17n1oaj": "Halka genişliği (akım yolundan uzağa)", // Loop width (away from the current path)
+  "1exv8hq": "Halka uzunluğu (akım yolu boyunca)", // Loop length (along the current path)
+  "1em0fwx": "ESD temas, 4 kV (seviye 2), 2 × 5 cm halkadan 5 cm", // ESD contact, 4 kV (level 2), 5 cm from a 2 × 5 cm loop
+  "bbtesd": "ESD temas, 8 kV (seviye 4), bir PCB yol halkasından 1 cm", // ESD contact, 8 kV (level 4), 1 cm from a PCB trace loop
+  "117ahqe": "Güç portunda burst, 2 kV (seviye 3)", // Burst on a power port, 2 kV (level 3)
+  "1iz70r0": "Surge hat-toprak, 12 Ω üzerinden 2 kV", // Surge line to earth, 2 kV through 12 Ω
+  "emwxic": "Surge hat-hat, 2 Ω üzerinden 1 kV", // Surge line to line, 1 kV through 2 Ω
+  "18ymhyt": "Standart darbeler", // The standard pulses
+  "yqt6tz": "<b>ESD</b> (IEC 61000-4-2): test gerilimine şarj edilmiş 150 pF'lık bir kondansatör 330 Ω üzerinden ürüne boşalır. 2 Ω'luk hedefe temas boşalma akımı standardın formülüyle tanımlıdır: tepede kV başına 3,75 A, 0,8 ns'de yükselme, 30 ns'de kV başına 2 A ve 60 ns'de kV başına 1 A.", // <b>ESD</b> (IEC 61000-4-2): a 150 pF capacitor charged to the test voltage discharges through 330 Ω into the product. The contact-discharge current into the 2 Ω target is defined by the standard's formula: 3.75 A per kV at the peak, rising in 0.8 ns, 2 A per kV at 30 ns and 1 A per kV at 60 ns.
+  "xg2ar6": "τ₁ = 1,1 ns, τ₂ = 2 ns, τ₃ = 12 ns, τ₄ = 37 ns, I₁ = 16,6 A, I₂ = 9,3 A, n = 1,8 ile.", // with τ₁ = 1.1 ns, τ₂ = 2 ns, τ₃ = 12 ns, τ₄ = 37 ns, I₁ = 16.6 A, I₂ = 9.3 A, n = 1.8.
+  "oa46u8": "<b>Burst</b> (IEC 61000-4-4): 50 Ω'luk bir üreteçten 5 ns yükselme ve 50 ns süreli darbeler, her 300 ms'de 15 ms'lik paketler halinde (5 kHz'de 75 darbe). 50 Ω'luk bir yükte tepe, açık devre test geriliminin yarısıdır.", // <b>Burst</b> (IEC 61000-4-4): pulses of 5 ns rise and 50 ns duration from a 50 Ω generator, in bursts of 15 ms (75 pulses at 5 kHz) every 300 ms. Into a 50 Ω load the peak is half the open-circuit test voltage.
+  "tvx0xr": "<b>Surge</b> (IEC 61000-4-5): kombinasyon dalga üreteci etkin 2 Ω'dan açık devrede 1,2/50 µs, kısa devrede 8/20 µs verir. Hat-toprak kuplajı 10 Ω ekler (toplam 12 Ω), sinyal hatları 40 Ω (42 Ω). Daha yüksek empedanslar için 8/20 µs şekli korunur, bu bir yaklaşımdır.", // <b>Surge</b> (IEC 61000-4-5): the combination wave generator gives 1.2/50 µs open circuit and 8/20 µs short circuit from an effective 2 Ω. Line-to-earth coupling adds 10 Ω (12 Ω in all), signal lines 40 Ω (42 Ω). The 8/20 µs shape is kept for the higher impedances, which is approximate.
+  "yjc4bq": "Burst ve surge şekilleri burada standartların cephe ve yarı değer sürelerine uydurulmuştur; surge gerilim sabitleri standardın kendi değerleri olarak çıkar (τ₁ = 0,407 µs, τ₂ = 68,2 µs).", // Burst and surge shapes here are fitted to the standards' front and half-value times; the surge voltage constants come out as the standard's own (τ₁ = 0.407 µs, τ₂ = 68.2 µs).
+  "6fa7xx": "Enerji", // Energy
+  "qh1pe0": "Şekil 10.22'deki gibi enerji, bir referans yüke verilen enerjidir: ESD için 2 Ω'luk hedef, burst için 50 Ω ve surge için açık devre geriliminin ve kısa devre akımının yarısını alan uyumlu bir yük. Ürününüzdeki gerçek enerji empedansına bağlıdır.", // As in Fig. 10.22, the energy is that delivered into a reference load: the 2 Ω target for ESD, 50 Ω for the burst, and a matched load for the surge, which receives half the open-circuit voltage and half the short-circuit current. The real energy in your product depends on its impedance.
+  "1pdpyth": "İndüklenen gerilim", // Induced voltage
+  "1lym64g": "Akım yolu uzun düz bir iletkendir (bir toprak şeridi, şasi kenarı, bir kablo) ve kurban aynı düzlemde dikdörtgen bir halkadır. Gerilim akımın türevini izler: birkaç amperlik bir ESD darbesi bin amperlik bir surge'den fazla indükler, çünkü bin kat hızlı yükselir.", // The current path is a long straight conductor (a ground strap, the chassis edge, a cable) and the victim a rectangular loop in the same plane. The voltage follows the derivative of the current: an ESD pulse of a few amps induces more than a surge of a thousand, because it rises a thousand times faster.
+  "8yrri7": "Hassas halkaları (reset, saat, analog girişler) küçük ve test akımlarının yollarından uzak tutun: konnektör gövdeleri, şasi kenarları, toprak şeritleri.", // Keep sensitive loops (reset, clock, analogue inputs) small and away from the paths that test currents take: connector shells, chassis edges, ground straps.
+  "1jx6h5y": "ESD akımına giriş noktasında şasiye giden amaçlı bir yol verin, böylece devreyi geçmez.", // Give the ESD current an intended path to chassis at the point of entry, so it does not cross the circuit.
+  "1q27xlb": "Halkanın altındaki bir toprak düzlemi, alanını yolların düzlem üzerindeki yüksekliğine küçültür.", // A ground plane under the loop shrinks its area to the height of the tracks over the plane.
+  "1yuiip7": "Surge enerjisi portta bir bastırıcı gerektirir; burst ve ESD filtreleme ve yerleşim gerektirir, çünkü enerjileri küçük ama kenarları hızlıdır.", // Surge energy needs a suppressor at the port; burst and ESD need filtering and layout, because their energy is small but their edges are fast.
+  "s4i4if": "ESD hava boşalması standartta bir dalga şekliyle tanımlanmaz; temas formülünü hava boşalması seviyesinde kullanmak yükselme hızını abartır. Gerçek akım yolları sonsuz uzun değildir ve halka onların düzleminde olmayabilir; sonucu verilen geometri için bir üst tahmin olarak alın.", // ESD air discharge is not defined by a waveform in the standard; using the contact formula at the air-discharge level overstates its rise rate. Real current paths are not infinitely long and the loop may not lie in their plane; take the result as an upper estimate for the given geometry.
+  "ntfbvz": "Kitap: 10.3.2 (geçici olaylar, Şekil 10.22), 10.3.3 (ESD, Şekil 10.24), 10.3.4 (LF manyetik alanlar, Denk. 10.14–10.15), Denk. 10.2. Dalga şekilleri: IEC 61000-4-2:2008, IEC 61000-4-4:2012, IEC 61000-4-5:2014.", // Book: 10.3.2 (transients, Fig. 10.22), 10.3.3 (ESD, Fig. 10.24), 10.3.4 (LF magnetic fields, eqs. 10.14–10.15), eq. 10.2. Waveforms: IEC 61000-4-2:2008, IEC 61000-4-4:2012, IEC 61000-4-5:2014.
+  "7ofd2e": "Üstten görünüş: boşalma veya surge akım yolu ve yanındaki kurban halka", // Plan view: the discharge or surge current path and the victim loop beside it
+  "nkw189": "Test akım yolu (i)", // Test current path (i)
+  "8bofyt": "Akım [A]", // Current [A]
+  "4srmjr": "Halkada indüklenen gerilim [V]", // Voltage induced in the loop [V]
+  "1ci1vu2": "V = M·di/dt", // V = M·di/dt
+  "1196skh": "Spektral yoğunluk [dBµA/MHz]", // Spectral density [dBµA/MHz]
+  "1tuh6zb": "ESD", // ESD
+  "1m6b875": "Burst", // Burst
+  "o7v34p": "Surge", // Surge
+  "icaxsf": "Tepe akımı", // Peak current
+  "1lxmyae": "#'de, # hedefe", // at #, into the # target
+  "1mk2bsn": "Yükselme süresi, % #–#", // Rise time, #–# %
+  "1epgqqz": "en dik di/dt #/s", // steepest di/dt #/s
+  "2b6heb": "Halkada indüklenen gerilim", // Voltage induced in the loop
+  "bt1zpm": "M = # nH; en dik noktada V = M·di/dt", // M = # nH; V = M·di/dt at the steepest point
+  "1g6gt5f": "Halkadaki manyetik alan", // Magnetic field at the loop
+  "4t5j6r": "#'de: H = #/m (Denk. #)", // at #: H = #/m (eq. #)
+  "jaob92": "Referans yükteki enerji", // Energy in the reference load
+  "150tb34": "# pF'ta depolanan: # mJ", // stored in the # pF: # mJ
+  "yzx926": "#'de, #'a", // at #, into #
+  "1yix6c2": "darbe başına; burst başına # darbe", // per pulse; # pulses per burst
+  "bcx7d1": "Açık devre gerilimi", // Open-circuit voltage
+  "zr6aio": "#/#; yarısı # üzerinde", // #/#; half of it across #
+  "3mvo97": "#'de, kuplaj empedansı üzerinden kısa devre", // at #, short circuit through the coupling impedance
+  "1e8hq5a": "uyumlu bir yüke (yarım gerilim, yarım akım)", // into a matched load (half voltage, half current)
+  "rghpd4": "#/#; kısa devre akımı #, #/#", // #/#; short-circuit current #, #/#
+  "vgsum4": "# mJ", // # mJ
 };

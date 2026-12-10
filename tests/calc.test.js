@@ -301,6 +301,74 @@ test('Box with a slot, book Fig. 14.3(c): negative SE at 488 and 812 MHz, about 
   assert.ok(ro['Inside the case, through the slot'] !== undefined); near(parse(ro['Lowest case resonance']), 488e6, 3e-3, 'module');
 });
 
+test('Capacitance, D.5.1 and §10.1.1.3: two wires 0.1 in apart, insulated, about 50 pF/m; plates ε0·A/d; a sphere 1.1·r pF', () => {
+  near(E.Ctwin(1e-3, 2.54e-3, 2.8) * 1e12, 50, 0.05); // book: "about 50 pF per metre"
+  near(E.Cplates(1e-4, 1e-2) * 1e12, 0.0885, 1e-3); // 1 cm² at 1 cm
+  near(E.Csphere(0.01) * 1e12, 1.1, 0.02); // r = 1 cm
+  near(E.Ccoax(1, Math.E) * 1e12 / 100, 2 * Math.PI * 0.0885, 1e-3);
+  near(E.Mplane(2e-3, 1e-3) * 1e9 / 100, Math.log(2), 1e-9); // 0.001·ln(1 + (2h/D)²) µH/cm
+});
+
+test('Crosstalk, eqs. 10.4–10.8: the parts add at the near end and subtract at the far end; capacitive coupling grows with the victim impedance', () => {
+  const o = { VL: 1e9, I: 1e7, C: 2e-12, M: 50e-9, RS2: 100, RL2: 1e4 };
+  const x = E.crosstalk(o), IC = 2e-3, VM = 0.5, k = 1 / (100 + 1e4);
+  near(x.ne, (IC * 1e4 + VM) * 100 * k, 1e-12);
+  near(x.fe, (IC * 100 - VM) * 1e4 * k, 1e-12);
+  near(x.ne, x.neC + x.neL, 1e-12);
+  near(x.fe, x.neC + x.feL, 1e-12); // eq. 10.4: VFE(C) = VNE(C)
+  const hi = E.crosstalk({ ...o, RS2: 1000, RL2: 1e5 });
+  assert.ok(hi.neC > 9 * x.neC && Math.abs(hi.neL - x.neL) < 1e-9 * Math.abs(x.neL) + 1e-9, 'electric coupling rises with Z, magnetic does not');
+});
+
+test('Transients: ESD 3.75 A/kV at 0.8 ns rise, 2 A/kV at 30 ns, 1 A/kV at 60 ns; surge 1.2/50 and 8/20 µs; burst 5/50 ns', () => {
+  const s = E.pulseStats(E.transient('esd', 4), 8000);
+  near(s.pk, 15, 0.02); near(s.rise, 0.8e-9, 0.05); near(E.esdI(30e-9, 4), 8, 0.02); near(E.esdI(60e-9, 4), 4, 0.02);
+  const times = (fn, T, lo, hi) => { const N = 40000, t = [], y = []; for (let k = 0; k <= N; k++) { t.push((T * k) / N); y.push(fn((T * k) / N)); }
+    const ip = y.indexOf(Math.max(...y)), up = (lv) => { const k = y.findIndex((q) => q >= lv); return t[k]; }, dn = (lv) => { let k = ip; while (y[k] > lv) k++; return t[k]; };
+    const d = up(hi) - up(lo); return { d, up, dn }; };
+  const v = times(E.surgeV, 100e-6, 0.3, 0.9), T1v = 1.67 * v.d; near(T1v, 1.2e-6, 0.02); near(v.dn(0.5) - (v.up(0.3) - 0.5 * v.d), 50e-6, 0.02);
+  const i = times(E.surgeI, 60e-6, 0.1, 0.9), T1i = 1.25 * i.d; near(T1i, 8e-6, 0.02); near(i.dn(0.5) - (i.up(0.1) - 0.125 * i.d), 20e-6, 0.02);
+  const b = times(E.eftShape, 300e-9, 0.1, 0.9); near(b.d, 5e-9, 0.03); near(b.dn(0.5) - b.up(0.5), 50e-9, 0.02);
+  near(E.pulseStats(E.transient('surge', 2, 2)).pk, 1000, 0.01); // 2 kV through 2 Ω
+  near(E.pulseStats(E.transient('eft', 4)).pk, 40, 0.01); // half of 4 kV into 50 Ω
+});
+
+test('Induced voltage, eqs. 10.2 and 10.14: B = 0.2·I/r µT; V = M·di/dt with M of a loop beside a straight conductor', () => {
+  near(E.Bwire(100, 1) * 1e6, 20, 1e-9);
+  near(E.Mline(0.05, 0.02, 0.05), 2e-7 * 0.05 * Math.log(0.07 / 0.05), 1e-9);
+  const r = h.run('transient', 0, {});
+  const s = E.pulseStats(E.transient('esd', 4)), M = E.Mline(0.05, 0.02, 0.05);
+  near(parse(r.ro['Voltage induced in the loop']), M * s.dmax, 5e-3);
+});
+
+test('Ferrite, eqs. 13.2–13.3: 100 Ω between 10 Ω gives −15.6 dB, between 150 Ω −2.5 dB; at the peak the sleeve is resistive', () => {
+  near(E.ferriteAtt([100, 0], 10, 10), -15.56, 2e-3);
+  near(E.ferriteAtt([100, 0], 150, 150), -2.5, 4e-3);
+  const p = E.ferriteRLC({ kind: 'sleeve', Z: 100, fp: 100e6, N: 1 }), z = E.Zrlc(100e6, p);
+  near(z[0], 100, 1e-9); assert.ok(Math.abs(z[1]) < 1e-6);
+  near(parse(h.run('ferrite', 0).ro.Attenuation), 15.56, 5e-3);
+  near(parse(h.run('ferrite', 1).ro.Attenuation), 2.5, 4e-3);
+  const p2 = E.ferriteRLC({ kind: 'sleeve', Z: 100, fp: 100e6, N: 2 }); near(p2.R, 400, 1e-9);
+});
+
+test('Mains, eq. 13.4 and eq. 8.1: leakage V·2πfC·1.2; 23 A inrush gives dmax 4 % on 0.4 Ω', () => {
+  near(E.leakage(250, 50, 4.7e-9) * 1e3, 250 * 2 * Math.PI * 50 * 4.7e-9 * 1.2 * 1e3, 1e-12);
+  const fl = E.flicker({ ph: 1, pf: 1, fn: 50, Ipk: 23, Iss: 0, tau: 0.02, Un: 230, T: 1, dlim: 4 });
+  near(fl.Imax, 23, 1e-9); near(fl.dmax, 4, 1e-9);
+  near(E.yMax(4.5e-9), 3.3e-9, 1e-9); near(E.yMax(4.7e-9), 4.7e-9, 1e-9);
+  const r = h.run('mains', 1); near(parse(r.ro['Maximum voltage change dmax']), 4, 1e-3);
+});
+
+test('Measurement, §6.2 and Fig. 6.7: an analyser (+13 dBµV in 120 kHz) with 25 dB/m and 3 dB at 1 GHz floors at 41 dBµV/m, 4 dB above Class B at 10 m', () => {
+  near(E.noiseFloor(120e3, 29.2), 13, 2e-3);
+  const r = h.run('chain', 0);
+  near(parse(r.ro['System noise floor']), 41, 2e-3);
+  near(parse(r.ro['Margin to the limit']), 37 - (10 + 25 + 3), 1e-6);
+  assert.ok(parse(h.run('chain', 1).ro['System noise floor']) < 41 - 15, 'a 25 dB preamp lowers the floor by about its gain less its noise figure');
+  near(E.afFromGain(100, 0), 10.21, 1e-3); // D.2.2: an isotropic antenna at 100 MHz
+  near(E.cascadeNF([{ nf: 3, g: -3 }, { nf: 29.2, g: 0 }]), 32.2, 1e-9); // loss adds directly
+});
+
 test('every module runs with its defaults, every preset and every option, with finite readouts', () => {
   for (const m of TK.modules) {
     const runs = [[null], ...(m.presets || []).map((_, i) => [i])];

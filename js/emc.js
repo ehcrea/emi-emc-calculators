@@ -360,4 +360,90 @@
     return -20 * log10(2 * C.abs(V3));
   };
 
+
+  /* ---------- capacitance (App. D.5.1); ε0 = 0.0885 pF/cm ---------- */
+  const EPS0 = 8.8541878e-12, MU0 = 4e-7 * Math.PI;
+  E.EPS0 = EPS0; E.MU0 = MU0;
+  E.Cplates = (A, d, er = 1) => (EPS0 * er * A) / d;
+  E.Csphere = (r) => 4 * Math.PI * EPS0 * r;
+  E.Ccoax = (r1, r2, er = 1) => (TAU * EPS0 * er) / Math.log(r2 / r1); // per metre
+  E.Ctwin = (d, D, er = 1) => (Math.PI * EPS0 * er) / Math.acosh(Math.max(1.0000001, D / d)); // per metre, two wires
+  E.Mplane = (D, h) => 1e-7 * Math.log(1 + sq((2 * h) / D)); // per metre, two conductors over a ground plane (D.5.2)
+
+  /* ---------- crosstalk, low-frequency model (§10.1.2.1, eqs. 10.4–10.8) ----------
+     o: {VL (line voltage), I (line current), C (coupling, F), M (H), RS2, RL2}; with w the source quantities are
+     amplitudes at ω, otherwise VL and I are rates (V/s, A/s) of an edge. Returns near- and far-end voltages and their parts. */
+  E.crosstalk = (o, w = 1) => {
+    const IC = w * o.C * o.VL, VM = w * o.M * o.I, k = 1 / (o.RS2 + o.RL2);
+    return { IC, VM, neC: IC * o.RS2 * o.RL2 * k, neL: VM * o.RS2 * k, feL: -VM * o.RL2 * k,
+      ne: (IC * o.RL2 + VM) * o.RS2 * k, fe: (IC * o.RS2 - VM) * o.RL2 * k };
+  };
+
+  /* ---------- transient test waveforms (IEC 61000-4-2, -4-4, -4-5) ---------- */
+  // ESD contact discharge current (IEC 61000-4-2 Annex B formula; 4 kV gives 15 A peak, 8 A at 30 ns, 4 A at 60 ns)
+  const heid = (t, tau, n) => { const x = Math.pow(t / tau, n); return x / (1 + x); };
+  const ESD = { t1: 1.1e-9, t2: 2e-9, t3: 12e-9, t4: 37e-9, I1: 16.6, I2: 9.3, n: 1.8 };
+  ESD.k1 = Math.exp(-(ESD.t1 / ESD.t2) * Math.pow((ESD.n * ESD.t2) / ESD.t1, 1 / ESD.n));
+  ESD.k2 = Math.exp(-(ESD.t3 / ESD.t4) * Math.pow((ESD.n * ESD.t4) / ESD.t3, 1 / ESD.n));
+  E.esdI = (t, kV) => (t <= 0 ? 0 : (kV / 4) * ((ESD.I1 / ESD.k1) * heid(t, ESD.t1, ESD.n) * Math.exp(-t / ESD.t2) + (ESD.I2 / ESD.k2) * heid(t, ESD.t3, ESD.n) * Math.exp(-t / ESD.t4)));
+  // normalised shapes (peak 1), time constants fitted to the front and half-value times of each standard
+  const shape = (f) => { let m = 0; const T = f.T; for (let i = 1; i <= 4000; i++) m = Math.max(m, f.g((T * i) / 4000)); return (t) => (t <= 0 ? 0 : f.g(t) / m); };
+  E.eftShape = shape({ T: 60e-9, g: (t) => Math.exp(-t / 5.561e-8) - Math.exp(-t / 3.291e-9) }); // 5/50 ns
+  E.surgeV = shape({ T: 20e-6, g: (t) => (1 - Math.exp(-t / 4.0658e-7)) * Math.exp(-t / 6.8224e-5) }); // 1.2/50 µs
+  E.surgeI = shape({ T: 40e-6, g: (t) => heid(t, 1.18e-5, 3) * Math.exp(-t / 8.4221e-6) }); // 8/20 µs
+  /* One test pulse: kind esd | eft | surge; kV the test level; Zs the source impedance for the surge (2, 12 or 42 Ω).
+     Returns the current that flows (into the 2 Ω target, the 50 Ω load, or a short circuit through Zs), its time span,
+     the energy into the reference load, and the open-circuit voltage where the standard defines one. */
+  E.transient = (kind, kV, Zs = 2) => {
+    const V = kV * 1e3;
+    if (kind === 'esd') return { i: (t) => E.esdI(t, kV), T: 250e-9, energy: (q) => 2 * q, Ccharge: 150e-12, Rd: 330, stored: 0.5 * 150e-12 * V * V };
+    if (kind === 'eft') return { i: (t) => ((V / 2) / 50) * E.eftShape(t), v: (t) => V * E.eftShape(t), T: 400e-9, energy: (q) => 50 * q };
+    return { i: (t) => (V / Zs) * E.surgeI(t), v: (t) => V * E.surgeV(t), T: 100e-6, energy: (q, vi) => vi / 4, Zs };
+  };
+  /* sample a pulse: time, current, di/dt, peak, 10–90 % rise, energy into the reference load (∫i²dt-based) */
+  E.pulseStats = (p, n = 4000) => {
+    const t = [], i = [], di = [], h = p.T / n; let q = 0, vi = 0, pk = 0, dmax = 0;
+    for (let k = 0; k <= n; k++) { const x = k * h; t.push(x); i.push(p.i(x)); }
+    for (let k = 0; k <= n; k++) {
+      const a = i[Math.max(0, k - 1)], b = i[Math.min(n, k + 1)]; di.push((b - a) / ((Math.min(n, k + 1) - Math.max(0, k - 1)) * h));
+      pk = Math.max(pk, i[k]); dmax = Math.max(dmax, Math.abs(di[k])); q += i[k] * i[k] * h; if (p.v) vi += p.v(t[k]) * i[k] * h;
+    }
+    const at = (lv) => { const k = i.findIndex((x) => x >= lv * pk); return k > 0 ? t[k - 1] + ((lv * pk - i[k - 1]) / (i[k] - i[k - 1])) * h : 0; };
+    return { t, i, di, pk, dmax, rise: at(0.9) - at(0.1), energy: p.energy(q, vi) };
+  };
+  /* amplitude spectral density |I(f)| (A/Hz) of a sampled pulse */
+  E.spectralDensity = (t, y, f) => { const h = t[1] - t[0]; let re = 0, im = 0; const w = TAU * f; for (let k = 0; k < t.length; k++) { re += y[k] * Math.cos(w * t[k]) * h; im -= y[k] * Math.sin(w * t[k]) * h; } return Math.hypot(re, im); };
+  // mutual inductance between a long straight current path and a rectangular loop in its plane, near side r, far side r + a, length l
+  E.Mline = (r, a, l) => ((MU0 * l) / TAU) * Math.log((r + a) / r);
+  E.Bwire = (I, r) => (MU0 * I) / (TAU * r); // = 0.2·I/r µT (eq. 10.14)
+
+  /* ---------- ferrite and common-mode choke as a parallel RLC (§13.1.3.2) ---------- */
+  // sleeve: |Z| = R at fp, broad peak (Q = 0.5); choke: L, self-resonance fp, Q at resonance
+  E.ferriteRLC = (o) => {
+    const w0 = TAU * o.fp;
+    if (o.kind === 'choke') { const L = o.L, C = 1 / (w0 * w0 * L); return { R: o.Q * w0 * L, L, C }; }
+    const R = o.Z * o.N * o.N, Q = 0.5, L = R / (w0 / o.N * Q), C = 1 / (sq(w0 / o.N) * L);
+    return { R, L, C };
+  };
+  E.Zrlc = (f, p) => { const w = TAU * f, y = [1 / p.R, w * p.C - 1 / (w * p.L)]; return TK.C.div([1, 0], y); };
+  E.ferriteAtt = (Z, Zs, Zl) => 20 * log10(Math.abs(Zs + Zl) / TK.C.abs([Zs + Zl + Z[0], Z[1]])); // eqs. 13.2–13.3, ≤ 0 dB
+
+  /* ---------- mains port: Y-capacitor leakage (eq. 13.4) and inrush flicker (§8.1.4) ---------- */
+  E.leakage = (V, f, C, tol = 0.2) => V * TAU * f * C * (1 + tol);
+  E.Y_VALUES = [100, 150, 220, 330, 470, 680, 1000, 1500, 2200, 3300, 4700, 6800, 10000].map((x) => x * 1e-12);
+  E.yMax = (C) => E.Y_VALUES.filter((x) => x <= C * (1 + 1e-9)).pop() || 0;
+  E.FLICKER_Z = { 1: [0.4, 0.25], 3: [0.24, 0.15] }; // reference impedance at 50 Hz (single phase lumped L + N; per phase)
+  /* relative voltage change d(t) in half-periods for an inrush decaying from Ipk to Iss with time constant tau (all rms) */
+  E.flicker = (o) => {
+    const [R, X] = E.FLICKER_Z[o.ph], cp = o.pf, sp = Math.sqrt(Math.max(0, 1 - cp * cp)), Zp = R * cp + X * sp, hp = 1 / (2 * o.fn);
+    const t = [], d = []; for (let k = 0; k <= Math.ceil(o.T / hp); k++) { const x = k * hp; t.push(x); d.push((100 * (o.Iss + (o.Ipk - o.Iss) * Math.exp(-x / o.tau)) * Zp) / o.Un); }
+    const dmax = Math.max(...d), dc = (100 * o.Iss * Zp) / o.Un, over = d.filter((x) => x > 3.3).length * hp;
+    return { t, d, dmax, dc, over, Zp, Imax: (o.dlim / 100) * o.Un / Zp };
+  };
+
+  /* ---------- measurement chain (§6.1.3, §6.2, App. D.2) ---------- */
+  E.afFromGain = (fMHz, G) => 20 * log10(fMHz) - 29.79 - G;
+  E.noiseFloor = (rbw, nf) => -174 + 10 * log10(rbw) + nf + 107; // dBµV in 50 Ω
+  E.cascadeNF = (stages) => { let F = 1, G = 1; stages.forEach((s, k) => { const f = Math.pow(10, s.nf / 10); F += k ? (f - 1) / G : f - 1; G *= Math.pow(10, s.g / 10); }); return 10 * log10(F); };
+
 })();

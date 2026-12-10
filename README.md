@@ -15,11 +15,16 @@ The models follow *EMC for Product Designers*, 4th edition (Tim Williams, Newnes
 | Clock and switching spectrum | 12.1.1, D.7 | exact harmonics of a trapezoid with any duty cycle and unequal edges, the 20/40 dB-per-decade envelope, comparison with another edge time, critical line length |
 | Radiated emission estimate | 10.2.1, 12.1.2 | differential mode from a PCB loop and common mode from ground noise onto a cable, harmonic by harmonic against the limit; shielding and cable attenuation needed |
 | Layout budget | 12.1.2, Tables 12.1–12.2 | the largest loop area and the longest ground track a logic family may have at a given clock; all families at 4/10/30/100 MHz |
-| PCB inductance and line impedance | 11.2, D.5 | wire, track, go-and-return pair and conductor over a plane; microstrip and stripline Z₀ and delay, also loaded with device capacitance |
+| PCB inductance and line impedance | 11.2, D.5 | capacitance of plates, a sphere, coax and two wires; wire, track, go-and-return pair and conductor over a plane; microstrip and stripline Z₀ and delay, also loaded with device capacitance |
 | Decoupling capacitors | 12.1.3 | minimum capacitance and target impedance from ΔI, Δt and ΔV; impedance of local and bulk capacitors with ESR, ESL and mounting inductance; self- and parallel resonance |
 | Filter design and insertion loss | 13.2, D.6 | second-order LC low-pass from the required attenuation, rounded to an E-series, with its response between the real source and load; a 50 Ω catalogue figure translated to your impedances |
 | Shielding effectiveness | 14.1, D.4 | skin depth, reflection, absorption and re-reflection loss of a sheet for E, H and plane-wave sources; slots, seams and hole arrays; the practical shielding of the combination |
 | Vent and grille designer | 14.2.3.2, 14.1.3.1, eqs. 14.3–14.4 | shielding of round, square, hexagonal and slotted perforations and honeycomb with hole size, pitch and thickness (waveguide below cut-off, holes within λ/2); open area and pressure drop at the fan airflow; a search for the most open pattern that meets a target; case resonances and the field inside a box with a slot (Robinson model) |
+| Coupling and crosstalk | 10.1, D.5.1–D.5.2 | capacitive and inductive coupling of two conductors over a plane, near- and far-end crosstalk of an edge (eqs. 10.4–10.8) against time and frequency, C and M against spacing (Fig. 10.4), the noise across a shared ground track |
+| Ferrites and common-mode chokes | 13.1.3, eqs. 13.2–13.3 | attenuation of a ferrite sleeve or a choke (parallel RLC) as an impedance divider between the cable's source and load impedances, against frequency |
+| Mains port: leakage and flicker | 13.2.3.3, 8.1.4 | Y-capacitor earth leakage (eq. 13.4) against typical limits and the largest Y capacitor; inrush voltage change d(t), dmax, dc and time above 3.3 % against EN 61000-3-3 |
+| ESD, burst and surge | 10.3.2–10.3.4 | the IEC 61000-4-2, -4-4 and -4-5 pulses: peak, rise, di/dt, energy and spectral density; the voltage induced in a loop beside the current path (M·di/dt) and the field 0.2·I/r |
+| Measurement chain | 6.1.3, 6.2, D.2 | receiver reading + antenna factor + cable − preamp → field and margin; the system noise floor (Friis) against the limit and the CISPR 16 6 dB rule, as a level diagram |
 
 ## Validation
 
@@ -38,6 +43,7 @@ Examples of what is checked:
 - Appendix D.4: skin depth 66 µm in copper at 1 MHz, re-reflection −0.53 dB at t = δ, plane-wave reflection 108 dB; a λ/2 slot gives 0 dB and 100 holes cost 20 dB.
 - Vents: open areas of Rv 3-5, Rg 3-5 and Qg 4-5; cut-off 58.6 GHz for a 3 mm hole and 32 dB per diameter of depth; 100 holes of 4 mm 20 dB worse than one; Idelchik ζ = 4 at 50 % open area; the pattern search checked against a brute-force sweep.
 - Case resonances: the 480 × 400 × 133 mm box of Fig. 14.3 at 488 MHz, a cube at 212/l MHz. The box-with-slot model reproduces Fig. 14.3(c): dips below 0 dB at 488 and 812 MHz and about 37 dB at 200 MHz 120 mm inside; Robinson's 300 × 120 × 300 mm box resonates at 707 MHz.
+- Phase 2: about 50 pF/m for two insulated wires 0.1 in apart (§10.1.1.3); eqs. 10.7–10.8 by hand; the IEC ESD current (3.75 A/kV, 0.8 ns, 2 and 1 A/kV at 30 and 60 ns) and the 1.2/50, 8/20 µs and 5/50 ns front and half-value times; B = 0.2·I/r; a ferrite of 100 Ω gives 15.6 dB between 10 Ω and 2.5 dB between 150 Ω (eqs. 13.2–13.3); 23 A inrush gives dmax 4 % (eq. 8.1); an analyser alone floors at 41 dBµV/m at 1 GHz (Fig. 6.7).
 - Limits of CISPR 32 and FCC 15 at 3 and 10 m, the step rule and the conducted slope; LC filter design meets the required attenuation; a filter rated in 50 Ω gives its rating in 50 Ω.
 - Every module runs with its defaults, presets and options without non-finite results; design files and share links round-trip; every interface string is translated in each language with the same HTML tags and placeholders.
 

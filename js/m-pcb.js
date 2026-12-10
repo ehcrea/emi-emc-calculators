@@ -19,6 +19,8 @@
       { id: 'D', label: 'Distance to the return conductor', unit: 'mm', value: 2, min: 0.1, max: 200, log: true },
       { id: 'hp', label: 'Height over a ground plane', unit: 'mm', value: 0.2, min: 0.02, max: 100, log: true },
       { id: 'f', label: 'Frequency for the impedance', unit: 'MHz', value: 100, min: 0.001, max: 5000, log: true },
+      { id: 'dc', label: 'Coax: inner diameter of the screen', unit: 'mm', value: 3, min: 0.2, max: 50, log: true, group: 'Capacitance' },
+      { id: 'rs', label: 'Sphere: radius (a heat sink or a knob, roughly)', unit: 'mm', value: 20, min: 1, max: 1000, log: true },
       { id: 'h', label: 'Microstrip: dielectric height h', unit: 'mm', value: 0.2, min: 0.02, max: 5, log: true, group: 'Transmission line' },
       { id: 'b', label: 'Stripline: plane-to-plane spacing b', unit: 'mm', value: 0.4, min: 0.05, max: 5, log: true },
       { id: 'er', label: 'Relative permittivity', unit: '', value: 4.2, min: 1, max: 12 },
@@ -39,7 +41,7 @@
       <p class="note">The microstrip formula is widely used but loses accuracy for wide tracks (w/h above about 2) and low impedances; use a field solver for controlled-impedance work. The track formula is Grover's; the others are from Appendix D of the book.</p></div>
       <div><div class="schem"><svg viewBox="0 0 420 170" role="img" aria-label="Cross-sections: surface microstrip of width w and thickness t at height h over a plane, and a stripline between two planes spaced b"><rect x="20" y="110" width="170" height="12" class="f-ink"/><rect x="20" y="70" width="170" height="40" class="f-body" opacity=".6"/><rect x="85" y="60" width="40" height="10" class="f-acc"/><text x="96" y="54">w</text><text x="132" y="68">t</text><line x1="40" y1="70" x2="40" y2="110" class="s-ink"/><text x="46" y="94">h</text><text x="56" y="144" class="mt">microstrip</text><rect x="230" y="30" width="170" height="10" class="f-ink"/><rect x="230" y="110" width="170" height="10" class="f-ink"/><rect x="230" y="40" width="170" height="70" class="f-body" opacity=".6"/><rect x="295" y="70" width="40" height="10" class="f-acc"/><line x1="250" y1="40" x2="250" y2="110" class="s-ink"/><text x="256" y="80">b</text><text x="280" y="144" class="mt">stripline</text></svg></div>
       <h3>Design hints</h3><ul><li>Rule of thumb: about 8 nH/cm (20 nH per inch) for an isolated wire or track. At 100 MHz that is 5 Ω per cm, so 10 mA of harmonic current gives 50 mV of noise per cm of ground track.</li><li>Run every fast signal over an unbroken plane, and keep the dielectric to the plane thin. A slot in the plane under a track forces the return current around it and makes a large loop.</li><li>Keep power and ground planes adjacent and close together, and critical tracks away from the board edge.</li></ul>
-      <p class="ref-tag">Book: 11.2.1 (track impedance, eq. 11.2), 11.2.2 (ground plane, eqs. 11.3, 11.4), App. D.5.2 (inductance), D.5.3 (propagation delay and impedance). Track self-inductance: F. W. Grover, Inductance Calculations.</p></div>`,
+      <p class="ref-tag">Book: 11.2.1 (track impedance, eq. 11.2), 11.2.2 (ground plane, eqs. 11.3, 11.4), App. D.5.1 (capacitance), D.5.2 (inductance), D.5.3 (propagation delay and impedance). Track self-inductance: F. W. Grover, Inductance Calculations.</p></div>`,
     update(v, el) {
       const mm = 1e-3, l = v.l * mm, d = v.d * mm, w = v.w * mm, t = v.t * 1e-6, D = v.D * mm, hp = v.hp * mm, f = v.f * 1e6, om = 2 * Math.PI * f;
       const Lw = E.Lwire(l, d), Lt = E.Ltrack(l, w, t), Lp = E.Lpair(l, d, D), M = E.Mpair(l, D), Lo = E.LoverPlane(hp, d) * l, Lpl = E.LplaneReturn(hp, Math.max(w, 1e-6)) * l;
@@ -55,6 +57,8 @@
           pairOK ? '' : 'The spacing is not small compared with the length: the formula is rough here.'),
         card('Over a ground plane', [['Wire over the plane', TK.si(Lo, 'H'), !planeOK], ['Per length', `${TK.num(E.LoverPlane(hp, d) * 1e9 / 100, 3)} nH/cm`], ['Plane return path ≈ 5·h/w', TK.si(Lpl, 'H')], [`Reactance at ${TK.si(f, 'Hz')}`, TK.si(om * Lo, 'Ω')]],
           'The return current flows in the plane right under the conductor.'),
+        card('Capacitance (App. D.5.1)', [['Two wires, d and D apart', TK.si(E.Ctwin(d, Math.max(D, d * 1.001), v.er) * l, 'F')], ['Track over the plane (plates, no fringing)', TK.si(E.Cplates(w * l, hp, v.er), 'F')], ['Coax, inner d, screen', TK.si(E.Ccoax(d / 2, Math.max(v.dc * mm, d * 1.01) / 2, v.er) * l, 'F')], ['Sphere, alone in space', TK.si(E.Csphere(v.rs * mm), 'F')]],
+          `Over the conductor length, with εr = ${TK.num(v.er, 3)}. ε₀ = 0.0885 pF/cm; a sphere of radius r cm has about 1.1·r pF.`),
         card('Microstrip and stripline', [['Microstrip Z₀', TK.si(ms.Z0, 'Ω'), wh > 2 || wh < 0.1], ['Microstrip delay', ps(ms.tpd)], ['Stripline Z₀', TK.si(sl.Z0, 'Ω')], ['Stripline delay', ps(sl.tpd)], ['Loaded microstrip Z₀ · delay', `${TK.si(msL.Z0, 'Ω')} · ${ps(msL.tpd)}`], ['Loaded stripline Z₀ · delay', `${TK.si(slL.Z0, 'Ω')} · ${ps(slL.tpd)}`]],
           `w/h = ${TK.num(wh, 3)}. ${wh > 2 || wh < 0.1 ? 'Outside 0.1–2: the microstrip formula is inaccurate here.' : 'Within the usual range of the formula.'} Line capacitance C₀ = ${TK.num(ms.tpd / ms.Z0 * 1e12 / 100, 3)} pF/cm (microstrip).`),
       ].join(''), true);

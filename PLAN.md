@@ -85,8 +85,21 @@ A tenth module, `vent`, for ventilation grilles in metal enclosures, with a comp
 
 The user added MIL-STD-461H (`../A965EB2F84FC4926829C7780659A4341.pdf`, ignored by git like every PDF). Candidates for a later version: its emission limits next to CISPR and FCC (RE102 radiated electric field and CE102 conducted on power leads, per platform), the susceptibility levels (RS103, CS114) as targets for the shielding and filter modules, and the measurement set-ups (LISN, 1 m distance) where they change the estimate. Read the standard before planning; take the numbers from it, not from memory.
 
-## Phase 2
-P1 rest (G5 moved to v1.1): crosstalk and coupling (E1, E2, E5), transient waveforms and induced voltage (H1, H2), ferrite divider and Y-capacitor leakage (F3, F4), measurement chain (I1), flicker inrush (H4), capacitance formulas (D4), ground bounce (D6).
+## Phase 2 (v1.2, built 2026-12-10): five new modules, 11 calculators
+
+| Module | Calculators | Book |
+|---|---|---|
+| `coupling` Coupling and crosstalk | E1 inductive and capacitive coupling, E2 NEXT/FEXT of two wires over a plane (LF model, with C and M against spacing as Fig. 10.4), D6 common ground impedance | 10.1.1–10.1.2, eqs. 10.1–10.8, D.5.1–D.5.2 |
+| `transient` ESD, burst and surge | H1 the IEC 61000-4-2/-4/-5 waveforms with peak, rise, di/dt, energy and spectrum, H2 voltage induced in a nearby loop (M·di/dt), E5 field B = 0.2·I/r | 10.3.2–10.3.4, eqs. 10.14–10.15 |
+| `ferrite` Ferrites and common-mode chokes | F3 attenuation as an impedance divider against frequency for a ferrite sleeve or a choke (parallel RLC) | 13.1.3.2, eqs. 13.2–13.3 |
+| `mains` Mains port: leakage and flicker | F4 Y-capacitor leakage and the largest Y capacitor per limit, H4 inrush and relative voltage change d(t) against the 61000-3-3 limits | 13.2.3.3, eq. 13.4, Table 13.1; 8.1.4, eq. 8.1 |
+| `chain` Measurement chain | I1 receiver reading + AF + cable − preamp → field, margin, system noise floor (Friis) and the CISPR 16 6 dB sensitivity check, as a level diagram | 6.1.3, 6.2, D.2.1–D.2.2 |
+
+D4 (capacitance of plates, sphere, coax, two wires) goes into the `pcb` module as a card.
+
+Waveforms: ESD from the IEC 61000-4-2 formula (15 A peak at 4 kV, 8 A at 30 ns, 4 A at 60 ns); EFT 5/50 ns as a double exponential; surge 1.2/50 µs as (1−e^(−t/τ1))e^(−t/τ2) and 8/20 µs as a t³ Heidler function, the time constants fitted to the front and half-value times (the voltage constants match the standard's 0.407 and 68.2 µs).
+
+Checks: eq. 10.7/10.8 by hand; Fig. 10.4 shape; 0.2·I/r; −15.6 dB and −2.5 dB (eqs. 13.2–13.3); eq. 13.4; 23 A (eq. 8.1); 41 dBµV/m system floor at 1 GHz (section 6.2: 13 dBµV + AF + 3 dB); waveform front and half-value times.
 
 ## Phase 3
 P2 (G4 and G6 moved to v1.1; the hole-array box model stays here): field equations (A7), field-to-line coupling (E6), DFT of a pasted waveform (B3), resonant cable (C5), mains filter DM/CM (F5), transient suppressors (F6), mains harmonics (H5), 80/80 rule (I4), noise floor and scan time (I2, I3).

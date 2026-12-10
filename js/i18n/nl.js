@@ -585,7 +585,7 @@ TK_I18N.nl = {
   "2ap0kw": "Meer engineeringtools", // More engineering tools
   "dpmjo6": "MIT-licentie", // MIT License
   "kr13ll": "Versie 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
-  "lzc6st": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, LC-filters, afscherming, en ventilatieroosters met de resonanties van de behuizing. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, LC filters, shielding, and ventilation grilles with the resonances of the case. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "gxy47v": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, overspraak, LC-filters, ferrieten, afscherming, ventilatieroosters met de resonanties van de behuizing, lekstroom en flikker op het net, ESD-, burst- en surgepulsen, en de meetketen. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, mains leakage and flicker, ESD, burst and surge pulses, and the measurement chain. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
   "n6jtdk": "De modellen volgen de openbare literatuur over EMC-ontwerp, vooral <i>EMC for Product Designers</i>, 4e druk, door Tim Williams (Newnes/Elsevier, 2007). Paragraafnummers verwijzen naar dat boek. De limietlijnen komen uit de huidige edities van CISPR 32 / EN 55032 en FCC Part 15. Figuren zijn opnieuw getekend en de tekst is in eigen woorden weergegeven. Niet verbonden aan of goedgekeurd door de auteur, de uitgever of de normalisatie-instellingen.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "Gemaakt door E. Tozlu. Meer engineeringtools op <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> en <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "Open source onder de <a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT-licentie</a>; de broncode staat op <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a>.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
@@ -711,4 +711,323 @@ TK_I18N.nl = {
   "nsqqah": "De steek moet groter zijn dan het gat.", // The pitch must be larger than the hole.
   "yql6dl": "Gaten te klein om op deze schaal te tekenen", // Holes too small to draw at this scale
   "16nqwj2": "het model geldt tot #; laagste # dB bij #", // the model holds up to #; lowest # dB at #
+  "iaeaa2": "Meetketen", // Measurement chain
+  "12vj743": "Meting", // Measurement
+  "1yaeo4r": "Van de ontvangeraflezing naar de veldsterkte met de antennefactor, de kabelverzwakking en de voorversterker; de marge tot de limiet, en of de ruisvloer van het systeem laag genoeg is om die te meten.", // From the receiver reading to the field strength with the antenna factor, cable loss and preamplifier; the margin to the limit, and whether the system noise floor is low enough to measure it.
+  "bs39kh": "Een veldsterkte is de ontvangeraflezing plus de antennefactor en de kabelverzwakking, min een eventuele voorversterking. Dezelfde keten bepaalt het kleinste veld dat u kunt meten: controleer dat het ruim onder de limiet ligt voordat u een geslaagd resultaat vertrouwt.", // A field-strength result is the receiver reading plus the antenna factor and cable loss, minus any preamplifier gain. The same chain sets the lowest field you can measure: check it is well below the limit before you trust a pass.
+  "13cynp0": "Ontvangeraflezing", // Receiver reading
+  "1dyfxmb": "Antennefactor", // Antenna factor
+  "2h4cja": "Keten", // Chain
+  "1yvpmsl": "Kabelverzwakking", // Cable loss
+  "11px94q": "Versterking van de voorversterker (0 = geen)", // Preamplifier gain (0 = none)
+  "1n7prr5": "Ruisgetal van de voorversterker", // Preamplifier noise figure
+  "meo6gw": "Ruisgetal van de ontvanger of analyzer", // Receiver or analyser noise figure
+  "1hqwxpm": "Resolutiebandbreedte", // Resolution bandwidth
+  "1lqf34h": "1 MHz (boven 1 GHz)", // 1 MHz (above 1 GHz)
+  "zpyuze": "Boek fig. 6.7: alleen een analyzer bij 1 GHz, 10 m, klasse B", // Book Fig. 6.7: analyser alone at 1 GHz, 10 m, Class B
+  "q3uei5": "Hetzelfde, met een voorversterker van 25 dB (NF 5 dB)", // Same, with a 25 dB preamplifier (NF 5 dB)
+  "azyvfe": "BiLog bij 100 MHz, 3 m, meetontvanger", // BiLog at 100 MHz, 3 m, test receiver
+  "14tdwoq": "Hoorn bij 3 GHz, 3 m, voorversterker, 1 MHz bandbreedte", // Horn at 3 GHz, 3 m, preamplifier, 1 MHz bandwidth
+  "ipqqgn": "Van aflezing naar veldsterkte", // From reading to field strength
+  "iewdv5": "De antennefactor zet het veld bij de antenne om in de spanning op haar klemmen (bijl. D.2.1); elke gekalibreerde antenne heeft er een tabel van tegen de frequentie. Met de winst hangt hij samen via G = 20 log f<sub>MHz</sub> − 29,79 − AF (dBi, 50 Ω).", // The antenna factor converts the field at the antenna into the voltage at its terminals (App. D.2.1); each calibrated antenna comes with a table of it against frequency. It is related to the gain by G = 20 log f<sub>MHz</sub> − 29.79 − AF (dBi, 50 Ω).
+  "aj00rg": "Ruisvloer van het systeem", // System noise floor
+  "17n5yi8": "Het ruisgetal van de keten volgt Friis: de verzwakking L<sub>c</sub> van de kabel telt op bij het ruisgetal van alles erachter, en een voorversterker met genoeg versterking verbergt de ruis van de ontvanger achter zijn eigen, lagere ruisgetal. Betrokken op de antenne is de ruisvloer als veldsterkte N + AF. Een analyzer alleen (ongeveer +13 dBµV in 120 kHz) met 25 dB/m en 3 dB kabel zit bij 1 GHz op 41 dBµV/m, 4 dB boven de limiet klasse B op 10 m (fig. 6.7).", // The noise figure of the chain follows Friis: the cable's loss L<sub>c</sub> adds to the noise figure of everything after it, and a preamplifier with enough gain hides the noise of the receiver behind its own, lower noise figure. Referred to the antenna, the noise floor in field strength is N + AF. An analyser alone (about +13 dBµV in 120 kHz) with 25 dB/m and 3 dB of cable sits at 41 dBµV/m at 1 GHz, 4 dB above the Class B limit at 10 m (Fig. 6.7).
+  "1pelr4s": "CISPR 16-1-1 vraagt dat de ruis een conforme meting minder dan 1 dB beïnvloedt; de ruisvloer moet dus minstens 6 dB onder het gemeten niveau liggen, en daarmee onder de limiet.", // CISPR 16-1-1 asks that the noise affect a compliant measurement by less than 1 dB, so the noise floor should be at least 6 dB below the level you measure, and therefore below the limit.
+  "oap2ry": "Praktische tips", // Practical hints
+  "1fv5b2v": "Om de ruisvloer te halen die op 10 m nodig is: meet op 3 m (de limiet stijgt ongeveer 10 dB), voeg een voorversterker toe (hij wint zijn versterking min zijn ruisgetal), of gebruik een meetontvanger.", // To reach the floor needed at 10 m: measure at 3 m (the limit rises by about 10 dB), add a preamplifier (it gains its gain less its noise figure), or use a test receiver.
+  "ubqg0t": "Zet de voorversterker aan het antenne-uiteinde van een lange kabel: de kabelverzwakking ervoor telt direct op bij het ruisgetal.", // Put the preamplifier at the antenna end of a long cable: the cable loss in front of it adds directly to the noise figure.
+  "fudogu": "Een voorversterker kan overstuurd raken door sterke breedbandige signalen; controleer zijn compressiepunt, of gebruik een preselector.", // A preamplifier can overload on strong broadband signals; check its compression point, or use a preselector.
+  "1nh77g1": "Gebruik de antennefactor en de kabelverzwakking bij elke frequentie, uit hun kalibratietabellen; beide veranderen met de frequentie.", // Use the antenna factor and cable loss at each frequency, from their calibration tables; both change with frequency.
+  "1e8jycy": "De ruisgetallen gelden voor een 50 Ω-systeem bij kamertemperatuur. De detector (quasi-piek, gemiddelde) en zijn weging veranderen de ruisvloer weinig voor continue ruis, maar wel voor impulsachtige signalen.", // The noise figures are those of a 50 Ω system at room temperature. The detector (quasi-peak, average) and its weighting do not change the noise floor much for continuous noise, but they matter for impulsive signals.
+  "9zdkng": "Boek: 6.1.3 (gevoeligheid en ruisvloer), 6.2 (antennes, fig. 6.5–6.7), bijl. D.2.1–D.2.2 (antennefactor en winst). Limieten als in de module emissielimieten.", // Book: 6.1.3 (sensitivity and noise floor), 6.2 (antennas, Figs. 6.5–6.7), App. D.2.1–D.2.2 (antenna factor and gain). Limits as in the emission-limits module.
+  "dvnnxg": "Veld bij de antenne", // Field at the antenna
+  "1su5x8d": "Antenne-uitgang", // Antenna output
+  "5u06tz": "Na de kabel", // After the cable
+  "z5i05l": "Niveaudiagram van de meetketen: signaal, ruisvloer en limiet bij elke trap", // Level diagram of the measurement chain: signal, noise floor and limit at each stage
+  "1h76xr1": "Staven: uw signaal; groene lijn: de ruisvloer van de keten, betrokken op elk punt; gestippeld: de limiet.", // Bars: your signal; green line: the noise floor of the chain referred to each point; dashed: the limit.
+  "19txgvp": "CISPR # B op #", // CISPR # B at #
+  "hm24jr": "Veldsterkte [dBµV/m]", // Field strength [dBµV/m]
+  "1qgj90c": "Ruisvloer van het systeem (deze AF en verzwakking)", // System noise floor (this AF and loss)
+  "y6e9c6": "Laagste niveau meetbaar binnen # dB", // Lowest level measurable within # dB
+  "7bxji8": "Marge tot de limiet", // Margin to the limit
+  "8x9vp6": "limiet # dBµV/m op # (QP)", // limit # dBµV/m at # (QP)
+  "y3a41f": "# dB onder de limiet; minstens # dB nodig (CISPR ###)", // # dB below the limit; at least # dB needed (CISPR ###)
+  "16hy35i": "Ruisgetal van de keten", // Noise figure of the chain
+  "zvte1w": "de ontvanger alleen: # dBµV in #", // the receiver alone: # dBµV in #
+  "uh8x84": "Aflezing bij de limiet", // Reading at the limit
+  "7oge94": "wat de ontvanger toont voor een veld precies op de limiet", // what the receiver shows for a field exactly at the limit
+  "1po4vjn": "Antennewinst", // Antenna gain
+  "qs1vjn": "uit de antennefactor (bijl. D.#)", // from the antenna factor (App. D.#)
+  "r6twen": "# dBi", // # dBi
+  "1hq63ug": "limiet # dBµV/m op # (AV)", // limit # dBµV/m at # (AV)
+  "y9wr2e": "Na de voorversterker", // After the preamplifier
+  "11b9wdn": "CISPR # op #", // CISPR # at #
+  "1ndi6xj": "FCC B op #", // FCC B at #
+  "ry58gg": "FCC A op #", // FCC A at #
+  "mmts9p": "Koppeling en overspraak", // Coupling and crosstalk
+  "8cdhnd": "Overspraak", // Crosstalk
+  "spdrqf": "Capacitieve en inductieve koppeling tussen twee geleiders boven een massavlak, overspraak aan het nabije en verre einde door een snelle flank, en de stoorspanning over een gedeelde massaverbinding.", // Capacitive and inductive coupling between two conductors over a ground plane, near-end and far-end crosstalk from a fast edge, and the noise across a shared ground connection.
+  "1p9znf6": "Een snelle flank op één draad induceert een spanning in de buurdraad, via het elektrische veld (C·dV/dt) en het magnetische veld (M·dI/dt). Zie welke overheerst, hoe ze aan het nabije einde optellen en aan het verre einde opheffen, en wat afstand oplevert.", // A fast edge on one wire induces a voltage on its neighbour, through the electric field (C·dV/dt) and the magnetic field (M·dI/dt). See which one dominates, how they add at the near end and cancel at the far end, and what spacing buys you.
+  "111aap2": "Koppeling", // Coupling
+  "1kwdhvu": "Diameter van de geleider (of spoorbreedte)", // Conductor diameter (or track width)
+  "a21os1": "Geometrie", // Geometry
+  "1k1s3h5": "Afstand, hart op hart", // Spacing, centre to centre
+  "oc3d64": "Hoogte boven het massavlak", // Height over the ground plane
+  "1vidx7n": "Lengte naast elkaar", // Length run side by side
+  "jaenzh": "Relatieve permittiviteit van de isolatie", // Relative permittivity of the insulation
+  "x3cx60": "Spanningssprong van de bron", // Source voltage step
+  "e9ajfv": "Broncircuit", // Source circuit
+  "118j6qe": "Stijgtijd van de flank", // Rise time of the edge
+  "b4c0oo": "Bronimpedantie", // Source impedance
+  "hsujcl": "Belastingsimpedantie", // Load impedance
+  "2w108c": "Slachtoffer: impedantie aan het nabije einde", // Victim: impedance at the near end
+  "p52xu6": "Slachtoffercircuit", // Victim circuit
+  "1b0wqb1": "Slachtoffer: impedantie aan het verre einde", // Victim: impedance at the far end
+  "1179m11": "Gedeeld massaspoor: lengte (0 = gescheiden massa's)", // Shared ground track: length (0 = separate grounds)
+  "9yfizg": "Gemeenschappelijke impedantie", // Common impedance
+  "w2ik0q": "Gedeeld massaspoor: breedte", // Shared ground track: width
+  "1gd0y1g": "Boek: twee geïsoleerde draden 0,1 in uit elkaar (ongeveer 50 pF/m)", // Book: two insulated wires 0.1 in apart (about 50 pF/m)
+  "grcbwg": "Printsporen: 0,2 mm breed, 0,4 mm uit elkaar, 0,2 mm boven het vlak", // PCB tracks: 0.2 mm wide, 0.4 mm apart, 0.2 mm over the plane
+  "1t6ah7a": "Lintkabel: signaal naast een kloklijn van 5 V", // Ribbon cable: signal next to a 5 V clock line
+  "1jryxni": "Laagohmig slachtoffer: inductieve koppeling overheerst", // Low-impedance victim: inductive coupling dominates
+  "xpfk6d": "Hoogohmige sensoringang naast een schakelknooppunt", // High-impedance sensor input next to a switching node
+  "rj20pw": "Twee manieren waarop een geleider met zijn buur koppelt", // Two ways a conductor couples to its neighbour
+  "1eft5dm": "Een veranderende stroom in de bron wekt een magnetisch veld op; dat induceert een spanning in serie met het slachtoffer (vgl. 10.2). Een veranderende spanning wekt een elektrisch veld op; dat injecteert een stroom in de impedantie van het slachtoffer naar massa (vgl. 10.3). Een gemeenschappelijke impedantie, zoals een gedeeld massaspoor, voegt een derde weg toe (vgl. 10.1).", // A changing current in the source sets up a magnetic field; it induces a voltage in series with the victim (eq. 10.2). A changing voltage sets up an electric field; it injects a current into the victim's impedance to ground (eq. 10.3). A common impedance, such as a shared ground track, adds a third path (eq. 10.1).
+  "bhufqi": "Nabij en ver einde", // Near and far end
+  "119ollk": "Over een korte lengte (veel kleiner dan een golflengte) tellen de twee delen op door superpositie. De capacitieve stroom verdeelt zich met hetzelfde teken over beide einden; de magnetisch geïnduceerde spanning staat in serie met het slachtoffer, dus verschijnt ze aan de twee einden met tegengesteld teken:", // Over a short length (much less than a wavelength) the two parts add by superposition. The capacitive current divides between both ends with the same sign; the magnetically induced voltage is in series with the victim, so it appears with opposite signs at the two ends:
+  "x4jhrs": "Capacitieve koppeling groeit met de impedantie van het slachtoffer, inductieve niet: hoogohmige circuits vangen elektrische velden op, laagohmige magnetische. De impedantie van het slachtoffer variëren terwijl u de stoorspanning bekijkt, vertelt u welke u hebt.", // Capacitive coupling grows with the victim's impedance, inductive coupling does not: high-impedance circuits pick up electric fields, low-impedance circuits magnetic ones. Varying the victim's impedance while watching the noise tells you which one you have.
+  "1yq09kb": "Koppeling per lengte", // Coupling per length
+  "1vdpl95": "De capaciteit is die van twee draden in de vrije ruimte, geschaald met de permittiviteit van de isolatie; de wederzijdse inductantie is die van twee geleiders boven een massavlak dat de retourstroom voert (bijl. D.5). De grafiek geeft fig. 10.4 weer: beide dalen steil als de afstand groeit, de inductantie sneller als de geleiders dicht bij het vlak liggen.", // The capacitance is that of two wires in free space, scaled by the permittivity of the insulation; the mutual inductance is that of two conductors over a ground plane that carries the return current (App. D.5). The chart reproduces Fig. 10.4: both fall steeply as the spacing grows, the inductance faster when the conductors are close to the plane.
+  "19y3q4r": "Afstand werkt het best als hij groot is ten opzichte van de hoogte boven het vlak: D verdubbelen van h naar 2h verlaagt M met meer dan de helft.", // Spacing works best when it is large compared with the height over the plane: doubling D from h to 2h cuts M by more than half.
+  "mfmska": "Breng elke retour dicht bij zijn signaal: een massavlak onder de kabel of de sporen verlaagt M voor allemaal tegelijk.", // Bring every return close to its signal: a ground plane under the cable or tracks lowers M for all of them at once.
+  "1m9ljvv": "Vertraag de flanken waar het kan. Beide soorten koppeling schalen met dV/dt of dI/dt.", // Slow the edges where you can. Both kinds of coupling scale with dV/dt or dI/dt.
+  "mon3or": "Een laagohmig slachtoffer (afgesloten, gebufferd) is veilig voor capacitieve koppeling; een hoogohmig (sensoringangen, reset- en enable-lijnen) heeft afscherming of een filter aan de ingang nodig.", // A low-impedance victim (terminated, buffered) is safe from capacitive coupling; a high-impedance one (sensor inputs, reset and enable lines) needs screening or a filter at the input.
+  "yjm6pz": "Houd de massaretouren van storende en gevoelige circuits gescheiden, verbonden in één punt: een gedeeld spoor van een paar cm heeft tientallen nH.", // Keep separate ground returns for noisy and quiet circuits, joined at one point: a shared track of a few cm has tens of nH.
+  "rniomm": "Dit is het laagfrequentmodel uit het boek: geldig zolang de gekoppelde lengte ruim onder een tiende golflengte in de kabel blijft (de gearceerde band in de frequentiegrafiek). Daarboven resoneren de lijnen en bereikt de koppeling een maximum met pieken en nulpunten (fig. 10.6); gebruik daar een transmissielijnsimulator. De tijdgrafiek gaat uit van een lineaire flank: de gekoppelde spanning is een puls zolang de flank duurt.", // This is the book's low-frequency model: valid while the coupled length is well below a tenth of a wavelength in the cable (the shaded band in the frequency chart). Above that the lines resonate and the coupling reaches a maximum with peaks and nulls (Fig. 10.6); use a transmission-line solver there. The time chart assumes a linear edge: the coupled voltage is a pulse for the duration of the edge.
+  "37h33i": "Boek: 10.1.1 (geleide, magnetische en elektrische koppeling, vgl. 10.1–10.3), 10.1.1.5 (afstand, fig. 10.4), 10.1.2.1 (verdeelde koppeling, vgl. 10.4–10.8), bijl. D.5.1–D.5.2 (capaciteit en inductantie).", // Book: 10.1.1 (conducted, magnetic and electric coupling, eqs. 10.1–10.3), 10.1.1.5 (spacing, Fig. 10.4), 10.1.2.1 (distributed coupling, eqs. 10.4–10.8), App. D.5.1–D.5.2 (capacitance and inductance).
+  "11a2jeb": "Doorsnede van de bron- en slachtoffergeleider boven het massavlak", // Cross-section of the source and victim conductors over the ground plane
+  "19bof44": "Massavlak (retourweg)", // Ground plane (return path)
+  "5mm7rp": "Slachtoffer", // Victim
+  "x111g2": "De doorsnede van de twee geleiders (niet op schaal bij extreme verhoudingen)", // The cross-section of the two conductors (not to scale when the ratios are extreme)
+  "a1dhes": "Bronflank (geschaald; # op de lijn)", // Source edge (scaled; # on the line)
+  "1yj16i5": "Overspraak nabij einde", // Near-end crosstalk
+  "11j9xac": "Overspraak ver einde", // Far-end crosstalk
+  "5yhb4o": "Overspraak ten opzichte van de bronlijn [dB]", // Crosstalk relative to the source line [dB]
+  "1hl912a": "Nabij einde", // Near end
+  "188ea3b": "Ver einde", // Far end
+  "1sioh65": "Capacitief deel", // Capacitive part
+  "lhd57h": "Inductief deel (nabij einde)", // Inductive part (near end)
+  "4pwyg1": "Afstand D [m]", // Spacing D [m]
+  "3gmnyx": "Per cm: C [pF] · M [nH]", // Per cm: C [pF] · M [nH]
+  "1xvsd9s": "Wederzijdse capaciteit [pF/cm]", // Mutual capacitance [pF/cm]
+  "9dz0ek": "Wederzijdse inductantie [nH/cm]", // Mutual inductance [nH/cm]
+  "uao2vo": "# % van de flank, gedurende #; capacitief # + inductief #", // # % of the edge, for #; capacitive # + inductive #
+  "1x7hue1": "# % van de flank; het inductieve deel trekt hier af", // # % of the edge; the inductive part subtracts here
+  "wfld64": "Koppelcapaciteit", // Coupling capacitance
+  "1a2qabu": "# pF/m; I = C·dV/dt = #", // # pF/m; I = C·dV/dt = #
+  "vk0a47": "Wederzijdse inductantie", // Mutual inductance
+  "1rvwwet": "# nH/cm; V = M·dI/dt = #", // # nH/cm; V = M·dI/dt = #
+  "ed00xo": "Overheersende koppeling", // Dominant coupling
+  "1jc36wd": "verlaag de impedantie van het slachtoffer, scherm het af, of vergroot de afstand", // lower the victim impedance, screen it, or increase the spacing
+  "1g93juw": "capacitief", // capacitive
+  "ox029d": "Gedeelde massaverbinding", // Shared ground connection
+  "15qvjqr": "L = # nH, V = L·dI/dt met # in #", // L = # nH, V = L·dI/dt with # in #
+  "1h2kcqb": "Laagfrequentmodel geldig tot", // Low-frequency model holds up to
+  "ojf2u5": "de gekoppelde lengte is daar λ/#; de flank bevat frequenties tot ongeveer #", // the coupled length is λ/# there; edge content reaches about #
+  "y3lzlk": "breng de retourwegen dichterbij (een massavlak), of vergroot de afstand", // bring the return paths closer (a ground plane), or increase the spacing
+  "bmznl8": "inductief", // inductive
+  "nn1yn4": "Ferrieten en common-mode-smoorspoelen", // Ferrites and common-mode chokes
+  "1b6f5ld": "Ferrieten", // Ferrites
+  "18622z1": "Verzwakking van een klapferriet of een common-mode-smoorspoel als impedantiedeler tussen de bron- en belastingsimpedantie van de kabel, tegen de frequentie.", // Attenuation of a clip-on ferrite or a common-mode choke as an impedance divider between the source and load impedances of the cable, against frequency.
+  "xnoig8": "Een ferriet werkt alleen ergens tegen: hij voegt een paar honderd ohm in serie toe, dus verzwakt hij goed in een laagohmig circuit en nauwelijks in een hoogohmig.", // A ferrite only works against something: it adds a few hundred ohms in series, so it attenuates well in a low-impedance circuit and hardly at all in a high-impedance one.
+  "bvqo3k": "Component", // Component
+  "1ygzi5f": "Ferrietkern of -kraal", // Ferrite sleeve or bead
+  "19vbxzw": "Common-mode-smoorspoel", // Common-mode choke
+  "bfkwcj": "Ferriet: impedantie op de piek (datablad, één winding)", // Ferrite: impedance at its peak (datasheet, one turn)
+  "m0v68f": "Ferriet: windingen door de kern", // Ferrite: turns through the core
+  "8cyug0": "Smoorspoel: common-mode-inductantie", // Choke: common-mode inductance
+  "tdwlqa": "Smoorspoel: Q bij haar eigenresonantie", // Choke: Q at its self-resonance
+  "9eqali": "Frequentie van de piek (eigenresonantie)", // Frequency of the peak (self-resonance)
+  "181amv": "Bronimpedantie (common mode)", // Source impedance (common mode)
+  "hj7a76": "Belastingsimpedantie (common mode)", // Load impedance (common mode)
+  "1mia31c": "Boek vgl. 13.2: 100 Ω tussen 10 Ω", // Book eq. 13.2: 100 Ω between 10 Ω
+  "1o8e6b7": "Boek vgl. 13.3: 100 Ω op een kabel van 150 Ω", // Book eq. 13.3: 100 Ω on a 150 Ω cable
+  "1fflrh1": "Klapferriet, twee windingen, op een kabel", // Clip-on ferrite, two turns, on a cable
+  "1c8r151": "Ferriet naast een filtercondensator (lage bronimpedantie)", // Ferrite next to a filter capacitor (low source impedance)
+  "elpc5z": "Common-mode-smoorspoel voor het net 2 × 4,7 mH", // Mains common-mode choke 2 × 4.7 mH
+  "dr9ncn": "Een impedantiedeler", // An impedance divider
+  "203l4a": "Voor common-modestroom op een kabel is een ferriet een impedantie in serie tussen de bronimpedantie Z<sub>S</sub> en de belastingsimpedantie Z<sub>L</sub>. Wat hij doet is de verhouding van de stroom met en zonder hem:", // For common-mode current on a cable, a ferrite is an impedance in series between the source impedance Z<sub>S</sub> and the load impedance Z<sub>L</sub>. What it does is the ratio of the current with and without it:
+  "108oyc2": "100 Ω tussen twee impedanties van 10 Ω geeft 15,6 dB, tussen twee van 150 Ω maar 2,5 dB. Voor een kabel waarvan u het verre einde niet kent, is 150 Ω het gebruikelijke gemiddelde van zijn common-mode-impedantie; een kwart golflengte van een open einde kan die zakken tot een paar ohm, en daar werkt de ferriet veel beter.", // 100 Ω between two 10 Ω impedances gives 15.6 dB; between two 150 Ω impedances only 2.5 dB. For a cable whose far end you do not know, 150 Ω is the usual average for its common-mode impedance; a quarter wavelength from an open end it can drop to a few ohms, and the ferrite works much better there.
+  "dskc2b": "Het component", // The component
+  "1xcvc8h": "Beide worden gemodelleerd als een parallelle R, L en C. Een ferrietkern is verliesrijk (Q = 0,5): de impedantie stijgt met de frequentie, is resistief op de brede piek en daalt daarboven langzaam. N windingen vermenigvuldigen de impedantie met N² en verschuiven de piek ongeveer een factor N omlaag, omdat de wikkelcapaciteit blijft. Een common-mode-smoorspoel heeft een veel grotere inductantie, een scherpere eigenresonantie en is daarboven een condensator: hij werkt bij lage frequenties en houdt op boven zijn resonantie.", // Both are modelled as a parallel R, L and C. A ferrite sleeve is lossy (Q = 0.5): its impedance rises with frequency, is resistive at its broad peak, and falls slowly above it. N turns multiply its impedance by N² and move the peak down by about N, because the winding capacitance stays. A common-mode choke has a much larger inductance, a sharper self-resonance and above it is a capacitor: it works at low frequency and stops working above its resonance.
+  "19kfyhy": "Zet de ferriet waar de impedantie laag is: vlak naast een filtercondensator naar massa, of naast de verbinding van de afscherming met de behuizing.", // Put the ferrite where the impedance is low: right next to a filter capacitor to ground, or next to the screen's bond to the case.
+  "1lowmz7": "Verwacht 6–10 dB van een klapferriet op een open kabel, tot 20 dB bij de frequenties waar de kabel een lage impedantie heeft.", // Expect 6–10 dB from a clip-on ferrite on an open cable, up to 20 dB at the frequencies where the cable is a low impedance.
+  "9m7ouv": "Kies het materiaal naar de frequentieband: de impedantiepiek moet op uw probleemfrequentie liggen.", // Choose the material by the frequency band: the impedance peak should sit on your problem frequency.
+  "ye0k4p": "Grote gelijkstromen of laagfrequente stromen verzadigen de kern; een common-mode-smoorspoel vermijdt dat voor de gewenste stroom, omdat de flux van heen- en terugweg elkaar opheft.", // Large DC or low-frequency currents saturate the core; a common-mode choke avoids this for the wanted current, because its go and return flux cancel.
+  "1x4sv7b": "Boven haar eigenresonantie is een smoorspoel een condensator: voeg voor het VHF-gebied een ferriet of een tweede, kleinere smoorspoel toe.", // Above its self-resonance a choke is a capacitor: add a ferrite or a second, smaller choke for the VHF range.
+  "vw0t60": "Echte ferrietcurves volgen uit de complexe permeabiliteit van het materiaal; de parallelle RLC is een benadering die de piek en de algemene helling volgt. Gebruik de curve uit het datablad waar het ertoe doet. De bron- en belastingsimpedantie zijn hier resistief; de common-mode-impedantie van een echte kabel varieert met frequentie en lengte.", // Real ferrite curves are set by the material's complex permeability; the parallel RLC is an approximation that matches the peak and the general slope. Use the datasheet curve where it matters. The source and load impedances here are resistive; a real cable's common-mode impedance varies with frequency and length.
+  "13jun26": "Boek: 13.1.3.2 (ferrieten, fig. 13.20, vgl. 13.2–13.3, fig. 13.21), 13.2.3 (netfilter, common-mode-smoorspoel).", // Book: 13.1.3.2 (ferrites, Fig. 13.20, eqs. 13.2–13.3, Fig. 13.21), 13.2.3 (mains filter, common-mode choke).
+  "2tas5x": "Vervangschema: de common-modebron met haar impedantie, de ferriet in serie en de belastingsimpedantie", // Equivalent circuit: the common-mode source with its impedance, the ferrite in series, and the load impedance
+  "18hcdvc": "Ferriet", // Ferrite
+  "1pttncg": "Impedantie [Ω]", // Impedance [Ω]
+  "1hsa9k9": "R (verlies)", // R (loss)
+  "1icffs4": "|X| (reactantie)", // |X| (reactance)
+  "1y128h4": "Uw circuit: # en #", // Your circuit: # and #
+  "1g4pjr1": "# aan beide zijden", // # both sides
+  "1qy75ab": "# aan beide zijden (open kabel)", // # both sides (open cable)
+  "12n8srb": "Verzwakking", // Attenuation
+  "6se3yq": "bij #, tussen # en #", // at #, between # and #
+  "1v12f4": "Impedantie van het component", // Impedance of the component
+  "gwwqzf": "R #, X # bij #", // R #, X # at #
+  "4yvjju": "Piekimpedantie", // Peak impedance
+  "129yvqb": "bij #; # windingen: × #", // at #; # turns: × #
+  "coefgj": "In een circuit van #", // In a # circuit
+  "1hwvkl7": "naast een filtercondensator of een schermverbinding", // next to a filter capacitor or a screen bond
+  "wsofzs": "Op een open kabel (#)", // On an open cable (#)
+  "oqir1i": "de gebruikelijke gemiddelde common-mode-impedantie", // the usual average common-mode impedance
+  "1y80ae4": "bij #; daarboven een condensator van # pF", // at #; a capacitor of # pF above it
+  "1gii5um": "bij #; daarboven een condensator van # fF", // at #; a capacitor of # fF above it
+  "vhbyx5": "Netaansluiting: lekstroom en flikker", // Mains port: leakage and flicker
+  "11mijt8": "Netaansluiting", // Mains port
+  "23fik": "Aardlekstroom van de Y-condensatoren in een netfilter tegen de veiligheidslimieten en de grootste toegestane Y-condensator; de spanningsverandering door een inschakelstroom tegen de flikkerlimieten van EN 61000-3-3.", // Earth leakage current of the Y capacitors in a mains filter against the safety limits and the largest Y capacitor allowed; the voltage change of an inrush current against the flicker limits of EN 61000-3-3.
+  "1qjiufp": "Twee limieten aan de netingang die vroeg te controleren zijn: de Y-condensatoren die een filter nodig heeft lekken stroom naar de beschermingsaarde, en een grote inschakelstroom laat de netspanning zo ver dalen dat de flikkertest mislukt.", // Two limits at the mains inlet that are easy to check early: the Y capacitors that a filter needs leak current into the protective earth, and a large inrush current dips the supply voltage enough to fail the flicker test.
+  "13oz29t": "Net", // Mains
+  "11xa6g0": "Hoogste netspanning", // Highest supply voltage
+  "yyggip": "Aardlekstroom", // Earth leakage
+  "tshywr": "Netfrequentie", // Mains frequency
+  "1t96u47": "Y-condensator, fase naar aarde", // Y capacitor, line to earth
+  "x69xxq": "Condensatoren die samen lekken", // Capacitors that leak together
+  "2szhxr": "Eén (normaal: de nul ligt dicht bij aarde)", // One (normal: the neutral is near earth)
+  "1loekme": "Beide parallel (fout: nul open)", // Both in parallel (fault: neutral open)
+  "1914rlc": "Overige lekstroom (overspanningsbeveiliging, strooicapaciteit)", // Other leakage (suppressors, stray capacitance)
+  "1bb23n5": "Klasse II (EN 60335-1): 0,25 mA", // Class II (EN 60335-1): 0.25 mA
+  "1er2hyb": "EN 61010-1, normale toestand: 0,5 mA", // EN 61010-1, normal condition: 0.5 mA
+  "qg7x9q": "Klasse I, verplaatsbaar (EN 60335-1): 0,75 mA", // Class I portable (EN 60335-1): 0.75 mA
+  "m8fpae": "Klasse I, vast opgesteld: 3,5 mA", // Class I stationary: 3.5 mA
+  "1595n5r": "Medisch, typisch: 0,1 mA", // Medical, typical: 0.1 mA
+  "1oy2zwu": "Voeding", // Supply
+  "1g43yo1": "Inschakelstroom en flikker", // Inrush and flicker
+  "9zzcap": "Eenfasig: 0,4 + j0,25 Ω", // Single phase: 0.4 + j0.25 Ω
+  "1tfyjeu": "Driefasig: 0,24 + j0,15 Ω per fase", // Three phase: 0.24 + j0.15 Ω per phase
+  "p86hu": "Nominale spanning (fase naar nul)", // Nominal voltage (line to neutral)
+  "ap6tg1": "Inschakelstroom, eerste halve periode (effectief)", // Inrush current, first half-period (rms)
+  "kla4o9": "Stationaire stroom na het inschakelen (effectief)", // Steady current after the inrush (rms)
+  "1e6behl": "Uitsterftijdconstante van de inschakelstroom", // Decay time constant of the inrush
+  "18y82r7": "Arbeidsfactor van de inschakelstroom", // Power factor of the inrush current
+  "1l5hjxb": "Limiet voor dmax", // Limit for dmax
+  "124lf24": "Algemeen: dmax 4 %", // General: dmax 4 %
+  "meivom": "Handmatig geschakeld of minder dan twee keer per dag: 6 %", // Switched manually or less than twice a day: 6 %
+  "1sx4ewl": "Onder toezicht tijdens gebruik: 7 %", // Attended while in use: 7 %
+  "js1gf3": "Boek: limiet 0,75 mA, 250 V, 50 Hz", // Book: 0.75 mA limit, 250 V, 50 Hz
+  "b6tlf9": "Boek vgl. 8.1: 23 A inschakelstroom op één fase", // Book eq. 8.1: 23 A inrush on a single phase
+  "wfdjsi": "Schakelende voeding met NTC: 40 A piek, snel uitsterven", // Switch-mode supply with an NTC: 40 A peak, fast decay
+  "4ilpfp": "Motorstart: 30 A, langzaam uitsterven, cos φ 0,5", // Motor start: 30 A, slow decay, cos φ 0.5
+  "1o68o6e": "Medisch: twee Y-condensatoren van 1 nF, nul open", // Medical: two 1 nF Y capacitors, neutral open
+  "1sri14b": "Aardlekstroom van de Y-condensatoren", // Earth leakage of the Y capacitors
+  "9t8cod": "De common-modecondensatoren C<sub>Y</sub> van een netfilter verbinden de netgeleiders met de beschermingsaarde, dus loopt er continu een stroom op netfrequentie in de aardgeleider. Met de hoogste netspanning en de condensatortolerantie van 20 %:", // The common-mode capacitors C<sub>Y</sub> of a mains filter connect the supply lines to the protective earth, so mains-frequency current flows in the earth conductor continuously. With the maximum supply voltage and the 20 % capacitor tolerance:
+  "1fvd7f0": "Bij normaal gebruik ziet alleen de condensator op de fase de volle spanning; met de nul open lekken beide parallel. Elke andere weg naar aarde, zoals overspanningsbeveiliging, telt erbij op. De limieten hangen af van de veiligheidsnorm, de beschermingsklasse en het gebruik van het apparaat; de lijst bevat de waarden uit het boek, dus controleer de uitgave van de norm die voor u geldt.", // In normal use only the capacitor on the line conductor sees the full voltage; with the neutral open, both leak in parallel. Any other path to earth, such as transient suppressors, adds to the total. The limits depend on the safety standard, the protection class and the use of the apparatus; the list holds the book's values, so check the edition of the standard that applies to you.
+  "1qlux8a": "Spanningsverandering door inschakelstroom", // Voltage change from inrush
+  "ftir4n": "EN 61000-3-3 meet de relatieve verandering d(t) van de effectieve spanning, halve periode na halve periode, over een referentie-impedantie (0,4 + j0,25 Ω voor één fase, fig. 8.3). Limieten: blijvende verandering d<sub>c</sub> ≤ 3,3 %, maximale verandering d<sub>max</sub> ≤ 4 % (in sommige gevallen 6 % of 7 %), en d(t) boven 3,3 % niet langer dan 500 ms.", // EN 61000-3-3 measures the relative change d(t) of the rms voltage, half-period by half-period, across a reference impedance (0.4 + j0.25 Ω for a single phase, Fig. 8.3). Limits: steady change d<sub>c</sub> ≤ 3.3 %, maximum change d<sub>max</sub> ≤ 4 % (6 % or 7 % in some cases), and d(t) above 3.3 % for no more than 500 ms.
+  "1c2s2fd": "De inschakelstroom wordt gemodelleerd als exponentieel uitstervend van zijn waarde in de eerste halve periode tot de stationaire stroom. De ruwe controle uit het boek (vgl. 8.1) verwaarloost de reactantie: als uw inschakelstroom ver onder 23 A blijft, hoeft u zich over d<sub>max</sub> geen zorgen te maken.", // The inrush is modelled as decaying exponentially from its first half-period value to the steady current. The book's rough check (eq. 8.1) ignores the reactance: if your inrush is nowhere near 23 A you need not worry about d<sub>max</sub>.
+  "1ddpscp": "Het grootste deel van de common-modeverzwakking moet van de smoorspoel komen, niet van C<sub>Y</sub>: de lekstroomlimiet beperkt C<sub>Y</sub> tot een paar nF, wat maar 15–20 dB geeft.", // Most of the common-mode attenuation should come from the choke, not from C<sub>Y</sub>: the leakage limit caps C<sub>Y</sub> at a few nF, which gives only 15–20 dB.
+  "xrm3nr": "Medische apparatuur en klasse II hebben de strengste limieten; daar is een tweede smoorspoeltrap vaak goedkoper dan meer C<sub>Y</sub>.", // Medical and Class II equipment have the tightest limits; there a second choke stage is often cheaper than more C<sub>Y</sub>.
+  "1njsas9": "Een NTC-thermistor, een weerstand die door een relais wordt overbrugd, of een actieve softstart houdt de inschakelstroom onder de flikkerlimiet.", // An NTC thermistor, a resistor shorted by a relay, or an active soft start keeps the inrush below the flicker limit.
+  "1qkucdb": "dmax wordt bepaald door de eerste halve periode: snel uitsterven helpt niet, alleen een lagere piek.", // dmax is set by the first half-period: a fast decay does not help it, only a lower peak does.
+  "19wmkep": "Dit controleert d<sub>c</sub>, d<sub>max</sub> en de tijd boven 3,3 %. De kortetermijnflikker P<sub>st</sub> van herhaalde veranderingen vraagt een flikkermeter (IEC 61000-4-15) en wordt hier niet berekend. De lekstroomlimieten zijn typische waarden; aanraakstroom wordt gemeten met het netwerk van IEC 60990, niet als een gewone condensatorstroom.", // This checks d<sub>c</sub>, d<sub>max</sub> and the time above 3.3 %. The short-term flicker P<sub>st</sub> of repeated changes needs a flickermeter (IEC 61000-4-15) and is not calculated here. Leakage limits are typical values; touch current is measured with the network of IEC 60990, not as a plain capacitor current.
+  "w3soay": "Boek: 13.2.3.3 (veiligheid, vgl. 13.4, tabel 13.1), 8.1.4 (flikker, fig. 8.3, vgl. 8.1). Normen: EN 61000-3-3, EN 60335-1, EN 61010-1, IEC 62368-1.", // Book: 13.2.3.3 (safety considerations, eq. 13.4, Table 13.1), 8.1.4 (flicker, Fig. 8.3, eq. 8.1). Standards: EN 61000-3-3, EN 60335-1, EN 61010-1, IEC 62368-1.
+  "ser81o": "Lekstroom bij #, #", // Leakage at #, #
+  "1e1nhxp": "limiet #", // limit #
+  "vyf66h": "Y-condensator, elk [F]", // Y capacitor, each [F]
+  "52en3f": "Aardlekstroom [A]", // Earth leakage current [A]
+  "3qm3x6": "limiet dmax # %", // dmax limit # %
+  "9g9fkn": "Relatieve spanningsverandering d(t) [%]", // Relative voltage change d(t) [%]
+  "rv76r8": "d(t), per halve periode", // d(t), per half-period
+  "azp30": "Aardlekstroom", // Earth leakage current
+  "72szub": "limiet #; voldoet", // limit #; meets it
+  "9rhf44": "Grootste toegestane Y-condensator", // Largest Y capacitor allowed
+  "1gnw3om": "dichtstbijzijnde standaardwaarde eronder: # nF", // nearest standard value below: # nF
+  "1yc9udl": "Maximale spanningsverandering dmax", // Maximum voltage change dmax
+  "r440uo": "limiet # %; de grootste inschakelstroom die eraan voldoet is #", // limit # %; the largest inrush that meets it is #
+  "14ttqd6": "Blijvende verandering dc", // Steady change dc
+  "11c5yly": "limiet # %", // limit # %
+  "143t7az": "Tijd boven # %", // Time above # %
+  "1s9d2ep": "Effectieve netimpedantie", // Effective supply impedance
+  "6rtear": "R cos φ + X sin φ bij arbeidsfactor #", // R cos φ + X sin φ at power factor #
+  "1s8kjfc": "limiet #; te hoog", // limit #; too high
+  "8ab0wg": "dichtstbijzijnde standaardwaarde eronder: # pF", // nearest standard value below: # pF
+  "c130n9": "Coax: binnendiameter van de afscherming", // Coax: inner diameter of the screen
+  "1vkh3fh": "Bol: straal (ruwweg een koellichaam of een knop)", // Sphere: radius (a heat sink or a knob, roughly)
+  "1dh00u6": "Boek: 11.2.1 (spoorimpedantie, vgl. 11.2), 11.2.2 (massavlak, vgl. 11.3, 11.4), bijl. D.5.1 (capaciteit), D.5.2 (inductantie), D.5.3 (looptijd en impedantie). Zelfinductie van het spoor: F. W. Grover, Inductance Calculations.", // Book: 11.2.1 (track impedance, eq. 11.2), 11.2.2 (ground plane, eqs. 11.3, 11.4), App. D.5.1 (capacitance), D.5.2 (inductance), D.5.3 (propagation delay and impedance). Track self-inductance: F. W. Grover, Inductance Calculations.
+  "r1ojlo": "Capaciteit (bijl. D.#)", // Capacitance (App. D.#)
+  "6fskui": "Twee draden, d en D uit elkaar", // Two wires, d and D apart
+  "yjulvq": "Spoor boven het vlak (platen, zonder randveld)", // Track over the plane (plates, no fringing)
+  "1akuom": "Coax, binnen d, afscherming", // Coax, inner d, screen
+  "7bwqrs": "Bol, alleen in de ruimte", // Sphere, alone in space
+  "1hnpg3": "Over de lengte van de geleider, met εr = #. ε₀ = # pF/cm; een bol met straal r cm heeft ongeveer #·r pF.", // Over the conductor length, with εr = #. ε₀ = # pF/cm; a sphere of radius r cm has about #·r pF.
+  "1p1jfdc": "ESD, burst en surge", // ESD, burst and surge
+  "g5yaqy": "Transiënten", // Transients
+  "xt2f49": "De testpulsen voor ESD, snelle transiënten (burst) en surge van IEC 61000-4-2, -4-4 en -4-5: piekstroom, stijgtijd, di/dt, energie en spectrum, en de spanning die ze induceren in een lus naast hun stroompad.", // The ESD, fast-transient burst and surge test pulses of IEC 61000-4-2, -4-4 and -4-5: peak current, rise time, di/dt, energy and spectrum, and the voltage they induce in a loop next to their current path.
+  "k6m0tr": "Een immuniteitstest injecteert ergens in of op uw product een snelle, grote stroom. Zijn veranderingssnelheid, niet zijn grootte, bepaalt hoeveel spanning er verschijnt in de circuitlussen naast zijn pad.", // An immunity test injects a fast, large current somewhere in or on your product. Its rate of change, not its size, decides how much voltage appears in the circuit loops next to its path.
+  "rb3lpz": "Immuniteit", // Immunity
+  "zzjq3s": "Testpuls", // Test pulse
+  "sdftxm": "ESD (IEC 61000-4-2)", // ESD (IEC 61000-4-2)
+  "nxku1": "Burst, EFT (IEC 61000-4-4)", // Burst, EFT (IEC 61000-4-4)
+  "7halbj": "Surge (IEC 61000-4-5)", // Surge (IEC 61000-4-5)
+  "132ufwv": "Testniveau (laad- of nullastspanning)", // Test level (charge or open-circuit voltage)
+  "1wshdw4": "Surge: koppeling", // Surge: coupling
+  "4uvhxp": "Lijn naar lijn: 2 Ω", // Line to line: 2 Ω
+  "6epkj2": "Lijn naar aarde: 12 Ω", // Line to earth: 12 Ω
+  "or4n21": "Signaallijnen: 42 Ω", // Signal lines: 42 Ω
+  "bru1yz": "Afstand van het stroompad tot de lus", // Distance from the current path to the loop
+  "1psiocl": "Slachtofferlus", // Victim loop
+  "17n1oaj": "Lusbreedte (van het stroompad af)", // Loop width (away from the current path)
+  "1exv8hq": "Luslengte (langs het stroompad)", // Loop length (along the current path)
+  "1em0fwx": "ESD contact, 4 kV (niveau 2), 5 cm van een lus van 2 × 5 cm", // ESD contact, 4 kV (level 2), 5 cm from a 2 × 5 cm loop
+  "bbtesd": "ESD contact, 8 kV (niveau 4), 1 cm van een spoorlus", // ESD contact, 8 kV (level 4), 1 cm from a PCB trace loop
+  "117ahqe": "Burst op een voedingspoort, 2 kV (niveau 3)", // Burst on a power port, 2 kV (level 3)
+  "1iz70r0": "Surge lijn naar aarde, 2 kV via 12 Ω", // Surge line to earth, 2 kV through 12 Ω
+  "emwxic": "Surge lijn naar lijn, 1 kV via 2 Ω", // Surge line to line, 1 kV through 2 Ω
+  "18ymhyt": "De genormeerde pulsen", // The standard pulses
+  "yqt6tz": "<b>ESD</b> (IEC 61000-4-2): een condensator van 150 pF, geladen tot de testspanning, ontlaadt via 330 Ω in het product. De contactontladingsstroom in het 2 Ω-target is vastgelegd door de formule van de norm: 3,75 A per kV op de piek, stijgend in 0,8 ns, 2 A per kV bij 30 ns en 1 A per kV bij 60 ns.", // <b>ESD</b> (IEC 61000-4-2): a 150 pF capacitor charged to the test voltage discharges through 330 Ω into the product. The contact-discharge current into the 2 Ω target is defined by the standard's formula: 3.75 A per kV at the peak, rising in 0.8 ns, 2 A per kV at 30 ns and 1 A per kV at 60 ns.
+  "xg2ar6": "met τ₁ = 1,1 ns, τ₂ = 2 ns, τ₃ = 12 ns, τ₄ = 37 ns, I₁ = 16,6 A, I₂ = 9,3 A, n = 1,8.", // with τ₁ = 1.1 ns, τ₂ = 2 ns, τ₃ = 12 ns, τ₄ = 37 ns, I₁ = 16.6 A, I₂ = 9.3 A, n = 1.8.
+  "oa46u8": "<b>Burst</b> (IEC 61000-4-4): pulsen van 5 ns stijgtijd en 50 ns duur uit een generator van 50 Ω, in bursts van 15 ms (75 pulsen op 5 kHz) elke 300 ms. In een belasting van 50 Ω is de piek de helft van de nullast-testspanning.", // <b>Burst</b> (IEC 61000-4-4): pulses of 5 ns rise and 50 ns duration from a 50 Ω generator, in bursts of 15 ms (75 pulses at 5 kHz) every 300 ms. Into a 50 Ω load the peak is half the open-circuit test voltage.
+  "tvx0xr": "<b>Surge</b> (IEC 61000-4-5): de combinatiegolfgenerator geeft 1,2/50 µs in nullast en 8/20 µs in kortsluiting uit een effectieve 2 Ω. Koppeling lijn naar aarde voegt 10 Ω toe (12 Ω in totaal), signaallijnen 40 Ω (42 Ω). De vorm 8/20 µs wordt voor de hogere impedanties aangehouden, wat een benadering is.", // <b>Surge</b> (IEC 61000-4-5): the combination wave generator gives 1.2/50 µs open circuit and 8/20 µs short circuit from an effective 2 Ω. Line-to-earth coupling adds 10 Ω (12 Ω in all), signal lines 40 Ω (42 Ω). The 8/20 µs shape is kept for the higher impedances, which is approximate.
+  "yjc4bq": "De vormen van burst en surge zijn hier gefit op de front- en halfwaardetijden van de normen; de constanten van de surgespanning komen uit op die van de norm zelf (τ₁ = 0,407 µs, τ₂ = 68,2 µs).", // Burst and surge shapes here are fitted to the standards' front and half-value times; the surge voltage constants come out as the standard's own (τ₁ = 0.407 µs, τ₂ = 68.2 µs).
+  "6fa7xx": "Energie", // Energy
+  "qh1pe0": "Zoals in fig. 10.22 is de energie die welke aan een referentiebelasting wordt afgegeven: het 2 Ω-target bij ESD, 50 Ω bij burst, en een aangepaste belasting bij surge, die de halve nullastspanning en de halve kortsluitstroom krijgt. De werkelijke energie in uw product hangt af van zijn impedantie.", // As in Fig. 10.22, the energy is that delivered into a reference load: the 2 Ω target for ESD, 50 Ω for the burst, and a matched load for the surge, which receives half the open-circuit voltage and half the short-circuit current. The real energy in your product depends on its impedance.
+  "1pdpyth": "Geïnduceerde spanning", // Induced voltage
+  "1lym64g": "Het stroompad is een lange rechte geleider (een massastrip, de rand van het chassis, een kabel) en het slachtoffer een rechthoekige lus in hetzelfde vlak. De spanning volgt de afgeleide van de stroom: een ESD-puls van een paar ampère induceert meer dan een surge van duizend, omdat hij duizend keer sneller stijgt.", // The current path is a long straight conductor (a ground strap, the chassis edge, a cable) and the victim a rectangular loop in the same plane. The voltage follows the derivative of the current: an ESD pulse of a few amps induces more than a surge of a thousand, because it rises a thousand times faster.
+  "8yrri7": "Houd gevoelige lussen (reset, klok, analoge ingangen) klein en weg van de paden van de teststromen: connectorbehuizingen, chassisranden, massastrips.", // Keep sensitive loops (reset, clock, analogue inputs) small and away from the paths that test currents take: connector shells, chassis edges, ground straps.
+  "1jx6h5y": "Geef de ESD-stroom op het punt van binnenkomst een bedoeld pad naar het chassis, zodat hij het circuit niet kruist.", // Give the ESD current an intended path to chassis at the point of entry, so it does not cross the circuit.
+  "1q27xlb": "Een massavlak onder de lus verkleint haar oppervlak tot de hoogte van de sporen boven het vlak.", // A ground plane under the loop shrinks its area to the height of the tracks over the plane.
+  "1yuiip7": "Surge-energie vraagt een overspanningsbeveiliging aan de poort; burst en ESD vragen filtering en layout, omdat hun energie klein is maar hun flanken snel.", // Surge energy needs a suppressor at the port; burst and ESD need filtering and layout, because their energy is small but their edges are fast.
+  "s4i4if": "ESD-luchtontlading is in de norm niet door een golfvorm vastgelegd; de contactformule op het luchtontladingsniveau overschat de stijgsnelheid. Echte stroompaden zijn niet oneindig lang en de lus ligt misschien niet in hun vlak; neem het resultaat als bovengrens voor de gegeven geometrie.", // ESD air discharge is not defined by a waveform in the standard; using the contact formula at the air-discharge level overstates its rise rate. Real current paths are not infinitely long and the loop may not lie in their plane; take the result as an upper estimate for the given geometry.
+  "ntfbvz": "Boek: 10.3.2 (transiënten, fig. 10.22), 10.3.3 (ESD, fig. 10.24), 10.3.4 (LF-magneetvelden, vgl. 10.14–10.15), vgl. 10.2. Golfvormen: IEC 61000-4-2:2008, IEC 61000-4-4:2012, IEC 61000-4-5:2014.", // Book: 10.3.2 (transients, Fig. 10.22), 10.3.3 (ESD, Fig. 10.24), 10.3.4 (LF magnetic fields, eqs. 10.14–10.15), eq. 10.2. Waveforms: IEC 61000-4-2:2008, IEC 61000-4-4:2012, IEC 61000-4-5:2014.
+  "7ofd2e": "Bovenaanzicht: het ontladings- of surgestroompad en de slachtofferlus ernaast", // Plan view: the discharge or surge current path and the victim loop beside it
+  "nkw189": "Teststroompad (i)", // Test current path (i)
+  "8bofyt": "Stroom [A]", // Current [A]
+  "4srmjr": "In de lus geïnduceerde spanning [V]", // Voltage induced in the loop [V]
+  "1ci1vu2": "V = M·di/dt", // V = M·di/dt
+  "1196skh": "Spectrale dichtheid [dBµA/MHz]", // Spectral density [dBµA/MHz]
+  "1tuh6zb": "ESD", // ESD
+  "1m6b875": "Burst", // Burst
+  "o7v34p": "Surge", // Surge
+  "icaxsf": "Piekstroom", // Peak current
+  "1lxmyae": "bij #, in het target van #", // at #, into the # target
+  "1mk2bsn": "Stijgtijd, #–# %", // Rise time, #–# %
+  "1epgqqz": "steilste di/dt #/s", // steepest di/dt #/s
+  "2b6heb": "In de lus geïnduceerde spanning", // Voltage induced in the loop
+  "bt1zpm": "M = # nH; V = M·di/dt op het steilste punt", // M = # nH; V = M·di/dt at the steepest point
+  "1g6gt5f": "Magneetveld bij de lus", // Magnetic field at the loop
+  "4t5j6r": "op #: H = #/m (vgl. #)", // at #: H = #/m (eq. #)
+  "jaob92": "Energie in de referentiebelasting", // Energy in the reference load
+  "150tb34": "opgeslagen in de # pF: # mJ", // stored in the # pF: # mJ
+  "yzx926": "bij #, in #", // at #, into #
+  "1yix6c2": "per puls; # pulsen per burst", // per pulse; # pulses per burst
+  "bcx7d1": "Nullastspanning", // Open-circuit voltage
+  "zr6aio": "#/#; de helft ervan over #", // #/#; half of it across #
+  "3mvo97": "bij #, kortsluiting via de koppelimpedantie", // at #, short circuit through the coupling impedance
+  "1e8hq5a": "in een aangepaste belasting (halve spanning, halve stroom)", // into a matched load (half voltage, half current)
+  "rghpd4": "#/#; kortsluitstroom #, #/#", // #/#; short-circuit current #, #/#
+  "vgsum4": "# mJ", // # mJ
 };
