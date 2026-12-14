@@ -584,8 +584,8 @@ TK_I18N.es = {
   "1pzrhoe": "Estimaciones de diseño a partir de modelos simplificados, pensadas para encontrar problemas pronto y comparar soluciones. No sustituyen un ensayo de conformidad. Los números de sección remiten a <i>EMC for Product Designers</i>, 4.ª ed. (2007); las líneas de límite proceden de las normas actuales citadas en cada módulo.", // Design estimates from simplified models, meant to find problems early and compare fixes. They do not replace a compliance test. Section numbers refer to <i>EMC for Product Designers</i>, 4th ed. (2007); limit lines come from the current standards named in each module.
   "2ap0kw": "Más herramientas de ingeniería", // More engineering tools
   "dpmjo6": "Licencia MIT", // MIT License
-  "kr13ll": "Versión 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
-  "gxy47v": "Un conjunto gratuito de calculadoras de diseño para compatibilidad electromagnética en el navegador, para ingenieros, diseñadores y estudiantes: conversiones de dB y de campo, límites de emisión, el espectro de flancos de reloj y conmutación, estimaciones de emisión radiada de bucles de PCB y cables, área de bucle y longitud de pista permitidas, inductancia de PCB e impedancia de línea, desacoplo, diafonía, filtros LC, ferritas, blindaje, rejillas de ventilación con las resonancias de la caja, fuga y flicker en la red, pulsos de ESD, ráfagas y onda de choque, y la cadena de medida. Todos los cálculos se ejecutan en su navegador y cada calculadora muestra sus ecuaciones. Los diseños pueden guardarse en un archivo y abrirse desde él. Cada calculadora tiene un enlace para compartir y un informe imprimible, y la interfaz está disponible en inglés, alemán, neerlandés, turco y español.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, mains leakage and flicker, ESD, burst and surge pulses, and the measurement chain. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "pzb6pw": "Versión 1.3 · E. Tozlu", // Version 1.3 · by E. Tozlu
+  "lkxryo": "Un conjunto gratuito de calculadoras de diseño para compatibilidad electromagnética en el navegador, para ingenieros, diseñadores y estudiantes: conversiones de dB y de campo, límites de emisión, el espectro de flancos de reloj y conmutación, estimaciones de emisión radiada de bucles de PCB y cables, área de bucle y longitud de pista permitidas, inductancia de PCB e impedancia de línea, desacoplo, diafonía, filtros LC, ferritas, blindaje, rejillas de ventilación con las resonancias de la caja, campos cercano y lejano, acoplamiento de campo a cable, el espectro de una forma de onda medida, filtros de red, supresores de transitorios, armónicos de red, fuga y flicker en la red, pulsos de ESD, ráfagas y onda de choque, la cadena de medida, el tiempo de barrido del receptor y la regla 80/80 de producción. Todos los cálculos se ejecutan en su navegador y cada calculadora muestra sus ecuaciones. Los diseños pueden guardarse en un archivo y abrirse desde él. Cada calculadora tiene un enlace para compartir y un informe imprimible, y la interfaz está disponible en inglés, alemán, neerlandés, turco y español.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, near and far fields, field-to-cable coupling, the spectrum of a measured waveform, mains filters, transient suppressors, mains harmonics, mains leakage and flicker, ESD, burst and surge pulses, the measurement chain, receiver scan time and the 80/80 production rule. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
   "n6jtdk": "Los modelos siguen la literatura pública sobre diseño CEM, principalmente <i>EMC for Product Designers</i>, 4.ª edición, de Tim Williams (Newnes/Elsevier, 2007). Los números de sección remiten a ese libro. Las líneas de límite proceden de las ediciones actuales de CISPR 32 / EN 55032 y FCC Part 15. Las figuras están redibujadas y el texto parafraseado. Sin afiliación ni respaldo del autor, la editorial ni los organismos de normalización.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "Hecho por E. Tozlu. Más herramientas de ingeniería en <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> y <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "Código abierto bajo la <a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">licencia MIT</a>; el código fuente está en <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a>.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
@@ -1030,4 +1030,460 @@ TK_I18N.es = {
   "1e8hq5a": "en una carga adaptada (mitad de tensión, mitad de corriente)", // into a matched load (half voltage, half current)
   "rghpd4": "#/#; corriente de cortocircuito #, #/#", // #/#; short-circuit current #, #/#
   "vgsum4": "# mJ", // # mJ
+  "kpwd0n": "Onda plana sobre una línea bifilar", // Plane wave onto a two-wire line
+  "1r2ngzh": "Campo a cable", // Field to cable
+  "18vhftf": "La tensión que un campo incidente impulsa en la carga al final de una línea bifilar o un par, para tres direcciones de la onda, frente a la frecuencia: el ensayo de inmunidad radiada visto desde el cable.", // The voltage an incident field drives into the load at the end of a two-wire line or a pair, for three directions of the wave, against frequency: the radiated immunity test seen from the cable.
+  "1qeddy3": "El campo de un ensayo de inmunidad llega a su circuito sobre todo por sus cables. A baja frecuencia la línea es un bucle y capta el campo magnético; en sus resonancias la tensión puede alcanzar la intensidad de campo por la separación de los hilos, o más.", // An immunity test field reaches your circuit mainly along its cables. At low frequency the line is a loop and picks up the magnetic field; at its resonances the voltage can reach the field strength times the wire separation, or more.
+  "tqw31x": "Longitud de la línea", // Line length
+  "166mv5z": "Línea", // Line
+  "nf74t4": "Separación de los dos hilos", // Spacing of the two wires
+  "rq6915": "Impedancia del extremo fuente Z1", // Source-end impedance Z1
+  "1gmkrla": "Terminaciones", // Terminations
+  "1f4fps3": "Impedancia del extremo carga Z2 (su entrada)", // Load-end impedance Z2 (your input)
+  "gu7234": "Intensidad de campo incidente", // Incident field strength
+  "5j379z": "Par de 1 m en un ensayo de 10 V/m, 50 Ω en ambos extremos", // 1 m pair in a 10 V/m test, 50 Ω both ends
+  "1mqvdm": "Cable de sensor de 2 m a una entrada de alta impedancia, 3 V/m", // 2 m sensor cable into a high-impedance input, 3 V/m
+  "jo5w4i": "Par de cable plano, 30 cm, 10 V/m", // Ribbon cable pair, 30 cm, 10 V/m
+  "oo8rcf": "Mazo de cables de vehículo 1,5 m, 100 V/m", // Vehicle harness 1.5 m, 100 V/m
+  "1gc4uiv": "Los tres casos de Smith", // Smith's three cases
+  "p9g19a": "Una línea bifilar de longitud s y separación b, terminada en Z<sub>1</sub> y Z<sub>2</sub>, tiene la impedancia característica Z<sub>0</sub> = 276·log₁₀(2b/a). Una onda plana de campo E impulsa una tensión V<sub>2</sub> = X·E en la carga, donde (apén. D.5.4):", // A two-wire line of length s and spacing b, terminated by Z<sub>1</sub> and Z<sub>2</sub>, has the characteristic impedance Z<sub>0</sub> = 276·log₁₀(2b/a). A plane wave of field E drives a voltage V<sub>2</sub> = X·E across the load, where (App. D.5.4):
+  "14hnml1": "(a) el campo eléctrico está en el plano de los hilos y la onda llega de lado, transversal a la línea; (b) el mismo campo, pero la onda viaja a lo largo de la línea, de Z<sub>1</sub> hacia Z<sub>2</sub>; (c) el campo eléctrico está a lo largo de los hilos y la onda llega desde arriba, en el plano de los hilos.", // (a) the electric field is in the plane of the wires, and the wave arrives from the side, broadside to the line; (b) the same field, but the wave travels along the line, from Z<sub>1</sub> towards Z<sub>2</sub>; (c) the electric field lies along the wires, and the wave arrives from above, in the plane of the wires.
+  "itf259": "Lo que muestran las curvas", // What the curves show
+  "12v7hqp": "En el caso (c) el campo magnético atraviesa el bucle que forma la línea. A baja frecuencia la línea es entonces un bucle de área s·b, y V<sub>2</sub> = β·E·s·b·Z<sub>2</sub>/(Z<sub>1</sub> + Z<sub>2</sub>): sube 20 dB por década. El caso (b) es cero con el extremo fuente adaptado, porque la onda y la tensión que induce viajan juntas. Cuando la línea mide un múltiplo de λ/2, los extremos desadaptados dan resonancias; entre ellas el acoplamiento se estabiliza en torno a E·b.", // In case (c) the magnetic field threads the loop formed by the line. At low frequency the line is then a loop of area s·b, and V<sub>2</sub> = β·E·s·b·Z<sub>2</sub>/(Z<sub>1</sub> + Z<sub>2</sub>): it rises 20 dB per decade. Case (b) is zero with a matched source end, because the wave and the voltage it induces travel together. When the line is a multiple of λ/2 long, mismatched ends give resonances; between them the coupling levels off at about E·b.
+  "1r5ui4o": "Trenzar el par convierte el bucle en muchos bucles pequeños de signo opuesto: el acoplamiento al modo diferencial baja con el trenzado, pero no el del modo común.", // Twisting the pair turns the loop into many small loops of opposite sign: the coupling to the differential mode falls by the twist, but not the common mode.
+  "end3e6": "Mantenga juntos los hilos de un par: el acoplamiento es proporcional a su separación.", // Keep the wires of a pair together: the coupling is proportional to their spacing.
+  "ihd1q8": "Una entrada de alta impedancia al final de una línea larga ve la tensión más alta en las resonancias de la línea. Fíltrela en el conector y limite el ancho de banda de lo que sigue.", // A high-impedance input at the end of a long line sees the largest voltage at the line's resonances. Filter it at the connector, and bandwidth-limit what follows.
+  "nb8kmq": "El modo común, el cable frente al plano de masa, suele acoplar mucho más que este modo diferencial; trátelo con la estimación de campo a cable del cable como antena.", // The common mode, the cable against the ground plane, usually couples far more than this differential mode; treat it with the field-to-cable estimate of the cable as an antenna.
+  "1k4usu1": "Este es el modo diferencial de una línea aislada en el espacio libre, con terminaciones resistivas. El modo común del cable frente a un plano de masa, que es lo que más excita un ensayo de inmunidad, necesita el mismo modelo con la altura sobre el plano en lugar de b.", // This is the differential mode of an isolated line in free space, with resistive terminations. The common mode of the cable against a ground plane, which is what an immunity test mostly excites, needs the same model with the height above the plane in place of b.
+  "qd1xbl": "Libro: apén. D.5.4 (acoplamiento distribuido, según A. A. Smith, Coupling of External Electromagnetic Fields to Transmission Lines), 10.1.3 (acoplamiento de campo a cable).", // Book: App. D.5.4 (distributed coupling, after A. A. Smith, Coupling of External Electromagnetic Fields to Transmission Lines), 10.1.3 (field to cable coupling).
+  "1n24nqt": "Vista lateral de la línea bifilar, sus terminaciones y las tres direcciones de la onda incidente", // Side view of the two-wire line, its terminations and the three directions of the incident wave
+  "e2zxj": "flechas finas: dirección de E", // thin arrows: direction of E
+  "1ocuaui": "Tensión en la carga [dBµV]", // Voltage at the load [dBµV]
+  "jc6xjb": "(a) E vertical, onda de lado", // (a) E vertical, wave from the side
+  "qb19u4": "(b) E vertical, onda a lo largo de la línea", // (b) E vertical, wave along the line
+  "1vpl5ie": "(c) E a lo largo de los hilos, onda desde arriba", // (c) E along the wires, wave from above
+  "kz6vlf": "Bucle pequeño, β·E·s·b", // Small loop, β·E·s·b
+  "z8tdnr": "Tensión en la carga en el peor caso", // Worst-case voltage at the load
+  "cwikhh": "# dBµV, caso (a), a # en #/m", // # dBµV, case (a), at # in #/m
+  "15e9q3v": "Impedancia de la línea Z₀", // Line impedance Z₀
+  "1go25wy": "#·log₁₀(#b/a); primera resonancia λ/# a #", // #·log₁₀(#b/a); first resonance λ/# at #
+  "174iwqq": "Estimación como bucle a baja frecuencia", // Low-frequency loop estimate
+  "qacw2u": "no válida: la línea no es corta frente a λ", // not valid: the line is not short against λ
+  "ug4km5": "Campos de hilos, bucles y cables resonantes", // Fields of wires, loops and resonant cables
+  "m6e0o7": "Campo cercano y lejano", // Near and far field
+  "7gamnd": "Campo eléctrico y magnético de un hilo corto y un bucle pequeño frente a la distancia con las ecuaciones de campo completas, la impedancia de onda a través del campo cercano y lejano, y los lóbulos de un cable de una longitud de onda o más.", // Electric and magnetic field of a short wire and a small loop against distance with the full field equations, the wave impedance through the near and far field, and the lobes of a cable that is a wavelength or more long.
+  "1lvalnb": "Cerca de una fuente, el campo depende del tipo de fuente: un hilo crea un campo de alta impedancia, sobre todo eléctrico, y un bucle uno de baja impedancia, sobre todo magnético. Más allá de λ/2π ambos son una onda plana de 377 Ω.", // Close to a source, the field depends on what kind of source it is: a wire makes a high-impedance, mostly electric field, a loop a low-impedance, mostly magnetic one. Beyond λ/2π both become a plane wave of 377 Ω.
+  "osj821": "Hilo corto (dipolo eléctrico)", // Short wire (electric dipole)
+  "zhro4c": "Bucle pequeño (dipolo magnético)", // Small loop (magnetic dipole)
+  "bfsqh9": "Corriente (la mayor en el hilo)", // Current (the largest on the wire)
+  "n5wj6g": "Longitud del hilo o cable", // Wire or cable length
+  "10kw94": "Área del bucle", // Loop area
+  "ho0sjb": "Observador", // Observer
+  "n1ubf3": "Ángulo respecto al hilo o al eje del bucle", // Angle from the wire, or from the loop axis
+  "1u63cak": "Libro D.3.5: bucle de 10 cm² con 10 mA a 30 MHz, 10 m", // Book D.3.5: loop of 10 cm² with 10 mA at 30 MHz, 10 m
+  "1t9gg59": "Pista de 10 cm con 10 mA a 30 MHz, vista a 3 m", // 10 cm track with 10 mA at 30 MHz, seen at 3 m
+  "14p2yuv": "Sonda de campo cercano: bucle de 1 cm² a 1 cm, 100 MHz", // Near-field probe: loop 1 cm² at 1 cm, 100 MHz
+  "1kjx6h0": "Cable de 1 m con 1 mA a 150 MHz (media onda)", // 1 m cable with 1 mA at 150 MHz (half wave)
+  "1wtkgfr": "Cable de 2 m a 300 MHz: dos longitudes de onda, cuatro lóbulos", // 2 m cable at 300 MHz: two wavelengths, four lobes
+  "1dhopfb": "Las ecuaciones de campo", // The field equations
+  "1ujdr47": "Para un hilo corto de longitud dl que lleva una corriente I (un dipolo eléctrico), el campo a una distancia r y un ángulo θ respecto al hilo es, con β = 2π/λ:", // For a short wire of length dl carrying a current I (an electric dipole) the field at a distance r and an angle θ from the wire is, with β = 2π/λ:
+  "193yfyg": "y una E<sub>r</sub> radial que cae como 1/r² y 1/r³. Un bucle pequeño de área A (un dipolo magnético) tiene las mismas ecuaciones con E y H intercambiados:", // and a radial E<sub>r</sub> that falls as 1/r² and 1/r³. A small loop of area A (a magnetic dipole) has the same equations with E and H exchanged:
+  "1a63uum": "Lejos solo quedan los términos 1/r: el campo cae como 1/r y E/H = Z<sub>0</sub> = 377 Ω. Cerca ganan los términos 1/r³: el campo E del hilo y el campo H del bucle caen como 1/r³, el otro campo como 1/r². Los términos son iguales en βr = 1, que es el límite r = λ/2π entre campo cercano y lejano.", // Far away only the 1/r terms are left: the field falls as 1/r and E/H = Z<sub>0</sub> = 377 Ω. Close in, the 1/r³ terms win: the wire's E field and the loop's H field fall as 1/r³, the other field as 1/r². The terms are equal at βr = 1, which is the boundary r = λ/2π between near and far field.
+  "1c8roos": "Impedancia de onda", // Wave impedance
+  "rsmrap": "La relación de los campos transversales, E<sub>θ</sub>/H<sub>φ</sub> o E<sub>φ</sub>/H<sub>θ</sub>, es la impedancia de onda. En el campo cercano es de unos 1/(2πf ε₀ r) para un hilo y 2πf µ₀ r para un bucle (apén. D.3.2). Por eso una chapa fina blinda el campo cercano de un hilo mucho mejor que el de un bucle: la pérdida por reflexión depende de la desadaptación entre la impedancia de onda y el metal.", // The ratio of the transverse fields, E<sub>θ</sub>/H<sub>φ</sub> or E<sub>φ</sub>/H<sub>θ</sub>, is the wave impedance. In the near field it is about 1/(2πf ε₀ r) for a wire and 2πf µ₀ r for a loop (App. D.3.2). This is why a thin sheet of metal shields a wire's near field far better than a loop's: the reflection loss depends on the mismatch between the wave impedance and the metal.
+  "1e4dfrk": "En la gráfica de distancia el campo magnético se dibuja como Z<sub>0</sub>·H, para que ambas curvas coincidan en el campo lejano: donde la curva H está por encima de la E, el campo es magnético.", // In the plot of distance the magnetic field is drawn as Z<sub>0</sub>·H, so that both curves meet in the far field: where the H curve lies above the E curve, the field is magnetic.
+  "1g9f0nt": "Un cable más largo que λ/2", // A cable longer than λ/2
+  "1cnyhm2": "Las ecuaciones del hilo corto suponen la misma corriente en todo el hilo. En un cable comparable a la longitud de onda la corriente es una onda estacionaria, y el campo lejano es (apén. D.3.6):", // The short-wire equations assume the same current all along the wire. On a cable that is comparable to the wavelength the current is a standing wave, and the far field is (App. D.3.6):
+  "vgrns6": "I<sub>m</sub> es la corriente en los vientres de la onda estacionaria; en un cable más corto que λ/2 la corriente mayor, en su centro, es I<sub>m</sub>·sin(βL/2), y esa es la corriente que se introduce aquí. El campo es máximo cuando el cable mide media longitud de onda, 60·I/R. Los cables más largos no radian más, pero su campo se divide en varios lóbulos, de modo que la dirección más fuerte se aleja de la transversal.", // I<sub>m</sub> is the current at the antinodes of the standing wave; on a cable shorter than λ/2 the largest current, at its centre, is I<sub>m</sub>·sin(βL/2), and that is the current you enter here. The field is greatest when the cable is half a wavelength long, 60·I/R. Longer cables do not radiate more, but their field splits into several lobes, so the strongest direction moves away from broadside.
+  "1jx069z": "Mida el campo cercano de un bucle (bucle de conmutación, transformador) con una sonda de bucle pequeña y el de un hilo o un disipador con una sonda de varilla: cada sonda capta sobre todo su propio tipo de campo.", // Measure the near field of a loop (switching loop, transformer) with a small loop probe and of a wire or a heatsink with a stub probe: each probe picks up mainly its own kind of field.
+  "q1ss94": "Por debajo de unos λ/2π, un campo medido a 3 m no escala a 10 m con 1/r: los términos de campo cercano caen más rápido.", // Below about λ/2π a field measured at 3 m does not scale to 10 m by 1/r: the near-field terms fall faster.
+  "1lmhm8p": "En las frecuencias en que un cable mide media longitud de onda (150 MHz para 1 m), es una buena antena; ahí suelen tener su máximo las emisiones en modo común.", // At the frequencies where a cable is half a wavelength long (150 MHz for 1 m), it is a good antenna; this is where common-mode emissions usually peak.
+  "39kslu": "Son campos en el espacio libre; un plano de masa, las reflexiones de un emplazamiento de ensayo y la forma real del cable los cambian. La ecuación del cable resonante es una ecuación de campo lejano para un hilo recto y fino con una corriente sinusoidal.", // These are free-space fields; a ground plane, a test site's reflections and the cable's real shape change them. The resonant-cable equation is a far-field equation for a straight, thin wire with a sinusoidal current.
+  "1w0o0e1": "Libro: apén. D.3.2 (campo cercano y lejano), D.3.5 (bucle y monopolo), D.3.6 (cable resonante), D.3.8 (ecuaciones de campo), 10.1.4 (fig. 10.9).", // Book: App. D.3.2 (near and far field), D.3.5 (loop and monopole), D.3.6 (resonant cable), D.3.8 (field equations), 10.1.4 (Fig. 10.9).
+  "aswdvp": "El hilo como cable resonante", // The wire as a resonant cable
+  "1085g7t": "Distancia [m]", // Distance [m]
+  "s04qoy": "Campo [dBµV/m]", // Field [dBµV/m]
+  "zxlum5": "Distancia en longitudes de onda, r/λ", // Distance in wavelengths, r/λ
+  "n8o6gy": "Hilo (campo E)", // Wire (E field)
+  "1rez68k": "Bucle (campo H)", // Loop (H field)
+  "5ahj3m": "Diagrama de radiación del cable en el plano del hilo", // Radiation pattern of the cable in the plane of the wire
+  "1cq05i6": "Campo lejano más fuerte [dBµV/m]", // Strongest far field [dBµV/m]
+  "e2ygty": "Cable resonante (D.#)", // Resonant cable (D.#)
+  "vhpowt": "Hilo corto, misma corriente", // Short wire, same current
+  "maxrji": "Campo eléctrico", // Electric field
+  "71lit6": "#/m a #", // #/m at #
+  "xu6137": "Campo magnético", // Magnetic field
+  "481icz": "#/m, B = # pT", // #/m, B = # pT
+  "a46faq": "cerca de una onda plana", // close to a plane wave
+  "1cqllo0": "está en el campo lejano (r = # × λ/#π)", // you are in the far field (r = # × λ/#π)
+  "10a82cr": "Fórmula de campo lejano (D.#)", // Far-field formula (D.#)
+  "15hk67w": "coincide con # dB de diferencia", // agrees within # dB
+  "dafis3": "Como cable resonante", // As a resonant cable
+  "kg4dxl": "L = # λ; máximo en θ = #°", // L = # λ; strongest at θ = #°
+  "1mjpex1": "#/m, B = # fT", // #/m, B = # fT
+  "9qh019": "#/m, B = # nT", // #/m, B = # nT
+  "otvj8v": "baja impedancia: sobre todo magnético", // low impedance: mostly magnetic
+  "13e82ft": "está en el campo cercano (r = # × λ/#π)", // you are in the near field (r = # × λ/#π)
+  "63vn4h": "tan cerca la fórmula #/r no vale", // the #/r formula is wrong this close
+  "2f2b9h": "Armónicos de red frente a EN 61000-3-2", // Mains harmonics against EN 61000-3-2
+  "1bzh1dr": "Armónicos", // Harmonics
+  "djdb4z": "Las corrientes armónicas de un rectificador con condensador de entrada o de una carga con control de fase, a partir del ángulo de conducción o de disparo y la potencia, frente a los límites de EN 61000-3-2 para la clase A, B, C o D.", // The harmonic currents of a capacitor-input rectifier or a phase-angle controlled load, from its conduction or firing angle and power, against the limits of EN 61000-3-2 for Class A, B, C or D.
+  "1bwq6c5": "Un rectificador con condensador de depósito solo toma corriente cerca del pico de la tensión de red, en pulsos cortos llenos de armónicos impares. Por encima de 75 W la norma de armónicos los limita, y para un PC o un televisor los límites crecen con la potencia.", // A rectifier with a reservoir capacitor draws current only near the peak of the mains voltage, in short pulses rich in odd harmonics. Above 75 W the harmonics standard limits them, and for a PC or a TV the limits scale with the power.
+  "mgtyu7": "Clase", // Class
+  "1xtq0ev": "Equipo", // Equipment
+  "1ych77w": "Clase A: electrodomésticos, herramientas, reguladores, audio y todo lo que no sea B, C o D", // Class A: appliances, tools, dimmers, audio and everything not in B, C or D
+  "198k35y": "Clase B: herramientas portátiles, soldadores de arco no profesionales", // Class B: portable tools, non-professional arc welders
+  "1g6exy4": "Clase C: equipos de iluminación", // Class C: lighting equipment
+  "cy4ui2": "Clase D: PC y monitores, receptores de televisión, frigoríficos con accionamiento de velocidad variable (hasta 600 W)", // Class D: PCs and monitors, TV receivers, fridges with variable-speed drives (up to 600 W)
+  "199jurc": "Circuito de entrada", // Input circuit
+  "jtca1t": "Rectificador con condensador de depósito", // Rectifier with reservoir capacitor
+  "y8kdk9": "Control de fase de una carga resistiva", // Phase-angle control of a resistive load
+  "1uk5vr6": "Potencia de entrada", // Input power
+  "1elkskb": "Tensión de red", // Mains voltage
+  "11f71jp": "Rectificador: ángulo de conducción de cada pulso de corriente", // Rectifier: conduction angle of each current pulse
+  "9rba91": "Control de fase: ángulo de disparo", // Phase-angle control: firing angle
+  "18rry9c": "Fuente de PC, 200 W, sin PFC (clase D)", // PC power supply, 200 W, no PFC (Class D)
+  "1yn9a5b": "La misma fuente con bobina PFC pasiva (pulsos más anchos)", // Same supply with a passive PFC choke (wider pulses)
+  "1bdzh98": "PFC activo, casi senoidal (clase D)", // Active PFC, close to a sine (Class D)
+  "1r8u522": "Regulador de lámparas independiente, 1 kW a 90° (clase A)", // Independent lamp dimmer, 1 kW at 90° (Class A)
+  "cv3l8w": "Driver LED, 60 W, con PFC activo (clase C)", // LED driver, 60 W, with active PFC (Class C)
+  "1urikx1": "Herramienta eléctrica, 800 W, control de velocidad por triac (clase B)", // Power tool, 800 W, triac speed control (Class B)
+  "lmckap": "Electrodoméstico, rectificador de 600 W (clase A)", // Household appliance, 600 W rectifier (Class A)
+  "tooouj": "De dónde vienen los armónicos", // Where the harmonics come from
+  "wjosx8": "Un rectificador con condensador de depósito solo conduce mientras la tensión de red supera la del condensador, con un ángulo de conducción de típicamente 40–70° en torno a cada pico (§10.4). La corriente se modela aquí como un pulso de medio coseno de esa anchura, algo adelantado al pico; a 180° se convierte en un seno, que es lo que toma un corrector activo del factor de potencia. Un control de fase (regulador por triac, control de velocidad de motor) conecta una carga resistiva en el ángulo de disparo en cada semiciclo. Ambas corrientes se escalan a la potencia de entrada y se descomponen en armónicos con una serie de Fourier.", // A rectifier with a reservoir capacitor conducts only while the mains voltage is above the capacitor's voltage, for a conduction angle of typically 40–70° around each peak (§10.4). The current is modelled here as a half-cosine pulse of that width, slightly ahead of the peak; at 180° it becomes a sine, which is what an active power factor corrector draws. A phase-angle controller (triac dimmer, motor speed control) switches a resistive load on at the firing angle in each half cycle. Both currents are scaled to the input power and split into harmonics by a Fourier series.
+  "64b0nw": "Los límites", // The limits
+  "ratkfi": "EN 61000-3-2 se aplica a equipos de hasta 16 A por fase en redes públicas de baja tensión. Los límites de clase A son corrientes absolutas, por ejemplo 2,30 A en el 3.º y 1,14 A en el 5.º armónico, y 0,15·15/n A para los armónicos impares de 15 a 39. La clase B es la clase A por 1,5. La clase C (iluminación de más de 25 W) es un porcentaje de la fundamental: 30·λ % en el 3.º (λ el factor de potencia del circuito), 10 % en el 5.º, 7 %, 5 % y 3 %. La clase D, para 75–600 W, es por vatio: 3,4 mA/W en el 3.º, 1,9 en el 5.º, 1,0, 0,5, 0,35 y 3,85/n mA/W, nunca más que la corriente de clase A.", // EN 61000-3-2 applies to equipment up to 16 A per phase on public low-voltage networks. Class A limits are absolute currents, for example 2.30 A at the 3rd and 1.14 A at the 5th harmonic, and 0.15·15/n A for the odd harmonics from 15 to 39. Class B is Class A times 1.5. Class C (lighting above 25 W) is a percentage of the fundamental: 30·λ % at the 3rd (λ the circuit power factor), 10 % at the 5th, 7 %, 5 % and 3 %. Class D, for 75–600 W, is per watt: 3.4 mA/W at the 3rd, 1.9 at the 5th, 1.0, 0.5, 0.35 and 3.85/n mA/W, never more than the Class A current.
+  "833al2": "Los equipos que no son de iluminación por debajo de 75 W no tienen límites; la clase C por debajo de 25 W tiene sus propios límites más simples, que esta página no comprueba.", // Equipment other than lighting below 75 W has no limits; Class C below 25 W has its own simpler limits that this page does not check.
+  "3yufw9": "Un ángulo de conducción mayor reduce todos los armónicos. Una bobina en serie antes del condensador de depósito (PFC pasivo) ensancha el pulso; una etapa PFC activa toma una corriente casi senoidal y cumple la clase D con un amplio margen.", // A wider conduction angle lowers every harmonic. A series choke before the reservoir (passive PFC) widens the pulse; an active PFC stage draws an almost sinusoidal current and passes Class D with a large margin.
+  "ipgh3b": "Los límites por vatio de la clase D son aproximadamente un tercio del 3.er armónico de un rectificador simple: por encima de 75 W una fuente tipo PC sin PFC no cumple.", // Class D's per-watt limits are about a third of a plain rectifier's 3rd harmonic: above 75 W a PC-type supply without PFC fails.
+  "1mzhz5r": "El control de fase es peor con un ángulo de disparo de 90°; la conducción total o nula no tiene armónicos. El control por trenes de ondas (ciclos completos encendidos y apagados) evita los armónicos pero causa flicker.", // Phase-angle control is worst at a firing angle of 90°; full or zero conduction has no harmonics. Burst-fire control (whole cycles on and off) avoids harmonics but causes flicker.
+  "i1tyda": "Los terceros armónicos de las cargas monofásicas se suman en el neutro de una red trifásica.", // The 3rd harmonics of single-phase loads add in the neutral of a three-phase supply.
+  "nbxqmw": "Las formas de corriente son modelos. Los pulsos reales de un rectificador dependen de la impedancia de fuente de la red (la fuente de ensayo de la norma tiene límites para ella), del condensador y de la carga. Compruebe los valores en la edición vigente de la norma; el ensayo tiene también reglas para armónicos fluctuantes y para el promediado que aquí no se modelan.", // The current shapes are models. Real rectifier pulses depend on the source impedance of the mains (the standard's test supply has limits on it), on the capacitor and on the load. Check the values in the current edition of the standard; the test also has rules for fluctuating harmonics and for averaging that are not modelled here.
+  "aal13s": "Libro: 8.1 (armónicos de red y flicker), 10.4 (armónicos de fuentes de alimentación). Límites: IEC 61000-3-2:2018+A1:2020 (EN IEC 61000-3-2:2019+A1:2021), tablas 1–4.", // Book: 8.1 (mains harmonics and flicker), 10.4 (power supply harmonics). Limits: IEC 61000-3-2:2018+A1:2020 (EN IEC 61000-3-2:2019+A1:2021), Tables 1–4.
+  "8ywwu": "Tiempo [s] (un ciclo a #)", // Time [s] (one cycle at #)
+  "ktvr9g": "Tensión de red (escalada)", // Mains voltage (scaled)
+  "1qsgtlq": "Corriente de entrada", // Input current
+  "1hdsenk": "Límite clase D", // Class D limit
+  "1gmn4cv": "Número de armónico", // Harmonic number
+  "1f2pqyw": "Corriente armónica [A]", // Harmonic current [A]
+  "qzjzey": "Dentro del límite", // Within the limit
+  "irmdy7": "Por encima del límite", // Over the limit
+  "c75exd": "Peor armónico frente a su límite", // Worst harmonic against its limit
+  "12gxl0": "armónico #: # frente a #", // harmonic #: # against #
+  "1pspiqt": "Corriente fundamental", // Fundamental current
+  "dnqd82": "eficaz #, pico #", // rms #, peak #
+  "1ob15h3": "#.º y #.º armónico", // #rd and #th harmonic
+  "e3q0qv": "# % y # % de la fundamental", // # % and # % of the fundamental
+  "1drlldb": "Distorsión armónica total", // Total harmonic distortion
+  "utn1o1": "de la corriente, armónicos # a #", // of the current, harmonics # to #
+  "qjnc0l": "Factor de potencia", // Power factor
+  "lhprk5": "# VA aparentes para #", // # VA apparent for #
+  "1v5xuq7": "Límite clase A", // Class A limit
+  "1sh6os8": "# kVA aparentes para #", // # kVA apparent for #
+  "1wki0ml": "Límite clase C", // Class C limit
+  "gz1gle": "Límite clase B", // Class B limit
+  "1755jeb": "Filtro de red: modo diferencial y común", // Mains filter: differential and common mode
+  "1e71wjh": "Filtro de red", // Mains filter
+  "bc0av6": "Pérdida de inserción de un filtro de red en modo diferencial y común entre la LISN de CISPR 16 y las impedancias reales del equipo, y las emisiones conducidas que deja frente a los límites.", // Insertion loss of a mains filter in differential and common mode between the CISPR 16 LISN and the real impedances of the equipment, and the conducted emissions it leaves against the limits.
+  "haponx": "Un filtro especificado entre 50 Ω en ambos lados se comporta de otra manera en el producto: la LISN es 50 Ω con 50 µH, y el equipo unos pocos ohmios en modo diferencial y unos cientos de picofaradios en modo común.", // A filter specified between 50 Ω on both sides behaves differently in the product: the LISN is 50 Ω with 50 µH, the equipment a few ohms in differential mode and a few hundred picofarads in common mode.
+  "fokewx": "C<sub>X1</sub>, lado de red", // C<sub>X1</sub>, mains side
+  "1vvvdef": "Filtro", // Filter
+  "w9b9wu": "C<sub>X2</sub>, lado del equipo", // C<sub>X2</sub>, equipment side
+  "1ilizni": "C<sub>Y</sub>, cada línea a tierra", // C<sub>Y</sub>, each line to earth
+  "1uxklt0": "Bobina de modo común, inductancia", // Common-mode choke, inductance
+  "1buxiln": "Inductancia diferencial en cada línea (fuga de la bobina)", // Differential inductance in each line (choke leakage)
+  "m5o3mn": "Capacidad del devanado de la bobina", // Choke winding capacitance
+  "4cqq3e": "Inductancia en serie de cada condensador", // Series inductance of each capacitor
+  "16iyqs6": "Impedancia en modo diferencial del equipo", // Differential-mode impedance of the equipment
+  "xvduvo": "Capacidad parásita a tierra (fuente de modo común)", // Stray capacitance to earth (common-mode source)
+  "1rxllnr": "Modo diferencial sin filtrar a 150 kHz", // Unfiltered differential mode at 150 kHz
+  "1ipb4d5": "Emisiones sin el filtro (en la LISN)", // Emissions without the filter (at the LISN)
+  "wz4i4a": "su pendiente", // its slope
+  "15e3b6f": "Modo común sin filtrar a 150 kHz", // Unfiltered common mode at 150 kHz
+  "1ltomw3": "Margen de diseño", // Design margin
+  "184uw8w": "Filtro típico de una etapa, convertidor de 100 W", // Typical one-stage filter, 100 W converter
+  "1rw5uqg": "Médico: condensadores Y limitados a 470 pF", // Medical: Y capacitors limited to 470 pF
+  "18c97t1": "Condensadores X pequeños y solo la inductancia de fuga", // Small X capacitors and only the leakage inductance
+  "1oxjjbw": "Accionamiento industrial clase A, 1 kW", // Class A industrial drive, 1 kW
+  "1msqx5i": "Dos circuitos en uno", // Two circuits in one
+  "1x8qtmt": "El filtro actúa sobre dos tipos de ruido (fig. 13.25). El ruido en modo diferencial sale por L y vuelve por N; ve C<sub>X1</sub>, C<sub>X2</sub> y la inductancia de fuga de la bobina, cuya inductancia principal se anula para él. El ruido en modo común sale por L y N a la vez y vuelve por tierra; ve la inductancia completa de la bobina y los dos condensadores Y en paralelo.", // The filter works on two kinds of noise (Fig. 13.25). Differential-mode noise flows out on L and back on N; it sees C<sub>X1</sub>, C<sub>X2</sub> and the leakage inductance of the choke, whose main inductance cancels for it. Common-mode noise flows out on L and N together and back through earth; it sees the full inductance of the choke and the two Y capacitors in parallel.
+  "1464emz": "Las terminaciones son las de un ensayo de conformidad (fig. 13.27): en el lado de red, las dos ramas 50 Ω // 50 µH de la LISN de CISPR 16, en serie para el modo diferencial (100 Ω // 100 µH) y en paralelo para el modo común (25 Ω // 25 µH). En el lado del equipo, una fuente en modo diferencial de unos pocos ohmios (el condensador de depósito y el rectificador) y una fuente en modo común detrás de la capacidad parásita a tierra, típicamente 100–1000 pF.", // The terminations are those of a compliance test (Fig. 13.27): on the mains side, the two 50 Ω // 50 µH arms of the CISPR 16 LISN, in series for differential mode (100 Ω // 100 µH) and in parallel for common mode (25 Ω // 25 µH). On the equipment side, a differential-mode source of a few ohms (the reservoir capacitor and the rectifier) and a common-mode source behind the stray capacitance to earth, typically 100–1000 pF.
+  "1mp3hoz": "Cada circuito se resuelve como una cadena de impedancias en serie y en paralelo. La bobina tiene su capacidad de devanado en paralelo y cada condensador una inductancia en serie, de modo que la pérdida se estabiliza y cae a alta frecuencia como en un filtro real.", // Each circuit is solved as a chain of series and shunt impedances. The choke has its winding capacitance across it, and each capacitor a series inductance, so the loss levels off and falls at high frequency as it does in a real filter.
+  "sb6ehw": "Emisiones tras el filtro", // Emissions after the filter
+  "tbvc9l": "Usted introduce los niveles sin filtrar en modo diferencial y común en la LISN, de una medida con un separador de modos o de una estimación, como un nivel a 150 kHz y una pendiente. Se resta a cada uno la pérdida del filtro, y los dos se suman en amplitud, que es el peor caso para la tensión que ve una rama de la LISN.", // You enter the unfiltered differential- and common-mode levels at the LISN, from a measurement with a mode separator or an estimate, as a level at 150 kHz and a slope. The filter's loss is subtracted from each, and the two are added in amplitude, which is the worst case for the voltage one LISN arm sees.
+  "1fvbri9": "C<sub>Y</sub> está limitado por la corriente de fuga a tierra (vea la página del puerto de red); unos pocos nanofaradios solo dan 15–20 dB. Obtenga la pérdida en modo común de la bobina, o de dos bobinas en serie si C<sub>Y</sub> debe ser pequeño.", // C<sub>Y</sub> is limited by the earth leakage current (see the mains-port page); a few nanofarads give only 15–20 dB. Get the common-mode loss from the choke, or from two chokes in series if C<sub>Y</sub> must be small.
+  "18j0zcj": "Un C<sub>X</sub> de 0,1 µF tiene unos 10 Ω a 150 kHz, no menos que la impedancia de fuente de una fuente mayor: la pérdida diferencial en la parte baja de la banda necesita microfaradios o más inductancia de fuga.", // A 0.1 µF C<sub>X</sub> is about 10 Ω at 150 kHz, no lower than the source impedance of a larger supply: the differential loss at the bottom of the band needs microfarads or more leakage inductance.
+  "ucivp4": "La capacidad del devanado fija la autorresonancia de la bobina; por encima, la bobina es un condensador. Los devanados seccionados o una segunda bobina pequeña ayudan por encima de 10 MHz.", // The winding capacitance sets the choke's self-resonance; above it the choke is a capacitor. Sectioned windings or a small second choke help above 10 MHz.
+  "1mv5xuu": "El rendimiento del filtro por encima de 1 MHz es sobre todo montaje: monte el filtro donde entra el cable, una su carcasa al chasis y mantenga separados los cables de entrada y salida.", // Filter performance above 1 MHz is mostly layout: mount the filter where the cable enters, bond its case to the chassis, and keep the input and output wiring apart.
+  "8n98gu": "Para diseñar la frecuencia de corte a partir de una atenuación A necesaria a la frecuencia F, ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (apén. D.6.1); la página de filtros lo hace para un LC.", // To design the corner frequency from a required attenuation A at frequency F, ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (App. D.6.1); the filter page does this for an LC.
+  "12n2rl7": "El modelo es lineal: el núcleo de una bobina real pierde inductancia con corriente continua o de red por un devanado desequilibrado, y con la temperatura. Las ramas de la LISN se toman como 50 Ω // 50 µH ideales; las impedancias del equipo son valores fijos, y en realidad varían con la carga y la frecuencia.", // The model is linear: the core of a real choke loses inductance with DC or mains current through an unbalanced winding, and with temperature. The LISN arms are taken as ideal 50 Ω // 50 µH; the equipment impedances are fixed values, and in reality vary with load and frequency.
+  "5wjqfz": "Libro: 13.2.3.2 (filtro de red típico, fig. 13.25, fig. 13.26), 13.2.3.4 (pérdida de inserción frente a impedancia, fig. 13.27), apén. D.6 (filtros). LISN: CISPR 16-1-2.", // Book: 13.2.3.2 (typical mains filter, Fig. 13.25, Fig. 13.26), 13.2.3.4 (insertion loss against impedance, Fig. 13.27), App. D.6 (filters). LISN: CISPR 16-1-2.
+  "1qnlwry": "Filtro de red: condensadores X entre líneas, una bobina de modo común y condensadores Y a tierra", // Mains filter: X capacitors across the line, a common-mode choke, and Y capacitors to earth
+  "vo1282": "Lado de la LISN", // LISN side
+  "xf0uxa": "Lado del equipo", // Equipment side
+  "fb4y7h": "Necesaria, diferencial", // Needed, differential
+  "1t9yext": "Necesaria, común", // Needed, common
+  "6440zk": "Nivel en la LISN [dBµV]", // Level at the LISN [dBµV]
+  "1dbu010": "Con el filtro", // With the filter
+  "116sgw3": "Sin él", // Without
+  "yepgxx": "Límite de cuasipico", // Quasi-peak limit
+  "17vfris": "Peor margen frente al límite de promedio", // Worst margin to the average limit
+  "gu7kb4": "a #; el margen de diseño es # dB", // at #; the design margin is # dB
+  "wx25g6": "Pérdida a #", // Loss at #
+  "79w51x": "modo diferencial / común", // differential / common mode
+  "1t6bj6q": "Autorresonancia de la bobina", // Choke self-resonance
+  "rw5w97": "por encima la bobina es un condensador", // above it the choke is a capacitor
+  "126pvot": "Fuga a tierra de C<sub>Y</sub>", // Earth leakage of C<sub>Y</sub>
+  "171919x": "#, #, +# % de tolerancia (ec. #)", // #, #, +# % tolerance (eq. #)
+  "yaxz7p": "a #; cumple el margen de diseño", // at #; meets the design margin
+  "1pe788t": "Muestreo de producción: la regla 80/80", // Production sampling: the 80/80 rule
+  "y83qro": "Regla 80/80", // 80/80 rule
+  "1vdwfg8": "Si una muestra de 3 a 12 unidades demuestra, con un 80 % de confianza, que el 80 % de la producción cumple el límite de emisión: L ≥ X + k·S a partir de su media y su desviación típica, y los fallos permitidos en una muestra.", // Whether a sample of 3 to 12 units shows, with 80 % confidence, that 80 % of production meets the emission limit: L ≥ X + k·S from their mean and standard deviation, and the failures allowed in a sample.
+  "1srjlye": "Que una unidad pase el ensayo dice poco de las mil siguientes. El esquema de muestreo de CISPR pide un margen que crece con la dispersión entre unidades y se reduce con el número que se mide.", // One unit passing the test says little about the next thousand. The CISPR sampling scheme asks for a margin that grows with the spread between units and shrinks with the number you measured.
+  "1sgbyg8": "Unidades medidas", // Units measured
+  "1ua1sp5": "Muestra medida", // Measured sample
+  "10whte2": "Media de sus niveles de emisión en la peor frecuencia", // Mean of their emission levels at the worst frequency
+  "bka8tz": "Desviación típica entre las unidades", // Standard deviation between the units
+  "ngakog": "Límite a esa frecuencia", // Limit at that frequency
+  "ws0wua": "Unidades ensayadas (pasan o fallan)", // Units tested (pass or fail)
+  "1eha2rz": "Contar fallos", // Counting failures
+  "1pfmuj6": "Unidades que fallaron", // Units that failed
+  "1ck3ubf": "5 unidades, media 4 dB bajo el límite, dispersión 2 dB", // 5 units, mean 4 dB under the limit, spread 2 dB
+  "15tfxha": "Misma media, dispersión 4 dB: no cumple", // Same mean, spread 4 dB: fails
+  "1496k9y": "Solo 3 unidades (k = 2,04)", // 3 units only (k = 2.04)
+  "1xymh79": "12 unidades (k = 1,20)", // 12 units (k = 1.20)
+  "h6iki8": "Niveles medidos", // Measured levels
+  "12sg2lz": "Las normas de emisión de CISPR pretenden que al menos el 80 % de la producción en serie cumpla el límite, con un 80 % de confianza. Con los niveles de emisión de n unidades idénticas, 3 ≤ n ≤ 12, a la frecuencia crítica, el producto cumple si (ec. 2.1)", // The CISPR emission standards aim for at least 80 % of series production to meet the limit, with 80 % confidence. With the emission levels of n identical units, 3 ≤ n ≤ 12, at the critical frequency, the product complies if (eq. 2.1)
+  "1elcgnh": "k procede de la distribución t no central y baja de 2,04 para tres unidades a 1,20 para doce:", // k comes from the non-central t-distribution and falls from 2.04 for three units to 1.20 for twelve:
+  "1vmzzm3": "Las unidades que varían poco necesitan poco margen; las que varían mucho, mucho. En la práctica, cumplir la regla 80/80 significa apuntar a que un 95 % de los productos esté dentro del límite.", // Units that vary little need little margin; units that vary a lot need a lot. In practice, meeting the 80/80 rule means aiming for about 95 % of products within the limit.
+  "lprlmi": "El segundo esquema, igual para emisiones e inmunidad, cuenta las unidades que fallan: en una muestra de n, no pueden fallar más de c (tabla 2.1, distribución binomial):", // The second scheme, for emissions and immunity alike, counts units that fail: in a sample of n, no more than c may fail (Table 2.1, binomial distribution):
+  "qh4wi9": "La dispersión entre unidades la fijan las cosas que varían en producción: el recorrido de los cables, el contacto de pantallas y juntas, las tolerancias de los componentes, la posición de un cable plano. Fíjelas en el diseño y el margen necesario baja.", // The spread between units is set by things that vary in production: cable routing, the contact of screens and gaskets, component tolerances, the lay of a ribbon cable. Fix them in the design, and the margin you need falls.
+  "1w3x0a4": "Medir más unidades baja k, pero la ganancia real es una mejor estimación de la dispersión.", // Measuring more units lowers k, but the real gain is a better estimate of the spread.
+  "14vcotj": "El esquema de muestreo solo funciona para emisiones medidas como niveles; la inmunidad se juzga contando fallos.", // The sampling scheme only works for emissions measured as levels; immunity is judged by counting failures.
+  "12psgkq": "La página muestra también la parte de la producción por encima del límite si los niveles siguen una distribución normal con la media y la dispersión medidas: una estimación, no una garantía.", // The page also shows the share of production above the limit if the levels are normally distributed with the measured mean and spread: an estimate, not a guarantee.
+  "41ibrz": "Libro: 2.2.4.1 (control de producción, esquemas de muestreo de CISPR, ec. 2.1, tabla 2.1). Norma: CISPR 16-4-3 (consideraciones estadísticas para la conformidad de productos fabricados en serie).", // Book: 2.2.4.1 (production control, CISPR sampling schemes, eq. 2.1, Table 2.1). Standard: CISPR 16-4-3 (statistical considerations for compliance of mass-produced products).
+  "1cycgiq": "Nivel de emisión [dBµV(/m)]", // Emission level [dBµV(/m)]
+  "1ebesrb": "Parte de la producción por dB", // Share of production per dB
+  "176990d": "nivel", // level
+  "1chg6kw": "Dispersión estimada de la producción", // Estimated spread of production
+  "1rty8kq": "Por encima del límite", // Above the limit
+  "1tuwo9g": "X + kS", // X + kS
+  "183lcrz": "k·S con S = # dB", // k·S with S = # dB
+  "15b3egl": "su margen # dB", // your margin # dB
+  "764yxq": "Unidades medidas, n", // Units measured, n
+  "2tgckh": "Margen necesario bajo el límite [dB]", // Margin needed below the limit [dB]
+  "11i5g05": "cumple la regla #/#: # dB bajo el límite", // meets the #/# rule: # dB below the limit
+  "gc2id7": "Factor k", // Factor k
+  "9g5l12": "para # unidades", // for # units
+  "1p6h79c": "Margen necesario", // Margin needed
+  "1ljl1g3": "su media está # dB bajo el límite", // your mean is # dB below the limit
+  "cpqet6": "Media más alta que cumple", // Highest mean that passes
+  "1cgxvpd": "con esta dispersión y # unidades", // with this spread and # units
+  "ykglol": "Parte de la producción por encima del límite", // Share of production above the limit
+  "1eswivb": "si los niveles siguen una distribución normal", // if the levels are normally distributed
+  "4r9t0m": "# fallaron; la tabla # permite # de #", // # failed; Table # allows # in #
+  "r99n4s": "cumple", // passes
+  "djmr5o": "supera el límite en # dB", // exceeds the limit by # dB
+  "1xpjr3w": "Ancho de banda del receptor, detector y tiempo de barrido", // Receiver bandwidth, detector and scan time
+  "d8alld": "Tiempo de barrido", // Scan time
+  "1bxtibi": "Cómo cambian el suelo de ruido y la lectura de señales de banda estrecha y de banda ancha con el ancho de banda de medida, y cuánto dura un barrido por pasos con cada detector, a partir de los anchos de banda y las constantes de tiempo de los detectores de CISPR 16.", // How the noise floor and the reading of narrowband and broadband signals change with the measuring bandwidth, and how long a stepped scan takes with each detector, from the CISPR 16 bandwidths and detector time constants.
+  "1lrrevd": "Una señal de banda estrecha se lee igual en cualquier ancho de banda; el ruido y los impulsos se leen más altos en uno más ancho. Y un barrido de cuasipico, que avanza a media anchura de banda y espera lo suficiente para el detector, tarda casi una hora solo en la banda conducida.", // A narrowband signal reads the same in any bandwidth; noise and impulses read higher in a wider one. And a quasi-peak scan, stepping at half the bandwidth and dwelling long enough for the detector, takes close to an hour over the conducted band alone.
+  "4uxrcp": "Frecuencia inicial", // Start frequency
+  "u9kkco": "Barrido", // Scan
+  "1bs6yfb": "Frecuencia final", // Stop frequency
+  "1f63eg8": "Ancho de banda de medida (6 dB)", // Measuring bandwidth (6 dB)
+  "14xj8og": "200 Hz (banda A)", // 200 Hz (band A)
+  "b6k511": "9 kHz (banda B)", // 9 kHz (band B)
+  "1ffjcxe": "120 kHz (bandas C y D)", // 120 kHz (bands C and D)
+  "d8xany": "Tamaño del paso, como fracción del ancho de banda", // Step size, as a fraction of the bandwidth
+  "8bmotu": "Pico", // Peak
+  "38tski": "Cuasipico", // Quasi-peak
+  "jzhdjc": "Promedio", // Average
+  "l2ty4s": "Tiempo de permanencia en cada frecuencia", // Dwell time at each frequency
+  "1dj0fi0": "Número de posiciones (alturas × ángulos × polarizaciones)", // Number of positions (heights × angles × polarisations)
+  "jziar6": "Figura de ruido del receptor", // Receiver noise figure
+  "177ed2m": "Señales", // Signals
+  "n8pmp": "Nivel de la señal de banda estrecha", // Narrowband signal level
+  "g0om8z": "Señal de banda ancha, lectura en el ancho de banda elegido", // Broadband signal, reading in the chosen bandwidth
+  "f9y3pl": "Libro: cuasipico 150 kHz – 30 MHz, 3 constantes de tiempo (53 min)", // Book: quasi-peak 150 kHz – 30 MHz, 3 time constants (53 min)
+  "1dwwkzb": "Prebarrido de pico 30 MHz – 1 GHz, 4 alturas × 8 ángulos × 2 polarizaciones", // Peak prescan 30 MHz – 1 GHz, 4 heights × 8 angles × 2 polarisations
+  "1obs28d": "Cuasipico 30 MHz – 1 GHz, 1 s en señales desconocidas", // Quasi-peak 30 MHz – 1 GHz, 1 s on unknown signals
+  "1g15zdv": "Promedio 150 kHz – 30 MHz, 1 ms de permanencia", // Average 150 kHz – 30 MHz, 1 ms dwell
+  "12tygm4": "Pico 1 – 6 GHz, 1 MHz de ancho de banda", // Peak 1 – 6 GHz, 1 MHz bandwidth
+  "pqecft": "Ancho de banda y ruido", // Bandwidth and noise
+  "oeiz2q": "La potencia de ruido en un receptor crece con su ancho de banda (ec. 6.1); su suelo en una entrada de 50 Ω es", // The noise power in a receiver grows with its bandwidth (eq. 6.1); its floor in a 50 Ω input is
+  "1b2wvc2": "así que pasar de 10 kHz a 120 kHz lo sube 10,8 dB, y desde 9 kHz 11,2 dB. Una señal de banda estrecha (un armónico de reloj) cabe en el ancho de banda y se lee igual en cualquier ancho de banda. Una señal de banda ancha es más ancha que el ancho de banda: el ruido aleatorio se lee 10 dB más alto por década de ancho de banda, y los impulsos con una frecuencia de repetición inferior al ancho de banda 20 dB más, porque el filtro del receptor convierte cada impulso en un pulso cuya altura crece con el ancho de banda.", // so going from 10 kHz to 120 kHz raises it by 10.8 dB, and from 9 kHz by 11.2 dB. A narrowband signal (a clock harmonic) fits inside the bandwidth and reads the same in any bandwidth. A broadband signal spreads wider than the bandwidth: random noise reads 10 dB higher per decade of bandwidth, and impulses with a repetition rate below the bandwidth 20 dB higher, because the receiver's filter turns each impulse into a pulse whose height grows with the bandwidth.
+  "160umau": "Banda", // Band
+  "198uyr6": "Rango", // Range
+  "5lc0i": "Ancho de banda", // Bandwidth
+  "n11lt4": "Carga QP", // QP charge
+  "1n43ny4": "Descarga QP", // QP discharge
+  "1m4qnl2": "Factor de sobrecarga", // Overload factor
+  "13e9kb7": "Tabla 6.1, detector de cuasipico de CISPR 16-1-1. Por encima de 1 GHz solo se usan detectores de pico y de promedio, con un ancho de banda de 1 MHz.", // Table 6.1, CISPR 16-1-1 quasi-peak detector. Above 1 GHz only peak and average detectors are used, with a 1 MHz bandwidth.
+  "10lbhbx": "Avanzar aproximadamente a media anchura de banda (0,6 es el óptimo para la forma del filtro CISPR) cubre la banda sin huecos. Un detector de cuasipico necesita unas tres constantes de tiempo de descarga para estabilizarse, lo que en 150 kHz – 30 MHz con pasos de 4,5 kHz da 53 minutos; para señales desconocidas el libro recomienda al menos 1 s. Un detector de promedio solo necesita alrededor de 1 ms donde importa, por encima de una frecuencia de repetición de 1,8 kHz.", // Stepping at about half the bandwidth (0.6 is the optimum for the CISPR filter shape) covers the band without gaps. A quasi-peak detector needs about three discharge time constants to settle, which over 150 kHz – 30 MHz in 4.5 kHz steps gives 53 minutes; for unknown signals the book recommends at least 1 s. An average detector needs only about 1 ms where it matters, above a repetition rate of 1.8 kHz.
+  "1gf55of": "Barra rápido con el detector de pico y mida luego solo las frecuencias cercanas al límite con cuasipico y promedio: la lectura de pico nunca es menor que ninguna de las dos.", // Scan fast with the peak detector, then measure only the frequencies close to the limit with quasi-peak and average: the peak reading is never lower than either.
+  "1qxx447": "En un ensayo radiado el tiempo de barrido se multiplica por cada altura de antena, ángulo de la mesa giratoria y polarización; un prebarrido de pico lo hace viable.", // On a radiated test the scan time is multiplied by every antenna height, turntable angle and polarisation; a peak prescan makes that practical.
+  "1ql5zlz": "Un ancho de banda más estrecho baja el suelo de ruido pero no una señal de banda estrecha: úselo para saber si una señal es real o ruido. La medida de conformidad debe usar el ancho de banda de la norma.", // A narrower bandwidth lowers the noise floor but does not lower a narrowband signal: use it to tell whether a signal is real or noise. The compliance measurement must use the standard's bandwidth.
+  "6s3ph4": "Las señales que van y vienen (una ráfaga cada pocos segundos) necesitan un tiempo de permanencia al menos igual a su periodo de repetición, o un barrido lento las perderá.", // Signals that come and go (a burst every few seconds) need a dwell time at least as long as their repetition period, or a slow scan will miss them.
+  "u24cy5": "Las lecturas de banda ancha siguen las pendientes ideales para ruido aleatorio y para impulsos con una frecuencia de repetición muy inferior al ancho de banda. Las señales reales quedan entre ambas, y los detectores de cuasipico y de promedio ponderan las señales impulsivas según su frecuencia de repetición (fig. 6.3).", // The broadband readings follow the ideal slopes for random noise and for impulses with a repetition rate well below the bandwidth. Real signals lie in between, and the quasi-peak and average detectors weight impulsive signals by their repetition rate (Fig. 6.3).
+  "1e4umov": "Libro: 6.1.3.1 (ancho de banda, ec. 6.1, tabla 6.1), 6.1.3.2 (detectores, fig. 6.3), 6.1.3.4 (tiempo de medida, ec. 6.2). Receptor: CISPR 16-1-1.", // Book: 6.1.3.1 (bandwidth, eq. 6.1, Table 6.1), 6.1.3.2 (detectors, Fig. 6.3), 6.1.3.4 (measurement time, eq. 6.2). Receiver: CISPR 16-1-1.
+  "7oz141": "Ancho de banda de medida [Hz]", // Measuring bandwidth [Hz]
+  "a2oiva": "Lectura [dBµV]", // Reading [dBµV]
+  "vds2b7": "Señal de banda estrecha", // Narrowband signal
+  "z4uoz5": "Ruido aleatorio (# dB/década)", // Random noise (# dB/decade)
+  "l4in7w": "Impulsos (# dB/década)", // Impulses (# dB/decade)
+  "7exxa0": "Suelo de ruido del receptor", // Receiver noise floor
+  "j9s4qh": "Tiempo de permanencia [s]", // Dwell time [s]
+  "hpv3mc": "Tiempo de barrido [s]", // Scan time [s]
+  "14pf2i3": "permanencia", // dwell
+  "1xw3q0w": "Este rango y paso", // This span and step
+  "m2k5fc": "# frecuencias × #", // # frequencies × #
+  "1mxszis": "Pasos", // Steps
+  "d7715q": "cada uno de # en #", // # each over #
+  "114cafj": "Suelo de ruido", // Noise floor
+  "1nrig7u": "en # con NF # dB; # → # añade # dB (ec. #)", // in # with NF # dB; # → # adds # dB (eq. #)
+  "1l4s7sj": "Banda CISPR al inicio", // CISPR band at the start
+  "1tno274": "ancho de banda #; descarga de cuasipico #, # constantes de tiempo #", // bandwidth #; quasi-peak discharge #, # time constants #
+  "1ypg3ss": "esta banda pide #", // this band asks for #
+  "l6s4bn": "como pide la norma", // as the standard asks
+  "1b08ako": "# por posición × # posiciones", // # per position × # positions
+  "11pz3md": "ancho de banda #; solo pico y promedio", // bandwidth #; peak and average only
+  "1w7po8r": "no es el ancho de banda de la norma", // not the standard bandwidth
+  "mui74f": "Supresores de transitorios: varistor, diodo TVS, tubo de gas", // Transient suppressors: varistor, TVS diode, gas tube
+  "3602g8": "Supresores", // Suppressors
+  "1wpb3wi": "La corriente, la tensión de limitación y la energía de un varistor, un diodo TVS o un tubo de descarga de gas ante un surge o una onda oscilatoria, resueltas frente a la impedancia de fuente, con las comprobaciones de tensión de trabajo, valores nominales y lo que soporta el circuito protegido.", // The current, clamping voltage and energy of a varistor, a TVS diode or a gas discharge tube in a surge or ring wave, solved against the source impedance, with the checks on working voltage, ratings and what the protected circuit can withstand.
+  "5xhnbz": "Un supresor debe quedar al margen a la tensión de trabajo más alta, luego limitar el transitorio por debajo de lo que soporta el circuito, y sobrevivir a la energía que absorbe. La impedancia de fuente del transitorio decide la corriente.", // A suppressor must stay out of the way at the highest working voltage, then clamp the transient below what the circuit can take, and survive the energy it absorbs. The source impedance of the transient decides the current.
+  "bq9bz1": "Transitorio", // Transient
+  "13u0pc": "Surge 1,2/50 µs – 8/20 µs (IEC 61000-4-5)", // Surge 1.2/50 µs – 8/20 µs (IEC 61000-4-5)
+  "18t9bn7": "Onda oscilatoria 0,5 µs – 100 kHz (IEEE C62.41)", // Ring wave 0.5 µs – 100 kHz (IEEE C62.41)
+  "gbmer0": "Tensión de pico en circuito abierto", // Open-circuit peak voltage
+  "6uxaor": "Impedancia de fuente (2, 12 o 42 Ω para IEC; 30 Ω o 12 Ω para la onda oscilatoria)", // Source impedance (2, 12 or 42 Ω for IEC; 30 Ω or 12 Ω for the ring wave)
+  "13o5dor": "Supresor", // Suppressor
+  "sioclm": "Varistor de óxido metálico", // Metal-oxide varistor
+  "cuzf6e": "Diodo TVS (zener)", // TVS (zener) diode
+  "1mxzmg4": "Tubo de descarga de gas", // Gas discharge tube
+  "s9fcsi": "Tensión del varistor a 1 mA, o tensión de ruptura del TVS", // Varistor voltage at 1 mA, or TVS breakdown voltage
+  "1ofav8n": "Tensión de limitación a la corriente de prueba (hoja de datos)", // Clamping voltage at the test current (datasheet)
+  "qxfycf": "Corriente de prueba para la tensión de limitación", // Test current for the clamping voltage
+  "17r88bw": "Tubo de gas: tensión de cebado al impulso", // Gas tube: impulse sparkover voltage
+  "1cxdpbw": "Tubo de gas: tensión de arco", // Gas tube: arc voltage
+  "abtala": "Corriente de pico nominal, 8/20 µs", // Rated peak current, 8/20 µs
+  "1blhszr": "Energía nominal", // Rated energy
+  "26j8y6": "La tensión de trabajo es", // Working voltage is
+  "2387oz": "Red alterna, eficaz", // AC mains, rms
+  "1tfy21g": "Continua o señal, pico", // DC or signal, peak
+  "dmckg6": "Tensión de trabajo más alta", // Highest working voltage
+  "1xcxz5g": "Tensión que soporta el circuito protegido", // Voltage the protected circuit withstands
+  "ivgsw5": "Inductancia de los terminales y pistas del supresor", // Inductance of the suppressor leads and tracks
+  "1gjgkvf": "Red, 2 kV entre líneas (2 Ω), varistor de 275 V", // Mains, 2 kV line to line (2 Ω), 275 V varistor
+  "lys2ms": "Red, 4 kV de línea a tierra (12 Ω), varistor de 275 V", // Mains, 4 kV line to earth (12 Ω), 275 V varistor
+  "6wydyw": "Libro tabla 13.3: circuito derivado largo, onda oscilatoria 6 kV / 200 A, limitación a 500 V", // Book Table 13.3: long branch circuit, 6 kV / 200 A ring wave, 500 V clamp
+  "1ioyn8r": "Libro tabla 13.3: alimentador principal, 6 kV / 3 kA, 8/20 µs, limitación a 500 V", // Book Table 13.3: major feeder, 6 kV / 3 kA, 8/20 µs, 500 V clamp
+  "z6woy9": "Entrada de 24 V CC, 1 kV a través de 42 Ω, diodo TVS de 33 V", // 24 V DC input, 1 kV over 42 Ω, 33 V TVS diode
+  "1rzx66n": "Línea de señal exterior, 4 kV a través de 42 Ω, tubo de gas de 230 V", // Outdoor signal line, 4 kV over 42 Ω, 230 V gas tube
+  "1rn3fyr": "Recta de carga y limitación", // Load line and clamp
+  "fmmol1": "El supresor está entre los conductores de la línea (fig. 13.33). El generador de transitorios es una tensión en circuito abierto v(t) detrás de una impedancia de fuente Z<sub>S</sub>, así que en cada instante la corriente resuelve", // The suppressor sits across the line (Fig. 13.33). The transient generator is an open-circuit voltage v(t) behind a source impedance Z<sub>S</sub>, so at every instant the current solves
+  "wjhh9n": "con la característica del dispositivo: un varistor es una ley de potencia por sus dos puntos de la hoja de datos, un diodo TVS una tensión de ruptura más una resistencia dinámica, y un tubo de gas está abierto hasta que la tensión alcanza su tensión de cebado, y luego es un arco de unos 20 V.", // with the device's characteristic: a varistor is a power law through its two datasheet points, a TVS diode a breakdown voltage plus a dynamic resistance, and a gas tube is open until the voltage reaches its sparkover voltage, then an arc of about 20 V.
+  "1vn79ar": "La energía que absorbe el dispositivo es ∫ V<sub>clamp</sub>·i dt. El surge es la onda combinada de IEC 61000-4-5: su corriente de cortocircuito, 8/20 µs, impulsa el dispositivo, y su tensión en circuito abierto, 1,2/50 µs, es lo que ve el circuito antes de que el dispositivo conduzca. La onda oscilatoria es la onda de 0,5 µs – 100 kHz de IEEE C62.41 para el cableado de red interior.", // The energy the device absorbs is ∫ V<sub>clamp</sub>·i dt. The surge is the IEC 61000-4-5 combination wave: its short-circuit current, 8/20 µs, drives the device, and its open-circuit voltage, 1.2/50 µs, is what the circuit sees before the device conducts. The ring wave is the 0.5 µs – 100 kHz wave of IEEE C62.41 for indoor mains wiring.
+  "b5bdpp": "Las tres comprobaciones", // The three checks
+  "1rdo06v": "1. A la tensión de trabajo más alta el dispositivo no debe conducir: la fuga del varistor en la cresta debe estar muy por debajo de 1 mA, y la ruptura del TVS por encima de la cresta. 2. La tensión de limitación, más L·di/dt en los terminales, debe quedar por debajo de lo que soporta el circuito protegido. 3. La corriente de pico y la energía deben estar dentro de los valores nominales del dispositivo, con margen para surges repetidos.", // 1. At the highest working voltage the device must not conduct: the varistor's leakage at the crest should be well below 1 mA, the TVS's breakdown above the crest. 2. The clamping voltage, plus L·di/dt across the leads, must stay below what the protected circuit withstands. 3. The peak current and energy must be within the device's ratings, with margin for repeated surges.
+  "1m2zofh": "Tipo", // Type
+  "149rxdd": "Fuga", // Leakage
+  "i4rped": "Corriente subsiguiente", // Follow current
+  "17on9oi": "Tensión de limitación", // Clamp voltage
+  "nrnldq": "Respuesta", // Response
+  "1uco6eo": "Varistor de ZnO", // ZnO varistor
+  "1fzsi68": "moderada", // moderate
+  "r90oai": "no", // no
+  "ew9h86": "media", // medium
+  "h5yol9": "alta", // high
+  "6lgzr": "Zener (TVS)", // Zener (TVS)
+  "m0aa9t": "baja", // low
+  "12ztmh": "baja a media", // low to medium
+  "pr3cf": "rápida", // fast
+  "rvgw7n": "Explosor, GDT", // Spark gap, GDT
+  "12osqxv": "nula", // zero
+  "ltbyq8": "sí", // yes
+  "y1b0r5": "cebado alto, limitación baja", // high ignition, low clamp
+  "zxftdv": "muy baja", // very low
+  "ueleig": "lenta", // slow
+  "18mrwwj": "Tabla 13.4 del libro. La tabla 13.3 sugiere diseñar para 0,8 J (circuitos derivados largos, onda oscilatoria 6 kV / 200 A, limitación a 500 V) y 40 J (alimentadores principales, 6 kV / 3 kA, 8/20 µs): más de lo que da este modelo de forma de onda para la misma limitación, así que las cifras del libro incluyen margen.", // Table 13.4 of the book. Table 13.3 suggests designing for 0.8 J (long branch circuits, 6 kV / 200 A ring wave, 500 V clamp) and 40 J (major feeders, 6 kV / 3 kA, 8/20 µs): more than this waveform model gives for the same clamp, so the book's figures include margin.
+  "1yaxibl": "Ponga el supresor donde entra el transitorio, con conexiones cortas y directas a la línea y a la masa a la que deriva: 1 cm de terminal son unos 10 nH.", // Put the suppressor where the transient enters, with short, direct connections to the line and to the ground it diverts to: 1 cm of lead is about 10 nH.
+  "1dp6evs": "Combine tipos para líneas expuestas a rayos: un tubo de gas para la energía, una resistencia o bobina en serie, y luego un diodo TVS para limitar lo que pasa durante el cebado lento del tubo.", // Combine types for lines that see lightning: a gas tube to take the energy, a series resistor or inductor, then a TVS diode to clamp what gets past the tube's slow ignition.
+  "1yyztxv": "Un tubo de gas en una línea de red o de continua alimentada sigue conduciendo tras el surge, porque su tensión de arco está por debajo de la alimentación: ponga un varistor en serie con él.", // A gas tube across a mains or a powered DC line keeps conducting after the surge, because its arc voltage is below the supply: put a varistor in series with it.
+  "1a69xgd": "Un varistor envejece con cada surge grande y su fuga aumenta. Elija uno especificado para muchos más surges de los que aplica el ensayo, y protéjalo con un fusible para que un fallo no se convierta en un incendio.", // A varistor ages with every large surge and its leakage rises. Choose one rated for many more surges than the test applies, and fuse it so that a failure does not become a fire.
+  "7k4bka": "Los supresores a tierra en la red aumentan la corriente de fuga y pueden necesitar la aprobación de la norma de seguridad.", // Earthed suppressors on the mains add to the leakage current and may need the safety standard's approval.
+  "2l85mf": "El generador se modela como su tensión en circuito abierto y su corriente de cortocircuito detrás de una resistencia; el generador híbrido real es una red RLC y sus formas de onda cambian con la carga. Los modelos de los dispositivos se ajustan a dos puntos de la hoja de datos e ignoran la temperatura, el envejecimiento y el sobreimpulso de la respuesta de un varistor. Compruebe el resultado con los datos de selección del fabricante.", // The generator is modelled as its open-circuit voltage and short-circuit current behind a resistance; the real hybrid generator is an RLC network and its waveforms change with the load. The device models are fitted to two datasheet points and ignore temperature, ageing and the overshoot of a varistor's response. Check the result with the device maker's selection data.
+  "mu3di4": "Libro: 13.2.5 (supresión de transitorios, figs. 13.32–13.33, tablas 13.3–13.4), 13.2.5.1 (montaje, fig. 13.34), 10.3.2 (transitorios). Formas de onda: IEC 61000-4-5:2014, IEEE C62.41.2-2002.", // Book: 13.2.5 (transient suppression, Figs. 13.32–13.33, Tables 13.3–13.4), 13.2.5.1 (layout, Fig. 13.34), 10.3.2 (transients). Waveforms: IEC 61000-4-5:2014, IEEE C62.41.2-2002.
+  "1isg3m": "soporta #", // withstand #
+  "1h2sxt6": "Sin el supresor", // Without the suppressor
+  "1p4s9r2": "En el circuito protegido", // Across the protected circuit
+  "1he9zbi": "Corriente del supresor", // Suppressor current
+  "v5omew": "Característica del dispositivo", // Device characteristic
+  "16l8ik7": "Recta de carga de la fuente en el pico", // Source load line at the peak
+  "7k2vv9": "Pico en el circuito protegido", // Peak across the protected circuit
+  "jeuphh": "limitación # + L·di/dt #; soporta #", // clamp # + L·di/dt #; withstands #
+  "1k2feh8": "nominal #; cortocircuito #", // rated #; short-circuit #
+  "okrwnj": "Energía absorbida", // Energy absorbed
+  "1ecinml": "nominal # J", // rated # J
+  "a3kybe": "A la tensión de trabajo", // At the working voltage
+  "11yjdlz": "fuga en el pico de trabajo #; manténgala por debajo de #", // leakage at the working peak #; keep it below #
+  "9c7pnc": "di/dt más abrupto", // Steepest di/dt
+  "dx5bxq": "# en # nH de terminales", // # across # nH of leads
+  "1iscze4": "ruptura # frente a # × el pico de trabajo #", // breakdown # against # × the working peak #
+  "115f9rj": "Correcto", // OK
+  "1do0dss": "Arco del tubo de gas", // Gas tube arc
+  "19pdux2": "la tensión de arco está por encima de la tensión de trabajo, así que el arco se apaga", // the arc voltage is above the working voltage, so the arc goes out
+  "1p5ask9": "el arco (#) está por debajo del pico de trabajo #: ponga un varistor o un limitador de corriente en serie", // the arc (#) is below the working peak #: put a varistor or a current limit in series
+  "ezra9h": "corriente subsiguiente", // follow current
+  "1belcez": "Espectro de una forma de onda medida", // Spectrum of a measured waveform
+  "qyz9ht": "Espectro de forma de onda", // Waveform spectrum
+  "6vjjze": "Pegue o cargue un periodo de una forma de onda de un osciloscopio (CSV) y obtenga su espectro de armónicos, comparado con la envolvente del trapecio que se ajusta a ella: lo que las oscilaciones y el sobreimpulso añaden a las emisiones.", // Paste or load one period of a waveform from an oscilloscope (CSV) and get its harmonic spectrum, compared with the envelope of the trapezoid that fits it: what ringing and overshoot add to the emissions.
+  "1o1pqjw": "El modelo del trapecio da la envolvente de un flanco ideal. Una forma de onda real oscila, tiene sobreimpulso y una cola lenta, y eso aparece como picos por encima de la envolvente a la frecuencia de oscilación.", // The trapezoid model gives the envelope of an ideal edge. A real waveform rings, overshoots and has a slow tail, and these show up as peaks above the envelope at the ringing frequency.
+  "hki9qd": "Datos", // Data
+  "e5so1x": "Muestras pegadas o cargadas", // Pasted or loaded samples
+  "1r68w0j": "Ejemplo: reloj con oscilaciones", // Example: clock with ringing
+  "auuzp5": "Ejemplo: nodo de conmutación de un convertidor", // Example: converter switch node
+  "1bi2j44": "Ejemplo: trapecio ideal", // Example: ideal trapezoid
+  "1m8wyo9": "Intervalo de muestreo, si solo hay una columna", // Sample spacing, if there is only one column
+  "5y7py5": "Las muestras son", // The samples are
+  "ihq7ju": "Multiplicar por (relación de la sonda, shunt 1/R)", // Multiply by (probe ratio, shunt 1/R)
+  "y3nm7b": "El registro es", // The record is
+  "prbm3g": "Exactamente un periodo (sin ventana)", // Exactly one period (no window)
+  "ygd7": "No exactamente un periodo (ventana de Hann)", // Not exactly one period (Hann window)
+  "1cge0hu": "Frecuencia a leer", // Frequency to read
+  "16kzus1": "Ejemplo: reloj de 25 MHz con oscilación a 600 MHz", // Example: 25 MHz clock with ringing at 600 MHz
+  "1oyrsvb": "Ejemplo: nodo de conmutación de un convertidor de 100 kHz, 48 V", // Example: switch node of a 100 kHz converter, 48 V
+  "19hsl4": "Ejemplo: trapecio ideal, 10 MHz, flancos de 5 ns", // Example: ideal trapezoid, 10 MHz, 5 ns edges
+  "ss6w08": "Sus propias muestras, de una sonda 10:1", // Your own samples, from a probe 10:1
+  "1f23npf": "De muestras a armónicos", // From samples to harmonics
+  "h6dom9": "Si el registro es un periodo T de una forma de onda repetitiva, la transformada discreta de Fourier de sus N muestras da directamente la serie de Fourier del apén. D.7: el armónico n está en n/T, y su amplitud de pico es", // If the record is one period T of a repetitive waveform, the discrete Fourier transform of its N samples gives the Fourier series of App. D.7 directly: harmonic n lies at n/T, and its peak amplitude is
+  "11hhndo": "Las muestras se remuestrean a una potencia de dos y se transforman con una FFT. La frecuencia más alta es la mitad de la frecuencia de muestreo; para un flanco con tiempo de subida t<sub>r</sub>, muestree al menos cada t<sub>r</sub>/5 para ver el espectro hasta 1/πt<sub>r</sub> y más allá.", // The samples are resampled to a power of two and transformed with an FFT. The highest frequency is half the sample rate; for an edge of rise time t<sub>r</sub>, sample at least every t<sub>r</sub>/5 to see the spectrum to 1/πt<sub>r</sub> and beyond.
+  "1e8rfj8": "El trapecio ajustado", // The fitted trapezoid
+  "xyyz3p": "A partir de las muestras, la página mide la amplitud pico a pico, los tiempos de subida y bajada del 10–90 % y la anchura a media amplitud, y dibuja la envolvente del trapecio con esos valores (§12.1.1): plana hasta 1/(πτ), −20 dB/década hasta 1/(πt<sub>r</sub>), luego −40 dB/década. Donde los armónicos reales la superan, algo de la forma de onda que el trapecio no tiene, normalmente oscilaciones, está produciendo las emisiones.", // From the samples, the page measures the peak-to-peak amplitude, the 10–90 % rise and fall times and the width at half amplitude, and draws the envelope of the trapezoid with those values (§12.1.1): flat to 1/(πτ), −20 dB/decade to 1/(πt<sub>r</sub>), then −40 dB/decade. Where the real harmonics rise above it, something in the waveform that the trapezoid does not have, usually ringing, is making the emissions.
+  "1j6xi6k": "Un periodo o no", // One period or not
+  "1o4o3ab": "Si el registro no es exactamente un periodo, el salto entre su final y su inicio añade un flanco falso, y los armónicos se emborronan. Una ventana de Hann lleva ambos extremos a cero y oculta el salto, a costa de picos más anchos; las amplitudes se corrigen por la pérdida de la ventana.", // If the record is not exactly one period, the jump between its end and its start adds a false edge, and the harmonics smear. A Hann window tapers both ends to zero and hides the jump, at the cost of wider peaks; the amplitudes are corrected for the window's loss.
+  "44v2an": "Mida con un muelle de masa corto en la sonda, no con el cable de masa largo: la inductancia del cable resuena con la capacidad de la sonda a unos cientos de MHz y añade un pico que no está en el circuito.", // Measure with a short ground spring on the probe, not the long ground lead: the lead's inductance rings with the probe's capacitance at a few hundred MHz and adds a peak that is not in the circuit.
+  "e9h1zi": "Las oscilaciones en un nodo de conmutación aparecen como un pico a la frecuencia de oscilación, muy por encima de la envolvente del trapecio. Un snubber o una resistencia de puerta que las amortigüe baja ahí las emisiones más que un flanco más lento.", // Ringing at a switch node shows as a peak at the ringing frequency, well above the trapezoid's envelope. A snubber or a gate resistor that damps it lowers the emissions there more than a slower edge would.
+  "16zzqf1": "Para una corriente, mida en un shunt conocido o con una sonda de corriente, e introduzca su factor de transferencia como multiplicador.", // For a current, measure across a known shunt or with a current probe, and enter its transfer factor as the multiplier.
+  "1ntqdki": "Los niveles son las amplitudes de los armónicos de la propia forma de onda, en dBµV (o dBµA). Lo que aparece en una LISN o una antena depende del camino de acoplamiento; use para ello la estimación de emisiones o el modelo de LISN. Un receptor con un ancho de banda de 9 o 120 kHz suma los armónicos que caen en su ancho de banda.", // The levels are the amplitudes of the harmonics of the waveform itself, in dBµV (or dBµA). What appears at a LISN or an antenna depends on the coupling path; use the emissions estimate or the LISN model for that. A receiver with a 9 or 120 kHz bandwidth adds harmonics that fall in its bandwidth.
+  "18n7tcs": "Libro: apén. D.7 (serie de Fourier), 12.1.1 (el espectro del trapecio, fig. 12.1).", // Book: App. D.7 (Fourier series), 12.1.1 (the trapezoid spectrum, Fig. 12.1).
+  "110bbeh": "Se muestra un ejemplo; escriba o pegue en el cuadro para usar los suyos.", // Showing an example; type or paste into the box to use your own.
+  "1gqbz4y": "Valor [V]", // Value [V]
+  "15s7j2r": "Envolvente del trapecio ajustado", // Envelope of the fitted trapezoid
+  "yx9tlm": "Armónico más cercano a la frecuencia a leer", // Harmonic nearest the frequency to read
+  "1gkle8k": "armónico # a #: #", // harmonic # at #: #
+  "u7dqkv": "periodo #, # muestras cada #; hasta #", // period #, # samples every #; up to #
+  "1400ty1": "Trapecio ajustado", // Fitted trapezoid
+  "vmjiwa": "de techo a base (pico a pico #); subida #, bajada #, ciclo de trabajo # %", // top to base (peak to peak #); rise #, fall #, duty # %
+  "311zvc": "Lo que más supera la envolvente", // Most above the envelope
+  "nxymfl": "a #: oscilación o sobreimpulso", // at #: ringing or overshoot
+  "18rwzao": "Muestreo", // Sampling
+  "91zn5b": "# muestras en el flanco de subida; se necesitan # o más", // # samples on the rising edge; # or more are needed
+  "jah40q": "Pegue al menos 8 muestras, o elija un ejemplo.", // Paste at least 8 samples, or choose an example.
+  "y1y3f2": "Sin datos", // No data
+  "13ra6vw": "Muestras", // Samples
+  "fcp9vz": "pegue o cargue una forma de onda", // paste or load a waveform
+  "1gsctfp": "Valor [A]", // Value [A]
+  "1dw4k8q": "Corriente", // Current
 };

@@ -584,8 +584,8 @@ TK_I18N.nl = {
   "1pzrhoe": "Ontwerpschattingen uit vereenvoudigde modellen, bedoeld om problemen vroeg te vinden en oplossingen te vergelijken. Ze vervangen geen conformiteitstest. Paragraafnummers verwijzen naar <i>EMC for Product Designers</i>, 4e druk (2007); de limietlijnen komen uit de huidige normen die in elke module worden genoemd.", // Design estimates from simplified models, meant to find problems early and compare fixes. They do not replace a compliance test. Section numbers refer to <i>EMC for Product Designers</i>, 4th ed. (2007); limit lines come from the current standards named in each module.
   "2ap0kw": "Meer engineeringtools", // More engineering tools
   "dpmjo6": "MIT-licentie", // MIT License
-  "kr13ll": "Versie 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
-  "gxy47v": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, overspraak, LC-filters, ferrieten, afscherming, ventilatieroosters met de resonanties van de behuizing, lekstroom en flikker op het net, ESD-, burst- en surgepulsen, en de meetketen. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, mains leakage and flicker, ESD, burst and surge pulses, and the measurement chain. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "pzb6pw": "Versie 1.3 · E. Tozlu", // Version 1.3 · by E. Tozlu
+  "lkxryo": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, overspraak, LC-filters, ferrieten, afscherming, ventilatieroosters met de resonanties van de behuizing, nabije en verre velden, koppeling van velden naar kabels, het spectrum van een gemeten golfvorm, netfilters, transiëntonderdrukkers, netharmonischen, lekstroom en flikker op het net, ESD-, burst- en surgepulsen, de meetketen, de scantijd van de ontvanger en de 80/80-regel voor productie. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, near and far fields, field-to-cable coupling, the spectrum of a measured waveform, mains filters, transient suppressors, mains harmonics, mains leakage and flicker, ESD, burst and surge pulses, the measurement chain, receiver scan time and the 80/80 production rule. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
   "n6jtdk": "De modellen volgen de openbare literatuur over EMC-ontwerp, vooral <i>EMC for Product Designers</i>, 4e druk, door Tim Williams (Newnes/Elsevier, 2007). Paragraafnummers verwijzen naar dat boek. De limietlijnen komen uit de huidige edities van CISPR 32 / EN 55032 en FCC Part 15. Figuren zijn opnieuw getekend en de tekst is in eigen woorden weergegeven. Niet verbonden aan of goedgekeurd door de auteur, de uitgever of de normalisatie-instellingen.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "Gemaakt door E. Tozlu. Meer engineeringtools op <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> en <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "Open source onder de <a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT-licentie</a>; de broncode staat op <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a>.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
@@ -1030,4 +1030,460 @@ TK_I18N.nl = {
   "1e8hq5a": "in een aangepaste belasting (halve spanning, halve stroom)", // into a matched load (half voltage, half current)
   "rghpd4": "#/#; kortsluitstroom #, #/#", // #/#; short-circuit current #, #/#
   "vgsum4": "# mJ", // # mJ
+  "kpwd0n": "Vlakke golf op een tweedraadslijn", // Plane wave onto a two-wire line
+  "1r2ngzh": "Veld naar kabel", // Field to cable
+  "18vhftf": "De spanning die een invallend veld in de belasting aan het einde van een tweedraadslijn of een aderpaar drijft, voor drie richtingen van de golf, tegen de frequentie: de test van de gestraalde immuniteit gezien vanaf de kabel.", // The voltage an incident field drives into the load at the end of a two-wire line or a pair, for three directions of the wave, against frequency: the radiated immunity test seen from the cable.
+  "1qeddy3": "Een immuniteitstestveld bereikt uw circuit vooral via de kabels. Bij lage frequentie is de lijn een lus en pikt ze het magnetische veld op; bij haar resonanties kan de spanning de veldsterkte maal de draadafstand bereiken, of meer.", // An immunity test field reaches your circuit mainly along its cables. At low frequency the line is a loop and picks up the magnetic field; at its resonances the voltage can reach the field strength times the wire separation, or more.
+  "tqw31x": "Lijnlengte", // Line length
+  "166mv5z": "Lijn", // Line
+  "nf74t4": "Afstand tussen de twee draden", // Spacing of the two wires
+  "rq6915": "Impedantie aan de bronzijde Z1", // Source-end impedance Z1
+  "1gmkrla": "Afsluitingen", // Terminations
+  "1f4fps3": "Impedantie aan de belastingzijde Z2 (uw ingang)", // Load-end impedance Z2 (your input)
+  "gu7234": "Invallende veldsterkte", // Incident field strength
+  "5j379z": "1 m aderpaar in een test van 10 V/m, 50 Ω aan beide uiteinden", // 1 m pair in a 10 V/m test, 50 Ω both ends
+  "1mqvdm": "Sensorkabel van 2 m naar een hoogohmige ingang, 3 V/m", // 2 m sensor cable into a high-impedance input, 3 V/m
+  "jo5w4i": "Aderpaar van een lintkabel, 30 cm, 10 V/m", // Ribbon cable pair, 30 cm, 10 V/m
+  "oo8rcf": "Kabelboom in een voertuig 1,5 m, 100 V/m", // Vehicle harness 1.5 m, 100 V/m
+  "1gc4uiv": "De drie gevallen van Smith", // Smith's three cases
+  "p9g19a": "Een tweedraadslijn met lengte s en afstand b, afgesloten met Z<sub>1</sub> en Z<sub>2</sub>, heeft de karakteristieke impedantie Z<sub>0</sub> = 276·log₁₀(2b/a). Een vlakke golf met veld E drijft een spanning V<sub>2</sub> = X·E over de belasting, met (bijl. D.5.4):", // A two-wire line of length s and spacing b, terminated by Z<sub>1</sub> and Z<sub>2</sub>, has the characteristic impedance Z<sub>0</sub> = 276·log₁₀(2b/a). A plane wave of field E drives a voltage V<sub>2</sub> = X·E across the load, where (App. D.5.4):
+  "14hnml1": "(a) het elektrische veld ligt in het vlak van de draden en de golf komt van opzij, dwars op de lijn; (b) hetzelfde veld, maar de golf loopt langs de lijn, van Z<sub>1</sub> naar Z<sub>2</sub>; (c) het elektrische veld ligt langs de draden en de golf komt van boven, in het vlak van de draden.", // (a) the electric field is in the plane of the wires, and the wave arrives from the side, broadside to the line; (b) the same field, but the wave travels along the line, from Z<sub>1</sub> towards Z<sub>2</sub>; (c) the electric field lies along the wires, and the wave arrives from above, in the plane of the wires.
+  "itf259": "Wat de curven laten zien", // What the curves show
+  "12v7hqp": "In geval (c) gaat het magnetische veld door de lus die de lijn vormt. Bij lage frequentie is de lijn dan een lus met oppervlak s·b, en V<sub>2</sub> = β·E·s·b·Z<sub>2</sub>/(Z<sub>1</sub> + Z<sub>2</sub>): ze stijgt 20 dB per decade. Geval (b) is nul met een aangepast bronuiteinde, omdat de golf en de spanning die ze induceert samen lopen. Als de lijn een veelvoud van λ/2 lang is, geven slecht aangepaste uiteinden resonanties; daartussen vlakt de koppeling af tot ongeveer E·b.", // In case (c) the magnetic field threads the loop formed by the line. At low frequency the line is then a loop of area s·b, and V<sub>2</sub> = β·E·s·b·Z<sub>2</sub>/(Z<sub>1</sub> + Z<sub>2</sub>): it rises 20 dB per decade. Case (b) is zero with a matched source end, because the wave and the voltage it induces travel together. When the line is a multiple of λ/2 long, mismatched ends give resonances; between them the coupling levels off at about E·b.
+  "1r5ui4o": "Het twisten van het paar maakt van de lus veel kleine lussen met tegengesteld teken: de koppeling naar de differentiële modus daalt door het twisten, die naar de common mode niet.", // Twisting the pair turns the loop into many small loops of opposite sign: the coupling to the differential mode falls by the twist, but not the common mode.
+  "end3e6": "Houd de draden van een paar bij elkaar: de koppeling is evenredig met hun afstand.", // Keep the wires of a pair together: the coupling is proportional to their spacing.
+  "ihd1q8": "Een hoogohmige ingang aan het einde van een lange lijn ziet de grootste spanning bij de resonanties van de lijn. Filter hem aan de connector en beperk de bandbreedte van wat volgt.", // A high-impedance input at the end of a long line sees the largest voltage at the line's resonances. Filter it at the connector, and bandwidth-limit what follows.
+  "nb8kmq": "De common mode, de kabel tegen het massavlak, koppelt meestal veel sterker dan deze differentiële modus; behandel hem met de schatting van veld naar kabel voor de kabel als antenne.", // The common mode, the cable against the ground plane, usually couples far more than this differential mode; treat it with the field-to-cable estimate of the cable as an antenna.
+  "1k4usu1": "Dit is de differentiële modus van een losse lijn in de vrije ruimte, met resistieve afsluitingen. De common mode van de kabel tegen een massavlak, die een immuniteitstest vooral aanslaat, vraagt hetzelfde model met de hoogte boven het vlak in plaats van b.", // This is the differential mode of an isolated line in free space, with resistive terminations. The common mode of the cable against a ground plane, which is what an immunity test mostly excites, needs the same model with the height above the plane in place of b.
+  "qd1xbl": "Boek: bijl. D.5.4 (verdeelde koppeling, naar A. A. Smith, Coupling of External Electromagnetic Fields to Transmission Lines), 10.1.3 (koppeling van veld naar kabel).", // Book: App. D.5.4 (distributed coupling, after A. A. Smith, Coupling of External Electromagnetic Fields to Transmission Lines), 10.1.3 (field to cable coupling).
+  "1n24nqt": "Zijaanzicht van de tweedraadslijn, haar afsluitingen en de drie richtingen van de invallende golf", // Side view of the two-wire line, its terminations and the three directions of the incident wave
+  "e2zxj": "dunne pijlen: richting van E", // thin arrows: direction of E
+  "1ocuaui": "Spanning over de belasting [dBµV]", // Voltage at the load [dBµV]
+  "jc6xjb": "(a) E verticaal, golf van opzij", // (a) E vertical, wave from the side
+  "qb19u4": "(b) E verticaal, golf langs de lijn", // (b) E vertical, wave along the line
+  "1vpl5ie": "(c) E langs de draden, golf van boven", // (c) E along the wires, wave from above
+  "kz6vlf": "Kleine lus, β·E·s·b", // Small loop, β·E·s·b
+  "z8tdnr": "Spanning over de belasting in het slechtste geval", // Worst-case voltage at the load
+  "cwikhh": "# dBµV, geval (a), bij # in #/m", // # dBµV, case (a), at # in #/m
+  "15e9q3v": "Lijnimpedantie Z₀", // Line impedance Z₀
+  "1go25wy": "#·log₁₀(#b/a); eerste resonantie λ/# bij #", // #·log₁₀(#b/a); first resonance λ/# at #
+  "174iwqq": "Schatting als lus bij lage frequentie", // Low-frequency loop estimate
+  "qacw2u": "niet geldig: de lijn is niet kort ten opzichte van λ", // not valid: the line is not short against λ
+  "ug4km5": "Velden van draden, lussen en resonante kabels", // Fields of wires, loops and resonant cables
+  "m6e0o7": "Nabij- en verre veld", // Near and far field
+  "7gamnd": "Elektrisch en magnetisch veld van een korte draad en een kleine lus tegen de afstand met de volledige veldvergelijkingen, de golfimpedantie door het nabije en verre veld, en de lobben van een kabel van een golflengte of langer.", // Electric and magnetic field of a short wire and a small loop against distance with the full field equations, the wave impedance through the near and far field, and the lobes of a cable that is a wavelength or more long.
+  "1lvalnb": "Dicht bij een bron hangt het veld af van het soort bron: een draad maakt een hoogohmig, vooral elektrisch veld, een lus een laagohmig, vooral magnetisch veld. Voorbij λ/2π worden beide een vlakke golf van 377 Ω.", // Close to a source, the field depends on what kind of source it is: a wire makes a high-impedance, mostly electric field, a loop a low-impedance, mostly magnetic one. Beyond λ/2π both become a plane wave of 377 Ω.
+  "osj821": "Korte draad (elektrische dipool)", // Short wire (electric dipole)
+  "zhro4c": "Kleine lus (magnetische dipool)", // Small loop (magnetic dipole)
+  "bfsqh9": "Stroom (de grootste op de draad)", // Current (the largest on the wire)
+  "n5wj6g": "Lengte van de draad of kabel", // Wire or cable length
+  "10kw94": "Lusoppervlak", // Loop area
+  "ho0sjb": "Waarnemer", // Observer
+  "n1ubf3": "Hoek ten opzichte van de draad of de lusas", // Angle from the wire, or from the loop axis
+  "1u63cak": "Boek D.3.5: lus van 10 cm² met 10 mA bij 30 MHz, 10 m", // Book D.3.5: loop of 10 cm² with 10 mA at 30 MHz, 10 m
+  "1t9gg59": "Spoor van 10 cm met 10 mA bij 30 MHz, gezien op 3 m", // 10 cm track with 10 mA at 30 MHz, seen at 3 m
+  "14p2yuv": "Nabijveldsonde: lus van 1 cm² op 1 cm, 100 MHz", // Near-field probe: loop 1 cm² at 1 cm, 100 MHz
+  "1kjx6h0": "Kabel van 1 m met 1 mA bij 150 MHz (halve golf)", // 1 m cable with 1 mA at 150 MHz (half wave)
+  "1wtkgfr": "Kabel van 2 m bij 300 MHz: twee golflengtes, vier lobben", // 2 m cable at 300 MHz: two wavelengths, four lobes
+  "1dhopfb": "De veldvergelijkingen", // The field equations
+  "1ujdr47": "Voor een korte draad met lengte dl die een stroom I voert (een elektrische dipool) is het veld op afstand r en onder een hoek θ met de draad, met β = 2π/λ:", // For a short wire of length dl carrying a current I (an electric dipole) the field at a distance r and an angle θ from the wire is, with β = 2π/λ:
+  "193yfyg": "en een radiale E<sub>r</sub> die afneemt als 1/r² en 1/r³. Een kleine lus met oppervlak A (een magnetische dipool) heeft dezelfde vergelijkingen met E en H verwisseld:", // and a radial E<sub>r</sub> that falls as 1/r² and 1/r³. A small loop of area A (a magnetic dipole) has the same equations with E and H exchanged:
+  "1a63uum": "Ver weg blijven alleen de 1/r-termen over: het veld daalt met 1/r en E/H = Z<sub>0</sub> = 377 Ω. Dichtbij winnen de 1/r³-termen: het E-veld van de draad en het H-veld van de lus dalen met 1/r³, het andere veld met 1/r². De termen zijn gelijk bij βr = 1, de grens r = λ/2π tussen nabij- en verre veld.", // Far away only the 1/r terms are left: the field falls as 1/r and E/H = Z<sub>0</sub> = 377 Ω. Close in, the 1/r³ terms win: the wire's E field and the loop's H field fall as 1/r³, the other field as 1/r². The terms are equal at βr = 1, which is the boundary r = λ/2π between near and far field.
+  "1c8roos": "Golfimpedantie", // Wave impedance
+  "rsmrap": "De verhouding van de transversale velden, E<sub>θ</sub>/H<sub>φ</sub> of E<sub>φ</sub>/H<sub>θ</sub>, is de golfimpedantie. In het nabije veld is ze ongeveer 1/(2πf ε₀ r) voor een draad en 2πf µ₀ r voor een lus (bijl. D.3.2). Daarom schermt een dunne metalen plaat het nabije veld van een draad veel beter af dan dat van een lus: het reflectieverlies hangt af van de mismatch tussen golfimpedantie en metaal.", // The ratio of the transverse fields, E<sub>θ</sub>/H<sub>φ</sub> or E<sub>φ</sub>/H<sub>θ</sub>, is the wave impedance. In the near field it is about 1/(2πf ε₀ r) for a wire and 2πf µ₀ r for a loop (App. D.3.2). This is why a thin sheet of metal shields a wire's near field far better than a loop's: the reflection loss depends on the mismatch between the wave impedance and the metal.
+  "1e4dfrk": "In de grafiek tegen de afstand is het magnetische veld getekend als Z<sub>0</sub>·H, zodat beide curven elkaar in het verre veld ontmoeten: waar de H-curve boven de E-curve ligt, is het veld magnetisch.", // In the plot of distance the magnetic field is drawn as Z<sub>0</sub>·H, so that both curves meet in the far field: where the H curve lies above the E curve, the field is magnetic.
+  "1g9f0nt": "Een kabel langer dan λ/2", // A cable longer than λ/2
+  "1cnyhm2": "De vergelijkingen van de korte draad gaan uit van dezelfde stroom over de hele draad. Op een kabel die vergelijkbaar is met de golflengte is de stroom een staande golf, en het verre veld is (bijl. D.3.6):", // The short-wire equations assume the same current all along the wire. On a cable that is comparable to the wavelength the current is a standing wave, and the far field is (App. D.3.6):
+  "vgrns6": "I<sub>m</sub> is de stroom in de buiken van de staande golf; op een kabel korter dan λ/2 is de grootste stroom, in het midden, I<sub>m</sub>·sin(βL/2), en dat is de stroom die u hier invoert. Het veld is het grootst als de kabel een halve golflengte lang is, 60·I/R. Langere kabels stralen niet meer uit, maar hun veld splitst zich in meerdere lobben, zodat de sterkste richting weg schuift van dwars op de kabel.", // I<sub>m</sub> is the current at the antinodes of the standing wave; on a cable shorter than λ/2 the largest current, at its centre, is I<sub>m</sub>·sin(βL/2), and that is the current you enter here. The field is greatest when the cable is half a wavelength long, 60·I/R. Longer cables do not radiate more, but their field splits into several lobes, so the strongest direction moves away from broadside.
+  "1jx069z": "Meet het nabije veld van een lus (schakellus, transformator) met een kleine lussonde en dat van een draad of koellichaam met een staafsonde: elke sonde pikt vooral haar eigen soort veld op.", // Measure the near field of a loop (switching loop, transformer) with a small loop probe and of a wire or a heatsink with a stub probe: each probe picks up mainly its own kind of field.
+  "q1ss94": "Onder ongeveer λ/2π schaalt een veld gemeten op 3 m niet met 1/r naar 10 m: de nabijveldtermen dalen sneller.", // Below about λ/2π a field measured at 3 m does not scale to 10 m by 1/r: the near-field terms fall faster.
+  "1lmhm8p": "Bij de frequenties waarbij een kabel een halve golflengte lang is (150 MHz voor 1 m), is het een goede antenne; daar pieken de common-mode-emissies meestal.", // At the frequencies where a cable is half a wavelength long (150 MHz for 1 m), it is a good antenna; this is where common-mode emissions usually peak.
+  "39kslu": "Dit zijn velden in de vrije ruimte; een massavlak, de reflecties van een testlocatie en de werkelijke vorm van de kabel veranderen ze. De vergelijking van de resonante kabel is een verreveldvergelijking voor een rechte, dunne draad met een sinusvormige stroom.", // These are free-space fields; a ground plane, a test site's reflections and the cable's real shape change them. The resonant-cable equation is a far-field equation for a straight, thin wire with a sinusoidal current.
+  "1w0o0e1": "Boek: bijl. D.3.2 (nabij- en verre veld), D.3.5 (lus en monopool), D.3.6 (resonante kabel), D.3.8 (veldvergelijkingen), 10.1.4 (fig. 10.9).", // Book: App. D.3.2 (near and far field), D.3.5 (loop and monopole), D.3.6 (resonant cable), D.3.8 (field equations), 10.1.4 (Fig. 10.9).
+  "aswdvp": "De draad als resonante kabel", // The wire as a resonant cable
+  "1085g7t": "Afstand [m]", // Distance [m]
+  "s04qoy": "Veld [dBµV/m]", // Field [dBµV/m]
+  "zxlum5": "Afstand in golflengtes, r/λ", // Distance in wavelengths, r/λ
+  "n8o6gy": "Draad (E-veld)", // Wire (E field)
+  "1rez68k": "Lus (H-veld)", // Loop (H field)
+  "5ahj3m": "Stralingsdiagram van de kabel in het vlak van de draad", // Radiation pattern of the cable in the plane of the wire
+  "1cq05i6": "Sterkste verre veld [dBµV/m]", // Strongest far field [dBµV/m]
+  "e2ygty": "Resonante kabel (D.#)", // Resonant cable (D.#)
+  "vhpowt": "Korte draad, zelfde stroom", // Short wire, same current
+  "maxrji": "Elektrisch veld", // Electric field
+  "71lit6": "#/m op #", // #/m at #
+  "xu6137": "Magnetisch veld", // Magnetic field
+  "481icz": "#/m, B = # pT", // #/m, B = # pT
+  "a46faq": "dicht bij een vlakke golf", // close to a plane wave
+  "1cqllo0": "u bent in het verre veld (r = # × λ/#π)", // you are in the far field (r = # × λ/#π)
+  "10a82cr": "Verreveldformule (D.#)", // Far-field formula (D.#)
+  "15hk67w": "komt overeen binnen # dB", // agrees within # dB
+  "dafis3": "Als resonante kabel", // As a resonant cable
+  "kg4dxl": "L = # λ; het sterkst bij θ = #°", // L = # λ; strongest at θ = #°
+  "1mjpex1": "#/m, B = # fT", // #/m, B = # fT
+  "9qh019": "#/m, B = # nT", // #/m, B = # nT
+  "otvj8v": "laagohmig: vooral magnetisch", // low impedance: mostly magnetic
+  "13e82ft": "u bent in het nabije veld (r = # × λ/#π)", // you are in the near field (r = # × λ/#π)
+  "63vn4h": "zo dichtbij klopt de #/r-formule niet", // the #/r formula is wrong this close
+  "2f2b9h": "Netharmonischen tegen EN 61000-3-2", // Mains harmonics against EN 61000-3-2
+  "1bzh1dr": "Harmonischen", // Harmonics
+  "djdb4z": "De harmonische stromen van een gelijkrichter met buffercondensator of een fasesnijdingsregeling, uit de geleidingshoek of ontsteekhoek en het vermogen, tegen de limieten van EN 61000-3-2 voor klasse A, B, C of D.", // The harmonic currents of a capacitor-input rectifier or a phase-angle controlled load, from its conduction or firing angle and power, against the limits of EN 61000-3-2 for Class A, B, C or D.
+  "1bwq6c5": "Een gelijkrichter met buffercondensator trekt alleen stroom rond de top van de netspanning, in korte pulsen vol oneven harmonischen. Boven 75 W beperkt de harmonischennorm ze, en voor een pc of tv schalen de limieten met het vermogen.", // A rectifier with a reservoir capacitor draws current only near the peak of the mains voltage, in short pulses rich in odd harmonics. Above 75 W the harmonics standard limits them, and for a PC or a TV the limits scale with the power.
+  "mgtyu7": "Klasse", // Class
+  "1xtq0ev": "Apparaat", // Equipment
+  "1ych77w": "Klasse A: huishoudapparaten, gereedschap, dimmers, audio en alles wat niet in B, C of D valt", // Class A: appliances, tools, dimmers, audio and everything not in B, C or D
+  "198k35y": "Klasse B: draagbaar gereedschap, niet-professionele booglasapparaten", // Class B: portable tools, non-professional arc welders
+  "1g6exy4": "Klasse C: verlichtingsapparatuur", // Class C: lighting equipment
+  "cy4ui2": "Klasse D: pc's en monitoren, tv-ontvangers, koelkasten met toerentalgeregelde aandrijving (tot 600 W)", // Class D: PCs and monitors, TV receivers, fridges with variable-speed drives (up to 600 W)
+  "199jurc": "Ingangsschakeling", // Input circuit
+  "jtca1t": "Gelijkrichter met buffercondensator", // Rectifier with reservoir capacitor
+  "y8kdk9": "Fasesnijding van een resistieve belasting", // Phase-angle control of a resistive load
+  "1uk5vr6": "Ingangsvermogen", // Input power
+  "1elkskb": "Netspanning", // Mains voltage
+  "11f71jp": "Gelijkrichter: geleidingshoek van elke stroompuls", // Rectifier: conduction angle of each current pulse
+  "9rba91": "Fasesnijding: ontsteekhoek", // Phase-angle control: firing angle
+  "18rry9c": "Pc-voeding, 200 W, zonder PFC (klasse D)", // PC power supply, 200 W, no PFC (Class D)
+  "1yn9a5b": "Dezelfde voeding met een passieve PFC-smoorspoel (bredere pulsen)", // Same supply with a passive PFC choke (wider pulses)
+  "1bdzh98": "Actieve PFC, dicht bij een sinus (klasse D)", // Active PFC, close to a sine (Class D)
+  "1r8u522": "Losse lampdimmer, 1 kW bij 90° (klasse A)", // Independent lamp dimmer, 1 kW at 90° (Class A)
+  "cv3l8w": "LED-driver, 60 W, met actieve PFC (klasse C)", // LED driver, 60 W, with active PFC (Class C)
+  "1urikx1": "Elektrisch gereedschap, 800 W, triac-toerentalregeling (klasse B)", // Power tool, 800 W, triac speed control (Class B)
+  "lmckap": "Huishoudapparaat, gelijkrichter 600 W (klasse A)", // Household appliance, 600 W rectifier (Class A)
+  "tooouj": "Waar de harmonischen vandaan komen", // Where the harmonics come from
+  "wjosx8": "Een gelijkrichter met buffercondensator geleidt alleen zolang de netspanning boven de condensatorspanning ligt, met een geleidingshoek van typisch 40–70° rond elke top (§10.4). De stroom wordt hier gemodelleerd als een halve-cosinuspuls van die breedte, iets vóór de top; bij 180° wordt hij een sinus, zoals een actieve arbeidsfactorcorrectie trekt. Een fasesnijdingsregeling (triacdimmer, motortoerentalregeling) schakelt een resistieve belasting in elke halve periode in bij de ontsteekhoek. Beide stromen worden geschaald naar het ingangsvermogen en met een fourierreeks in harmonischen gesplitst.", // A rectifier with a reservoir capacitor conducts only while the mains voltage is above the capacitor's voltage, for a conduction angle of typically 40–70° around each peak (§10.4). The current is modelled here as a half-cosine pulse of that width, slightly ahead of the peak; at 180° it becomes a sine, which is what an active power factor corrector draws. A phase-angle controller (triac dimmer, motor speed control) switches a resistive load on at the firing angle in each half cycle. Both currents are scaled to the input power and split into harmonics by a Fourier series.
+  "64b0nw": "De limieten", // The limits
+  "ratkfi": "EN 61000-3-2 geldt voor apparatuur tot 16 A per fase op openbare laagspanningsnetten. De limieten van klasse A zijn absolute stromen, bijvoorbeeld 2,30 A bij de 3e en 1,14 A bij de 5e harmonische, en 0,15·15/n A voor de oneven harmonischen van 15 tot 39. Klasse B is klasse A maal 1,5. Klasse C (verlichting boven 25 W) is een percentage van de grondgolf: 30·λ % bij de 3e (λ de arbeidsfactor van de schakeling), 10 % bij de 5e, 7 %, 5 % en 3 %. Klasse D, voor 75–600 W, geldt per watt: 3,4 mA/W bij de 3e, 1,9 bij de 5e, 1,0, 0,5, 0,35 en 3,85/n mA/W, nooit meer dan de stroom van klasse A.", // EN 61000-3-2 applies to equipment up to 16 A per phase on public low-voltage networks. Class A limits are absolute currents, for example 2.30 A at the 3rd and 1.14 A at the 5th harmonic, and 0.15·15/n A for the odd harmonics from 15 to 39. Class B is Class A times 1.5. Class C (lighting above 25 W) is a percentage of the fundamental: 30·λ % at the 3rd (λ the circuit power factor), 10 % at the 5th, 7 %, 5 % and 3 %. Class D, for 75–600 W, is per watt: 3.4 mA/W at the 3rd, 1.9 at the 5th, 1.0, 0.5, 0.35 and 3.85/n mA/W, never more than the Class A current.
+  "833al2": "Apparatuur anders dan verlichting onder 75 W heeft geen limieten; klasse C onder 25 W heeft eigen, eenvoudigere limieten die deze pagina niet controleert.", // Equipment other than lighting below 75 W has no limits; Class C below 25 W has its own simpler limits that this page does not check.
+  "3yufw9": "Een grotere geleidingshoek verlaagt elke harmonische. Een seriesmoorspoel vóór de buffercondensator (passieve PFC) verbreedt de puls; een actieve PFC-trap trekt een bijna sinusvormige stroom en haalt klasse D met ruime marge.", // A wider conduction angle lowers every harmonic. A series choke before the reservoir (passive PFC) widens the pulse; an active PFC stage draws an almost sinusoidal current and passes Class D with a large margin.
+  "ipgh3b": "De limieten per watt van klasse D zijn ongeveer een derde van de 3e harmonische van een eenvoudige gelijkrichter: boven 75 W zakt een pc-voeding zonder PFC.", // Class D's per-watt limits are about a third of a plain rectifier's 3rd harmonic: above 75 W a PC-type supply without PFC fails.
+  "1mzhz5r": "Fasesnijding is het slechtst bij een ontsteekhoek van 90°; volledige of geen geleiding geeft geen harmonischen. Pakketsturing (hele perioden aan en uit) vermijdt harmonischen maar veroorzaakt flikker.", // Phase-angle control is worst at a firing angle of 90°; full or zero conduction has no harmonics. Burst-fire control (whole cycles on and off) avoids harmonics but causes flicker.
+  "i1tyda": "De 3e harmonischen van eenfasige belastingen tellen op in de nulgeleider van een driefasennet.", // The 3rd harmonics of single-phase loads add in the neutral of a three-phase supply.
+  "nbxqmw": "De stroomvormen zijn modellen. Echte gelijkrichterpulsen hangen af van de bronimpedantie van het net (de testvoeding van de norm heeft daar grenzen voor), van de condensator en van de belasting. Controleer de waarden in de huidige uitgave van de norm; de test heeft ook regels voor fluctuerende harmonischen en voor middeling die hier niet gemodelleerd zijn.", // The current shapes are models. Real rectifier pulses depend on the source impedance of the mains (the standard's test supply has limits on it), on the capacitor and on the load. Check the values in the current edition of the standard; the test also has rules for fluctuating harmonics and for averaging that are not modelled here.
+  "aal13s": "Boek: 8.1 (netharmonischen en flikker), 10.4 (harmonischen van voedingen). Limieten: IEC 61000-3-2:2018+A1:2020 (EN IEC 61000-3-2:2019+A1:2021), tabellen 1–4.", // Book: 8.1 (mains harmonics and flicker), 10.4 (power supply harmonics). Limits: IEC 61000-3-2:2018+A1:2020 (EN IEC 61000-3-2:2019+A1:2021), Tables 1–4.
+  "8ywwu": "Tijd [s] (één periode bij #)", // Time [s] (one cycle at #)
+  "ktvr9g": "Netspanning (geschaald)", // Mains voltage (scaled)
+  "1qsgtlq": "Ingangsstroom", // Input current
+  "1hdsenk": "Limiet klasse D", // Class D limit
+  "1gmn4cv": "Rangnummer van de harmonische", // Harmonic number
+  "1f2pqyw": "Harmonische stroom [A]", // Harmonic current [A]
+  "qzjzey": "Binnen de limiet", // Within the limit
+  "irmdy7": "Boven de limiet", // Over the limit
+  "c75exd": "Slechtste harmonische tegen haar limiet", // Worst harmonic against its limit
+  "12gxl0": "harmonische #: # tegen #", // harmonic #: # against #
+  "1pspiqt": "Stroom van de grondgolf", // Fundamental current
+  "dnqd82": "rms #, piek #", // rms #, peak #
+  "1ob15h3": "#e en #e harmonische", // #rd and #th harmonic
+  "e3q0qv": "# % en # % van de grondgolf", // # % and # % of the fundamental
+  "1drlldb": "Totale harmonische vervorming", // Total harmonic distortion
+  "utn1o1": "van de stroom, harmonischen # tot #", // of the current, harmonics # to #
+  "qjnc0l": "Arbeidsfactor", // Power factor
+  "lhprk5": "# VA schijnbaar voor #", // # VA apparent for #
+  "1v5xuq7": "Limiet klasse A", // Class A limit
+  "1sh6os8": "# kVA schijnbaar voor #", // # kVA apparent for #
+  "1wki0ml": "Limiet klasse C", // Class C limit
+  "gz1gle": "Limiet klasse B", // Class B limit
+  "1755jeb": "Netfilter: differentiële en common mode", // Mains filter: differential and common mode
+  "1e71wjh": "Netfilter", // Mains filter
+  "bc0av6": "Invoegverlies van een netfilter in differentiële en common mode tussen de CISPR 16-LISN en de werkelijke impedanties van het apparaat, en de geleide emissies die overblijven tegen de limieten.", // Insertion loss of a mains filter in differential and common mode between the CISPR 16 LISN and the real impedances of the equipment, and the conducted emissions it leaves against the limits.
+  "haponx": "Een filter dat gespecificeerd is tussen 50 Ω aan beide kanten gedraagt zich anders in het product: de LISN is 50 Ω met 50 µH, het apparaat een paar ohm in differentiële mode en een paar honderd picofarad in common mode.", // A filter specified between 50 Ω on both sides behaves differently in the product: the LISN is 50 Ω with 50 µH, the equipment a few ohms in differential mode and a few hundred picofarads in common mode.
+  "fokewx": "C<sub>X1</sub>, netzijde", // C<sub>X1</sub>, mains side
+  "1vvvdef": "Filter", // Filter
+  "w9b9wu": "C<sub>X2</sub>, apparaatzijde", // C<sub>X2</sub>, equipment side
+  "1ilizni": "C<sub>Y</sub>, elke lijn naar aarde", // C<sub>Y</sub>, each line to earth
+  "1uxklt0": "Common-mode-smoorspoel, inductantie", // Common-mode choke, inductance
+  "1buxiln": "Differentiële inductantie in elke lijn (lekinductantie van de smoorspoel)", // Differential inductance in each line (choke leakage)
+  "m5o3mn": "Wikkelcapaciteit van de smoorspoel", // Choke winding capacitance
+  "4cqq3e": "Serie-inductantie van elke condensator", // Series inductance of each capacitor
+  "16iyqs6": "Differentiële impedantie van het apparaat", // Differential-mode impedance of the equipment
+  "xvduvo": "Strooicapaciteit naar aarde (common-mode-bron)", // Stray capacitance to earth (common-mode source)
+  "1rxllnr": "Ongefilterde differentiële mode bij 150 kHz", // Unfiltered differential mode at 150 kHz
+  "1ipb4d5": "Emissies zonder filter (aan de LISN)", // Emissions without the filter (at the LISN)
+  "wz4i4a": "de helling", // its slope
+  "15e3b6f": "Ongefilterde common mode bij 150 kHz", // Unfiltered common mode at 150 kHz
+  "1ltomw3": "Ontwerpmarge", // Design margin
+  "184uw8w": "Typisch eentraps filter, omvormer van 100 W", // Typical one-stage filter, 100 W converter
+  "1rw5uqg": "Medisch: Y-condensatoren beperkt tot 470 pF", // Medical: Y capacitors limited to 470 pF
+  "18c97t1": "Kleine X-condensatoren en alleen de lekinductantie", // Small X capacitors and only the leakage inductance
+  "1oxjjbw": "Industriële aandrijving klasse A, 1 kW", // Class A industrial drive, 1 kW
+  "1msqx5i": "Twee schakelingen in één", // Two circuits in one
+  "1x8qtmt": "Het filter werkt op twee soorten ruis (fig. 13.25). Differentiële ruis stroomt heen over L en terug over N; ze ziet C<sub>X1</sub>, C<sub>X2</sub> en de lekinductantie van de smoorspoel, waarvan de hoofdinductantie voor haar wegvalt. Common-mode-ruis stroomt samen heen over L en N en terug via aarde; ze ziet de volle inductantie van de smoorspoel en de twee Y-condensatoren parallel.", // The filter works on two kinds of noise (Fig. 13.25). Differential-mode noise flows out on L and back on N; it sees C<sub>X1</sub>, C<sub>X2</sub> and the leakage inductance of the choke, whose main inductance cancels for it. Common-mode noise flows out on L and N together and back through earth; it sees the full inductance of the choke and the two Y capacitors in parallel.
+  "1464emz": "De afsluitingen zijn die van een conformiteitstest (fig. 13.27): aan de netzijde de twee takken 50 Ω // 50 µH van de CISPR 16-LISN, in serie voor de differentiële mode (100 Ω // 100 µH) en parallel voor de common mode (25 Ω // 25 µH). Aan de apparaatzijde een differentiële bron van een paar ohm (de buffercondensator en de gelijkrichter) en een common-mode-bron achter de strooicapaciteit naar aarde, typisch 100–1000 pF.", // The terminations are those of a compliance test (Fig. 13.27): on the mains side, the two 50 Ω // 50 µH arms of the CISPR 16 LISN, in series for differential mode (100 Ω // 100 µH) and in parallel for common mode (25 Ω // 25 µH). On the equipment side, a differential-mode source of a few ohms (the reservoir capacitor and the rectifier) and a common-mode source behind the stray capacitance to earth, typically 100–1000 pF.
+  "1mp3hoz": "Elke schakeling wordt opgelost als een keten van serie- en parallelimpedanties. De smoorspoel heeft haar wikkelcapaciteit parallel en elke condensator een serie-inductantie, zodat het verlies bij hoge frequentie afvlakt en daalt zoals bij een echt filter.", // Each circuit is solved as a chain of series and shunt impedances. The choke has its winding capacitance across it, and each capacitor a series inductance, so the loss levels off and falls at high frequency as it does in a real filter.
+  "sb6ehw": "Emissies na het filter", // Emissions after the filter
+  "tbvc9l": "U voert de ongefilterde differentiële en common-mode-niveaus aan de LISN in, uit een meting met een modusscheider of een schatting, als niveau bij 150 kHz en een helling. Het verlies van het filter wordt van elk afgetrokken, en de twee worden in amplitude opgeteld, het slechtste geval voor de spanning die één LISN-tak ziet.", // You enter the unfiltered differential- and common-mode levels at the LISN, from a measurement with a mode separator or an estimate, as a level at 150 kHz and a slope. The filter's loss is subtracted from each, and the two are added in amplitude, which is the worst case for the voltage one LISN arm sees.
+  "1fvbri9": "C<sub>Y</sub> wordt beperkt door de lekstroom naar aarde (zie de pagina netaansluiting); een paar nanofarad geeft maar 15–20 dB. Haal de common-mode-demping uit de smoorspoel, of uit twee smoorspoelen in serie als C<sub>Y</sub> klein moet zijn.", // C<sub>Y</sub> is limited by the earth leakage current (see the mains-port page); a few nanofarads give only 15–20 dB. Get the common-mode loss from the choke, or from two chokes in series if C<sub>Y</sub> must be small.
+  "18j0zcj": "Een C<sub>X</sub> van 0,1 µF is bij 150 kHz ongeveer 10 Ω, niet lager dan de bronimpedantie van een grotere voeding: het differentiële verlies onderaan de band vraagt microfarads of meer lekinductantie.", // A 0.1 µF C<sub>X</sub> is about 10 Ω at 150 kHz, no lower than the source impedance of a larger supply: the differential loss at the bottom of the band needs microfarads or more leakage inductance.
+  "ucivp4": "De wikkelcapaciteit bepaalt de eigenresonantie van de smoorspoel; daarboven is de smoorspoel een condensator. Gesegmenteerde wikkelingen of een kleine tweede smoorspoel helpen boven 10 MHz.", // The winding capacitance sets the choke's self-resonance; above it the choke is a capacitor. Sectioned windings or a small second choke help above 10 MHz.
+  "1mv5xuu": "De filterwerking boven 1 MHz is vooral opbouw: plaats het filter waar de kabel binnenkomt, verbind de behuizing met het chassis en houd de in- en uitgangsbedrading uit elkaar.", // Filter performance above 1 MHz is mostly layout: mount the filter where the cable enters, bond its case to the chassis, and keep the input and output wiring apart.
+  "8n98gu": "Om de kantelfrequentie te ontwerpen uit een vereiste demping A bij frequentie F: ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (bijl. D.6.1); de filterpagina doet dit voor een LC.", // To design the corner frequency from a required attenuation A at frequency F, ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (App. D.6.1); the filter page does this for an LC.
+  "12n2rl7": "Het model is lineair: de kern van een echte smoorspoel verliest inductantie met gelijkstroom of netstroom door een onsymmetrische wikkeling, en met de temperatuur. De LISN-takken worden als ideale 50 Ω // 50 µH genomen; de apparaatimpedanties zijn vaste waarden en variëren in werkelijkheid met belasting en frequentie.", // The model is linear: the core of a real choke loses inductance with DC or mains current through an unbalanced winding, and with temperature. The LISN arms are taken as ideal 50 Ω // 50 µH; the equipment impedances are fixed values, and in reality vary with load and frequency.
+  "5wjqfz": "Boek: 13.2.3.2 (typisch netfilter, fig. 13.25, fig. 13.26), 13.2.3.4 (invoegverlies tegen impedantie, fig. 13.27), bijl. D.6 (filters). LISN: CISPR 16-1-2.", // Book: 13.2.3.2 (typical mains filter, Fig. 13.25, Fig. 13.26), 13.2.3.4 (insertion loss against impedance, Fig. 13.27), App. D.6 (filters). LISN: CISPR 16-1-2.
+  "1qnlwry": "Netfilter: X-condensatoren over de lijn, een common-mode-smoorspoel en Y-condensatoren naar aarde", // Mains filter: X capacitors across the line, a common-mode choke, and Y capacitors to earth
+  "vo1282": "LISN-zijde", // LISN side
+  "xf0uxa": "Apparaatzijde", // Equipment side
+  "fb4y7h": "Nodig, differentieel", // Needed, differential
+  "1t9yext": "Nodig, common mode", // Needed, common
+  "6440zk": "Niveau aan de LISN [dBµV]", // Level at the LISN [dBµV]
+  "1dbu010": "Met het filter", // With the filter
+  "116sgw3": "Zonder", // Without
+  "yepgxx": "Quasi-piek-limiet", // Quasi-peak limit
+  "17vfris": "Slechtste marge tot de gemiddelde limiet", // Worst margin to the average limit
+  "gu7kb4": "bij #; de ontwerpmarge is # dB", // at #; the design margin is # dB
+  "wx25g6": "Verlies bij #", // Loss at #
+  "79w51x": "differentieel / common mode", // differential / common mode
+  "1t6bj6q": "Eigenresonantie van de smoorspoel", // Choke self-resonance
+  "rw5w97": "daarboven is de smoorspoel een condensator", // above it the choke is a capacitor
+  "126pvot": "Lekstroom van C<sub>Y</sub>", // Earth leakage of C<sub>Y</sub>
+  "171919x": "#, #, +# % tolerantie (vgl. #)", // #, #, +# % tolerance (eq. #)
+  "yaxz7p": "bij #; haalt de ontwerpmarge", // at #; meets the design margin
+  "1pe788t": "Steekproef in productie: de 80/80-regel", // Production sampling: the 80/80 rule
+  "y83qro": "80/80-regel", // 80/80 rule
+  "1vdwfg8": "Of een steekproef van 3 tot 12 eenheden met 80 % betrouwbaarheid laat zien dat 80 % van de productie aan de emissielimiet voldoet: L ≥ X + k·S uit hun gemiddelde en standaardafwijking, en de toegestane uitvallers in een steekproef.", // Whether a sample of 3 to 12 units shows, with 80 % confidence, that 80 % of production meets the emission limit: L ≥ X + k·S from their mean and standard deviation, and the failures allowed in a sample.
+  "1srjlye": "Dat één eenheid de test haalt, zegt weinig over de volgende duizend. Het steekproefschema van CISPR vraagt een marge die groeit met de spreiding tussen eenheden en kleiner wordt met het aantal dat u meet.", // One unit passing the test says little about the next thousand. The CISPR sampling scheme asks for a margin that grows with the spread between units and shrinks with the number you measured.
+  "1sgbyg8": "Gemeten eenheden", // Units measured
+  "1ua1sp5": "Gemeten steekproef", // Measured sample
+  "10whte2": "Gemiddelde van hun emissieniveaus bij de slechtste frequentie", // Mean of their emission levels at the worst frequency
+  "bka8tz": "Standaardafwijking tussen de eenheden", // Standard deviation between the units
+  "ngakog": "Limiet bij die frequentie", // Limit at that frequency
+  "ws0wua": "Geteste eenheden (geslaagd of niet)", // Units tested (pass or fail)
+  "1eha2rz": "Uitvallers tellen", // Counting failures
+  "1pfmuj6": "Uitgevallen eenheden", // Units that failed
+  "1ck3ubf": "5 eenheden, gemiddelde 4 dB onder de limiet, spreiding 2 dB", // 5 units, mean 4 dB under the limit, spread 2 dB
+  "15tfxha": "Zelfde gemiddelde, spreiding 4 dB: zakt", // Same mean, spread 4 dB: fails
+  "1496k9y": "Slechts 3 eenheden (k = 2,04)", // 3 units only (k = 2.04)
+  "1xymh79": "12 eenheden (k = 1,20)", // 12 units (k = 1.20)
+  "h6iki8": "Gemeten niveaus", // Measured levels
+  "12sg2lz": "De CISPR-emissienormen streven ernaar dat minstens 80 % van de serieproductie aan de limiet voldoet, met 80 % betrouwbaarheid. Met de emissieniveaus van n identieke eenheden, 3 ≤ n ≤ 12, bij de kritieke frequentie voldoet het product als (vgl. 2.1)", // The CISPR emission standards aim for at least 80 % of series production to meet the limit, with 80 % confidence. With the emission levels of n identical units, 3 ≤ n ≤ 12, at the critical frequency, the product complies if (eq. 2.1)
+  "1elcgnh": "k komt uit de niet-centrale t-verdeling en daalt van 2,04 voor drie eenheden tot 1,20 voor twaalf:", // k comes from the non-central t-distribution and falls from 2.04 for three units to 1.20 for twelve:
+  "1vmzzm3": "Eenheden die weinig variëren hebben weinig marge nodig; eenheden die veel variëren hebben veel nodig. In de praktijk betekent de 80/80-regel halen dat u mikt op ongeveer 95 % van de producten binnen de limiet.", // Units that vary little need little margin; units that vary a lot need a lot. In practice, meeting the 80/80 rule means aiming for about 95 % of products within the limit.
+  "lprlmi": "Het tweede schema, voor emissie en immuniteit gelijk, telt eenheden die falen: in een steekproef van n mogen er niet meer dan c falen (tabel 2.1, binomiale verdeling):", // The second scheme, for emissions and immunity alike, counts units that fail: in a sample of n, no more than c may fail (Table 2.1, binomial distribution):
+  "qh4wi9": "De spreiding tussen eenheden komt door wat in productie varieert: kabelgeleiding, het contact van afschermingen en pakkingen, componenttoleranties, de ligging van een lintkabel. Leg ze vast in het ontwerp, en de benodigde marge daalt.", // The spread between units is set by things that vary in production: cable routing, the contact of screens and gaskets, component tolerances, the lay of a ribbon cable. Fix them in the design, and the margin you need falls.
+  "1w3x0a4": "Meer eenheden meten verlaagt k, maar de echte winst is een betere schatting van de spreiding.", // Measuring more units lowers k, but the real gain is a better estimate of the spread.
+  "14vcotj": "Het steekproefschema werkt alleen voor emissies die als niveau gemeten worden; immuniteit wordt beoordeeld door uitvallers te tellen.", // The sampling scheme only works for emissions measured as levels; immunity is judged by counting failures.
+  "12psgkq": "De pagina toont ook het deel van de productie boven de limiet als de niveaus normaal verdeeld zijn met het gemeten gemiddelde en de gemeten spreiding: een schatting, geen garantie.", // The page also shows the share of production above the limit if the levels are normally distributed with the measured mean and spread: an estimate, not a guarantee.
+  "41ibrz": "Boek: 2.2.4.1 (productiecontrole, CISPR-steekproefschema's, vgl. 2.1, tabel 2.1). Norm: CISPR 16-4-3 (statistische overwegingen voor de conformiteit van massaproducten).", // Book: 2.2.4.1 (production control, CISPR sampling schemes, eq. 2.1, Table 2.1). Standard: CISPR 16-4-3 (statistical considerations for compliance of mass-produced products).
+  "1cycgiq": "Emissieniveau [dBµV(/m)]", // Emission level [dBµV(/m)]
+  "1ebesrb": "Deel van de productie per dB", // Share of production per dB
+  "176990d": "niveau", // level
+  "1chg6kw": "Geschatte spreiding van de productie", // Estimated spread of production
+  "1rty8kq": "Boven de limiet", // Above the limit
+  "1tuwo9g": "X + kS", // X + kS
+  "183lcrz": "k·S met S = # dB", // k·S with S = # dB
+  "15b3egl": "uw marge # dB", // your margin # dB
+  "764yxq": "Gemeten eenheden, n", // Units measured, n
+  "2tgckh": "Benodigde marge onder de limiet [dB]", // Margin needed below the limit [dB]
+  "11i5g05": "voldoet aan de #/#-regel: # dB onder de limiet", // meets the #/# rule: # dB below the limit
+  "gc2id7": "Factor k", // Factor k
+  "9g5l12": "voor # eenheden", // for # units
+  "1p6h79c": "Benodigde marge", // Margin needed
+  "1ljl1g3": "uw gemiddelde ligt # dB onder de limiet", // your mean is # dB below the limit
+  "cpqet6": "Hoogste gemiddelde dat slaagt", // Highest mean that passes
+  "1cgxvpd": "met deze spreiding en # eenheden", // with this spread and # units
+  "ykglol": "Deel van de productie boven de limiet", // Share of production above the limit
+  "1eswivb": "als de niveaus normaal verdeeld zijn", // if the levels are normally distributed
+  "4r9t0m": "# uitgevallen; tabel # staat # op # toe", // # failed; Table # allows # in #
+  "r99n4s": "geslaagd", // passes
+  "djmr5o": "overschrijdt de limiet met # dB", // exceeds the limit by # dB
+  "1xpjr3w": "Meetbandbreedte, detector en scantijd", // Receiver bandwidth, detector and scan time
+  "d8alld": "Scantijd", // Scan time
+  "1bxtibi": "Hoe de ruisvloer en de aflezing van smalbandige en breedbandige signalen veranderen met de meetbandbreedte, en hoe lang een stapsgewijze scan met elke detector duurt, uit de bandbreedtes en detectortijdconstanten van CISPR 16.", // How the noise floor and the reading of narrowband and broadband signals change with the measuring bandwidth, and how long a stepped scan takes with each detector, from the CISPR 16 bandwidths and detector time constants.
+  "1lrrevd": "Een smalbandig signaal leest in elke bandbreedte hetzelfde; ruis en impulsen lezen hoger in een bredere. En een quasi-piekscan, die met halve bandbreedtes stapt en lang genoeg blijft voor de detector, duurt alleen al over de geleide band bijna een uur.", // A narrowband signal reads the same in any bandwidth; noise and impulses read higher in a wider one. And a quasi-peak scan, stepping at half the bandwidth and dwelling long enough for the detector, takes close to an hour over the conducted band alone.
+  "4uxrcp": "Startfrequentie", // Start frequency
+  "u9kkco": "Scan", // Scan
+  "1bs6yfb": "Stopfrequentie", // Stop frequency
+  "1f63eg8": "Meetbandbreedte (6 dB)", // Measuring bandwidth (6 dB)
+  "14xj8og": "200 Hz (band A)", // 200 Hz (band A)
+  "b6k511": "9 kHz (band B)", // 9 kHz (band B)
+  "1ffjcxe": "120 kHz (banden C en D)", // 120 kHz (bands C and D)
+  "d8xany": "Stapgrootte, als fractie van de bandbreedte", // Step size, as a fraction of the bandwidth
+  "8bmotu": "Piek", // Peak
+  "38tski": "Quasi-piek", // Quasi-peak
+  "jzhdjc": "Gemiddeld", // Average
+  "l2ty4s": "Verblijftijd per frequentie", // Dwell time at each frequency
+  "1dj0fi0": "Aantal posities (hoogtes × hoeken × polarisaties)", // Number of positions (heights × angles × polarisations)
+  "jziar6": "Ruisgetal van de ontvanger", // Receiver noise figure
+  "177ed2m": "Signalen", // Signals
+  "n8pmp": "Niveau van het smalbandige signaal", // Narrowband signal level
+  "g0om8z": "Breedbandig signaal, aflezing in de gekozen bandbreedte", // Broadband signal, reading in the chosen bandwidth
+  "f9y3pl": "Boek: quasi-piek 150 kHz – 30 MHz, 3 tijdconstanten (53 min)", // Book: quasi-peak 150 kHz – 30 MHz, 3 time constants (53 min)
+  "1dwwkzb": "Piek-voorscan 30 MHz – 1 GHz, 4 hoogtes × 8 hoeken × 2 polarisaties", // Peak prescan 30 MHz – 1 GHz, 4 heights × 8 angles × 2 polarisations
+  "1obs28d": "Quasi-piek 30 MHz – 1 GHz, 1 s op onbekende signalen", // Quasi-peak 30 MHz – 1 GHz, 1 s on unknown signals
+  "1g15zdv": "Gemiddeld 150 kHz – 30 MHz, 1 ms verblijftijd", // Average 150 kHz – 30 MHz, 1 ms dwell
+  "12tygm4": "Piek 1 – 6 GHz, 1 MHz bandbreedte", // Peak 1 – 6 GHz, 1 MHz bandwidth
+  "pqecft": "Bandbreedte en ruis", // Bandwidth and noise
+  "oeiz2q": "Het ruisvermogen in een ontvanger groeit met zijn bandbreedte (vgl. 6.1); zijn vloer aan een ingang van 50 Ω is", // The noise power in a receiver grows with its bandwidth (eq. 6.1); its floor in a 50 Ω input is
+  "1b2wvc2": "dus van 10 kHz naar 120 kHz gaan verhoogt hem met 10,8 dB, en vanaf 9 kHz met 11,2 dB. Een smalbandig signaal (een klokharmonische) past binnen de bandbreedte en leest in elke bandbreedte hetzelfde. Een breedbandig signaal is breder dan de bandbreedte: willekeurige ruis leest 10 dB hoger per decade bandbreedte, en impulsen met een herhalingsfrequentie onder de bandbreedte 20 dB hoger, omdat het filter van de ontvanger elke impuls verandert in een puls waarvan de hoogte groeit met de bandbreedte.", // so going from 10 kHz to 120 kHz raises it by 10.8 dB, and from 9 kHz by 11.2 dB. A narrowband signal (a clock harmonic) fits inside the bandwidth and reads the same in any bandwidth. A broadband signal spreads wider than the bandwidth: random noise reads 10 dB higher per decade of bandwidth, and impulses with a repetition rate below the bandwidth 20 dB higher, because the receiver's filter turns each impulse into a pulse whose height grows with the bandwidth.
+  "160umau": "Band", // Band
+  "198uyr6": "Bereik", // Range
+  "5lc0i": "Bandbreedte", // Bandwidth
+  "n11lt4": "QP-laadtijd", // QP charge
+  "1n43ny4": "QP-ontlaadtijd", // QP discharge
+  "1m4qnl2": "Overbelastingsfactor", // Overload factor
+  "13e9kb7": "Tabel 6.1, quasi-piekdetector volgens CISPR 16-1-1. Boven 1 GHz worden alleen piek- en gemiddelde detectoren gebruikt, met een bandbreedte van 1 MHz.", // Table 6.1, CISPR 16-1-1 quasi-peak detector. Above 1 GHz only peak and average detectors are used, with a 1 MHz bandwidth.
+  "10lbhbx": "Stappen van ongeveer de halve bandbreedte (0,6 is het optimum voor de CISPR-filtervorm) dekken de band zonder gaten. Een quasi-piekdetector heeft ongeveer drie ontlaadtijdconstanten nodig om in te stellen, wat over 150 kHz – 30 MHz in stappen van 4,5 kHz 53 minuten geeft; voor onbekende signalen raadt het boek minstens 1 s aan. Een gemiddelde detector heeft alleen ongeveer 1 ms nodig waar het telt, boven een herhalingsfrequentie van 1,8 kHz.", // Stepping at about half the bandwidth (0.6 is the optimum for the CISPR filter shape) covers the band without gaps. A quasi-peak detector needs about three discharge time constants to settle, which over 150 kHz – 30 MHz in 4.5 kHz steps gives 53 minutes; for unknown signals the book recommends at least 1 s. An average detector needs only about 1 ms where it matters, above a repetition rate of 1.8 kHz.
+  "1gf55of": "Scan snel met de piekdetector en meet daarna alleen de frequenties dicht bij de limiet met quasi-piek en gemiddeld: de piekaflezing is nooit lager dan een van beide.", // Scan fast with the peak detector, then measure only the frequencies close to the limit with quasi-peak and average: the peak reading is never lower than either.
+  "1qxx447": "Bij een gestraalde test wordt de scantijd vermenigvuldigd met elke antennehoogte, draaitafelhoek en polarisatie; een piek-voorscan maakt dat werkbaar.", // On a radiated test the scan time is multiplied by every antenna height, turntable angle and polarisation; a peak prescan makes that practical.
+  "1ql5zlz": "Een smallere bandbreedte verlaagt de ruisvloer maar niet een smalbandig signaal: gebruik dat om te zien of een signaal echt is of ruis. De conformiteitsmeting moet de bandbreedte van de norm gebruiken.", // A narrower bandwidth lowers the noise floor but does not lower a narrowband signal: use it to tell whether a signal is real or noise. The compliance measurement must use the standard's bandwidth.
+  "6s3ph4": "Signalen die komen en gaan (een burst om de paar seconden) vragen een verblijftijd minstens zo lang als hun herhalingsperiode, anders mist een trage scan ze.", // Signals that come and go (a burst every few seconds) need a dwell time at least as long as their repetition period, or a slow scan will miss them.
+  "u24cy5": "De breedbandige aflezingen volgen de ideale hellingen voor willekeurige ruis en voor impulsen met een herhalingsfrequentie ver onder de bandbreedte. Echte signalen liggen daartussen, en de quasi-piek- en gemiddelde detectoren wegen impulsieve signalen naar hun herhalingsfrequentie (fig. 6.3).", // The broadband readings follow the ideal slopes for random noise and for impulses with a repetition rate well below the bandwidth. Real signals lie in between, and the quasi-peak and average detectors weight impulsive signals by their repetition rate (Fig. 6.3).
+  "1e4umov": "Boek: 6.1.3.1 (bandbreedte, vgl. 6.1, tabel 6.1), 6.1.3.2 (detectoren, fig. 6.3), 6.1.3.4 (meettijd, vgl. 6.2). Ontvanger: CISPR 16-1-1.", // Book: 6.1.3.1 (bandwidth, eq. 6.1, Table 6.1), 6.1.3.2 (detectors, Fig. 6.3), 6.1.3.4 (measurement time, eq. 6.2). Receiver: CISPR 16-1-1.
+  "7oz141": "Meetbandbreedte [Hz]", // Measuring bandwidth [Hz]
+  "a2oiva": "Aflezing [dBµV]", // Reading [dBµV]
+  "vds2b7": "Smalbandig signaal", // Narrowband signal
+  "z4uoz5": "Willekeurige ruis (# dB/decade)", // Random noise (# dB/decade)
+  "l4in7w": "Impulsen (# dB/decade)", // Impulses (# dB/decade)
+  "7exxa0": "Ruisvloer van de ontvanger", // Receiver noise floor
+  "j9s4qh": "Verblijftijd [s]", // Dwell time [s]
+  "hpv3mc": "Scantijd [s]", // Scan time [s]
+  "14pf2i3": "verblijftijd", // dwell
+  "1xw3q0w": "Dit bereik en deze stap", // This span and step
+  "m2k5fc": "# frequenties × #", // # frequencies × #
+  "1mxszis": "Stappen", // Steps
+  "d7715q": "elk # over #", // # each over #
+  "114cafj": "Ruisvloer", // Noise floor
+  "1nrig7u": "in # met NF # dB; # → # voegt # dB toe (vgl. #)", // in # with NF # dB; # → # adds # dB (eq. #)
+  "1l4s7sj": "CISPR-band bij de start", // CISPR band at the start
+  "1tno274": "bandbreedte #; quasi-piekontlading #, # tijdconstanten #", // bandwidth #; quasi-peak discharge #, # time constants #
+  "1ypg3ss": "deze band vraagt #", // this band asks for #
+  "l6s4bn": "zoals de norm vraagt", // as the standard asks
+  "1b08ako": "# per positie × # posities", // # per position × # positions
+  "11pz3md": "bandbreedte #; alleen piek en gemiddeld", // bandwidth #; peak and average only
+  "1w7po8r": "niet de bandbreedte van de norm", // not the standard bandwidth
+  "mui74f": "Transiëntonderdrukkers: varistor, TVS-diode, gasontlader", // Transient suppressors: varistor, TVS diode, gas tube
+  "3602g8": "Onderdrukkers", // Suppressors
+  "1wpb3wi": "De stroom, klemspanning en energie van een varistor, een TVS-diode of een gasontlader bij een surge of ringgolf, opgelost tegen de bronimpedantie, met de controles op werkspanning, nominale waarden en wat de beschermde schakeling verdraagt.", // The current, clamping voltage and energy of a varistor, a TVS diode or a gas discharge tube in a surge or ring wave, solved against the source impedance, with the checks on working voltage, ratings and what the protected circuit can withstand.
+  "5xhnbz": "Een onderdrukker moet bij de hoogste werkspanning buiten beeld blijven, dan de transiënt klemmen onder wat de schakeling aankan, en de energie die hij opneemt overleven. De bronimpedantie van de transiënt bepaalt de stroom.", // A suppressor must stay out of the way at the highest working voltage, then clamp the transient below what the circuit can take, and survive the energy it absorbs. The source impedance of the transient decides the current.
+  "bq9bz1": "Transiënt", // Transient
+  "13u0pc": "Surge 1,2/50 µs – 8/20 µs (IEC 61000-4-5)", // Surge 1.2/50 µs – 8/20 µs (IEC 61000-4-5)
+  "18t9bn7": "Ringgolf 0,5 µs – 100 kHz (IEEE C62.41)", // Ring wave 0.5 µs – 100 kHz (IEEE C62.41)
+  "gbmer0": "Piekspanning in open klem", // Open-circuit peak voltage
+  "6uxaor": "Bronimpedantie (2, 12 of 42 Ω voor IEC; 30 Ω of 12 Ω voor de ringgolf)", // Source impedance (2, 12 or 42 Ω for IEC; 30 Ω or 12 Ω for the ring wave)
+  "13o5dor": "Onderdrukker", // Suppressor
+  "sioclm": "Metaaloxidevaristor", // Metal-oxide varistor
+  "cuzf6e": "TVS-(zener)diode", // TVS (zener) diode
+  "1mxzmg4": "Gasontlader", // Gas discharge tube
+  "s9fcsi": "Varistorspanning bij 1 mA, of doorslagspanning van de TVS", // Varistor voltage at 1 mA, or TVS breakdown voltage
+  "1ofav8n": "Klemspanning bij de teststroom (datasheet)", // Clamping voltage at the test current (datasheet)
+  "qxfycf": "Teststroom voor de klemspanning", // Test current for the clamping voltage
+  "17r88bw": "Gasontlader: impulsdoorslagspanning", // Gas tube: impulse sparkover voltage
+  "1cxdpbw": "Gasontlader: boogspanning", // Gas tube: arc voltage
+  "abtala": "Nominale piekstroom, 8/20 µs", // Rated peak current, 8/20 µs
+  "1blhszr": "Nominale energie", // Rated energy
+  "26j8y6": "De werkspanning is", // Working voltage is
+  "2387oz": "Netwisselspanning, rms", // AC mains, rms
+  "1tfy21g": "Gelijkspanning of signaal, piek", // DC or signal, peak
+  "dmckg6": "Hoogste werkspanning", // Highest working voltage
+  "1xcxz5g": "Spanning die de beschermde schakeling verdraagt", // Voltage the protected circuit withstands
+  "ivgsw5": "Inductantie van de aansluitdraden en sporen van de onderdrukker", // Inductance of the suppressor leads and tracks
+  "1gjgkvf": "Net, 2 kV lijn naar lijn (2 Ω), varistor van 275 V", // Mains, 2 kV line to line (2 Ω), 275 V varistor
+  "lys2ms": "Net, 4 kV lijn naar aarde (12 Ω), varistor van 275 V", // Mains, 4 kV line to earth (12 Ω), 275 V varistor
+  "6wydyw": "Boek tabel 13.3: lange aftakgroep, ringgolf 6 kV / 200 A, klem op 500 V", // Book Table 13.3: long branch circuit, 6 kV / 200 A ring wave, 500 V clamp
+  "1ioyn8r": "Boek tabel 13.3: hoofdvoeding, 6 kV / 3 kA, 8/20 µs, klem op 500 V", // Book Table 13.3: major feeder, 6 kV / 3 kA, 8/20 µs, 500 V clamp
+  "z6woy9": "24 V DC-ingang, 1 kV over 42 Ω, TVS-diode van 33 V", // 24 V DC input, 1 kV over 42 Ω, 33 V TVS diode
+  "1rzx66n": "Signaallijn buiten, 4 kV over 42 Ω, gasontlader van 230 V", // Outdoor signal line, 4 kV over 42 Ω, 230 V gas tube
+  "1rn3fyr": "Belastingslijn en klem", // Load line and clamp
+  "fmmol1": "De onderdrukker staat over de lijn (fig. 13.33). De transiëntgenerator is een openklemspanning v(t) achter een bronimpedantie Z<sub>S</sub>, zodat de stroom op elk moment volgt uit", // The suppressor sits across the line (Fig. 13.33). The transient generator is an open-circuit voltage v(t) behind a source impedance Z<sub>S</sub>, so at every instant the current solves
+  "wjhh9n": "met de karakteristiek van het onderdeel: een varistor is een machtswet door zijn twee datasheetpunten, een TVS-diode een doorslagspanning plus een dynamische weerstand, en een gasontlader is open tot de spanning zijn doorslagspanning bereikt, daarna een boog van ongeveer 20 V.", // with the device's characteristic: a varistor is a power law through its two datasheet points, a TVS diode a breakdown voltage plus a dynamic resistance, and a gas tube is open until the voltage reaches its sparkover voltage, then an arc of about 20 V.
+  "1vn79ar": "De energie die het onderdeel opneemt is ∫ V<sub>clamp</sub>·i dt. De surge is de combinatiegolf van IEC 61000-4-5: de kortsluitstroom, 8/20 µs, drijft het onderdeel, en de openklemspanning, 1,2/50 µs, is wat de schakeling ziet voordat het onderdeel geleidt. De ringgolf is de golf van 0,5 µs – 100 kHz uit IEEE C62.41 voor netbedrading binnenshuis.", // The energy the device absorbs is ∫ V<sub>clamp</sub>·i dt. The surge is the IEC 61000-4-5 combination wave: its short-circuit current, 8/20 µs, drives the device, and its open-circuit voltage, 1.2/50 µs, is what the circuit sees before the device conducts. The ring wave is the 0.5 µs – 100 kHz wave of IEEE C62.41 for indoor mains wiring.
+  "b5bdpp": "De drie controles", // The three checks
+  "1rdo06v": "1. Bij de hoogste werkspanning mag het onderdeel niet geleiden: de lekstroom van de varistor in de top moet ruim onder 1 mA liggen, de doorslag van de TVS boven de top. 2. De klemspanning, plus L·di/dt over de aansluitingen, moet onder blijven wat de beschermde schakeling verdraagt. 3. Piekstroom en energie moeten binnen de nominale waarden van het onderdeel blijven, met marge voor herhaalde surges.", // 1. At the highest working voltage the device must not conduct: the varistor's leakage at the crest should be well below 1 mA, the TVS's breakdown above the crest. 2. The clamping voltage, plus L·di/dt across the leads, must stay below what the protected circuit withstands. 3. The peak current and energy must be within the device's ratings, with margin for repeated surges.
+  "1m2zofh": "Type", // Type
+  "149rxdd": "Lekstroom", // Leakage
+  "i4rped": "Volgstroom", // Follow current
+  "17on9oi": "Klemspanning", // Clamp voltage
+  "nrnldq": "Reactie", // Response
+  "1uco6eo": "ZnO-varistor", // ZnO varistor
+  "1fzsi68": "matig", // moderate
+  "r90oai": "nee", // no
+  "ew9h86": "gemiddeld", // medium
+  "h5yol9": "hoog", // high
+  "6lgzr": "Zener (TVS)", // Zener (TVS)
+  "m0aa9t": "laag", // low
+  "12ztmh": "laag tot gemiddeld", // low to medium
+  "pr3cf": "snel", // fast
+  "rvgw7n": "Vonkbrug, gasontlader", // Spark gap, GDT
+  "12osqxv": "nul", // zero
+  "ltbyq8": "ja", // yes
+  "y1b0r5": "hoge ontsteking, lage klem", // high ignition, low clamp
+  "zxftdv": "zeer laag", // very low
+  "ueleig": "traag", // slow
+  "18mrwwj": "Tabel 13.4 van het boek. Tabel 13.3 raadt aan te ontwerpen voor 0,8 J (lange aftakgroepen, ringgolf 6 kV / 200 A, klem op 500 V) en 40 J (hoofdvoedingen, 6 kV / 3 kA, 8/20 µs): meer dan dit golfvormmodel voor dezelfde klem geeft, dus de waarden van het boek bevatten marge.", // Table 13.4 of the book. Table 13.3 suggests designing for 0.8 J (long branch circuits, 6 kV / 200 A ring wave, 500 V clamp) and 40 J (major feeders, 6 kV / 3 kA, 8/20 µs): more than this waveform model gives for the same clamp, so the book's figures include margin.
+  "1yaxibl": "Plaats de onderdrukker waar de transiënt binnenkomt, met korte, directe verbindingen naar de lijn en naar de massa waarnaar hij afleidt: 1 cm aansluitdraad is ongeveer 10 nH.", // Put the suppressor where the transient enters, with short, direct connections to the line and to the ground it diverts to: 1 cm of lead is about 10 nH.
+  "1dp6evs": "Combineer types voor lijnen die bliksem zien: een gasontlader om de energie op te nemen, een serieweerstand of -spoel, en dan een TVS-diode om te klemmen wat langs de trage ontsteking van de ontlader komt.", // Combine types for lines that see lightning: a gas tube to take the energy, a series resistor or inductor, then a TVS diode to clamp what gets past the tube's slow ignition.
+  "1yyztxv": "Een gasontlader over een net- of een gevoede DC-lijn blijft na de surge geleiden, omdat zijn boogspanning onder de voeding ligt: zet er een varistor in serie mee.", // A gas tube across a mains or a powered DC line keeps conducting after the surge, because its arc voltage is below the supply: put a varistor in series with it.
+  "1a69xgd": "Een varistor veroudert met elke grote surge en zijn lekstroom stijgt. Kies er een die voor veel meer surges geschikt is dan de test aanbrengt, en zeker hem af zodat een defect geen brand wordt.", // A varistor ages with every large surge and its leakage rises. Choose one rated for many more surges than the test applies, and fuse it so that a failure does not become a fire.
+  "7k4bka": "Onderdrukkers naar aarde op het net verhogen de lekstroom en kunnen de goedkeuring van de veiligheidsnorm nodig hebben.", // Earthed suppressors on the mains add to the leakage current and may need the safety standard's approval.
+  "2l85mf": "De generator is gemodelleerd als zijn openklemspanning en kortsluitstroom achter een weerstand; de echte hybride generator is een RLC-netwerk en zijn golfvormen veranderen met de belasting. De onderdeelmodellen zijn gefit op twee datasheetpunten en negeren temperatuur, veroudering en de doorschot van de reactie van een varistor. Controleer het resultaat met de selectiegegevens van de fabrikant.", // The generator is modelled as its open-circuit voltage and short-circuit current behind a resistance; the real hybrid generator is an RLC network and its waveforms change with the load. The device models are fitted to two datasheet points and ignore temperature, ageing and the overshoot of a varistor's response. Check the result with the device maker's selection data.
+  "mu3di4": "Boek: 13.2.5 (transiëntonderdrukking, fig. 13.32–13.33, tabellen 13.3–13.4), 13.2.5.1 (opbouw, fig. 13.34), 10.3.2 (transiënten). Golfvormen: IEC 61000-4-5:2014, IEEE C62.41.2-2002.", // Book: 13.2.5 (transient suppression, Figs. 13.32–13.33, Tables 13.3–13.4), 13.2.5.1 (layout, Fig. 13.34), 10.3.2 (transients). Waveforms: IEC 61000-4-5:2014, IEEE C62.41.2-2002.
+  "1isg3m": "verdraagt #", // withstand #
+  "1h2sxt6": "Zonder onderdrukker", // Without the suppressor
+  "1p4s9r2": "Over de beschermde schakeling", // Across the protected circuit
+  "1he9zbi": "Stroom door de onderdrukker", // Suppressor current
+  "v5omew": "Karakteristiek van het onderdeel", // Device characteristic
+  "16l8ik7": "Belastingslijn van de bron bij de piek", // Source load line at the peak
+  "7k2vv9": "Piek over de beschermde schakeling", // Peak across the protected circuit
+  "jeuphh": "klem # + L·di/dt #; verdraagt #", // clamp # + L·di/dt #; withstands #
+  "1k2feh8": "nominaal #; kortsluiting #", // rated #; short-circuit #
+  "okrwnj": "Opgenomen energie", // Energy absorbed
+  "1ecinml": "nominaal # J", // rated # J
+  "a3kybe": "Bij de werkspanning", // At the working voltage
+  "11yjdlz": "lekstroom bij de werkpiek #; houd hem onder #", // leakage at the working peak #; keep it below #
+  "9c7pnc": "Steilste di/dt", // Steepest di/dt
+  "dx5bxq": "# over # nH aansluitingen", // # across # nH of leads
+  "1iscze4": "doorslag # tegen # × de werkpiek #", // breakdown # against # × the working peak #
+  "115f9rj": "OK", // OK
+  "1do0dss": "Boog van de gasontlader", // Gas tube arc
+  "19pdux2": "de boogspanning ligt boven de werkspanning, dus de boog dooft", // the arc voltage is above the working voltage, so the arc goes out
+  "1p5ask9": "de boog (#) ligt onder de werkpiek #: zet er een varistor of een stroombegrenzing in serie mee", // the arc (#) is below the working peak #: put a varistor or a current limit in series
+  "ezra9h": "volgstroom", // follow current
+  "1belcez": "Spectrum van een gemeten golfvorm", // Spectrum of a measured waveform
+  "qyz9ht": "Golfvormspectrum", // Waveform spectrum
+  "6vjjze": "Plak of laad één periode van een golfvorm van een oscilloscoop (CSV) en krijg het harmonischenspectrum, vergeleken met de omhullende van het trapezium dat erbij past: wat naslingeren en doorschot aan de emissies toevoegen.", // Paste or load one period of a waveform from an oscilloscope (CSV) and get its harmonic spectrum, compared with the envelope of the trapezoid that fits it: what ringing and overshoot add to the emissions.
+  "1o1pqjw": "Het trapeziummodel geeft de omhullende van een ideale flank. Een echte golfvorm slingert na, schiet door en heeft een trage staart, en die verschijnen als pieken boven de omhullende bij de frequentie van het naslingeren.", // The trapezoid model gives the envelope of an ideal edge. A real waveform rings, overshoots and has a slow tail, and these show up as peaks above the envelope at the ringing frequency.
+  "hki9qd": "Gegevens", // Data
+  "e5so1x": "Geplakte of geladen samples", // Pasted or loaded samples
+  "1r68w0j": "Voorbeeld: klok met naslingeren", // Example: clock with ringing
+  "auuzp5": "Voorbeeld: schakelknooppunt van een omvormer", // Example: converter switch node
+  "1bi2j44": "Voorbeeld: ideaal trapezium", // Example: ideal trapezoid
+  "1m8wyo9": "Samplestap, als er maar één kolom is", // Sample spacing, if there is only one column
+  "5y7py5": "De samples zijn", // The samples are
+  "ihq7ju": "Vermenigvuldigen met (verhouding van de probe, shunt 1/R)", // Multiply by (probe ratio, shunt 1/R)
+  "y3nm7b": "De opname is", // The record is
+  "prbm3g": "Precies één periode (geen venster)", // Exactly one period (no window)
+  "ygd7": "Niet precies één periode (Hann-venster)", // Not exactly one period (Hann window)
+  "1cge0hu": "Af te lezen frequentie", // Frequency to read
+  "16kzus1": "Voorbeeld: klok van 25 MHz met naslingeren op 600 MHz", // Example: 25 MHz clock with ringing at 600 MHz
+  "1oyrsvb": "Voorbeeld: schakelknooppunt van een omvormer van 100 kHz, 48 V", // Example: switch node of a 100 kHz converter, 48 V
+  "19hsl4": "Voorbeeld: ideaal trapezium, 10 MHz, flanken van 5 ns", // Example: ideal trapezoid, 10 MHz, 5 ns edges
+  "ss6w08": "Uw eigen samples, van een probe 10:1", // Your own samples, from a probe 10:1
+  "1f23npf": "Van samples naar harmonischen", // From samples to harmonics
+  "h6dom9": "Als de opname één periode T van een herhalende golfvorm is, geeft de discrete fouriertransformatie van haar N samples direct de fourierreeks van bijl. D.7: harmonische n ligt op n/T, en haar piekamplitude is", // If the record is one period T of a repetitive waveform, the discrete Fourier transform of its N samples gives the Fourier series of App. D.7 directly: harmonic n lies at n/T, and its peak amplitude is
+  "11hhndo": "De samples worden herbemonsterd naar een macht van twee en getransformeerd met een FFT. De hoogste frequentie is de helft van de samplefrequentie; voor een flank met stijgtijd t<sub>r</sub> bemonstert u minstens elke t<sub>r</sub>/5 om het spectrum tot 1/πt<sub>r</sub> en verder te zien.", // The samples are resampled to a power of two and transformed with an FFT. The highest frequency is half the sample rate; for an edge of rise time t<sub>r</sub>, sample at least every t<sub>r</sub>/5 to see the spectrum to 1/πt<sub>r</sub> and beyond.
+  "1e8rfj8": "Het gefitte trapezium", // The fitted trapezoid
+  "xyyz3p": "Uit de samples meet de pagina de piek-piekamplitude, de 10–90 %-stijg- en daaltijden en de breedte op halve amplitude, en tekent de omhullende van het trapezium met die waarden (§12.1.1): vlak tot 1/(πτ), −20 dB/decade tot 1/(πt<sub>r</sub>), dan −40 dB/decade. Waar de echte harmonischen erboven uitkomen, maakt iets in de golfvorm dat het trapezium niet heeft, meestal naslingeren, de emissies.", // From the samples, the page measures the peak-to-peak amplitude, the 10–90 % rise and fall times and the width at half amplitude, and draws the envelope of the trapezoid with those values (§12.1.1): flat to 1/(πτ), −20 dB/decade to 1/(πt<sub>r</sub>), then −40 dB/decade. Where the real harmonics rise above it, something in the waveform that the trapezoid does not have, usually ringing, is making the emissions.
+  "1j6xi6k": "Eén periode of niet", // One period or not
+  "1o4o3ab": "Als de opname niet precies één periode is, voegt de sprong tussen het einde en het begin een valse flank toe, en de harmonischen vervagen. Een Hann-venster laat beide uiteinden naar nul lopen en verbergt de sprong, ten koste van bredere pieken; de amplitudes zijn gecorrigeerd voor het verlies van het venster.", // If the record is not exactly one period, the jump between its end and its start adds a false edge, and the harmonics smear. A Hann window tapers both ends to zero and hides the jump, at the cost of wider peaks; the amplitudes are corrected for the window's loss.
+  "44v2an": "Meet met een korte massaveer op de probe, niet met de lange massadraad: de inductantie van die draad resoneert met de capaciteit van de probe op een paar honderd MHz en voegt een piek toe die niet in de schakeling zit.", // Measure with a short ground spring on the probe, not the long ground lead: the lead's inductance rings with the probe's capacitance at a few hundred MHz and adds a peak that is not in the circuit.
+  "e9h1zi": "Naslingeren op een schakelknooppunt verschijnt als een piek op de frequentie van het naslingeren, ruim boven de omhullende van het trapezium. Een snubber of gateweerstand die het dempt, verlaagt de emissies daar meer dan een tragere flank.", // Ringing at a switch node shows as a peak at the ringing frequency, well above the trapezoid's envelope. A snubber or a gate resistor that damps it lowers the emissions there more than a slower edge would.
+  "16zzqf1": "Meet voor een stroom over een bekende shunt of met een stroomprobe, en voer de overdrachtsfactor in als vermenigvuldiger.", // For a current, measure across a known shunt or with a current probe, and enter its transfer factor as the multiplier.
+  "1ntqdki": "De niveaus zijn de amplitudes van de harmonischen van de golfvorm zelf, in dBµV (of dBµA). Wat aan een LISN of een antenne verschijnt, hangt af van het koppelpad; gebruik daarvoor de emissieschatting of het LISN-model. Een ontvanger met een bandbreedte van 9 of 120 kHz telt de harmonischen op die in zijn bandbreedte vallen.", // The levels are the amplitudes of the harmonics of the waveform itself, in dBµV (or dBµA). What appears at a LISN or an antenna depends on the coupling path; use the emissions estimate or the LISN model for that. A receiver with a 9 or 120 kHz bandwidth adds harmonics that fall in its bandwidth.
+  "18n7tcs": "Boek: bijl. D.7 (fourierreeks), 12.1.1 (het trapeziumspectrum, fig. 12.1).", // Book: App. D.7 (Fourier series), 12.1.1 (the trapezoid spectrum, Fig. 12.1).
+  "110bbeh": "Er wordt een voorbeeld getoond; typ of plak in het vak om uw eigen gegevens te gebruiken.", // Showing an example; type or paste into the box to use your own.
+  "1gqbz4y": "Waarde [V]", // Value [V]
+  "15s7j2r": "Omhullende van het gefitte trapezium", // Envelope of the fitted trapezoid
+  "yx9tlm": "Harmonische het dichtst bij de af te lezen frequentie", // Harmonic nearest the frequency to read
+  "1gkle8k": "harmonische # op #: #", // harmonic # at #: #
+  "u7dqkv": "periode #, # samples elke #; tot #", // period #, # samples every #; up to #
+  "1400ty1": "Gefit trapezium", // Fitted trapezoid
+  "vmjiwa": "top tot basis (piek-piek #); stijging #, daling #, duty # %", // top to base (peak to peak #); rise #, fall #, duty # %
+  "311zvc": "Het meest boven de omhullende", // Most above the envelope
+  "nxymfl": "bij #: naslingeren of doorschot", // at #: ringing or overshoot
+  "18rwzao": "Bemonstering", // Sampling
+  "91zn5b": "# samples op de stijgende flank; # of meer zijn nodig", // # samples on the rising edge; # or more are needed
+  "jah40q": "Plak minstens 8 samples, of kies een voorbeeld.", // Paste at least 8 samples, or choose an example.
+  "y1y3f2": "Geen gegevens", // No data
+  "13ra6vw": "Samples", // Samples
+  "fcp9vz": "plak of laad een golfvorm", // paste or load a waveform
+  "1gsctfp": "Waarde [A]", // Value [A]
+  "1dw4k8q": "Stroom", // Current
 };

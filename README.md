@@ -25,6 +25,14 @@ The models follow *EMC for Product Designers*, 4th edition (Tim Williams, Newnes
 | Mains port: leakage and flicker | 13.2.3.3, 8.1.4 | Y-capacitor earth leakage (eq. 13.4) against typical limits and the largest Y capacitor; inrush voltage change d(t), dmax, dc and time above 3.3 % against EN 61000-3-3 |
 | ESD, burst and surge | 10.3.2–10.3.4 | the IEC 61000-4-2, -4-4 and -4-5 pulses: peak, rise, di/dt, energy and spectral density; the voltage induced in a loop beside the current path (M·di/dt) and the field 0.2·I/r |
 | Measurement chain | 6.1.3, 6.2, D.2 | receiver reading + antenna factor + cable − preamp → field and margin; the system noise floor (Friis) against the limit and the CISPR 16 6 dB rule, as a level diagram |
+| Near and far field | D.3.2, D.3.5–D.3.8, 10.1.4 | E and H of a short wire and a small loop against distance from the full field equations, the wave impedance through the near and far field, and the lobes and field of a resonant cable (60·I/R at λ/2) |
+| Field to cable | D.5.4, 10.1.3 | voltage driven into the load of a two-wire line by a plane wave for Smith's three incidence cases, against frequency, with the low-frequency loop estimate |
+| Waveform spectrum | D.7, 12.1.1 | paste or load one period of an oscilloscope record (CSV): FFT harmonics, optional Hann window, the fitted trapezoid's envelope and where ringing rises above it |
+| Mains filter | 13.2.3.2–13.2.3.4, D.6 | differential- and common-mode insertion loss of an X/Y/choke filter between the CISPR 16 LISN and real equipment impedances, with ESL and winding capacitance, and the conducted emissions left against the QP and average limits |
+| Transient suppressors | 13.2.5, Tables 13.3–13.4 | varistor, TVS diode or gas tube against the IEC 61000-4-5 surge or the IEEE ring wave, solved against the source impedance: clamp voltage, current, energy, L·di/dt, and the working-voltage, rating and withstand checks |
+| Mains harmonics | 8.1, 10.4 | harmonic currents of a capacitor-input rectifier or a phase-angle controller from conduction or firing angle and power, against EN 61000-3-2 Class A, B, C and D, with THD and power factor |
+| Receiver scan time | 6.1.3, Table 6.1 | noise floor and narrowband, noise and impulse readings against bandwidth (eq. 6.1); stepped scan time with each detector and the number of antenna positions |
+| 80/80 rule | 2.2.4.1, eq. 2.1, Table 2.1 | whether a sample of 3–12 units meets L ≥ X + k·S, the margin needed, the share of production above the limit, and the failures allowed by the binomial scheme |
 
 ## Validation
 
@@ -44,6 +52,7 @@ Examples of what is checked:
 - Vents: open areas of Rv 3-5, Rg 3-5 and Qg 4-5; cut-off 58.6 GHz for a 3 mm hole and 32 dB per diameter of depth; 100 holes of 4 mm 20 dB worse than one; Idelchik ζ = 4 at 50 % open area; the pattern search checked against a brute-force sweep.
 - Case resonances: the 480 × 400 × 133 mm box of Fig. 14.3 at 488 MHz, a cube at 212/l MHz. The box-with-slot model reproduces Fig. 14.3(c): dips below 0 dB at 488 and 812 MHz and about 37 dB at 200 MHz 120 mm inside; Robinson's 300 × 120 × 300 mm box resonates at 707 MHz.
 - Phase 2: about 50 pF/m for two insulated wires 0.1 in apart (§10.1.1.3); eqs. 10.7–10.8 by hand; the IEC ESD current (3.75 A/kV, 0.8 ns, 2 and 1 A/kV at 30 and 60 ns) and the 1.2/50, 8/20 µs and 5/50 ns front and half-value times; B = 0.2·I/r; a ferrite of 100 Ω gives 15.6 dB between 10 Ω and 2.5 dB between 150 Ω (eqs. 13.2–13.3); 23 A inrush gives dmax 4 % (eq. 8.1); an analyser alone floors at 41 dBµV/m at 1 GHz (Fig. 6.7).
+- Phase 3: the loop and monopole fields of App. D.3.5 and the near-field wave impedances; a half-wave cable gives 60·I/R; Smith's case (c) tends to β·E·s·b at low frequency; a 600 MHz ringing on a clock stands 11 dB above the trapezoid's envelope; a quasi-peak scan of 150 kHz – 30 MHz in 4.5 kHz steps with 3 time constants takes 53 minutes (§6.1.3.4); 10 → 120 kHz raises the noise floor by 10.8 dB (eq. 6.1); k = 2.04 for 3 units and 1.20 for 12 (eq. 2.1); EN 61000-3-2 Class A, C and D limits; varistor energies for the Table 13.3 cases.
 - Limits of CISPR 32 and FCC 15 at 3 and 10 m, the step rule and the conducted slope; LC filter design meets the required attenuation; a filter rated in 50 Ω gives its rating in 50 Ω.
 - Every module runs with its defaults, presets and options without non-finite results; design files and share links round-trip; every interface string is translated in each language with the same HTML tags and placeholders.
 

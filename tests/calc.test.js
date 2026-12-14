@@ -369,6 +369,77 @@ test('Measurement, §6.2 and Fig. 6.7: an analyser (+13 dBµV in 120 kHz) with 2
   near(E.cascadeNF([{ nf: 3, g: -3 }, { nf: 29.2, g: 0 }]), 32.2, 1e-9); // loss adds directly
 });
 
+test('Fields, book D.3.5 and D.3.6: loop 131.6e-16·f²·A·I/R, monopole 4π·1e-7·f·I·L/R, near-field impedances, half-wave cable 60·I/R', () => {
+  const f = 100e6;
+  near(E.dipole('m', f, 1e-3 * 1e-3, 100, Math.PI / 2).E, (131.6e-16 * f * f * 1e-3 * 1e-3) / 100, 0.01, 'small loop, far field');
+  near(E.dipole('e', f, 2 * 0.1 * 1e-3, 100, Math.PI / 2).E, (4 * Math.PI * 1e-7 * f * 1e-3 * 0.1) / 100, 0.01, 'monopole over ground = dipole of twice the length');
+  near(E.dipole('e', 1e6, 1, 1, Math.PI / 2).Zw, 1 / (2 * Math.PI * 1e6 * E.EPS0 * 1), 0.01, 'wire near field 1/(2πfε₀r)');
+  near(E.dipole('m', 1e6, 1, 1, Math.PI / 2).Zw, 2 * Math.PI * 1e6 * E.MU0 * 1, 0.01, 'loop near field 2πfµ₀r');
+  near(E.dipole('e', 1e8, 1, 100, Math.PI / 2).Zw, E.Z0, 0.01, 'far field 377 Ω');
+  near(E.cablePeak(150e6, 1, 1e-3, 10).E, (60 * 1e-3) / 10, 0.01, 'half-wave cable');
+});
+
+test('Field to line, App. D.5.4: Z₀ = 276·log(2b/a); at low frequency case (c) is the loop β·s·b·Z2/(Z1+Z2); matched source end nulls case (b)', () => {
+  const o = { s: 1, b: 0.01, a: 0.001, Z1: 50, Z2: 150 }, f = 1e6, x = E.fieldToLine(o, f);
+  near(x.Z0, 276 * Math.log10(20), 1e-9, 'Z0');
+  near(x.c, ((2 * Math.PI * f) / E.c0) * 1 * 0.01 * (150 / 200), 0.01, 'case (c) loop');
+  const m = E.fieldToLine({ ...o, Z1: x.Z0 }, 50e6);
+  assert.ok(m.b < 1e-12, 'case (b) with Z1 = Z0');
+});
+
+test('Waveform: the FFT of an ideal trapezoid gives its exact harmonics; the fit finds its edges and duty', () => {
+  const T = 100e-9, N = 1000, dt = T / N, y = [];
+  const ed = (t, tr) => Math.min(1, Math.max(0, t / tr));
+  for (let i = 0; i < N; i++) { const t = i * dt; y.push(5 * (ed(t, 5e-9) - ed(t - 50e-9, 5e-9))); }
+  const h = E.harmonics(y, dt, 'none'), w = E.trapezoid(1 / T, 0.5, 5e-9, 5e-9, 5);
+  [1, 3, 5, 9].forEach((n) => near(h.a[n - 1], E.harmonic(w, n), 0.02, `harmonic ${n}`));
+  const fit = E.fitTrapezoid(y, dt);
+  near(fit.A, 5, 1e-6, 'amplitude'); near(fit.tr, 4e-9, 0.03, '10–90 % rise of a 5 ns ramp'); near(fit.duty, 0.5, 0.01, 'duty');
+});
+
+test('Mains filter: a 100 µH / 0.47 µF section gives about 40 dB differential loss at 150 kHz; the choke resonance falls with its winding capacitance', () => {
+  const o = { Cx1: 0.47e-6, Cx2: 0.47e-6, Cy: 4.7e-9, L: 4.7e-3, Llk: 100e-6, Cw: 20e-12, esl: 10e-9, Rdm: 2, Ccm: 300e-12 };
+  const a = E.mainsFilterIL(o, 150e3);
+  close(a.dm, 40, 3, 'DM loss at 150 kHz');
+  assert.ok(a.cm > 20, 'CM loss at 150 kHz');
+  const none = E.mainsFilterIL({ ...o, Cx1: 1e-15, Cx2: 1e-15, Cy: 1e-15, L: 1e-12, Llk: 1e-12 }, 1e6);
+  close(none.dm, 0, 0.1, 'no filter, DM'); close(none.cm, 0, 0.1, 'no filter, CM');
+});
+
+test('Suppressors: the clamp follows the datasheet point; a gas tube lets through its sparkover voltage; energy rises with clamp voltage', () => {
+  const mov = { type: 'mov', Vn: 430, Vc: 710, Ic: 50 };
+  near(E.clampV(mov, 50), 710, 1e-6, 'MOV at its test current'); near(E.clampV(mov, 1e-3), 430, 1e-6, 'MOV at 1 mA');
+  const r = E.suppress({ src: 'surge', Vp: 2000, Zs: 2, dev: mov });
+  near(r.ipk * 2 + E.clampV(mov, r.ipk), 2000, 0.01, 'load line at the peak');
+  const g = E.suppress({ src: 'surge', Vp: 2000, Zs: 12, dev: { type: 'gdt', Vs: 600, Varc: 20 } });
+  near(g.vpk, 600, 1e-6, 'gas tube sparkover');
+  const lo = E.suppress({ src: 'ring', Vp: 6000, Zs: 30, dev: { type: 'mov', Vn: 240, Vc: 500, Ic: 200 } }).en;
+  const hi = E.suppress({ src: 'ring', Vp: 6000, Zs: 30, dev: { type: 'mov', Vn: 480, Vc: 1000, Ic: 200 } }).en;
+  assert.ok(hi > 1.3 * lo && lo > 0.5 && lo < 0.8, `ring wave energy ${lo} J (book Table 13.3 design value 0.8 J)`);
+});
+
+test('Harmonics, EN 61000-3-2: Class A, B (×1.5), C (% of I1) and D (mA/W, capped by Class A) limits; a sine has no harmonics', () => {
+  near(E.harmLimit('A', 3), 2.3, 1e-9); near(E.harmLimit('A', 21), (0.15 * 15) / 21, 1e-9); near(E.harmLimit('A', 10), (0.23 * 8) / 10, 1e-9);
+  near(E.harmLimit('B', 5), 1.71, 1e-9);
+  near(E.harmLimit('C', 3, 100, 1, 0.9), 0.27, 1e-9); near(E.harmLimit('C', 11, 100, 1, 0.9), 0.03, 1e-9);
+  near(E.harmLimit('D', 3, 200), 0.68, 1e-9); near(E.harmLimit('D', 3, 600), 2.04, 1e-9); near(E.harmLimit('D', 15, 600), (0.15 * 15) / 15, 1e-9);
+  const s = E.mainsCurrent({ kind: 'rect', w: 180, V: 230, P: 230 });
+  near(s.I1, 1, 1e-3, 'I1 of a sine'); assert.ok(s.thd < 1e-3, 'THD of a sine'); near(s.pf, 1, 1e-3, 'power factor');
+});
+
+test('Scan, book 6.1.3: 10 → 120 kHz adds 10.8 dB of noise; quasi-peak 150 kHz – 30 MHz at 4.5 kHz steps and 3 × 160 ms is 53 minutes', () => {
+  close(10 * Math.log10(120e3 / 10e3), 10.8, 0.05, 'eq. 6.1');
+  close(E.scanTime(150e3, 30e6, 4.5e3, 3 * E.bandOf(1e6)[5]) / 60, 53, 0.5, 'eq. 6.2');
+  close(parseFloat(h.run('scan', 0).ro['Scan time']), 53, 0.5, 'module, in minutes');
+});
+
+test('80/80 rule, eq. 2.1: k from 2.04 (n = 3) to 1.20 (n = 12); X + kS against L; Table 2.1', () => {
+  assert.equal(E.K8080[3], 2.04); assert.equal(E.K8080[12], 1.2);
+  close(dB(h.run('sampling', 0).ro['X + k·S']), 36 + 1.52 * 2, 0.05, 'pass case');
+  assert.equal(h.run('sampling', 1).ro['Counting failures'], 'passes');
+  assert.equal(JSON.stringify(E.BINOM8080), '[[7,0],[14,1],[20,2],[26,3],[32,4]]');
+});
+
 test('every module runs with its defaults, every preset and every option, with finite readouts', () => {
   for (const m of TK.modules) {
     const runs = [[null], ...(m.presets || []).map((_, i) => [i])];

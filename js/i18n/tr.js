@@ -584,8 +584,8 @@ TK_I18N.tr = {
   "1pzrhoe": "Problemleri erken bulmak ve çözümleri karşılaştırmak için basitleştirilmiş modellerden elde edilen tasarım tahminleri. Bir uygunluk testinin yerini tutmazlar. Bölüm numaraları <i>EMC for Product Designers</i>, 4. baskı (2007) kitabına atıfta bulunur; sınır çizgileri her modülde adı geçen güncel standartlardan alınmıştır.", // Design estimates from simplified models, meant to find problems early and compare fixes. They do not replace a compliance test. Section numbers refer to <i>EMC for Product Designers</i>, 4th ed. (2007); limit lines come from the current standards named in each module.
   "2ap0kw": "Daha fazla mühendislik aracı", // More engineering tools
   "dpmjo6": "MIT Lisansı", // MIT License
-  "kr13ll": "Sürüm 1.0 · E. Tozlu", // Version 1.0 · by E. Tozlu
-  "gxy47v": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, karışma, LC filtreler, ferritler, ekranlama, kasa rezonanslarıyla havalandırma ızgaraları, şebeke kaçak akımı ve kırpışma, ESD, burst ve surge darbeleri ve ölçüm zinciri. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, mains leakage and flicker, ESD, burst and surge pulses, and the measurement chain. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
+  "pzb6pw": "Sürüm 1.3 · E. Tozlu", // Version 1.3 · by E. Tozlu
+  "lkxryo": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, karışma, LC filtreler, ferritler, ekranlama, kasa rezonanslarıyla havalandırma ızgaraları, yakın ve uzak alanlar, alandan kabloya kuplaj, ölçülen bir dalga biçiminin spektrumu, şebeke filtreleri, geçici olay bastırıcıları, şebeke harmonikleri, şebeke kaçak akımı ve kırpışma, ESD, burst ve surge darbeleri, ölçüm zinciri, alıcı tarama süresi ve üretim için 80/80 kuralı. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, near and far fields, field-to-cable coupling, the spectrum of a measured waveform, mains filters, transient suppressors, mains harmonics, mains leakage and flicker, ESD, burst and surge pulses, the measurement chain, receiver scan time and the 80/80 production rule. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
   "n6jtdk": "Modeller EMC tasarımı üzerine açık literatürü, esas olarak Tim Williams'ın <i>EMC for Product Designers</i> kitabının 4. baskısını (Newnes/Elsevier, 2007) izler. Bölüm numaraları bu kitaba atıfta bulunur. Sınır çizgileri CISPR 32 / EN 55032 ve FCC Part 15'in güncel baskılarından alınmıştır. Şekiller yeniden çizilmiş ve metin yeniden ifade edilmiştir. Yazar, yayıncı veya standart kuruluşlarıyla bağlantılı değildir ve onlar tarafından onaylanmamıştır.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "E. Tozlu tarafından yapılmıştır. Daha fazla mühendislik aracı: <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> ve <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "<a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT Lisansı</a> altında açık kaynak; kaynak kodu <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a> üzerinde.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
@@ -1030,4 +1030,460 @@ TK_I18N.tr = {
   "1e8hq5a": "uyumlu bir yüke (yarım gerilim, yarım akım)", // into a matched load (half voltage, half current)
   "rghpd4": "#/#; kısa devre akımı #, #/#", // #/#; short-circuit current #, #/#
   "vgsum4": "# mJ", // # mJ
+  "kpwd0n": "İki telli hatta düzlem dalga", // Plane wave onto a two-wire line
+  "1r2ngzh": "Alandan kabloya", // Field to cable
+  "18vhftf": "Gelen bir alanın iki telli bir hattın veya bir çiftin sonundaki yükte oluşturduğu gerilim, dalganın üç yönü için, frekansa karşı: kablo açısından ışınım bağışıklık testi.", // The voltage an incident field drives into the load at the end of a two-wire line or a pair, for three directions of the wave, against frequency: the radiated immunity test seen from the cable.
+  "1qeddy3": "Bir bağışıklık testi alanı devrenize çoğunlukla kabloları üzerinden ulaşır. Düşük frekansta hat bir halkadır ve manyetik alanı toplar; rezonanslarında gerilim alan şiddeti çarpı tel aralığına, hatta daha fazlasına ulaşabilir.", // An immunity test field reaches your circuit mainly along its cables. At low frequency the line is a loop and picks up the magnetic field; at its resonances the voltage can reach the field strength times the wire separation, or more.
+  "tqw31x": "Hat uzunluğu", // Line length
+  "166mv5z": "Hat", // Line
+  "nf74t4": "İki tel arasındaki aralık", // Spacing of the two wires
+  "rq6915": "Kaynak ucu empedansı Z1", // Source-end impedance Z1
+  "1gmkrla": "Sonlandırmalar", // Terminations
+  "1f4fps3": "Yük ucu empedansı Z2 (girişiniz)", // Load-end impedance Z2 (your input)
+  "gu7234": "Gelen alan şiddeti", // Incident field strength
+  "5j379z": "10 V/m testinde 1 m çift, iki uçta 50 Ω", // 1 m pair in a 10 V/m test, 50 Ω both ends
+  "1mqvdm": "Yüksek empedanslı girişe 2 m sensör kablosu, 3 V/m", // 2 m sensor cable into a high-impedance input, 3 V/m
+  "jo5w4i": "Şerit kablo çifti, 30 cm, 10 V/m", // Ribbon cable pair, 30 cm, 10 V/m
+  "oo8rcf": "Araç kablo demeti 1,5 m, 100 V/m", // Vehicle harness 1.5 m, 100 V/m
+  "1gc4uiv": "Smith'in üç durumu", // Smith's three cases
+  "p9g19a": "s uzunluğunda ve b aralıklı, Z<sub>1</sub> ve Z<sub>2</sub> ile sonlandırılmış iki telli bir hattın karakteristik empedansı Z<sub>0</sub> = 276·log₁₀(2b/a)'dır. E alanlı bir düzlem dalga yük üzerinde V<sub>2</sub> = X·E gerilimi oluşturur; burada (Ek D.5.4):", // A two-wire line of length s and spacing b, terminated by Z<sub>1</sub> and Z<sub>2</sub>, has the characteristic impedance Z<sub>0</sub> = 276·log₁₀(2b/a). A plane wave of field E drives a voltage V<sub>2</sub> = X·E across the load, where (App. D.5.4):
+  "14hnml1": "(a) elektrik alan tellerin düzlemindedir ve dalga yandan, hatta dik olarak gelir; (b) aynı alan, ama dalga hat boyunca Z<sub>1</sub>'den Z<sub>2</sub>'ye ilerler; (c) elektrik alan teller boyuncadır ve dalga yukarıdan, tellerin düzleminde gelir.", // (a) the electric field is in the plane of the wires, and the wave arrives from the side, broadside to the line; (b) the same field, but the wave travels along the line, from Z<sub>1</sub> towards Z<sub>2</sub>; (c) the electric field lies along the wires, and the wave arrives from above, in the plane of the wires.
+  "itf259": "Eğrilerin gösterdiği", // What the curves show
+  "12v7hqp": "(c) durumunda manyetik alan hattın oluşturduğu halkadan geçer. Düşük frekansta hat s·b alanlı bir halkadır ve V<sub>2</sub> = β·E·s·b·Z<sub>2</sub>/(Z<sub>1</sub> + Z<sub>2</sub>): dekad başına 20 dB artar. (b) durumu uyumlu bir kaynak ucunda sıfırdır, çünkü dalga ve indüklediği gerilim birlikte ilerler. Hat λ/2'nin katları uzunluğunda olduğunda uyumsuz uçlar rezonans verir; aralarında kuplaj yaklaşık E·b düzeyinde kalır.", // In case (c) the magnetic field threads the loop formed by the line. At low frequency the line is then a loop of area s·b, and V<sub>2</sub> = β·E·s·b·Z<sub>2</sub>/(Z<sub>1</sub> + Z<sub>2</sub>): it rises 20 dB per decade. Case (b) is zero with a matched source end, because the wave and the voltage it induces travel together. When the line is a multiple of λ/2 long, mismatched ends give resonances; between them the coupling levels off at about E·b.
+  "1r5ui4o": "Çifti bükmek halkayı zıt işaretli birçok küçük halkaya dönüştürür: diferansiyel moda kuplaj bükümle düşer, ortak moda olan düşmez.", // Twisting the pair turns the loop into many small loops of opposite sign: the coupling to the differential mode falls by the twist, but not the common mode.
+  "end3e6": "Bir çiftin tellerini bir arada tutun: kuplaj aralarındaki mesafeyle orantılıdır.", // Keep the wires of a pair together: the coupling is proportional to their spacing.
+  "ihd1q8": "Uzun bir hattın sonundaki yüksek empedanslı bir giriş en büyük gerilimi hattın rezonanslarında görür. Onu konnektörde filtreleyin ve sonrasının bant genişliğini sınırlayın.", // A high-impedance input at the end of a long line sees the largest voltage at the line's resonances. Filter it at the connector, and bandwidth-limit what follows.
+  "nb8kmq": "Ortak mod, yani kablonun toprak düzlemine karşı modu, genellikle bu diferansiyel moddan çok daha fazla kuplaj yapar; onu kablonun anten olarak alandan kabloya tahminiyle ele alın.", // The common mode, the cable against the ground plane, usually couples far more than this differential mode; treat it with the field-to-cable estimate of the cable as an antenna.
+  "1k4usu1": "Bu, serbest uzaydaki yalıtılmış bir hattın, dirençsel sonlandırmalı diferansiyel modudur. Bir bağışıklık testinin en çok uyardığı, kablonun toprak düzlemine karşı ortak modu için aynı model b yerine düzlem üzerindeki yükseklikle kullanılır.", // This is the differential mode of an isolated line in free space, with resistive terminations. The common mode of the cable against a ground plane, which is what an immunity test mostly excites, needs the same model with the height above the plane in place of b.
+  "qd1xbl": "Kitap: Ek D.5.4 (dağılmış kuplaj, A. A. Smith'e göre, Coupling of External Electromagnetic Fields to Transmission Lines), 10.1.3 (alandan kabloya kuplaj).", // Book: App. D.5.4 (distributed coupling, after A. A. Smith, Coupling of External Electromagnetic Fields to Transmission Lines), 10.1.3 (field to cable coupling).
+  "1n24nqt": "İki telli hattın, sonlandırmalarının ve gelen dalganın üç yönünün yandan görünüşü", // Side view of the two-wire line, its terminations and the three directions of the incident wave
+  "e2zxj": "ince oklar: E'nin yönü", // thin arrows: direction of E
+  "1ocuaui": "Yükteki gerilim [dBµV]", // Voltage at the load [dBµV]
+  "jc6xjb": "(a) E dikey, dalga yandan", // (a) E vertical, wave from the side
+  "qb19u4": "(b) E dikey, dalga hat boyunca", // (b) E vertical, wave along the line
+  "1vpl5ie": "(c) E teller boyunca, dalga yukarıdan", // (c) E along the wires, wave from above
+  "kz6vlf": "Küçük halka, β·E·s·b", // Small loop, β·E·s·b
+  "z8tdnr": "Yükteki en kötü durum gerilimi", // Worst-case voltage at the load
+  "cwikhh": "# dBµV, durum (a), # frekansta, #/m alanda", // # dBµV, case (a), at # in #/m
+  "15e9q3v": "Hat empedansı Z₀", // Line impedance Z₀
+  "1go25wy": "#·log₁₀(#b/a); ilk rezonans λ/# , # frekansta", // #·log₁₀(#b/a); first resonance λ/# at #
+  "174iwqq": "Düşük frekans halka tahmini", // Low-frequency loop estimate
+  "qacw2u": "geçerli değil: hat λ'ya göre kısa değil", // not valid: the line is not short against λ
+  "ug4km5": "Tellerin, halkaların ve rezonans yapan kabloların alanları", // Fields of wires, loops and resonant cables
+  "m6e0o7": "Yakın ve uzak alan", // Near and far field
+  "7gamnd": "Kısa bir telin ve küçük bir halkanın elektrik ve manyetik alanı, tam alan denklemleriyle mesafeye karşı; yakın ve uzak alan boyunca dalga empedansı ve bir dalga boyu veya daha uzun bir kablonun lobları.", // Electric and magnetic field of a short wire and a small loop against distance with the full field equations, the wave impedance through the near and far field, and the lobes of a cable that is a wavelength or more long.
+  "1lvalnb": "Bir kaynağa yakın yerde alan, kaynağın türüne bağlıdır: bir tel yüksek empedanslı, çoğunlukla elektrik bir alan, bir halka düşük empedanslı, çoğunlukla manyetik bir alan üretir. λ/2π'nin ötesinde ikisi de 377 Ω'luk düzlem dalga olur.", // Close to a source, the field depends on what kind of source it is: a wire makes a high-impedance, mostly electric field, a loop a low-impedance, mostly magnetic one. Beyond λ/2π both become a plane wave of 377 Ω.
+  "osj821": "Kısa tel (elektrik dipol)", // Short wire (electric dipole)
+  "zhro4c": "Küçük halka (manyetik dipol)", // Small loop (magnetic dipole)
+  "bfsqh9": "Akım (teldeki en büyük)", // Current (the largest on the wire)
+  "n5wj6g": "Tel veya kablo uzunluğu", // Wire or cable length
+  "10kw94": "Halka alanı", // Loop area
+  "ho0sjb": "Gözlemci", // Observer
+  "n1ubf3": "Tele veya halka eksenine göre açı", // Angle from the wire, or from the loop axis
+  "1u63cak": "Kitap D.3.5: 30 MHz'de 10 mA taşıyan 10 cm² halka, 10 m", // Book D.3.5: loop of 10 cm² with 10 mA at 30 MHz, 10 m
+  "1t9gg59": "30 MHz'de 10 mA taşıyan 10 cm yol, 3 m'den", // 10 cm track with 10 mA at 30 MHz, seen at 3 m
+  "14p2yuv": "Yakın alan probu: 1 cm'de 1 cm² halka, 100 MHz", // Near-field probe: loop 1 cm² at 1 cm, 100 MHz
+  "1kjx6h0": "150 MHz'de 1 mA taşıyan 1 m kablo (yarım dalga)", // 1 m cable with 1 mA at 150 MHz (half wave)
+  "1wtkgfr": "300 MHz'de 2 m kablo: iki dalga boyu, dört lob", // 2 m cable at 300 MHz: two wavelengths, four lobes
+  "1dhopfb": "Alan denklemleri", // The field equations
+  "1ujdr47": "I akımı taşıyan dl uzunluğunda kısa bir tel (elektrik dipol) için, r mesafesinde ve tele θ açısındaki alan, β = 2π/λ ile:", // For a short wire of length dl carrying a current I (an electric dipole) the field at a distance r and an angle θ from the wire is, with β = 2π/λ:
+  "193yfyg": "ve 1/r² ile 1/r³ olarak azalan radyal bir E<sub>r</sub>. A alanlı küçük bir halka (manyetik dipol) E ve H yer değiştirmiş aynı denklemlere sahiptir:", // and a radial E<sub>r</sub> that falls as 1/r² and 1/r³. A small loop of area A (a magnetic dipole) has the same equations with E and H exchanged:
+  "1a63uum": "Uzakta yalnızca 1/r terimleri kalır: alan 1/r ile azalır ve E/H = Z<sub>0</sub> = 377 Ω. Yakında 1/r³ terimleri baskındır: telin E alanı ve halkanın H alanı 1/r³ ile, diğer alan 1/r² ile azalır. Terimler βr = 1'de, yani yakın ve uzak alan arasındaki r = λ/2π sınırında eşittir.", // Far away only the 1/r terms are left: the field falls as 1/r and E/H = Z<sub>0</sub> = 377 Ω. Close in, the 1/r³ terms win: the wire's E field and the loop's H field fall as 1/r³, the other field as 1/r². The terms are equal at βr = 1, which is the boundary r = λ/2π between near and far field.
+  "1c8roos": "Dalga empedansı", // Wave impedance
+  "rsmrap": "Enine alanların oranı, E<sub>θ</sub>/H<sub>φ</sub> veya E<sub>φ</sub>/H<sub>θ</sub>, dalga empedansıdır. Yakın alanda bir tel için yaklaşık 1/(2πf ε₀ r), bir halka için 2πf µ₀ r'dir (Ek D.3.2). İnce bir metal levhanın bir telin yakın alanını bir halkanınkinden çok daha iyi ekranlamasının nedeni budur: yansıma kaybı dalga empedansı ile metal arasındaki uyumsuzluğa bağlıdır.", // The ratio of the transverse fields, E<sub>θ</sub>/H<sub>φ</sub> or E<sub>φ</sub>/H<sub>θ</sub>, is the wave impedance. In the near field it is about 1/(2πf ε₀ r) for a wire and 2πf µ₀ r for a loop (App. D.3.2). This is why a thin sheet of metal shields a wire's near field far better than a loop's: the reflection loss depends on the mismatch between the wave impedance and the metal.
+  "1e4dfrk": "Mesafe grafiğinde manyetik alan Z<sub>0</sub>·H olarak çizilmiştir, böylece iki eğri uzak alanda buluşur: H eğrisinin E eğrisinin üstünde olduğu yerde alan manyetiktir.", // In the plot of distance the magnetic field is drawn as Z<sub>0</sub>·H, so that both curves meet in the far field: where the H curve lies above the E curve, the field is magnetic.
+  "1g9f0nt": "λ/2'den uzun bir kablo", // A cable longer than λ/2
+  "1cnyhm2": "Kısa tel denklemleri tel boyunca aynı akımı varsayar. Dalga boyuyla karşılaştırılabilir bir kabloda akım duran bir dalgadır ve uzak alan şudur (Ek D.3.6):", // The short-wire equations assume the same current all along the wire. On a cable that is comparable to the wavelength the current is a standing wave, and the far field is (App. D.3.6):
+  "vgrns6": "I<sub>m</sub> duran dalganın karın noktalarındaki akımdır; λ/2'den kısa bir kabloda ortasındaki en büyük akım I<sub>m</sub>·sin(βL/2)'dir ve burada girdiğiniz akım budur. Alan kablo yarım dalga boyu uzunluğundayken en büyüktür, 60·I/R. Daha uzun kablolar daha fazla ışıma yapmaz, ama alanları birkaç loba ayrılır ve en güçlü yön kabloya dik yönden uzaklaşır.", // I<sub>m</sub> is the current at the antinodes of the standing wave; on a cable shorter than λ/2 the largest current, at its centre, is I<sub>m</sub>·sin(βL/2), and that is the current you enter here. The field is greatest when the cable is half a wavelength long, 60·I/R. Longer cables do not radiate more, but their field splits into several lobes, so the strongest direction moves away from broadside.
+  "1jx069z": "Bir halkanın (anahtarlama halkası, transformatör) yakın alanını küçük bir halka probuyla, bir telin veya soğutucunun alanını çubuk probla ölçün: her prob çoğunlukla kendi tür alanını toplar.", // Measure the near field of a loop (switching loop, transformer) with a small loop probe and of a wire or a heatsink with a stub probe: each probe picks up mainly its own kind of field.
+  "q1ss94": "Yaklaşık λ/2π'nin altında, 3 m'de ölçülen bir alan 10 m'ye 1/r ile ölçeklenmez: yakın alan terimleri daha hızlı azalır.", // Below about λ/2π a field measured at 3 m does not scale to 10 m by 1/r: the near-field terms fall faster.
+  "1lmhm8p": "Bir kablonun yarım dalga boyu uzunluğunda olduğu frekanslarda (1 m için 150 MHz) iyi bir antendir; ortak mod emisyonları genellikle burada tepe yapar.", // At the frequencies where a cable is half a wavelength long (150 MHz for 1 m), it is a good antenna; this is where common-mode emissions usually peak.
+  "39kslu": "Bunlar serbest uzay alanlarıdır; bir toprak düzlemi, test sahasının yansımaları ve kablonun gerçek şekli onları değiştirir. Rezonans kablo denklemi, sinüs biçimli akım taşıyan düz, ince bir tel için bir uzak alan denklemidir.", // These are free-space fields; a ground plane, a test site's reflections and the cable's real shape change them. The resonant-cable equation is a far-field equation for a straight, thin wire with a sinusoidal current.
+  "1w0o0e1": "Kitap: Ek D.3.2 (yakın ve uzak alan), D.3.5 (halka ve monopol), D.3.6 (rezonans kablo), D.3.8 (alan denklemleri), 10.1.4 (Şekil 10.9).", // Book: App. D.3.2 (near and far field), D.3.5 (loop and monopole), D.3.6 (resonant cable), D.3.8 (field equations), 10.1.4 (Fig. 10.9).
+  "aswdvp": "Rezonans kablo olarak tel", // The wire as a resonant cable
+  "1085g7t": "Mesafe [m]", // Distance [m]
+  "s04qoy": "Alan [dBµV/m]", // Field [dBµV/m]
+  "zxlum5": "Dalga boyu cinsinden mesafe, r/λ", // Distance in wavelengths, r/λ
+  "n8o6gy": "Tel (E alanı)", // Wire (E field)
+  "1rez68k": "Halka (H alanı)", // Loop (H field)
+  "5ahj3m": "Telin düzleminde kablonun ışıma deseni", // Radiation pattern of the cable in the plane of the wire
+  "1cq05i6": "En güçlü uzak alan [dBµV/m]", // Strongest far field [dBµV/m]
+  "e2ygty": "Rezonans kablo (D.#)", // Resonant cable (D.#)
+  "vhpowt": "Kısa tel, aynı akım", // Short wire, same current
+  "maxrji": "Elektrik alan", // Electric field
+  "71lit6": "#/m, #'de", // #/m at #
+  "xu6137": "Manyetik alan", // Magnetic field
+  "481icz": "#/m, B = # pT", // #/m, B = # pT
+  "a46faq": "düzlem dalgaya yakın", // close to a plane wave
+  "1cqllo0": "uzak alandasınız (r = # × λ/#π)", // you are in the far field (r = # × λ/#π)
+  "10a82cr": "Uzak alan formülü (D.#)", // Far-field formula (D.#)
+  "15hk67w": "# dB içinde uyuşuyor", // agrees within # dB
+  "dafis3": "Rezonans kablo olarak", // As a resonant cable
+  "kg4dxl": "L = # λ; en güçlü θ = #°'de", // L = # λ; strongest at θ = #°
+  "1mjpex1": "#/m, B = # fT", // #/m, B = # fT
+  "9qh019": "#/m, B = # nT", // #/m, B = # nT
+  "otvj8v": "düşük empedans: çoğunlukla manyetik", // low impedance: mostly magnetic
+  "13e82ft": "yakın alandasınız (r = # × λ/#π)", // you are in the near field (r = # × λ/#π)
+  "63vn4h": "bu kadar yakında #/r formülü yanlıştır", // the #/r formula is wrong this close
+  "2f2b9h": "EN 61000-3-2'ye karşı şebeke harmonikleri", // Mains harmonics against EN 61000-3-2
+  "1bzh1dr": "Harmonikler", // Harmonics
+  "djdb4z": "Kondansatör girişli bir doğrultucunun veya faz açısı kontrollü bir yükün harmonik akımları, iletim veya tetikleme açısından ve güçten, EN 61000-3-2'nin Sınıf A, B, C veya D sınırlarına karşı.", // The harmonic currents of a capacitor-input rectifier or a phase-angle controlled load, from its conduction or firing angle and power, against the limits of EN 61000-3-2 for Class A, B, C or D.
+  "1bwq6c5": "Depolama kondansatörlü bir doğrultucu yalnızca şebeke geriliminin tepesine yakın, tek harmoniklerle dolu kısa darbeler halinde akım çeker. 75 W'ın üzerinde harmonik standardı bunları sınırlar ve bir PC veya TV için sınırlar güçle ölçeklenir.", // A rectifier with a reservoir capacitor draws current only near the peak of the mains voltage, in short pulses rich in odd harmonics. Above 75 W the harmonics standard limits them, and for a PC or a TV the limits scale with the power.
+  "mgtyu7": "Sınıf", // Class
+  "1xtq0ev": "Cihaz", // Equipment
+  "1ych77w": "Sınıf A: ev aletleri, aletler, dimmerler, ses cihazları ve B, C veya D'de olmayan her şey", // Class A: appliances, tools, dimmers, audio and everything not in B, C or D
+  "198k35y": "Sınıf B: taşınabilir aletler, profesyonel olmayan ark kaynak makineleri", // Class B: portable tools, non-professional arc welders
+  "1g6exy4": "Sınıf C: aydınlatma cihazları", // Class C: lighting equipment
+  "cy4ui2": "Sınıf D: PC'ler ve monitörler, TV alıcıları, değişken hızlı sürücülü buzdolapları (600 W'a kadar)", // Class D: PCs and monitors, TV receivers, fridges with variable-speed drives (up to 600 W)
+  "199jurc": "Giriş devresi", // Input circuit
+  "jtca1t": "Depolama kondansatörlü doğrultucu", // Rectifier with reservoir capacitor
+  "y8kdk9": "Dirençsel yükün faz açısı kontrolü", // Phase-angle control of a resistive load
+  "1uk5vr6": "Giriş gücü", // Input power
+  "1elkskb": "Şebeke gerilimi", // Mains voltage
+  "11f71jp": "Doğrultucu: her akım darbesinin iletim açısı", // Rectifier: conduction angle of each current pulse
+  "9rba91": "Faz açısı kontrolü: tetikleme açısı", // Phase-angle control: firing angle
+  "18rry9c": "PC güç kaynağı, 200 W, PFC'siz (Sınıf D)", // PC power supply, 200 W, no PFC (Class D)
+  "1yn9a5b": "Pasif PFC bobinli aynı kaynak (daha geniş darbeler)", // Same supply with a passive PFC choke (wider pulses)
+  "1bdzh98": "Aktif PFC, sinüse yakın (Sınıf D)", // Active PFC, close to a sine (Class D)
+  "1r8u522": "Bağımsız lamba dimmeri, 90°'de 1 kW (Sınıf A)", // Independent lamp dimmer, 1 kW at 90° (Class A)
+  "cv3l8w": "LED sürücü, 60 W, aktif PFC'li (Sınıf C)", // LED driver, 60 W, with active PFC (Class C)
+  "1urikx1": "Elektrikli alet, 800 W, triyak hız kontrolü (Sınıf B)", // Power tool, 800 W, triac speed control (Class B)
+  "lmckap": "Ev aleti, 600 W doğrultucu (Sınıf A)", // Household appliance, 600 W rectifier (Class A)
+  "tooouj": "Harmonikler nereden gelir", // Where the harmonics come from
+  "wjosx8": "Depolama kondansatörlü bir doğrultucu yalnızca şebeke gerilimi kondansatör geriliminin üzerindeyken iletir; iletim açısı her tepe çevresinde tipik olarak 40–70°'dir (§10.4). Akım burada bu genişlikte, tepeden biraz önce yarım kosinüs darbesi olarak modellenir; 180°'de, aktif bir güç faktörü düzelticinin çektiği gibi sinüs olur. Bir faz açısı kontrolcüsü (triyak dimmer, motor hız kontrolü) dirençsel bir yükü her yarım periyotta tetikleme açısında açar. Her iki akım giriş gücüne ölçeklenir ve Fourier serisiyle harmoniklere ayrılır.", // A rectifier with a reservoir capacitor conducts only while the mains voltage is above the capacitor's voltage, for a conduction angle of typically 40–70° around each peak (§10.4). The current is modelled here as a half-cosine pulse of that width, slightly ahead of the peak; at 180° it becomes a sine, which is what an active power factor corrector draws. A phase-angle controller (triac dimmer, motor speed control) switches a resistive load on at the firing angle in each half cycle. Both currents are scaled to the input power and split into harmonics by a Fourier series.
+  "64b0nw": "Sınırlar", // The limits
+  "ratkfi": "EN 61000-3-2, kamu alçak gerilim şebekelerinde faz başına 16 A'e kadar olan cihazlara uygulanır. Sınıf A sınırları mutlak akımlardır, örneğin 3. harmonikte 2,30 A, 5.'de 1,14 A ve 15'ten 39'a tek harmonikler için 0,15·15/n A. Sınıf B, Sınıf A'nın 1,5 katıdır. Sınıf C (25 W üzeri aydınlatma) temel bileşenin yüzdesidir: 3.'de 30·λ % (λ devrenin güç faktörü), 5.'de 10 %, 7 %, 5 % ve 3 %. 75–600 W için Sınıf D watt başınadır: 3.'de 3,4 mA/W, 5.'de 1,9, 1,0, 0,5, 0,35 ve 3,85/n mA/W, asla Sınıf A akımından fazla değil.", // EN 61000-3-2 applies to equipment up to 16 A per phase on public low-voltage networks. Class A limits are absolute currents, for example 2.30 A at the 3rd and 1.14 A at the 5th harmonic, and 0.15·15/n A for the odd harmonics from 15 to 39. Class B is Class A times 1.5. Class C (lighting above 25 W) is a percentage of the fundamental: 30·λ % at the 3rd (λ the circuit power factor), 10 % at the 5th, 7 %, 5 % and 3 %. Class D, for 75–600 W, is per watt: 3.4 mA/W at the 3rd, 1.9 at the 5th, 1.0, 0.5, 0.35 and 3.85/n mA/W, never more than the Class A current.
+  "833al2": "Aydınlatma dışındaki 75 W altı cihazların sınırı yoktur; 25 W altı Sınıf C'nin bu sayfanın denetlemediği kendi basit sınırları vardır.", // Equipment other than lighting below 75 W has no limits; Class C below 25 W has its own simpler limits that this page does not check.
+  "3yufw9": "Daha geniş bir iletim açısı her harmoniği düşürür. Depolama kondansatöründen önce seri bir bobin (pasif PFC) darbeyi genişletir; aktif bir PFC katı neredeyse sinüs biçimli bir akım çeker ve Sınıf D'yi büyük bir payla geçer.", // A wider conduction angle lowers every harmonic. A series choke before the reservoir (passive PFC) widens the pulse; an active PFC stage draws an almost sinusoidal current and passes Class D with a large margin.
+  "ipgh3b": "Sınıf D'nin watt başına sınırları basit bir doğrultucunun 3. harmoniğinin yaklaşık üçte biridir: 75 W üzerinde PFC'siz PC tipi bir kaynak kalır.", // Class D's per-watt limits are about a third of a plain rectifier's 3rd harmonic: above 75 W a PC-type supply without PFC fails.
+  "1mzhz5r": "Faz açısı kontrolü 90° tetikleme açısında en kötüdür; tam veya sıfır iletimin harmoniği yoktur. Paket ateşleme kontrolü (tam periyotlar açık ve kapalı) harmoniklerden kaçınır ama kırpışmaya yol açar.", // Phase-angle control is worst at a firing angle of 90°; full or zero conduction has no harmonics. Burst-fire control (whole cycles on and off) avoids harmonics but causes flicker.
+  "i1tyda": "Tek fazlı yüklerin 3. harmonikleri üç fazlı bir şebekenin nötründe toplanır.", // The 3rd harmonics of single-phase loads add in the neutral of a three-phase supply.
+  "nbxqmw": "Akım biçimleri modeldir. Gerçek doğrultucu darbeleri şebekenin kaynak empedansına (standardın test kaynağının bunun için sınırları vardır), kondansatöre ve yüke bağlıdır. Değerleri standardın güncel baskısında kontrol edin; testin ayrıca burada modellenmeyen dalgalanan harmonikler ve ortalama alma kuralları da vardır.", // The current shapes are models. Real rectifier pulses depend on the source impedance of the mains (the standard's test supply has limits on it), on the capacitor and on the load. Check the values in the current edition of the standard; the test also has rules for fluctuating harmonics and for averaging that are not modelled here.
+  "aal13s": "Kitap: 8.1 (şebeke harmonikleri ve kırpışma), 10.4 (güç kaynağı harmonikleri). Sınırlar: IEC 61000-3-2:2018+A1:2020 (EN IEC 61000-3-2:2019+A1:2021), Tablo 1–4.", // Book: 8.1 (mains harmonics and flicker), 10.4 (power supply harmonics). Limits: IEC 61000-3-2:2018+A1:2020 (EN IEC 61000-3-2:2019+A1:2021), Tables 1–4.
+  "8ywwu": "Zaman [s] (#'de bir periyot)", // Time [s] (one cycle at #)
+  "ktvr9g": "Şebeke gerilimi (ölçekli)", // Mains voltage (scaled)
+  "1qsgtlq": "Giriş akımı", // Input current
+  "1hdsenk": "Sınıf D sınırı", // Class D limit
+  "1gmn4cv": "Harmonik numarası", // Harmonic number
+  "1f2pqyw": "Harmonik akımı [A]", // Harmonic current [A]
+  "qzjzey": "Sınırın içinde", // Within the limit
+  "irmdy7": "Sınırın üstünde", // Over the limit
+  "c75exd": "Sınırına göre en kötü harmonik", // Worst harmonic against its limit
+  "12gxl0": "harmonik #: # karşısında #", // harmonic #: # against #
+  "1pspiqt": "Temel bileşen akımı", // Fundamental current
+  "dnqd82": "rms #, tepe #", // rms #, peak #
+  "1ob15h3": "#. ve #. harmonik", // #rd and #th harmonic
+  "e3q0qv": "temel bileşenin # %'si ve # %'si", // # % and # % of the fundamental
+  "1drlldb": "Toplam harmonik bozulma", // Total harmonic distortion
+  "utn1o1": "akımın, # ile # arası harmonikler", // of the current, harmonics # to #
+  "qjnc0l": "Güç faktörü", // Power factor
+  "lhprk5": "# VA görünür güç, # için", // # VA apparent for #
+  "1v5xuq7": "Sınıf A sınırı", // Class A limit
+  "1sh6os8": "# kVA görünür güç, # için", // # kVA apparent for #
+  "1wki0ml": "Sınıf C sınırı", // Class C limit
+  "gz1gle": "Sınıf B sınırı", // Class B limit
+  "1755jeb": "Şebeke filtresi: diferansiyel ve ortak mod", // Mains filter: differential and common mode
+  "1e71wjh": "Şebeke filtresi", // Mains filter
+  "bc0av6": "Bir şebeke filtresinin CISPR 16 LISN'i ile cihazın gerçek empedansları arasında diferansiyel ve ortak moddaki araya girme kaybı, ve geriye kalan iletilen emisyonların sınırlara karşı durumu.", // Insertion loss of a mains filter in differential and common mode between the CISPR 16 LISN and the real impedances of the equipment, and the conducted emissions it leaves against the limits.
+  "haponx": "İki tarafta 50 Ω arasında belirtilen bir filtre üründe farklı davranır: LISN 50 µH ile 50 Ω'dur, cihaz diferansiyel modda birkaç ohm, ortak modda birkaç yüz pikofarad.", // A filter specified between 50 Ω on both sides behaves differently in the product: the LISN is 50 Ω with 50 µH, the equipment a few ohms in differential mode and a few hundred picofarads in common mode.
+  "fokewx": "C<sub>X1</sub>, şebeke tarafı", // C<sub>X1</sub>, mains side
+  "1vvvdef": "Filtre", // Filter
+  "w9b9wu": "C<sub>X2</sub>, cihaz tarafı", // C<sub>X2</sub>, equipment side
+  "1ilizni": "C<sub>Y</sub>, her hattan toprağa", // C<sub>Y</sub>, each line to earth
+  "1uxklt0": "Ortak mod bobini, endüktans", // Common-mode choke, inductance
+  "1buxiln": "Her hattaki diferansiyel endüktans (bobin kaçak endüktansı)", // Differential inductance in each line (choke leakage)
+  "m5o3mn": "Bobin sargı kapasitansı", // Choke winding capacitance
+  "4cqq3e": "Her kondansatörün seri endüktansı", // Series inductance of each capacitor
+  "16iyqs6": "Cihazın diferansiyel mod empedansı", // Differential-mode impedance of the equipment
+  "xvduvo": "Toprağa kaçak kapasitans (ortak mod kaynağı)", // Stray capacitance to earth (common-mode source)
+  "1rxllnr": "150 kHz'de filtresiz diferansiyel mod", // Unfiltered differential mode at 150 kHz
+  "1ipb4d5": "Filtresiz emisyonlar (LISN'de)", // Emissions without the filter (at the LISN)
+  "wz4i4a": "eğimi", // its slope
+  "15e3b6f": "150 kHz'de filtresiz ortak mod", // Unfiltered common mode at 150 kHz
+  "1ltomw3": "Tasarım payı", // Design margin
+  "184uw8w": "Tipik tek katlı filtre, 100 W dönüştürücü", // Typical one-stage filter, 100 W converter
+  "1rw5uqg": "Tıbbi: Y kondansatörleri 470 pF ile sınırlı", // Medical: Y capacitors limited to 470 pF
+  "18c97t1": "Küçük X kondansatörleri ve yalnızca kaçak endüktans", // Small X capacitors and only the leakage inductance
+  "1oxjjbw": "Sınıf A endüstriyel sürücü, 1 kW", // Class A industrial drive, 1 kW
+  "1msqx5i": "Birinde iki devre", // Two circuits in one
+  "1x8qtmt": "Filtre iki tür gürültüye etki eder (Şekil 13.25). Diferansiyel mod gürültüsü L'den gider ve N'den döner; C<sub>X1</sub>, C<sub>X2</sub> ve ana endüktansı onun için birbirini götüren bobinin kaçak endüktansını görür. Ortak mod gürültüsü L ve N'den birlikte gider ve topraktan döner; bobinin tam endüktansını ve paralel iki Y kondansatörünü görür.", // The filter works on two kinds of noise (Fig. 13.25). Differential-mode noise flows out on L and back on N; it sees C<sub>X1</sub>, C<sub>X2</sub> and the leakage inductance of the choke, whose main inductance cancels for it. Common-mode noise flows out on L and N together and back through earth; it sees the full inductance of the choke and the two Y capacitors in parallel.
+  "1464emz": "Sonlandırmalar bir uygunluk testininkilerdir (Şekil 13.27): şebeke tarafında CISPR 16 LISN'inin iki 50 Ω // 50 µH kolu, diferansiyel mod için seri (100 Ω // 100 µH) ve ortak mod için paralel (25 Ω // 25 µH). Cihaz tarafında birkaç ohm'luk bir diferansiyel mod kaynağı (depolama kondansatörü ve doğrultucu) ve toprağa kaçak kapasitansın arkasında, tipik olarak 100–1000 pF, bir ortak mod kaynağı.", // The terminations are those of a compliance test (Fig. 13.27): on the mains side, the two 50 Ω // 50 µH arms of the CISPR 16 LISN, in series for differential mode (100 Ω // 100 µH) and in parallel for common mode (25 Ω // 25 µH). On the equipment side, a differential-mode source of a few ohms (the reservoir capacitor and the rectifier) and a common-mode source behind the stray capacitance to earth, typically 100–1000 pF.
+  "1mp3hoz": "Her devre bir seri ve paralel empedanslar zinciri olarak çözülür. Bobinin sargı kapasitansı paralel, her kondansatörün bir seri endüktansı vardır; böylece kayıp yüksek frekansta gerçek bir filtredeki gibi düzleşir ve düşer.", // Each circuit is solved as a chain of series and shunt impedances. The choke has its winding capacitance across it, and each capacitor a series inductance, so the loss levels off and falls at high frequency as it does in a real filter.
+  "sb6ehw": "Filtreden sonraki emisyonlar", // Emissions after the filter
+  "tbvc9l": "LISN'deki filtresiz diferansiyel ve ortak mod seviyelerini, bir mod ayırıcıyla yapılan ölçümden veya bir tahminden, 150 kHz'deki seviye ve bir eğim olarak girersiniz. Filtrenin kaybı her birinden çıkarılır ve ikisi genlik olarak toplanır; bu, bir LISN kolunun gördüğü gerilim için en kötü durumdur.", // You enter the unfiltered differential- and common-mode levels at the LISN, from a measurement with a mode separator or an estimate, as a level at 150 kHz and a slope. The filter's loss is subtracted from each, and the two are added in amplitude, which is the worst case for the voltage one LISN arm sees.
+  "1fvbri9": "C<sub>Y</sub> toprak kaçak akımıyla sınırlıdır (şebeke portu sayfasına bakın); birkaç nanofarad yalnızca 15–20 dB verir. Ortak mod kaybını bobinden, C<sub>Y</sub> küçük olmak zorundaysa seri iki bobinden alın.", // C<sub>Y</sub> is limited by the earth leakage current (see the mains-port page); a few nanofarads give only 15–20 dB. Get the common-mode loss from the choke, or from two chokes in series if C<sub>Y</sub> must be small.
+  "18j0zcj": "0,1 µF'lık bir C<sub>X</sub> 150 kHz'de yaklaşık 10 Ω'dur, daha büyük bir kaynağın kaynak empedansından düşük değildir: bandın altındaki diferansiyel kayıp mikrofaradlar veya daha fazla kaçak endüktans gerektirir.", // A 0.1 µF C<sub>X</sub> is about 10 Ω at 150 kHz, no lower than the source impedance of a larger supply: the differential loss at the bottom of the band needs microfarads or more leakage inductance.
+  "ucivp4": "Sargı kapasitansı bobinin öz rezonansını belirler; bunun üzerinde bobin bir kondansatördür. Bölmeli sargılar veya küçük ikinci bir bobin 10 MHz üzerinde yardımcı olur.", // The winding capacitance sets the choke's self-resonance; above it the choke is a capacitor. Sectioned windings or a small second choke help above 10 MHz.
+  "1mv5xuu": "1 MHz üzerindeki filtre başarımı çoğunlukla yerleşimdir: filtreyi kablonun girdiği yere monte edin, kutusunu şasiye bağlayın ve giriş ile çıkış kablolarını ayrı tutun.", // Filter performance above 1 MHz is mostly layout: mount the filter where the cable enters, bond its case to the chassis, and keep the input and output wiring apart.
+  "8n98gu": "F frekansında gereken A zayıflatmasından köşe frekansını tasarlamak için ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (Ek D.6.1); filtre sayfası bunu bir LC için yapar.", // To design the corner frequency from a required attenuation A at frequency F, ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (App. D.6.1); the filter page does this for an LC.
+  "12n2rl7": "Model doğrusaldır: gerçek bir bobinin çekirdeği dengesiz bir sargıdan geçen DC veya şebeke akımıyla ve sıcaklıkla endüktans kaybeder. LISN kolları ideal 50 Ω // 50 µH kabul edilir; cihaz empedansları sabit değerlerdir ve gerçekte yük ve frekansla değişir.", // The model is linear: the core of a real choke loses inductance with DC or mains current through an unbalanced winding, and with temperature. The LISN arms are taken as ideal 50 Ω // 50 µH; the equipment impedances are fixed values, and in reality vary with load and frequency.
+  "5wjqfz": "Kitap: 13.2.3.2 (tipik şebeke filtresi, Şekil 13.25, Şekil 13.26), 13.2.3.4 (empedansa karşı araya girme kaybı, Şekil 13.27), Ek D.6 (filtreler). LISN: CISPR 16-1-2.", // Book: 13.2.3.2 (typical mains filter, Fig. 13.25, Fig. 13.26), 13.2.3.4 (insertion loss against impedance, Fig. 13.27), App. D.6 (filters). LISN: CISPR 16-1-2.
+  "1qnlwry": "Şebeke filtresi: hat boyunca X kondansatörleri, bir ortak mod bobini ve toprağa Y kondansatörleri", // Mains filter: X capacitors across the line, a common-mode choke, and Y capacitors to earth
+  "vo1282": "LISN tarafı", // LISN side
+  "xf0uxa": "Cihaz tarafı", // Equipment side
+  "fb4y7h": "Gereken, diferansiyel", // Needed, differential
+  "1t9yext": "Gereken, ortak", // Needed, common
+  "6440zk": "LISN'deki seviye [dBµV]", // Level at the LISN [dBµV]
+  "1dbu010": "Filtreli", // With the filter
+  "116sgw3": "Filtresiz", // Without
+  "yepgxx": "Yarı tepe sınırı", // Quasi-peak limit
+  "17vfris": "Ortalama sınırına en kötü pay", // Worst margin to the average limit
+  "gu7kb4": "#'de; tasarım payı # dB", // at #; the design margin is # dB
+  "wx25g6": "#'de kayıp", // Loss at #
+  "79w51x": "diferansiyel / ortak mod", // differential / common mode
+  "1t6bj6q": "Bobin öz rezonansı", // Choke self-resonance
+  "rw5w97": "bunun üzerinde bobin bir kondansatördür", // above it the choke is a capacitor
+  "126pvot": "C<sub>Y</sub>'nin toprak kaçağı", // Earth leakage of C<sub>Y</sub>
+  "171919x": "#, #, +# % tolerans (denk. #)", // #, #, +# % tolerance (eq. #)
+  "yaxz7p": "#'de; tasarım payını karşılıyor", // at #; meets the design margin
+  "1pe788t": "Üretim örneklemesi: 80/80 kuralı", // Production sampling: the 80/80 rule
+  "y83qro": "80/80 kuralı", // 80/80 rule
+  "1vdwfg8": "3 ile 12 birimlik bir örneğin, üretimin % 80'inin emisyon sınırını karşıladığını % 80 güvenle gösterip göstermediği: ortalama ve standart sapmalarından L ≥ X + k·S, ve bir örnekte izin verilen başarısızlıklar.", // Whether a sample of 3 to 12 units shows, with 80 % confidence, that 80 % of production meets the emission limit: L ≥ X + k·S from their mean and standard deviation, and the failures allowed in a sample.
+  "1srjlye": "Bir birimin testi geçmesi sonraki bin birim hakkında pek bir şey söylemez. CISPR örnekleme planı, birimler arasındaki yayılımla büyüyen ve ölçtüğünüz sayıyla küçülen bir pay ister.", // One unit passing the test says little about the next thousand. The CISPR sampling scheme asks for a margin that grows with the spread between units and shrinks with the number you measured.
+  "1sgbyg8": "Ölçülen birim sayısı", // Units measured
+  "1ua1sp5": "Ölçülen örnek", // Measured sample
+  "10whte2": "En kötü frekanstaki emisyon seviyelerinin ortalaması", // Mean of their emission levels at the worst frequency
+  "bka8tz": "Birimler arası standart sapma", // Standard deviation between the units
+  "ngakog": "O frekanstaki sınır", // Limit at that frequency
+  "ws0wua": "Test edilen birimler (geçti veya kaldı)", // Units tested (pass or fail)
+  "1eha2rz": "Başarısızlıkları sayma", // Counting failures
+  "1pfmuj6": "Başarısız birimler", // Units that failed
+  "1ck3ubf": "5 birim, ortalama sınırın 4 dB altında, yayılım 2 dB", // 5 units, mean 4 dB under the limit, spread 2 dB
+  "15tfxha": "Aynı ortalama, yayılım 4 dB: kalır", // Same mean, spread 4 dB: fails
+  "1496k9y": "Yalnızca 3 birim (k = 2,04)", // 3 units only (k = 2.04)
+  "1xymh79": "12 birim (k = 1,20)", // 12 units (k = 1.20)
+  "h6iki8": "Ölçülen seviyeler", // Measured levels
+  "12sg2lz": "CISPR emisyon standartları seri üretimin en az % 80'inin sınırı % 80 güvenle karşılamasını hedefler. Kritik frekansta n özdeş birimin emisyon seviyeleriyle, 3 ≤ n ≤ 12, ürün şu durumda uygundur (denk. 2.1)", // The CISPR emission standards aim for at least 80 % of series production to meet the limit, with 80 % confidence. With the emission levels of n identical units, 3 ≤ n ≤ 12, at the critical frequency, the product complies if (eq. 2.1)
+  "1elcgnh": "k merkezi olmayan t dağılımından gelir ve üç birim için 2,04'ten on iki birim için 1,20'ye düşer:", // k comes from the non-central t-distribution and falls from 2.04 for three units to 1.20 for twelve:
+  "1vmzzm3": "Az değişen birimler az pay ister; çok değişen birimler çok pay ister. Uygulamada 80/80 kuralını karşılamak, ürünlerin yaklaşık % 95'inin sınır içinde olmasını hedeflemek demektir.", // Units that vary little need little margin; units that vary a lot need a lot. In practice, meeting the 80/80 rule means aiming for about 95 % of products within the limit.
+  "lprlmi": "Emisyon ve bağışıklık için aynı olan ikinci plan başarısız birimleri sayar: n'lik bir örnekte en fazla c birim başarısız olabilir (Tablo 2.1, binom dağılımı):", // The second scheme, for emissions and immunity alike, counts units that fail: in a sample of n, no more than c may fail (Table 2.1, binomial distribution):
+  "qh4wi9": "Birimler arasındaki yayılım üretimde değişen şeylerden gelir: kablo yerleşimi, ekranların ve contaların teması, bileşen toleransları, bir şerit kablonun duruşu. Bunları tasarımda sabitleyin, gereken pay düşer.", // The spread between units is set by things that vary in production: cable routing, the contact of screens and gaskets, component tolerances, the lay of a ribbon cable. Fix them in the design, and the margin you need falls.
+  "1w3x0a4": "Daha fazla birim ölçmek k'yı düşürür, ama asıl kazanç yayılımın daha iyi tahminidir.", // Measuring more units lowers k, but the real gain is a better estimate of the spread.
+  "14vcotj": "Örnekleme planı yalnızca seviye olarak ölçülen emisyonlar için çalışır; bağışıklık başarısızlıklar sayılarak değerlendirilir.", // The sampling scheme only works for emissions measured as levels; immunity is judged by counting failures.
+  "12psgkq": "Sayfa ayrıca, seviyeler ölçülen ortalama ve yayılımla normal dağılıyorsa üretimin sınır üzerindeki payını gösterir: bir tahmin, garanti değil.", // The page also shows the share of production above the limit if the levels are normally distributed with the measured mean and spread: an estimate, not a guarantee.
+  "41ibrz": "Kitap: 2.2.4.1 (üretim kontrolü, CISPR örnekleme planları, denk. 2.1, Tablo 2.1). Standart: CISPR 16-4-3 (seri üretilen ürünlerin uygunluğu için istatistiksel değerlendirmeler).", // Book: 2.2.4.1 (production control, CISPR sampling schemes, eq. 2.1, Table 2.1). Standard: CISPR 16-4-3 (statistical considerations for compliance of mass-produced products).
+  "1cycgiq": "Emisyon seviyesi [dBµV(/m)]", // Emission level [dBµV(/m)]
+  "1ebesrb": "dB başına üretim payı", // Share of production per dB
+  "176990d": "seviye", // level
+  "1chg6kw": "Üretimin tahmini yayılımı", // Estimated spread of production
+  "1rty8kq": "Sınırın üstünde", // Above the limit
+  "1tuwo9g": "X + kS", // X + kS
+  "183lcrz": "S = # dB ile k·S", // k·S with S = # dB
+  "15b3egl": "payınız # dB", // your margin # dB
+  "764yxq": "Ölçülen birim, n", // Units measured, n
+  "2tgckh": "Sınırın altında gereken pay [dB]", // Margin needed below the limit [dB]
+  "11i5g05": "#/# kuralını karşılıyor: sınırın # dB altında", // meets the #/# rule: # dB below the limit
+  "gc2id7": "k çarpanı", // Factor k
+  "9g5l12": "# birim için", // for # units
+  "1p6h79c": "Gereken pay", // Margin needed
+  "1ljl1g3": "ortalamanız sınırın # dB altında", // your mean is # dB below the limit
+  "cpqet6": "Geçen en yüksek ortalama", // Highest mean that passes
+  "1cgxvpd": "bu yayılım ve # birimle", // with this spread and # units
+  "ykglol": "Üretimin sınır üzerindeki payı", // Share of production above the limit
+  "1eswivb": "seviyeler normal dağılıyorsa", // if the levels are normally distributed
+  "4r9t0m": "# başarısız; Tablo # en fazla # / # kabul eder", // # failed; Table # allows # in #
+  "r99n4s": "geçti", // passes
+  "djmr5o": "sınırı # dB aşıyor", // exceeds the limit by # dB
+  "1xpjr3w": "Alıcı bant genişliği, dedektör ve tarama süresi", // Receiver bandwidth, detector and scan time
+  "d8alld": "Tarama süresi", // Scan time
+  "1bxtibi": "Gürültü tabanının ve dar bant ile geniş bant sinyallerin okumasının ölçüm bant genişliğiyle nasıl değiştiği ve adımlı bir taramanın her dedektörle ne kadar sürdüğü, CISPR 16 bant genişlikleri ve dedektör zaman sabitlerinden.", // How the noise floor and the reading of narrowband and broadband signals change with the measuring bandwidth, and how long a stepped scan takes with each detector, from the CISPR 16 bandwidths and detector time constants.
+  "1lrrevd": "Dar bant bir sinyal her bant genişliğinde aynı okunur; gürültü ve darbeler daha geniş bir bantta daha yüksek okunur. Ve yarım bant genişliği adımlarla ilerleyen ve dedektör için yeterince bekleyen bir yarı tepe taraması yalnızca iletilen bantta bir saate yakın sürer.", // A narrowband signal reads the same in any bandwidth; noise and impulses read higher in a wider one. And a quasi-peak scan, stepping at half the bandwidth and dwelling long enough for the detector, takes close to an hour over the conducted band alone.
+  "4uxrcp": "Başlangıç frekansı", // Start frequency
+  "u9kkco": "Tarama", // Scan
+  "1bs6yfb": "Bitiş frekansı", // Stop frequency
+  "1f63eg8": "Ölçüm bant genişliği (6 dB)", // Measuring bandwidth (6 dB)
+  "14xj8og": "200 Hz (A bandı)", // 200 Hz (band A)
+  "b6k511": "9 kHz (B bandı)", // 9 kHz (band B)
+  "1ffjcxe": "120 kHz (C ve D bantları)", // 120 kHz (bands C and D)
+  "d8xany": "Bant genişliğinin kesri olarak adım boyu", // Step size, as a fraction of the bandwidth
+  "8bmotu": "Tepe", // Peak
+  "38tski": "Yarı tepe", // Quasi-peak
+  "jzhdjc": "Ortalama", // Average
+  "l2ty4s": "Her frekansta bekleme süresi", // Dwell time at each frequency
+  "1dj0fi0": "Konum sayısı (yükseklikler × açılar × polarizasyonlar)", // Number of positions (heights × angles × polarisations)
+  "jziar6": "Alıcı gürültü faktörü", // Receiver noise figure
+  "177ed2m": "Sinyaller", // Signals
+  "n8pmp": "Dar bant sinyal seviyesi", // Narrowband signal level
+  "g0om8z": "Geniş bant sinyal, seçilen bant genişliğindeki okuma", // Broadband signal, reading in the chosen bandwidth
+  "f9y3pl": "Kitap: yarı tepe 150 kHz – 30 MHz, 3 zaman sabiti (53 dk)", // Book: quasi-peak 150 kHz – 30 MHz, 3 time constants (53 min)
+  "1dwwkzb": "Tepe ön taraması 30 MHz – 1 GHz, 4 yükseklik × 8 açı × 2 polarizasyon", // Peak prescan 30 MHz – 1 GHz, 4 heights × 8 angles × 2 polarisations
+  "1obs28d": "Yarı tepe 30 MHz – 1 GHz, bilinmeyen sinyallerde 1 s", // Quasi-peak 30 MHz – 1 GHz, 1 s on unknown signals
+  "1g15zdv": "Ortalama 150 kHz – 30 MHz, 1 ms bekleme", // Average 150 kHz – 30 MHz, 1 ms dwell
+  "12tygm4": "Tepe 1 – 6 GHz, 1 MHz bant genişliği", // Peak 1 – 6 GHz, 1 MHz bandwidth
+  "pqecft": "Bant genişliği ve gürültü", // Bandwidth and noise
+  "oeiz2q": "Bir alıcıdaki gürültü gücü bant genişliğiyle artar (denk. 6.1); 50 Ω'luk bir girişteki tabanı şudur", // The noise power in a receiver grows with its bandwidth (eq. 6.1); its floor in a 50 Ω input is
+  "1b2wvc2": "yani 10 kHz'den 120 kHz'e geçmek onu 10,8 dB, 9 kHz'den geçmek 11,2 dB yükseltir. Dar bant bir sinyal (bir saat harmoniği) bant genişliğinin içine sığar ve her bant genişliğinde aynı okunur. Geniş bant bir sinyal bant genişliğinden daha geniş yayılır: rastgele gürültü bant genişliğinin her dekadında 10 dB, tekrarlama hızı bant genişliğinin altındaki darbeler 20 dB daha yüksek okunur, çünkü alıcının filtresi her darbeyi yüksekliği bant genişliğiyle büyüyen bir darbeye dönüştürür.", // so going from 10 kHz to 120 kHz raises it by 10.8 dB, and from 9 kHz by 11.2 dB. A narrowband signal (a clock harmonic) fits inside the bandwidth and reads the same in any bandwidth. A broadband signal spreads wider than the bandwidth: random noise reads 10 dB higher per decade of bandwidth, and impulses with a repetition rate below the bandwidth 20 dB higher, because the receiver's filter turns each impulse into a pulse whose height grows with the bandwidth.
+  "160umau": "Bant", // Band
+  "198uyr6": "Aralık", // Range
+  "5lc0i": "Bant genişliği", // Bandwidth
+  "n11lt4": "QP dolma", // QP charge
+  "1n43ny4": "QP boşalma", // QP discharge
+  "1m4qnl2": "Aşırı yük çarpanı", // Overload factor
+  "13e9kb7": "Tablo 6.1, CISPR 16-1-1 yarı tepe dedektörü. 1 GHz üzerinde yalnızca tepe ve ortalama dedektörleri, 1 MHz bant genişliğiyle kullanılır.", // Table 6.1, CISPR 16-1-1 quasi-peak detector. Above 1 GHz only peak and average detectors are used, with a 1 MHz bandwidth.
+  "10lbhbx": "Yaklaşık yarım bant genişliğinde adımlar (CISPR filtre biçimi için 0,6 en iyisidir) bandı boşluksuz kapsar. Bir yarı tepe dedektörünün oturması için yaklaşık üç boşalma zaman sabiti gerekir; bu, 150 kHz – 30 MHz aralığında 4,5 kHz adımlarla 53 dakika eder; bilinmeyen sinyaller için kitap en az 1 s önerir. Bir ortalama dedektörü, önemli olduğu yerde, 1,8 kHz tekrarlama hızının üzerinde yalnızca yaklaşık 1 ms gerektirir.", // Stepping at about half the bandwidth (0.6 is the optimum for the CISPR filter shape) covers the band without gaps. A quasi-peak detector needs about three discharge time constants to settle, which over 150 kHz – 30 MHz in 4.5 kHz steps gives 53 minutes; for unknown signals the book recommends at least 1 s. An average detector needs only about 1 ms where it matters, above a repetition rate of 1.8 kHz.
+  "1gf55of": "Tepe dedektörüyle hızlı tarayın, sonra yalnızca sınıra yakın frekansları yarı tepe ve ortalama ile ölçün: tepe okuması hiçbirinden düşük değildir.", // Scan fast with the peak detector, then measure only the frequencies close to the limit with quasi-peak and average: the peak reading is never lower than either.
+  "1qxx447": "Bir ışınım testinde tarama süresi her anten yüksekliği, döner tabla açısı ve polarizasyonla çarpılır; tepe ön taraması bunu uygulanabilir kılar.", // On a radiated test the scan time is multiplied by every antenna height, turntable angle and polarisation; a peak prescan makes that practical.
+  "1ql5zlz": "Daha dar bir bant genişliği gürültü tabanını düşürür ama dar bant bir sinyali düşürmez: bir sinyalin gerçek mi gürültü mü olduğunu ayırt etmek için kullanın. Uygunluk ölçümü standardın bant genişliğini kullanmalıdır.", // A narrower bandwidth lowers the noise floor but does not lower a narrowband signal: use it to tell whether a signal is real or noise. The compliance measurement must use the standard's bandwidth.
+  "6s3ph4": "Gelip giden sinyaller (birkaç saniyede bir patlama) en az tekrarlama periyotları kadar bir bekleme süresi ister, yoksa yavaş bir tarama onları kaçırır.", // Signals that come and go (a burst every few seconds) need a dwell time at least as long as their repetition period, or a slow scan will miss them.
+  "u24cy5": "Geniş bant okumaları rastgele gürültü ve tekrarlama hızı bant genişliğinin çok altındaki darbeler için ideal eğimleri izler. Gerçek sinyaller arada kalır ve yarı tepe ile ortalama dedektörleri darbeli sinyalleri tekrarlama hızlarına göre ağırlıklandırır (Şekil 6.3).", // The broadband readings follow the ideal slopes for random noise and for impulses with a repetition rate well below the bandwidth. Real signals lie in between, and the quasi-peak and average detectors weight impulsive signals by their repetition rate (Fig. 6.3).
+  "1e4umov": "Kitap: 6.1.3.1 (bant genişliği, denk. 6.1, Tablo 6.1), 6.1.3.2 (dedektörler, Şekil 6.3), 6.1.3.4 (ölçüm süresi, denk. 6.2). Alıcı: CISPR 16-1-1.", // Book: 6.1.3.1 (bandwidth, eq. 6.1, Table 6.1), 6.1.3.2 (detectors, Fig. 6.3), 6.1.3.4 (measurement time, eq. 6.2). Receiver: CISPR 16-1-1.
+  "7oz141": "Ölçüm bant genişliği [Hz]", // Measuring bandwidth [Hz]
+  "a2oiva": "Okuma [dBµV]", // Reading [dBµV]
+  "vds2b7": "Dar bant sinyal", // Narrowband signal
+  "z4uoz5": "Rastgele gürültü (# dB/dekad)", // Random noise (# dB/decade)
+  "l4in7w": "Darbeler (# dB/dekad)", // Impulses (# dB/decade)
+  "7exxa0": "Alıcı gürültü tabanı", // Receiver noise floor
+  "j9s4qh": "Bekleme süresi [s]", // Dwell time [s]
+  "hpv3mc": "Tarama süresi [s]", // Scan time [s]
+  "14pf2i3": "bekleme", // dwell
+  "1xw3q0w": "Bu aralık ve adım", // This span and step
+  "m2k5fc": "# frekans × #", // # frequencies × #
+  "1mxszis": "Adımlar", // Steps
+  "d7715q": "her biri #, # boyunca", // # each over #
+  "114cafj": "Gürültü tabanı", // Noise floor
+  "1nrig7u": "#'de NF # dB ile; # → # # dB ekler (denk. #)", // in # with NF # dB; # → # adds # dB (eq. #)
+  "1l4s7sj": "Başlangıçtaki CISPR bandı", // CISPR band at the start
+  "1tno274": "bant genişliği #; yarı tepe boşalması #, # zaman sabiti #", // bandwidth #; quasi-peak discharge #, # time constants #
+  "1ypg3ss": "bu bant # ister", // this band asks for #
+  "l6s4bn": "standardın istediği gibi", // as the standard asks
+  "1b08ako": "konum başına # × # konum", // # per position × # positions
+  "11pz3md": "bant genişliği #; yalnızca tepe ve ortalama", // bandwidth #; peak and average only
+  "1w7po8r": "standart bant genişliği değil", // not the standard bandwidth
+  "mui74f": "Geçici bastırıcılar: varistör, TVS diyot, gaz tüpü", // Transient suppressors: varistor, TVS diode, gas tube
+  "3602g8": "Bastırıcılar", // Suppressors
+  "1wpb3wi": "Bir varistörün, TVS diyotun veya gaz deşarj tüpünün bir darbe veya halka dalgasındaki akımı, kenetleme gerilimi ve enerjisi, kaynak empedansına karşı çözülmüş; çalışma gerilimi, anma değerleri ve korunan devrenin dayanabileceği üzerine kontrollerle.", // The current, clamping voltage and energy of a varistor, a TVS diode or a gas discharge tube in a surge or ring wave, solved against the source impedance, with the checks on working voltage, ratings and what the protected circuit can withstand.
+  "5xhnbz": "Bir bastırıcı en yüksek çalışma geriliminde devre dışı kalmalı, sonra geçici olayı devrenin dayanabileceğinin altına kenetlemeli ve soğurduğu enerjiye dayanmalıdır. Geçici olayın kaynak empedansı akımı belirler.", // A suppressor must stay out of the way at the highest working voltage, then clamp the transient below what the circuit can take, and survive the energy it absorbs. The source impedance of the transient decides the current.
+  "bq9bz1": "Geçici olay", // Transient
+  "13u0pc": "Darbe 1,2/50 µs – 8/20 µs (IEC 61000-4-5)", // Surge 1.2/50 µs – 8/20 µs (IEC 61000-4-5)
+  "18t9bn7": "Halka dalgası 0,5 µs – 100 kHz (IEEE C62.41)", // Ring wave 0.5 µs – 100 kHz (IEEE C62.41)
+  "gbmer0": "Açık devre tepe gerilimi", // Open-circuit peak voltage
+  "6uxaor": "Kaynak empedansı (IEC için 2, 12 veya 42 Ω; halka dalgası için 30 Ω veya 12 Ω)", // Source impedance (2, 12 or 42 Ω for IEC; 30 Ω or 12 Ω for the ring wave)
+  "13o5dor": "Bastırıcı", // Suppressor
+  "sioclm": "Metal oksit varistör", // Metal-oxide varistor
+  "cuzf6e": "TVS (zener) diyot", // TVS (zener) diode
+  "1mxzmg4": "Gaz deşarj tüpü", // Gas discharge tube
+  "s9fcsi": "1 mA'de varistör gerilimi veya TVS kırılma gerilimi", // Varistor voltage at 1 mA, or TVS breakdown voltage
+  "1ofav8n": "Test akımında kenetleme gerilimi (veri sayfası)", // Clamping voltage at the test current (datasheet)
+  "qxfycf": "Kenetleme gerilimi için test akımı", // Test current for the clamping voltage
+  "17r88bw": "Gaz tüpü: darbe ateşleme gerilimi", // Gas tube: impulse sparkover voltage
+  "1cxdpbw": "Gaz tüpü: ark gerilimi", // Gas tube: arc voltage
+  "abtala": "Anma tepe akımı, 8/20 µs", // Rated peak current, 8/20 µs
+  "1blhszr": "Anma enerjisi", // Rated energy
+  "26j8y6": "Çalışma gerilimi", // Working voltage is
+  "2387oz": "AC şebeke, rms", // AC mains, rms
+  "1tfy21g": "DC veya sinyal, tepe", // DC or signal, peak
+  "dmckg6": "En yüksek çalışma gerilimi", // Highest working voltage
+  "1xcxz5g": "Korunan devrenin dayandığı gerilim", // Voltage the protected circuit withstands
+  "ivgsw5": "Bastırıcının bacaklarının ve yollarının endüktansı", // Inductance of the suppressor leads and tracks
+  "1gjgkvf": "Şebeke, hattan hatta 2 kV (2 Ω), 275 V varistör", // Mains, 2 kV line to line (2 Ω), 275 V varistor
+  "lys2ms": "Şebeke, hattan toprağa 4 kV (12 Ω), 275 V varistör", // Mains, 4 kV line to earth (12 Ω), 275 V varistor
+  "6wydyw": "Kitap Tablo 13.3: uzun branşman devresi, 6 kV / 200 A halka dalgası, 500 V kenetleme", // Book Table 13.3: long branch circuit, 6 kV / 200 A ring wave, 500 V clamp
+  "1ioyn8r": "Kitap Tablo 13.3: ana besleme hattı, 6 kV / 3 kA, 8/20 µs, 500 V kenetleme", // Book Table 13.3: major feeder, 6 kV / 3 kA, 8/20 µs, 500 V clamp
+  "z6woy9": "24 V DC giriş, 42 Ω üzerinden 1 kV, 33 V TVS diyot", // 24 V DC input, 1 kV over 42 Ω, 33 V TVS diode
+  "1rzx66n": "Dış ortam sinyal hattı, 42 Ω üzerinden 4 kV, 230 V gaz tüpü", // Outdoor signal line, 4 kV over 42 Ω, 230 V gas tube
+  "1rn3fyr": "Yük doğrusu ve kenetleme", // Load line and clamp
+  "fmmol1": "Bastırıcı hattın uçları arasındadır (Şekil 13.33). Geçici olay üreteci, Z<sub>S</sub> kaynak empedansının arkasında açık devre gerilimi v(t)'dir; böylece her anda akım şunu çözer", // The suppressor sits across the line (Fig. 13.33). The transient generator is an open-circuit voltage v(t) behind a source impedance Z<sub>S</sub>, so at every instant the current solves
+  "wjhh9n": "bileşenin karakteristiğiyle: bir varistör iki veri sayfası noktasından geçen bir üs yasasıdır, bir TVS diyot bir kırılma gerilimi artı dinamik dirençtir ve bir gaz tüpü gerilim ateşleme gerilimine ulaşana kadar açıktır, sonra yaklaşık 20 V'luk bir arktır.", // with the device's characteristic: a varistor is a power law through its two datasheet points, a TVS diode a breakdown voltage plus a dynamic resistance, and a gas tube is open until the voltage reaches its sparkover voltage, then an arc of about 20 V.
+  "1vn79ar": "Bileşenin soğurduğu enerji ∫ V<sub>clamp</sub>·i dt'dir. Darbe, IEC 61000-4-5 birleşik dalgasıdır: kısa devre akımı, 8/20 µs, bileşeni sürer ve açık devre gerilimi, 1,2/50 µs, bileşen iletime geçmeden devrenin gördüğüdür. Halka dalgası, iç mekan şebeke kablolaması için IEEE C62.41'in 0,5 µs – 100 kHz dalgasıdır.", // The energy the device absorbs is ∫ V<sub>clamp</sub>·i dt. The surge is the IEC 61000-4-5 combination wave: its short-circuit current, 8/20 µs, drives the device, and its open-circuit voltage, 1.2/50 µs, is what the circuit sees before the device conducts. The ring wave is the 0.5 µs – 100 kHz wave of IEEE C62.41 for indoor mains wiring.
+  "b5bdpp": "Üç kontrol", // The three checks
+  "1rdo06v": "1. En yüksek çalışma geriliminde bileşen iletmemelidir: varistörün tepedeki kaçağı 1 mA'in çok altında, TVS'nin kırılması tepenin üstünde olmalıdır. 2. Kenetleme gerilimi artı bacaklar üzerindeki L·di/dt, korunan devrenin dayandığının altında kalmalıdır. 3. Tepe akımı ve enerji, tekrarlanan darbeler için payla birlikte bileşenin anma değerleri içinde olmalıdır.", // 1. At the highest working voltage the device must not conduct: the varistor's leakage at the crest should be well below 1 mA, the TVS's breakdown above the crest. 2. The clamping voltage, plus L·di/dt across the leads, must stay below what the protected circuit withstands. 3. The peak current and energy must be within the device's ratings, with margin for repeated surges.
+  "1m2zofh": "Tür", // Type
+  "149rxdd": "Kaçak", // Leakage
+  "i4rped": "İzleyen akım", // Follow current
+  "17on9oi": "Kenetleme gerilimi", // Clamp voltage
+  "nrnldq": "Tepki", // Response
+  "1uco6eo": "ZnO varistör", // ZnO varistor
+  "1fzsi68": "orta", // moderate
+  "r90oai": "hayır", // no
+  "ew9h86": "orta", // medium
+  "h5yol9": "yüksek", // high
+  "6lgzr": "Zener (TVS)", // Zener (TVS)
+  "m0aa9t": "düşük", // low
+  "12ztmh": "düşükten ortaya", // low to medium
+  "pr3cf": "hızlı", // fast
+  "rvgw7n": "Kıvılcım aralığı, GDT", // Spark gap, GDT
+  "12osqxv": "sıfır", // zero
+  "ltbyq8": "evet", // yes
+  "y1b0r5": "yüksek ateşleme, düşük kenetleme", // high ignition, low clamp
+  "zxftdv": "çok düşük", // very low
+  "ueleig": "yavaş", // slow
+  "18mrwwj": "Kitabın Tablo 13.4'ü. Tablo 13.3, 0,8 J (uzun branşman devreleri, 6 kV / 200 A halka dalgası, 500 V kenetleme) ve 40 J (ana besleme hatları, 6 kV / 3 kA, 8/20 µs) için tasarım önerir: bu dalga biçimi modelinin aynı kenetleme için verdiğinden fazla, yani kitabın değerleri pay içerir.", // Table 13.4 of the book. Table 13.3 suggests designing for 0.8 J (long branch circuits, 6 kV / 200 A ring wave, 500 V clamp) and 40 J (major feeders, 6 kV / 3 kA, 8/20 µs): more than this waveform model gives for the same clamp, so the book's figures include margin.
+  "1yaxibl": "Bastırıcıyı geçici olayın girdiği yere, hatta ve yönlendirdiği toprağa kısa, doğrudan bağlantılarla koyun: 1 cm bacak yaklaşık 10 nH'dir.", // Put the suppressor where the transient enters, with short, direct connections to the line and to the ground it diverts to: 1 cm of lead is about 10 nH.
+  "1dp6evs": "Yıldırım gören hatlar için türleri birleştirin: enerjiyi almak için bir gaz tüpü, bir seri direnç veya bobin, sonra tüpün yavaş ateşlemesinden geçeni kenetlemek için bir TVS diyot.", // Combine types for lines that see lightning: a gas tube to take the energy, a series resistor or inductor, then a TVS diode to clamp what gets past the tube's slow ignition.
+  "1yyztxv": "Şebeke veya beslemeli bir DC hattı üzerindeki bir gaz tüpü darbeden sonra iletmeye devam eder, çünkü ark gerilimi beslemenin altındadır: onunla seri bir varistör koyun.", // A gas tube across a mains or a powered DC line keeps conducting after the surge, because its arc voltage is below the supply: put a varistor in series with it.
+  "1a69xgd": "Bir varistör her büyük darbeyle yaşlanır ve kaçağı artar. Testin uyguladığından çok daha fazla darbe için anma değeri olan birini seçin ve bir arızanın yangına dönüşmemesi için sigortalayın.", // A varistor ages with every large surge and its leakage rises. Choose one rated for many more surges than the test applies, and fuse it so that a failure does not become a fire.
+  "7k4bka": "Şebekede toprağa bağlı bastırıcılar kaçak akımı artırır ve güvenlik standardının onayını gerektirebilir.", // Earthed suppressors on the mains add to the leakage current and may need the safety standard's approval.
+  "2l85mf": "Üreteç, bir direncin arkasındaki açık devre gerilimi ve kısa devre akımı olarak modellenmiştir; gerçek hibrit üreteç bir RLC ağıdır ve dalga biçimleri yükle değişir. Bileşen modelleri iki veri sayfası noktasına uydurulmuştur ve sıcaklığı, yaşlanmayı ve bir varistörün tepkisindeki aşmayı yok sayar. Sonucu üreticinin seçim verileriyle kontrol edin.", // The generator is modelled as its open-circuit voltage and short-circuit current behind a resistance; the real hybrid generator is an RLC network and its waveforms change with the load. The device models are fitted to two datasheet points and ignore temperature, ageing and the overshoot of a varistor's response. Check the result with the device maker's selection data.
+  "mu3di4": "Kitap: 13.2.5 (geçici olay bastırma, Şekil 13.32–13.33, Tablo 13.3–13.4), 13.2.5.1 (yerleşim, Şekil 13.34), 10.3.2 (geçici olaylar). Dalga biçimleri: IEC 61000-4-5:2014, IEEE C62.41.2-2002.", // Book: 13.2.5 (transient suppression, Figs. 13.32–13.33, Tables 13.3–13.4), 13.2.5.1 (layout, Fig. 13.34), 10.3.2 (transients). Waveforms: IEC 61000-4-5:2014, IEEE C62.41.2-2002.
+  "1isg3m": "dayanım #", // withstand #
+  "1h2sxt6": "Bastırıcısız", // Without the suppressor
+  "1p4s9r2": "Korunan devre üzerinde", // Across the protected circuit
+  "1he9zbi": "Bastırıcı akımı", // Suppressor current
+  "v5omew": "Bileşen karakteristiği", // Device characteristic
+  "16l8ik7": "Tepede kaynak yük doğrusu", // Source load line at the peak
+  "7k2vv9": "Korunan devre üzerindeki tepe", // Peak across the protected circuit
+  "jeuphh": "kenetleme # + L·di/dt #; dayanım #", // clamp # + L·di/dt #; withstands #
+  "1k2feh8": "anma #; kısa devre #", // rated #; short-circuit #
+  "okrwnj": "Soğurulan enerji", // Energy absorbed
+  "1ecinml": "anma # J", // rated # J
+  "a3kybe": "Çalışma geriliminde", // At the working voltage
+  "11yjdlz": "çalışma tepesinde kaçak #; # altında tutun", // leakage at the working peak #; keep it below #
+  "9c7pnc": "En dik di/dt", // Steepest di/dt
+  "dx5bxq": "#, # nH bacak üzerinde", // # across # nH of leads
+  "1iscze4": "kırılma #, çalışma tepesinin # katına (#) karşı", // breakdown # against # × the working peak #
+  "115f9rj": "Tamam", // OK
+  "1do0dss": "Gaz tüpü arkı", // Gas tube arc
+  "19pdux2": "ark gerilimi çalışma geriliminin üzerinde, yani ark söner", // the arc voltage is above the working voltage, so the arc goes out
+  "1p5ask9": "ark (#) çalışma tepesinin (#) altında: seri bir varistör veya akım sınırlaması koyun", // the arc (#) is below the working peak #: put a varistor or a current limit in series
+  "ezra9h": "izleyen akım", // follow current
+  "1belcez": "Ölçülen bir dalga biçiminin spektrumu", // Spectrum of a measured waveform
+  "qyz9ht": "Dalga biçimi spektrumu", // Waveform spectrum
+  "6vjjze": "Bir osiloskoptan bir dalga biçiminin bir periyodunu yapıştırın veya yükleyin (CSV) ve ona uyan yamuğun zarfıyla karşılaştırılmış harmonik spektrumunu alın: salınım ve aşmanın emisyonlara ne eklediği.", // Paste or load one period of a waveform from an oscilloscope (CSV) and get its harmonic spectrum, compared with the envelope of the trapezoid that fits it: what ringing and overshoot add to the emissions.
+  "1o1pqjw": "Yamuk modeli ideal bir kenarın zarfını verir. Gerçek bir dalga biçimi salınır, aşar ve yavaş bir kuyruğu vardır; bunlar salınım frekansında zarfın üzerinde tepeler olarak görünür.", // The trapezoid model gives the envelope of an ideal edge. A real waveform rings, overshoots and has a slow tail, and these show up as peaks above the envelope at the ringing frequency.
+  "hki9qd": "Veri", // Data
+  "e5so1x": "Yapıştırılan veya yüklenen örnekler", // Pasted or loaded samples
+  "1r68w0j": "Örnek: salınımlı saat", // Example: clock with ringing
+  "auuzp5": "Örnek: dönüştürücü anahtarlama düğümü", // Example: converter switch node
+  "1bi2j44": "Örnek: ideal yamuk", // Example: ideal trapezoid
+  "1m8wyo9": "Tek sütun varsa örnek aralığı", // Sample spacing, if there is only one column
+  "5y7py5": "Örnekler", // The samples are
+  "ihq7ju": "Çarpan (prob oranı, şönt 1/R)", // Multiply by (probe ratio, shunt 1/R)
+  "y3nm7b": "Kayıt", // The record is
+  "prbm3g": "Tam olarak bir periyot (pencere yok)", // Exactly one period (no window)
+  "ygd7": "Tam bir periyot değil (Hann penceresi)", // Not exactly one period (Hann window)
+  "1cge0hu": "Okunacak frekans", // Frequency to read
+  "16kzus1": "Örnek: 600 MHz'de salınımlı 25 MHz saat", // Example: 25 MHz clock with ringing at 600 MHz
+  "1oyrsvb": "Örnek: 100 kHz dönüştürücünün anahtarlama düğümü, 48 V", // Example: switch node of a 100 kHz converter, 48 V
+  "19hsl4": "Örnek: ideal yamuk, 10 MHz, 5 ns kenarlar", // Example: ideal trapezoid, 10 MHz, 5 ns edges
+  "ss6w08": "Kendi örnekleriniz, 10:1 probdan", // Your own samples, from a probe 10:1
+  "1f23npf": "Örneklerden harmoniklere", // From samples to harmonics
+  "h6dom9": "Kayıt tekrarlayan bir dalga biçiminin bir T periyodu ise, N örneğinin ayrık Fourier dönüşümü doğrudan Ek D.7'nin Fourier serisini verir: n. harmonik n/T'dedir ve tepe genliği şudur", // If the record is one period T of a repetitive waveform, the discrete Fourier transform of its N samples gives the Fourier series of App. D.7 directly: harmonic n lies at n/T, and its peak amplitude is
+  "11hhndo": "Örnekler ikinin bir kuvvetine yeniden örneklenir ve bir FFT ile dönüştürülür. En yüksek frekans örnekleme hızının yarısıdır; t<sub>r</sub> yükselme süreli bir kenar için, spektrumu 1/πt<sub>r</sub> ve ötesine kadar görmek üzere en az her t<sub>r</sub>/5'te örnekleyin.", // The samples are resampled to a power of two and transformed with an FFT. The highest frequency is half the sample rate; for an edge of rise time t<sub>r</sub>, sample at least every t<sub>r</sub>/5 to see the spectrum to 1/πt<sub>r</sub> and beyond.
+  "1e8rfj8": "Uydurulan yamuk", // The fitted trapezoid
+  "xyyz3p": "Sayfa örneklerden tepeden tepeye genliği, % 10–90 yükselme ve düşme sürelerini ve yarım genlikteki genişliği ölçer ve bu değerlerle yamuğun zarfını çizer (§12.1.1): 1/(πτ)'ya kadar düz, 1/(πt<sub>r</sub>)'ye kadar −20 dB/dekad, sonra −40 dB/dekad. Gerçek harmoniklerin bunun üzerine çıktığı yerde, dalga biçiminde yamukta olmayan bir şey, genellikle salınım, emisyonları üretiyordur.", // From the samples, the page measures the peak-to-peak amplitude, the 10–90 % rise and fall times and the width at half amplitude, and draws the envelope of the trapezoid with those values (§12.1.1): flat to 1/(πτ), −20 dB/decade to 1/(πt<sub>r</sub>), then −40 dB/decade. Where the real harmonics rise above it, something in the waveform that the trapezoid does not have, usually ringing, is making the emissions.
+  "1j6xi6k": "Bir periyot mu, değil mi", // One period or not
+  "1o4o3ab": "Kayıt tam bir periyot değilse, sonu ile başı arasındaki sıçrama sahte bir kenar ekler ve harmonikler yayılır. Bir Hann penceresi iki ucu da sıfıra indirir ve sıçramayı gizler, bedeli daha geniş tepelerdir; genlikler pencerenin kaybına göre düzeltilmiştir.", // If the record is not exactly one period, the jump between its end and its start adds a false edge, and the harmonics smear. A Hann window tapers both ends to zero and hides the jump, at the cost of wider peaks; the amplitudes are corrected for the window's loss.
+  "44v2an": "Probda uzun toprak kablosu yerine kısa bir toprak yayıyla ölçün: kablonun endüktansı probun kapasitansıyla birkaç yüz MHz'de salınır ve devrede olmayan bir tepe ekler.", // Measure with a short ground spring on the probe, not the long ground lead: the lead's inductance rings with the probe's capacitance at a few hundred MHz and adds a peak that is not in the circuit.
+  "e9h1zi": "Bir anahtarlama düğümündeki salınım, salınım frekansında yamuğun zarfının çok üzerinde bir tepe olarak görünür. Onu sönümleyen bir snubber veya kapı direnci oradaki emisyonları daha yavaş bir kenardan daha fazla düşürür.", // Ringing at a switch node shows as a peak at the ringing frequency, well above the trapezoid's envelope. A snubber or a gate resistor that damps it lowers the emissions there more than a slower edge would.
+  "16zzqf1": "Bir akım için bilinen bir şönt üzerinden veya bir akım probuyla ölçün ve transfer çarpanını çarpan olarak girin.", // For a current, measure across a known shunt or with a current probe, and enter its transfer factor as the multiplier.
+  "1ntqdki": "Seviyeler, dalga biçiminin kendi harmoniklerinin genlikleridir, dBµV (veya dBµA) olarak. Bir LISN'de veya antende görünen kuplaj yoluna bağlıdır; bunun için emisyon tahminini veya LISN modelini kullanın. 9 veya 120 kHz bant genişlikli bir alıcı, bant genişliğine düşen harmonikleri toplar.", // The levels are the amplitudes of the harmonics of the waveform itself, in dBµV (or dBµA). What appears at a LISN or an antenna depends on the coupling path; use the emissions estimate or the LISN model for that. A receiver with a 9 or 120 kHz bandwidth adds harmonics that fall in its bandwidth.
+  "18n7tcs": "Kitap: Ek D.7 (Fourier serisi), 12.1.1 (yamuk spektrumu, Şekil 12.1).", // Book: App. D.7 (Fourier series), 12.1.1 (the trapezoid spectrum, Fig. 12.1).
+  "110bbeh": "Bir örnek gösteriliyor; kendinizinkini kullanmak için kutuya yazın veya yapıştırın.", // Showing an example; type or paste into the box to use your own.
+  "1gqbz4y": "Değer [V]", // Value [V]
+  "15s7j2r": "Uydurulan yamuğun zarfı", // Envelope of the fitted trapezoid
+  "yx9tlm": "Okunacak frekansa en yakın harmonik", // Harmonic nearest the frequency to read
+  "1gkle8k": "#. harmonik, # frekansta: #", // harmonic # at #: #
+  "u7dqkv": "periyot #, # örnek, her #; #'e kadar", // period #, # samples every #; up to #
+  "1400ty1": "Uydurulan yamuk", // Fitted trapezoid
+  "vmjiwa": "üstten tabana (tepeden tepeye #); yükselme #, düşme #, doluluk # %", // top to base (peak to peak #); rise #, fall #, duty # %
+  "311zvc": "Zarfın en çok üstünde", // Most above the envelope
+  "nxymfl": "#'de: salınım veya aşma", // at #: ringing or overshoot
+  "18rwzao": "Örnekleme", // Sampling
+  "91zn5b": "yükselen kenarda # örnek; # veya daha fazlası gerekir", // # samples on the rising edge; # or more are needed
+  "jah40q": "En az 8 örnek yapıştırın veya bir örnek seçin.", // Paste at least 8 samples, or choose an example.
+  "y1y3f2": "Veri yok", // No data
+  "13ra6vw": "Örnekler", // Samples
+  "fcp9vz": "bir dalga biçimi yapıştırın veya yükleyin", // paste or load a waveform
+  "1gsctfp": "Değer [A]", // Value [A]
+  "1dw4k8q": "Akım", // Current
 };

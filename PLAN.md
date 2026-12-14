@@ -106,3 +106,9 @@ P2 (G4 and G6 moved to v1.1; the hole-array box model stays here): field equatio
 
 ## Phase 4
 P3, the interactive design checklist (Appendix A), animations (a pulse becoming a spectrum, a wave hitting a shield, a cable resonating).
+
+## Phase 3 (v1.3, built 2026-12-14)
+
+Eight new modules: Near and far field (`fields`), Field to cable (`fieldline`), Waveform spectrum (`waveform`), Mains filter (`mainsfilter`), Suppressors (`suppressor`), Harmonics (`harmonics`), Scan time (`scan`), 80/80 rule (`sampling`). Models in `js/emc.js`; tests in `tests/calc.test.js`; all strings translated (DE, NL, TR, ES). 23 modules in all.
+
+Left out on purpose: short-term flicker (Pst, needs a flickermeter model); the common mode of a cable over a ground plane in the field-to-cable page (same model with height in place of b); Class C limits below 25 W; fluctuating-harmonic rules.

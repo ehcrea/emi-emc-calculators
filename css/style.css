@@ -245,3 +245,9 @@ table.t td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
 .vt-holes{pointer-events:none}
 .schem .dim{stroke:var(--mute);stroke-width:1.2;fill:none}
 .schem .wire{stroke:var(--ink);stroke-width:2;fill:none}
+.wf-data{display:grid;gap:8px;margin-bottom:14px}
+.wf-data label{font-size:13px;color:var(--mute)}
+.wf-data textarea{width:100%;min-height:120px;resize:vertical;font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px}
+.wf-data textarea.dim{opacity:.55}
+.wf-data .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.wf-data .mt{color:var(--mute);font-size:13px}

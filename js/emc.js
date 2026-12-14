@@ -446,4 +446,203 @@
   E.noiseFloor = (rbw, nf) => -174 + 10 * log10(rbw) + nf + 107; // dBµV in 50 Ω
   E.cascadeNF = (stages) => { let F = 1, G = 1; stages.forEach((s, k) => { const f = Math.pow(10, s.nf / 10); F += k ? (f - 1) / G : f - 1; G *= Math.pow(10, s.g / 10); }); return 10 * log10(F); };
 
+
+  /* ---------- fields of small sources (App. D.3.5, D.3.8) and of a resonant cable (D.3.6) ---------- */
+  /* kind 'e': electric dipole, m = I·dl [A·m]; kind 'm': magnetic dipole (loop), m = I·A [A·m²]. Complex [re, im] components */
+  E.dipole = (kind, f, m, r, th) => {
+    const C = TK.C, b = (TAU * f) / c0, x = b * r, e = C.expj(-x), s = Math.sin(th), c = Math.cos(th);
+    const t = (re, im, k) => C.scale(C.mul([re, im], e), k);
+    if (kind === 'e') {
+      const k = (m * b * b * Z0) / (4 * Math.PI), kh = (m * b * b) / (4 * Math.PI);
+      const Er = t(1 / (x * x), -1 / (x * x * x), 2 * k * c), Et = t(1 / (x * x), 1 / x - 1 / (x * x * x), k * s), Hp = t(1 / (x * x), 1 / x, kh * s);
+      return { Er, Et, Hp, E: Math.hypot(C.abs(Er), C.abs(Et)), H: C.abs(Hp), Zw: C.abs(Et) / C.abs(Hp) };
+    }
+    const k = (m * b * b * b) / (4 * Math.PI);
+    const Hr = t(1 / (x * x * x), 1 / (x * x), 2 * k * c), Ht = t(1 / (x * x * x) - 1 / x, 1 / (x * x), k * s), Ep = t(1 / x, -1 / (x * x), Z0 * k * s);
+    return { Hr, Ht, Ep, E: C.abs(Ep), H: Math.hypot(C.abs(Hr), C.abs(Ht)), Zw: C.abs(Ep) / C.abs(Ht) };
+  };
+  /* resonant cable (D.3.6): I is the largest current on the cable, so Im = I / sin(βL/2) while L < λ/2 */
+  E.cableE = (f, L, I, R, th) => {
+    const h = (Math.PI * f * L) / c0, Im = I / Math.sin(Math.min(h, Math.PI / 2)), s = Math.sin(th);
+    if (Math.abs(s) < 1e-6) return 0;
+    return Math.abs((60 * Im * (Math.cos(h * Math.cos(th)) - Math.cos(h))) / (R * s));
+  };
+  E.cablePeak = (f, L, I, R) => { let m = 0, a = 0; for (let i = 1; i < 180; i++) { const th = (i * Math.PI) / 180, v = E.cableE(f, L, I, R, th); if (v > m) { m = v; a = th; } } return { E: m, th: a }; };
+
+  /* ---------- plane wave onto a two-wire line (App. D.5.4, A. A. Smith); X = V2 / E [m] at the load end ---------- */
+  E.lineZ0 = (b, a) => 276 * log10((2 * b) / a);
+  E.fieldToLine = (o, f) => {
+    const C = TK.C, be = (TAU * f) / c0, Zc = E.lineZ0(o.b, o.a), x = be * o.s, Z1 = o.Z1, Z2 = o.Z2;
+    const D = [Zc * (Z1 + Z2) * Math.cos(x), (Zc * Zc + Z1 * Z2) * Math.sin(x)];
+    const xa = C.scale(C.div([Zc * (1 - Math.cos(x)), Z1 * Math.sin(x)], D), Z2 * o.b);
+    const xb = C.scale(C.div([1 - Math.cos(2 * x), Math.sin(2 * x)], D), (Z2 * o.b * (Zc - Z1)) / 2);
+    const xc = C.mul(C.div([0, (-2 * Math.sin((be * o.b) / 2) * Z2) / be], D), [Zc * Math.sin(x), Z1 * (1 - Math.cos(x))]);
+    return { Z0: Zc, a: C.abs(xa), b: C.abs(xb), c: C.abs(xc) };
+  };
+
+  /* ---------- spectrum of a sampled waveform (App. D.7) ---------- */
+  E.parseSamples = (txt) => {
+    const rows = [];
+    String(txt || '').split(/\r?\n/).forEach((l) => {
+      const p = l.trim().split(/[\s,;]+/).filter(Boolean).map(Number);
+      if (p.length && p.every(isFinite)) rows.push(p);
+    });
+    if (!rows.length) return null;
+    const two = rows.filter((r) => r.length >= 2).length > rows.length / 2;
+    return two ? { t: rows.filter((r) => r.length >= 2).map((r) => r[0]), y: rows.filter((r) => r.length >= 2).map((r) => r[1]) } : { t: null, y: rows.map((r) => r[0]) };
+  };
+  const fft = (re, im) => {
+    const n = re.length;
+    for (let i = 1, j = 0; i < n; i++) { let bit = n >> 1; for (; j & bit; bit >>= 1) j ^= bit; j ^= bit; if (i < j) { [re[i], re[j]] = [re[j], re[i]]; [im[i], im[j]] = [im[j], im[i]]; } }
+    for (let len = 2; len <= n; len <<= 1) {
+      const a = -TAU / len, wr = Math.cos(a), wi = Math.sin(a);
+      for (let i = 0; i < n; i += len) { let cr = 1, ci = 0; for (let k = 0; k < len / 2; k++) { const u = i + k, v = u + len / 2, xr = re[v] * cr - im[v] * ci, xi = re[v] * ci + im[v] * cr; re[v] = re[u] - xr; im[v] = im[u] - xi; re[u] += xr; im[u] += xi; const t = cr * wr - ci * wi; ci = cr * wi + ci * wr; cr = t; } }
+    }
+  };
+  /* one period of a repetitive waveform, y at spacing dt: the amplitude (peak) of each harmonic of 1/(N·dt).
+     The samples are resampled to a power of two by linear interpolation so the period is kept */
+  E.harmonics = (y, dt, win) => {
+    const N0 = y.length, T = N0 * dt; let N = 1; while (N < N0) N <<= 1; N = Math.min(N, 1 << 16);
+    const re = new Array(N), im = new Array(N).fill(0);
+    for (let i = 0; i < N; i++) { const u = (i * N0) / N, k = Math.floor(u), fr = u - k; re[i] = y[k % N0] * (1 - fr) + y[(k + 1) % N0] * fr; }
+    let g = 1;
+    if (win === 'hann') { g = 0.5; for (let i = 0; i < N; i++) re[i] *= 0.5 - 0.5 * Math.cos((TAU * i) / N); }
+    fft(re, im);
+    const f = [], a = [];
+    for (let k = 1; k < N / 2; k++) { f.push(k / T); a.push((2 * Math.hypot(re[k], im[k])) / (N * g)); }
+    return { f, a, dc: re[0] / (N * g), T };
+  };
+  /* trapezoid fitted to a waveform: top − base, 10–90 % rise and fall, 50 % width */
+  E.fitTrapezoid = (y, dt) => {
+    // top and base as an oscilloscope takes them: the median of the samples above and below the middle, so overshoot and ringing do not count
+    const mn = Math.min(...y), mx = Math.max(...y), mid = (mn + mx) / 2, med = (a) => { const s = a.slice().sort((p, q) => p - q); return s.length ? s[s.length >> 1] : mid; };
+    const lo = med(y.filter((q) => q < mid)), hi = med(y.filter((q) => q >= mid)), A = hi - lo, N = y.length, lv = (q) => lo + q * A;
+    const cross = (q, up) => { const r = []; for (let i = 0; i < N; i++) { const a = y[i], b = y[(i + 1) % N]; if (up ? a < lv(q) && b >= lv(q) : a > lv(q) && b <= lv(q)) r.push(i + (lv(q) - a) / (b - a)); } return r; };
+    const u1 = cross(0.1, true), u9 = cross(0.9, true), d9 = cross(0.9, false), d1 = cross(0.1, false), u5 = cross(0.5, true), d5 = cross(0.5, false);
+    const span = (a, b) => { if (!a.length || !b.length) return NaN; let best = Infinity; a.forEach((x) => b.forEach((z) => { const d = (((z - x) % N) + N) % N; if (d < best) best = d; })); return best * dt; };
+    const tr = span(u1, u9), tf = span(d9, d1), w = span(u5, d5);
+    return { A, lo, hi, pp: mx - mn, tr, tf, w, T: N * dt, duty: w / (N * dt) };
+  };
+
+  /* ---------- mains filter (§13.2.3, Fig. 13.25, Fig. 13.27): ABCD cascade, complex [re, im] ---------- */
+  const abcd = (() => {
+    const C = () => TK.C;
+    const mul = (M, N) => { const c = C(); return [c.add(c.mul(M[0], N[0]), c.mul(M[1], N[2])), c.add(c.mul(M[0], N[1]), c.mul(M[1], N[3])), c.add(c.mul(M[2], N[0]), c.mul(M[3], N[2])), c.add(c.mul(M[2], N[1]), c.mul(M[3], N[3]))]; };
+    const ser = (Z) => [[1, 0], Z, [0, 0], [1, 0]], sh = (Y) => [[1, 0], [0, 0], Y, [1, 0]];
+    const vload = (M, Zs, Zl) => { const c = C(); const den = c.add(c.add(M[0], c.div(M[1], Zl)), c.mul(Zs, c.add(M[2], c.div(M[3], Zl)))); return c.div([1, 0], den); };
+    return { mul, ser, sh, vload };
+  })();
+  const zC = (w, Cv, esl) => [0, w * esl - 1 / (w * Cv)];
+  const zPar = (a, b) => TK.C.div(TK.C.mul(a, b), TK.C.add(a, b));
+  E.lisnZ = (f, n) => zPar([50 * n, 0], [0, TAU * f * 50e-6 * n]); // n = 2: two arms in series (DM), 0.5: in parallel (CM)
+  /* o: {Cx1, Cx2, Cy (each), L (CM choke), Llk (leakage per winding), Cw (winding capacitance), esl, Rdm, Ccm} in SI.
+     Returns the insertion loss [dB] in differential and common mode: the drop in LISN voltage when the filter is inserted */
+  E.mainsFilterIL = (o, f) => {
+    const c = TK.C, w = TAU * f, A = abcd, Cv = (x) => Math.max(x, 1e-15);
+    const ind = (L, Cp) => zPar([1e-3, w * L], [0, -1 / (w * Math.max(Cp, 1e-16))]);
+    // differential: equipment (Rdm) → Cx2 + Cy/2 → 2 × leakage → Cx1 → LISN 100 Ω // 100 µH
+    const Zl = E.lisnZ(f, 2), Zs = [o.Rdm, 0];
+    let M = A.mul(A.sh(c.div([1, 0], zC(w, Cv(o.Cx2 + o.Cy / 2), o.esl))), A.ser(c.scale(ind(o.Llk, o.Cw), 2)));
+    M = A.mul(M, A.sh(c.div([1, 0], zC(w, Cv(o.Cx1), o.esl))));
+    const dm = 20 * log10(c.abs(c.div(Zl, c.add(Zs, Zl))) / c.abs(A.vload(M, Zs, Zl)));
+    // common: equipment through its stray capacitance Ccm → 2·Cy → choke L (with Cw) → LISN 25 Ω // 25 µH
+    const Zl2 = E.lisnZ(f, 0.5), Zs2 = zC(w, Cv(o.Ccm), 0);
+    const M2 = A.mul(A.sh(c.div([1, 0], zC(w, Cv(2 * o.Cy), o.esl / 2))), A.ser(ind(o.L + o.Llk / 2, o.Cw)));
+    const cm = 20 * log10(c.abs(c.div(Zl2, c.add(Zs2, Zl2))) / c.abs(A.vload(M2, Zs2, Zl2)));
+    return { dm, cm };
+  };
+
+  /* ---------- transient suppressors (§13.2.5, Tables 13.3–13.4) ---------- */
+  /* source: 'surge' IEC 61000-4-5 combination wave (short-circuit shape 8/20 µs), 'ring' 0.5 µs – 100 kHz ring wave (IEEE C62.41) */
+  const RING = { t1: 0.533e-6, t2: 9.788e-6, w: TAU * 1e5 };
+  const ringRaw = (t) => (t <= 0 ? 0 : (1 - Math.exp(-t / RING.t1)) * Math.exp(-t / RING.t2) * Math.cos(RING.w * t));
+  const ringK = (() => { let m = 0; for (let i = 1; i < 2000; i++) m = Math.max(m, ringRaw((i * 5e-6) / 2000)); return m; })();
+  E.ringWave = (t) => ringRaw(t) / ringK;
+  /* device: {type:'mov', Vn, Vc, Ic} | {type:'tvs', Vbr, Vc, Ic} | {type:'gdt', Vs, Varc}; V(i) for i ≥ 0 */
+  E.clampV = (d, i) => {
+    if (d.type === 'mov') { const al = Math.log(d.Ic / 1e-3) / Math.log(d.Vc / d.Vn); return d.Vn * Math.pow(Math.max(i, 1e-9) / 1e-3, 1 / al); }
+    if (d.type === 'tvs') return d.Vbr + ((d.Vc - d.Vbr) / d.Ic) * i;
+    return d.Varc;
+  };
+  /* the current that solves v = Zs·i + V(i) (bisection), 0 if v is below the device's turn-on */
+  const solveI = (d, v, Zs) => {
+    const s = Math.sign(v), a = Math.abs(v);
+    if (d.type === 'tvs' && a <= d.Vbr) return 0;
+    let lo = 0, hi = a / Zs;
+    for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (Zs * m + E.clampV(d, m) > a) hi = m; else lo = m; }
+    return s * lo;
+  };
+  E.suppress = (o) => {
+    const T = o.src === 'ring' ? 40e-6 : 80e-6, n = 4000, h = T / n, Zs = o.Zs;
+    const shapeI = o.src === 'ring' ? E.ringWave : E.surgeI, shapeV = o.src === 'ring' ? E.ringWave : E.surgeV;
+    const t = [], vo = [], vc = [], ic = [];
+    let fired = false, done = false, pv = 0, vmax = 0, en = 0, ipk = 0, vpk = 0, didt = 0, last = 0;
+    const d = o.dev, knee = d.type === 'tvs' ? d.Vbr : d.type === 'mov' ? d.Vn : d.Vs;
+    for (let k = 0; k <= n; k++) {
+      const tt = k * h, vth = o.Vp * shapeI(tt), vopen = o.Vp * shapeV(tt);
+      let i = 0, v;
+      if (d.type === 'gdt') {
+        let fire = false;
+        if (!fired && !done && Math.abs(vopen) >= d.Vs) fired = fire = true;
+        if (fired && Math.abs(vth) > d.Varc) { i = (Math.sign(vth) * (Math.abs(vth) - d.Varc)) / Zs; v = fire ? Math.sign(vopen) * d.Vs : Math.sign(vth) * d.Varc; }
+        else { if (fired && Math.abs(vth) < Math.abs(pv)) { fired = false; done = o.src !== 'ring'; } v = fire ? Math.sign(vopen) * d.Vs : fired || done ? 0 : vopen; } // the arc goes out as the current falls to zero; a unipolar surge has spent its energy
+      } else {
+        i = solveI(d, vth, Zs);
+        vmax = Math.max(vmax, Math.abs(vth));
+        if (d.type === 'mov' && Math.abs(vth) < 0.98 * vmax) v = Math.abs(i) > 1e-9 ? Math.sign(i) * E.clampV(d, Math.abs(i)) : 0; // after the peak the voltage follows the device current
+        else v = Math.abs(i) > 1e-3 ? Math.sign(i) * E.clampV(d, Math.abs(i)) : Math.sign(vopen) * Math.min(Math.abs(vopen), knee);
+      }
+      pv = vth; t.push(tt); vo.push(vopen); vc.push(v); ic.push(i);
+      en += Math.abs(v * i) * h; ipk = Math.max(ipk, Math.abs(i)); vpk = Math.max(vpk, Math.abs(v));
+      if (k) didt = Math.max(didt, Math.abs(i - last) / h); last = i;
+    }
+    return { t, vo, vc, ic, en, ipk, vpk, didt };
+  };
+
+  /* ---------- mains harmonics, EN 61000-3-2 (IEC 61000-3-2:2018+A1:2020, Tables 1–4) ---------- */
+  E.harmA = (n) => {
+    const odd = { 3: 2.3, 5: 1.14, 7: 0.77, 9: 0.4, 11: 0.33, 13: 0.21 }, even = { 2: 1.08, 4: 0.43, 6: 0.3 };
+    if (n % 2) return odd[n] !== undefined ? odd[n] : n <= 39 ? (0.15 * 15) / n : null;
+    return even[n] !== undefined ? even[n] : n <= 40 ? (0.23 * 8) / n : null;
+  };
+  /* limit for harmonic n in amperes; P input power [W], I1 fundamental [A], lam circuit power factor (Class C) */
+  E.harmLimit = (cls, n, P, I1, lam) => {
+    if (cls === 'A') return E.harmA(n);
+    if (cls === 'B') { const a = E.harmA(n); return a === null ? null : 1.5 * a; }
+    if (cls === 'C') { if (n === 2) return 0.02 * I1; if (n % 2 === 0) return null; const pc = { 3: 30 * lam, 5: 10, 7: 7, 9: 5 }[n]; return ((pc !== undefined ? pc : n <= 39 ? 3 : 0) / 100) * I1 || null; }
+    if (cls === 'D') { if (n % 2 === 0 || n > 39) return null; const mw = { 3: 3.4, 5: 1.9, 7: 1.0, 9: 0.5, 11: 0.35 }[n]; return Math.min(((mw !== undefined ? mw : 3.85 / n) / 1000) * P, E.harmA(n)); }
+    return null;
+  };
+  /* input current over one mains cycle: capacitor-input rectifier (half-cosine pulses of the conduction angle w, deg, a little ahead of the peak)
+     or phase-angle control of a resistive load (firing angle a, deg). Scaled to the input power P at Vrms */
+  E.mainsCurrent = (o, N = 2048) => {
+    const th = [], i = [], v = [];
+    const pulse = (x) => { const w = (o.w * Math.PI) / 180, c = Math.PI / 2 - 0.15 * w * (1 - w / Math.PI), d = x - c; return Math.abs(d) < w / 2 ? Math.cos((Math.PI * d) / w) : 0; }; // half-cosine pulse, a sine at 180°
+    for (let k = 0; k < N; k++) {
+      const x = (TAU * k) / N, hx = x % Math.PI, sg = x < Math.PI ? 1 : -1;
+      th.push(x); v.push(Math.SQRT2 * o.V * Math.sin(x));
+      i.push(o.kind === 'triac' ? (hx >= (o.a * Math.PI) / 180 ? Math.sin(x) : 0) : sg * pulse(hx));
+    }
+    let p = 0; for (let k = 0; k < N; k++) p += v[k] * i[k]; p /= N;
+    const s = o.P / p; for (let k = 0; k < N; k++) i[k] *= s;
+    const h = []; // rms of harmonics 1..40
+    for (let n = 1; n <= 40; n++) { let a = 0, b = 0; for (let k = 0; k < N; k++) { a += i[k] * Math.cos(n * th[k]); b += i[k] * Math.sin(n * th[k]); } h.push((Math.hypot(a, b) * 2) / N / Math.SQRT2); }
+    const irms = Math.sqrt(i.reduce((s2, x) => s2 + x * x, 0) / N), thd = Math.sqrt(h.slice(1).reduce((s2, x) => s2 + x * x, 0)) / h[0];
+    return { th, i, v, h, irms, I1: h[0], thd, pf: o.P / (o.V * irms) };
+  };
+
+  /* ---------- receiver scan (§6.1.3, Table 6.1, eqs. 6.1–6.2) ---------- */
+  E.CISPR_BANDS = [
+    ['A', 9e3, 150e3, 200, 45e-3, 500e-3, 24], ['B', 150e3, 30e6, 9e3, 1e-3, 160e-3, 30], ['C', 30e6, 300e6, 120e3, 1e-3, 550e-3, 43.5],
+    ['D', 300e6, 1e9, 120e3, 1e-3, 550e-3, 43.5], ['E', 1e9, 18e9, 1e6, 0, 0, 0],
+  ]; // [band, f0, f1, RBW (6 dB), QP charge, QP discharge, overload factor dB]
+  E.bandOf = (f) => E.CISPR_BANDS.find((b) => f >= b[1] && f < b[2]) || E.CISPR_BANDS[E.CISPR_BANDS.length - 1];
+  E.scanTime = (f0, f1, step, dwell) => (Math.max(0, f1 - f0) / step) * dwell; // eq. 6.2
+
+  /* ---------- 80/80 rule (§2.2.4.1, eq. 2.1, Table 2.1; CISPR 16-4-3) ---------- */
+  E.K8080 = { 3: 2.04, 4: 1.69, 5: 1.52, 6: 1.42, 7: 1.35, 8: 1.3, 9: 1.27, 10: 1.24, 11: 1.21, 12: 1.2 };
+  E.BINOM8080 = [[7, 0], [14, 1], [20, 2], [26, 3], [32, 4]];
+  E.normCdf = (z) => { const t = 1 / (1 + 0.2316419 * Math.abs(z)), d = 0.3989423 * Math.exp((-z * z) / 2), p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - p : p; };
+  E.stats = (xs) => { const n = xs.length, m = xs.reduce((a, b) => a + b, 0) / n, s = n > 1 ? Math.sqrt(xs.reduce((a, b) => a + sq(b - m), 0) / (n - 1)) : 0; return { n, m, s }; };
+
 })();
