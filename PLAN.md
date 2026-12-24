@@ -81,9 +81,16 @@ A tenth module, `vent`, for ventilation grilles in metal enclosures, with a comp
 - Translations DE/NL/TR/ES, home card, nav, README, sitemap, service worker rebuild, version 1.1.0.
 - After the user's OK: commit and push, then change "Nine calculators" to "Ten" on ehcrea.github.io and on tools.ehcrea.com (Carrd, in Chrome).
 
-## Later: MIL-STD-461H
+## MIL-STD-461H (v1.6, built 2026-12-24)
 
-The user added MIL-STD-461H (`../A965EB2F84FC4926829C7780659A4341.pdf`, ignored by git like every PDF). Candidates for a later version: its emission limits next to CISPR and FCC (RE102 radiated electric field and CE102 conducted on power leads, per platform), the susceptibility levels (RS103, CS114) as targets for the shielding and filter modules, and the measurement set-ups (LISN, 1 m distance) where they change the estimate. Read the standard before planning; take the numbers from it, not from memory.
+Source: `../A965EB2F84FC4926829C7780659A4341.pdf` (17 April 2026, ignored by git). All numbers are read from its figures and tables, not from memory.
+
+- New calculator `mil` (`js/m-mil.js`, data in `js/emc.js` as `E.MIL`): RE102 (Figs. RE102-1 to -4), CE102 (Fig. CE102-1), RS103 (Table XI), CS114 (Table VI, Fig. CS114-1), receiver bandwidth (Table II), for 13 platforms and three services. Gives the margin to RE102, and the shielding and cable filtering needed.
+- Mains filter: CE102 for 28, 115, 220, 270 and 440 V as limit, with a new input for the lowest noise frequency, because CE102 starts at 10 kHz.
+
+Decisions: RE102 is not offered in the emission estimate, the layout budget or the measurement chain. Those use far-field formulas and the 1/d rule, and RE102 is measured at 1 m, in the near field at low frequencies. The knee of the submarine curve (0.8 MHz) is read from the figure, the standard gives no number for it. The fixed-wing curves start at 2 MHz as in the figure, although section 5.18.1 names 10 kHz for Army and Navy aircraft.
+
+Not included: the other 15 requirements, and the notes for submarine superstructures and hangar decks (named on the page).
 
 ## Phase 2 (v1.2, built 2026-12-10): five new modules, 11 calculators
 

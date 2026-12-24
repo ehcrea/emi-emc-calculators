@@ -43,6 +43,8 @@ function strings() {
     TK.tHTML(m.layout || '');
     const runs = [[null], ...(m.presets || []).map((_, i) => [i])];
     for (const d of m.inputs) if (d.options) for (const o of d.options) runs.push([null, { [d.id]: o[0] }]);
+    // texts that only some combinations show: outside a requirement's range, over the limit, not specified
+    if (m.id === 'mil') runs.push([null, { f: 0.005 }], [null, { f: 0.1 }], [null, { f: 30000 }], [null, { Em: 90 }], [null, { plat: 'shb', svc: 'af', f: 10 }]);
     for (const [p, over] of runs) h.run(m.id, p, over);
   }
   // the learning layer: groups, main ideas, experiments, worked example, and the hero over its whole range

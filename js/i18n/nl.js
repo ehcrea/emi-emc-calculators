@@ -279,7 +279,6 @@ TK_I18N.nl = {
   "195ydw1": "Bronnen", // Sources
   "oc7qxc": "CISPR 32:2015+A1:2019 / EN 55032:2015+A11:2020, bijlage A: limieten voor straling 30 MHz–6 GHz, geleide limieten op de wisselstroomnetaansluiting.", // CISPR 32:2015+A1:2019 / EN 55032:2015+A11:2020, Annex A: radiated limits 30 MHz–6 GHz, conducted limits on the AC mains port.
   "shs6e7": "FCC 47 CFR Part 15: §15.109 uitgestraald, §15.107 geleid, §15.35 pieklimiet 20 dB boven de gemiddeldelimiet boven 1 GHz.", // FCC 47 CFR Part 15: §15.109 radiated, §15.107 conducted, §15.35 peak limit 20 dB above the average limit above 1 GHz.
-  "aw9upw": "Productnormen voor andere apparatuur (CISPR 11, CISPR 14-1, CISPR 25, MIL-STD-461) hebben hun eigen limieten. Controleer de editie die voor uw product geldt.", // Product standards for other equipment (CISPR 11, CISPR 14-1, CISPR 25, MIL-STD-461) have their own limits. Check the edition that applies to your product.
   "6caj0": "Boek: 4.8 (limieten voor RF-emissie), 6.4 (testmethoden), 6.4.3 (tests boven 1 GHz).", // Book: 4.8 (RF emissions limits), 6.4 (test methods), 6.4.3 (tests above 1 GHz).
   "1iurf27": "Limiet straling op # [dBµV/m]", // Radiated limit at # [dBµV/m]
   "yq720e": "Geleid, netaansluiting (CISPR # en FCC #)", // Conducted, mains port (CISPR # and FCC #)
@@ -585,8 +584,6 @@ TK_I18N.nl = {
   "2ap0kw": "Meer engineeringtools", // More engineering tools
   "dpmjo6": "MIT-licentie", // MIT License
   "pzb6pw": "Versie 1.3 · E. Tozlu", // Version 1.3 · by E. Tozlu
-  "lkxryo": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, overspraak, LC-filters, ferrieten, afscherming, ventilatieroosters met de resonanties van de behuizing, nabije en verre velden, koppeling van velden naar kabels, het spectrum van een gemeten golfvorm, netfilters, transiëntonderdrukkers, netharmonischen, lekstroom en flikker op het net, ESD-, burst- en surgepulsen, de meetketen, de scantijd van de ontvanger en de 80/80-regel voor productie. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, near and far fields, field-to-cable coupling, the spectrum of a measured waveform, mains filters, transient suppressors, mains harmonics, mains leakage and flicker, ESD, burst and surge pulses, the measurement chain, receiver scan time and the 80/80 production rule. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
-  "n6jtdk": "De modellen volgen de openbare literatuur over EMC-ontwerp, vooral <i>EMC for Product Designers</i>, 4e druk, door Tim Williams (Newnes/Elsevier, 2007). Paragraafnummers verwijzen naar dat boek. De limietlijnen komen uit de huidige edities van CISPR 32 / EN 55032 en FCC Part 15. Figuren zijn opnieuw getekend en de tekst is in eigen woorden weergegeven. Niet verbonden aan of goedgekeurd door de auteur, de uitgever of de normalisatie-instellingen.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "Gemaakt door E. Tozlu. Meer engineeringtools op <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> en <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "Open source onder de <a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT-licentie</a>; de broncode staat op <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a>.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
   "hpuf1r": "<strong>Vind je het nuttig?</strong> Het gereedschap is gratis voor iedereen en ik bouw het in mijn vrije tijd. Je kunt de ontwikkeling steunen op Patreon.", // <strong>Finding it useful?</strong> The tool is free for everyone and I build it in my spare time. You can support its development on Patreon.
@@ -1217,7 +1214,6 @@ TK_I18N.nl = {
   "1mv5xuu": "De filterwerking boven 1 MHz is vooral opbouw: plaats het filter waar de kabel binnenkomt, verbind de behuizing met het chassis en houd de in- en uitgangsbedrading uit elkaar.", // Filter performance above 1 MHz is mostly layout: mount the filter where the cable enters, bond its case to the chassis, and keep the input and output wiring apart.
   "8n98gu": "Om de kantelfrequentie te ontwerpen uit een vereiste demping A bij frequentie F: ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (bijl. D.6.1); de filterpagina doet dit voor een LC.", // To design the corner frequency from a required attenuation A at frequency F, ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (App. D.6.1); the filter page does this for an LC.
   "12n2rl7": "Het model is lineair: de kern van een echte smoorspoel verliest inductantie met gelijkstroom of netstroom door een onsymmetrische wikkeling, en met de temperatuur. De LISN-takken worden als ideale 50 Ω // 50 µH genomen; de apparaatimpedanties zijn vaste waarden en variëren in werkelijkheid met belasting en frequentie.", // The model is linear: the core of a real choke loses inductance with DC or mains current through an unbalanced winding, and with temperature. The LISN arms are taken as ideal 50 Ω // 50 µH; the equipment impedances are fixed values, and in reality vary with load and frequency.
-  "5wjqfz": "Boek: 13.2.3.2 (typisch netfilter, fig. 13.25, fig. 13.26), 13.2.3.4 (invoegverlies tegen impedantie, fig. 13.27), bijl. D.6 (filters). LISN: CISPR 16-1-2.", // Book: 13.2.3.2 (typical mains filter, Fig. 13.25, Fig. 13.26), 13.2.3.4 (insertion loss against impedance, Fig. 13.27), App. D.6 (filters). LISN: CISPR 16-1-2.
   "1qnlwry": "Netfilter: X-condensatoren over de lijn, een common-mode-smoorspoel en Y-condensatoren naar aarde", // Mains filter: X capacitors across the line, a common-mode choke, and Y capacitors to earth
   "vo1282": "LISN-zijde", // LISN side
   "xf0uxa": "Apparaatzijde", // Equipment side
@@ -1850,5 +1846,112 @@ TK_I18N.nl = {
   "1qcg6mb": "Alleen open punten tonen", // Show open points only
   "17mub94": "Je markeringen en notities blijven in deze browser en worden in het ontwerpbestand opgeslagen. De punten zijn geparafraseerd uit bijlage A en paragraaf 11.2.4 van <i>EMC for Product Designers</i>, aangevuld met enkele punten van goede praktijk. Een voltooide lijst vervangt geen conformiteitstest.", // Your marks and notes stay in this browser and are saved in the design file. The points are
   "1s16lak": "Van het eerste plan tot serieproductie: wat je moet beslissen, wat je moet controleren en welke rekenmodule helpt.", // From the first plan to series production: what to decide, what to check, and which calcula
-  "9js9y2": "Versie 1.5 · door E. Tozlu", // Version 1.5 · by E. Tozlu
+  // v1.6
+  "eeikfo": "Productnormen voor andere apparatuur (CISPR 11, CISPR 14-1, CISPR 25) hebben hun eigen limieten. De militaire limieten van MIL-STD-461H hebben een eigen pagina. Controleer de editie die voor je product geldt.", // Product standards for other equipment (CISPR 11, CISPR 14-1, CISPR 25) have their own limi
+  "1nj4uof": "Laagste stoorfrequentie", // Lowest noise frequency
+  "7jo24i": "Meestal de schakelfrequentie. De marge wordt vanaf hier gecontroleerd; CISPR-limieten beginnen bij 150 kHz, CE102 bij 10 kHz.", // Usually the switching frequency. The margin is checked from here up; CISPR limits start at
+  "p88izp": "MIL-STD-461H CE102, voeding 28 V", // MIL-STD-461H CE102, 28 V supply
+  "18c84s0": "MIL-STD-461H CE102, voeding 115 V", // MIL-STD-461H CE102, 115 V supply
+  "qnc75f": "MIL-STD-461H CE102, voeding 220 V", // MIL-STD-461H CE102, 220 V supply
+  "f23h8o": "MIL-STD-461H CE102, voeding 270 V", // MIL-STD-461H CE102, 270 V supply
+  "17er09j": "MIL-STD-461H CE102, voeding 440 V", // MIL-STD-461H CE102, 440 V supply
+  "kj7jep": "Militaire voeding van 28 V, 100 kHz, tegen CE102", // 28 V military supply, 100 kHz, against CE102
+  "k9ncj9": "Boek: 13.2.3.2 (typisch netfilter, fig. 13.25, fig. 13.26), 13.2.3.4 (invoegverlies tegen impedantie, fig. 13.27), bijl. D.6 (filters). LISN: CISPR 16-1-2. CE102: MIL-STD-461H, figuur CE102-1.", // Book: 13.2.3.2 (typical mains filter, Fig. 13.25, Fig. 13.26), 13.2.3.4 (insertion loss ag
+  "7iy4yt": "CE#-limiet", // CE# limit
+  "cte07u": "Slechtste marge tot de CE#-limiet", // Worst margin to the CE# limit
+  "10y56f6": "Militaire limieten: MIL-STD-461H", // Military limits: MIL-STD-461H
+  "1d4blzv": "MIL-STD-461H", // MIL-STD-461H
+  "lfit8y": "De emissielimieten RE102 en CE102 en de testniveaus RS103 en CS114 van MIL-STD-461H voor apparatuur in vliegtuigen, schepen, onderzeeboten, op de grond en in de ruimte, en de afscherming en filtering die ze vragen.", // Emission limits RE102 and CE102 and test levels RS103 and CS114 of MIL-STD-461H for aircra
+  "kbj6nl": "Militaire apparatuur wordt getest op 1 m, met een piekdetector, en tegen radiozenders dichtbij. Kies het platform en zie hoe streng dat is en hoeveel afscherming je schakeling nodig heeft.", // Military equipment is tested at 1 m, with a peak detector, and against radio transmitters 
+  "ye3aoi": "Platform", // Platform
+  "1vvgpzw": "Waar het wordt gebruikt", // Where it is used
+  "ri64k4": "Vliegtuig met vaste vleugels, buiten", // Fixed-wing aircraft, external
+  "1364aaq": "Vliegtuig met vaste vleugels, binnen, 25 m of langer", // Fixed-wing aircraft, internal, 25 m or longer
+  "co5ro0": "Vliegtuig met vaste vleugels, binnen, korter dan 25 m", // Fixed-wing aircraft, internal, shorter than 25 m
+  "tqtuz": "Helikopter, buiten", // Helicopter, external
+  "1p8a345": "Helikopter, binnen", // Helicopter, internal
+  "ssn6uk": "Schip, aan dek of onbeschut benedendeks", // Ship, above deck or exposed below deck
+  "15aqerk": "Metalen schip, benedendeks", // Metal ship, below deck
+  "lnjl3m": "Niet-metalen schip, benedendeks", // Non-metallic ship, below deck
+  "1g4ijdj": "Onderzeeboot, buiten de drukhuid", // Submarine, outside the pressure hull
+  "1vg9hkq": "Onderzeeboot, binnen de drukhuid", // Submarine, inside the pressure hull
+  "r54v5g": "Grond, mobiel", // Ground, mobile
+  "j5fr4c": "Grond, vast opgesteld", // Ground, fixed
+  "1hrh82t": "Ruimtevaart", // Space
+  "1eklb0k": "Krijgsmachtdeel", // Service
+  "afx16s": "Landmacht", // Army
+  "9w638x": "Marine", // Navy
+  "1b3cx78": "Luchtmacht", // Air Force
+  "lg83d4": "Voedingsspanning", // Supply voltage
+  "1nnrmap": "Voor een spanning tussen twee regels is de laagste regel de veilige keuze.", // For a voltage between two rows, the lower row is the safe choice.
+  "4yup1y": "Jouw apparatuur", // Your equipment
+  "1r04nux": "Het veld ervan op 1 m, piek", // Its field at 1 m, peak
+  "14jl3uc": "Veld dat de schakeling zonder afscherming verdraagt", // Field the circuit withstands without a shield
+  "1ii1cwf": "Kabelstroom die de schakeling zonder filter verdraagt", // Cable current the circuit withstands without a filter
+  "1rxpmcg": "Voertuig van de landmacht, 28 V", // Army vehicle, 28 V
+  "4mj9i3": "Helikopter, apparatuur buiten", // Helicopter, external equipment
+  "12v2ye0": "Groot transportvliegtuig, binnen, luchtmacht", // Large transport aircraft, inside, Air Force
+  "dhay3a": "Metalen schip, benedendeks, 440 V", // Metal ship, below deck, 440 V
+  "8ed11t": "Ruimtevaartapparaat, 28 V", // Spacecraft unit, 28 V
+  "80t7m0": "Vier eisen die het ontwerp bepalen", // Four requirements that shape the design
+  "12eyreu": "<b>RE102</b> begrenst het elektrische veld dat de apparatuur en de kabels uitstralen. De antenne staat op 1 m, omdat een radioantenne op een voertuig of vliegtuig net zo dichtbij kan zijn. De limiet hangt af van het platform: hij is het laagst waar antennes de apparatuur rechtstreeks zien.", // <b>RE102</b> limits the electric field the equipment and its cables radiate. The antenna s
+  "1ygw34y": "<b>CE102</b> begrenst de stoorspanning op de voedingsleidingen van 10 kHz tot 10 MHz, gemeten aan een LISN van 50 µH. De basiscurve geldt voor 28 V; hogere voedingsspanningen krijgen 6 tot 12 dB meer. Volgens de toelichting in de norm geeft een voedingsleiding met x dBµV tot 10 MHz ongeveer x − 40 dBµV/m aan de staafantenne, dus met een slecht filter kun je ook RE102 niet halen.", // <b>CE102</b> limits the noise voltage on the power leads from 10 kHz to 10 MHz, measured a
+  "1w5a6td": "<b>RS103</b> is het veld dat de apparatuur moet verdragen, <b>CS114</b> de hoogfrequente stroom die in de kabels wordt geïnjecteerd. Beide zijn pulsgemoduleerd met 1 kHz en een duty cycle van 50 %.", // <b>RS103</b> is the field the equipment must withstand, <b>CS114</b> the radio-frequency c
+  "xa5wo3": "De getoonde afscherming en filtering zijn de kale verhouding tussen het testniveau en wat je schakeling verdraagt. Tel er een marge voor toleranties bij op. De stroom die in de CS114-opstelling wordt gekalibreerd, is niet precies de stroom in je kabel.", // The shielding and filtering shown are the plain ratio between the test level and what your
+  "c20k5y": "Vergelijking met CISPR", // Comparing with CISPR
+  "164vauj": "De gestreepte CISPR 32-lijn is met de 1/d-regel omgerekend naar 1 m. Dat is maar een ruwe vergelijking: de detectoren en bandbreedtes verschillen, en op 1 m staat de antenne bij lage frequenties in het nabije veld. Vergelijk een verreveldschatting van de emissie daarom ook niet rechtstreeks met RE102.", // The dashed CISPR 32 line is converted to 1 m with the 1/d rule. That is only a rough compa
+  "1rpl4y9": "Waar de getallen vandaan komen", // Where the numbers come from
+  "1tz3b3f": "RE102: figuren RE102-1 tot en met RE102-4. Het knikpunt van de onderzeebootcurve bij ongeveer 0,8 MHz is uit de figuur afgelezen.", // RE102: Figures RE102-1 to RE102-4. The corner of the submarine curve near 0.8 MHz is read 
+  "mbd0hr": "CE102: figuur CE102-1.", // CE102: Figure CE102-1.
+  "m9krg7": "RS103: tabel XI. CS114: tabel VI en figuur CS114-1.", // RS103: Table XI. CS114: Table VI and Figure CS114-1.
+  "1lsfdm5": "Meetbandbreedte: tabel II.", // Receiver bandwidth: Table II.
+  "pltxnw": "Het contract bepaalt welke eisen gelden en kan de limieten aanpassen. Deze pagina behandelt 4 van de 19 eisen. Voor apparatuur in de opbouw van een onderzeeboot en op het hangaardek van een vliegdekschip gelden eigen regels, die onder de tabellen van de norm staan.", // The contract decides which requirements apply and may change the limits. This page covers 
+  "dwpvm3": "Bron: MIL-STD-461H, 17 april 2026, paragrafen 4.3.10, 5.5, 5.12, 5.18, 5.21 en bijlage A.", // Source: MIL-STD-461H, 17 April 2026, sections 4.3.10, 5.5, 5.12, 5.18, 5.21 and Appendix A
+  "6jakvx": "RE#: uitgestraalde emissies", // RE#: radiated emissions
+  "spvgqo": "Veld op # [dBµV/m]", // Field at # [dBµV/m]
+  "lbsr9y": "RE#-limiet", // RE# limit
+  "c7wyt5": "CISPR # klasse B op #", // CISPR # Class B at #
+  "aloawr": "Jouw waarde", // Yours
+  "1h3lj3i": "CE#: storing op de voedingsleidingen", // CE#: noise on the power leads
+  "7bn7ug": "Spanning aan de LISN [dBµV]", // Voltage at the LISN [dBµV]
+  "p18188": "CISPR # klasse B, quasi-piek", // CISPR # Class B, quasi-peak
+  "1nes5tk": "RS#: te verdragen veld", // RS#: field to withstand
+  "bgwaik": "Veldsterkte [V/m]", // Field strength [V/m]
+  "1u19ya9": "RS#-niveau", // RS# level
+  "u92bx7": "Jouw schakeling zonder afscherming", // Your circuit without a shield
+  "hxemw1": "CS#: stroom geïnjecteerd in kabels", // CS#: current injected into cables
+  "112baza": "Stroom [dBµA]", // Current [dBµA]
+  "x61sqe": "CS#-niveau", // CS# level
+  "1i0w1bk": "Jouw schakeling zonder filter", // Your circuit without a filter
+  "131xnm0": "Eis", // Requirement
+  "17uumi7": "Niveau bij #", // Level at #
+  "7ni5db": "RE#, uitgestraalde emissies", // RE#, radiated emissions
+  "ljcjrn": "CE#, geleide emissies", // CE#, conducted emissions
+  "qq7jiu": "RS#, immuniteit voor velden", // RS#, radiated susceptibility
+  "fkymx8": "CS#, injectie in kabels", // CS#, cable injection
+  "1l84irv": "RS# is optioneel boven #, en voor de luchtmacht ook onder #: het geldt daar alleen als het contract erom vraagt.", // RS# is optional above #, and for the Air Force also below #: it applies there only if the 
+  "1oze7n1": "op #, #, piek", // at #, #, peak
+  "yqpjdj": "Marge van jouw apparatuur", // Margin of your equipment
+  "ui0ws4": "onder de RE#-limiet", // below the RE# limit
+  "1o6orle": "RS#: #/m", // RS#: #/m
+  "ya9ek9": "Benodigde kabelfiltering", // Cable filtering needed
+  "1pj9vkr": "CS#: #", // CS#: #
+  "j9nzwx": "Meetbandbreedte", // Receiver bandwidth
+  "1uqla2c": "#dB-bandbreedte, piekdetector", // # dB bandwidth, peak detector
+  "pgpkm7": "CS# geldt voor #–#", // CS# covers #–#
+  "w9gh38": "Hele voedingskabel, common mode", // Whole power cable, common mode
+  "wnkh18": "RS# begint bij #", // RS# starts at #
+  "11lf2ri": "voeding #, piek", // # supply, peak
+  "bfv5vk": "geldt van # tot #", // applies from # to #
+  "1ux34ak": "RS#: #/m, hier optioneel", // RS#: #/m, optional here
+  "1wgwzzx": "boven de RE#-limiet", // over the RE# limit
+  "wfmxqm": "niet vastgelegd voor dit krijgsmachtdeel en platform", // not specified for this service and platform
+  "1qkzx4h": "Dezelfde apparatuur kan op het ene platform aan de limiet voldoen en die op het andere met 20 dB overschrijden. Leg dus eerst het platform vast.", // The same equipment can meet the limit on one platform and miss it by 20 dB on another, so 
+  "1liii2m": "Het apparaat verhuist van een landmachtvoertuig naar een grondlocatie van de luchtmacht. Hoeveel verandert de RE102-limiet?", // The unit moves from an Army vehicle to an Air Force ground site. How much does the RE102 l
+  "1tz8unq": "Hij stijgt met 20 dB. Landmachtapparatuur werkt naast de eigen radioantennes, dus is de limiet daar veel lager.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
+  "qnre0q": "Monteer het in plaats daarvan buiten op een helikopter, in 200 V/m. Hoeveel meer afscherming heeft de schakeling nodig?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
+  "m4de5c": "12 dB meer: het veld is vier keer zo hoog als de 50 V/m voor grondapparatuur.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
+  "1pojd2z": "Versie 1.6 · door E. Tozlu", // Version 1.6 · by E. Tozlu
+  "an6urq": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, civiele en militaire emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, overspraak, LC-filters, ferrieten, afscherming, ventilatieroosters met de resonanties van de behuizing, nabije en verre velden, koppeling van velden naar kabels, het spectrum van een gemeten golfvorm, netfilters, transiëntonderdrukkers, netharmonischen, lekstroom en flikker op het net, ESD-, burst- en surgepulsen, de meetketen, de scantijd van de ontvanger en de 80/80-regel voor productie. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
+  "8cu8ky": "De modellen volgen de openbare literatuur over EMC-ontwerp, vooral <i>EMC for Product Designers</i>, 4e druk, door Tim Williams (Newnes/Elsevier, 2007). Paragraafnummers verwijzen naar dat boek. De limietlijnen komen uit de huidige edities van CISPR 32 / EN 55032, FCC Part 15 en MIL-STD-461H. Figuren zijn opnieuw getekend en de tekst is in eigen woorden weergegeven. Niet verbonden aan of goedgekeurd door de auteur, de uitgever of de normalisatie-instellingen.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
 };

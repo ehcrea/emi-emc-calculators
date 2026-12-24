@@ -20,7 +20,7 @@
       <p class="note">The 1/d conversion is what the standards allow for a measurement at another distance. It assumes the far field, so it is optimistic close to a large product at low frequencies.</p></div>
       <div><h3>Class A and Class B</h3><p>Class B is for equipment that may be used in homes, close to radio and TV receivers; Class A is for commercial and industrial places only, and is about 10 dB more relaxed. The FCC classes play the same role in the USA.</p>
       <h3>Sources</h3><ul><li>CISPR 32:2015+A1:2019 / EN 55032:2015+A11:2020, Annex A: radiated limits 30 MHz–6 GHz, conducted limits on the AC mains port.</li><li>FCC 47 CFR Part 15: §15.109 radiated, §15.107 conducted, §15.35 peak limit 20 dB above the average limit above 1 GHz.</li></ul>
-      <p class="note">Product standards for other equipment (CISPR 11, CISPR 14-1, CISPR 25, MIL-STD-461) have their own limits. Check the edition that applies to your product.</p>
+      <p class="note">Product standards for other equipment (CISPR 11, CISPR 14-1, CISPR 25) have their own limits. The military limits of MIL-STD-461H have their own page. Check the edition that applies to your product.</p>
       <p class="ref-tag">Book: 4.8 (RF emissions limits), 6.4 (test methods), 6.4.3 (tests above 1 GHz).</p></div>`,
     update(v, el) {
       const d = v.d, f = v.f * 1e6, fmax = +v.fmax, pk = v.det === 'pk';

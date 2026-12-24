@@ -145,6 +145,64 @@
     return { x, y };
   };
 
+  /* ---------- MIL-STD-461H (17 April 2026) ----------
+     Emissions: corner points [Hz, dB], straight lines in log f. RE102 (Figs. RE102-1 to -4) in dBµV/m at 1 m; CE102 (Fig. CE102-1) in dBµV.
+     All with a peak detector and the bandwidths of Table II. */
+  E.logLine = (c, f) => {
+    if (f < c[0][0] || f > c[c.length - 1][0]) return null;
+    const i = Math.max(1, c.findIndex((p) => p[0] >= f)), a = c[i - 1], b = c[i];
+    return a[1] + ((b[1] - a[1]) * log10(f / a[0])) / log10(b[0] / a[0]);
+  };
+  const flat = (k) => [[2e6, k], [100e6, k], [18e9, k + 45]], low = [[10e3, 60], [2e6, 24], [100e6, 24], [18e9, 69]], RS200 = [200, 200, 200, 200];
+  const acInt = { a: RS200, n: [200, 200, 200, 60], af: [20, 20, 60, 60] }, acCS = { a: [5, 5, 5], n: [3, 5, 5], af: [3, 3, 3] }, c5 = [5, 5, 5], c3 = [3, 3, 3];
+  const gnd = { rs: { a: [50, 50, 50, 50], n: [10, 10, 50, 50], af: [10, 10, 50, 50] }, cs: { a: [3, 4, 4], n: [2, 2, 2], af: [2, 2, 2] } };
+  const all = (x) => ({ a: x, n: x, af: x }), sea = (x) => ({ a: x, n: x }), fix = flat(44), mob = flat(24);
+  /* rs: V/m for 2–30 MHz, 30 MHz–1 GHz, 1–18 GHz, 18–40 GHz (Table XI); cs: curve for 10 kHz–2 MHz, 2–30 MHz, 30–200 MHz (Table VI);
+     pw: services with the 77 dBµA common-mode level on complete power cables, 4 kHz–1 MHz */
+  E.MIL = [
+    { id: 'fwx', name: 'Fixed-wing aircraft, external', re: all(flat(24)), rs: all(RS200), cs: all(c5) },
+    { id: 'fwl', name: 'Fixed-wing aircraft, internal, 25 m or longer', re: all(flat(44)), rs: acInt, cs: acCS },
+    { id: 'fws', name: 'Fixed-wing aircraft, internal, shorter than 25 m', re: all(flat(34)), rs: acInt, cs: acCS },
+    { id: 'helx', name: 'Helicopter, external', re: { a: low, n: low, af: low.slice(1) }, rs: all(RS200), cs: all(c5) },
+    { id: 'heli', name: 'Helicopter, internal', re: { a: low, n: low, af: low.slice(1) }, rs: acInt, cs: acCS },
+    { id: 'sha', name: 'Ship, above deck or exposed below deck', re: all([[10e3, 70], [100e6, 36], [18e9, 82]]), rs: all(RS200), cs: sea([2, 5, 5]), pw: 'an' },
+    { id: 'shb', name: 'Metal ship, below deck', re: all([[10e3, 90], [100e6, 56], [18e9, 102]]), rs: all([10, 10, 10, 10]), cs: sea([2, 2, 2]), pw: 'an' },
+    { id: 'shn', name: 'Non-metallic ship, below deck', re: all([[10e3, 90], [100e6, 56], [18e9, 102]]), rs: all([50, 10, 10, 10]), cs: sea([2, 4, 2]), pw: 'an' },
+    { id: 'subx', name: 'Submarine, outside the pressure hull', re: all(low), rs: all(RS200), cs: sea([2, 5, 5]), pw: 'an' },
+    { id: 'subi', name: 'Submarine, inside the pressure hull', re: all([[10e3, 88], [0.8e6, 50], [100e6, 50], [18e9, 95]]), rs: all([5, 10, 10, 10]), cs: sea([1, 1, 2]), pw: 'n' },
+    { id: 'gndm', name: 'Ground, mobile', re: { a: mob, n: mob, af: fix }, ...gnd },
+    { id: 'gndf', name: 'Ground, fixed', re: { a: mob, n: fix, af: fix }, ...gnd },
+    { id: 'spc', name: 'Space', re: all(low), rs: all([20, 20, 20, 20]), cs: all(c3) },
+  ];
+  E.milPlat = (id) => E.MIL.find((p) => p.id === id);
+  E.milRE = (id, svc) => E.milPlat(id).re[svc];
+  const RSF = [2e6, 30e6, 1e9, 18e9, 40e9], CSF = [10e3, 2e6, 30e6, 200e6];
+  E.milRSrows = (id, svc) => E.milPlat(id).rs[svc].map((v, i) => [RSF[i], RSF[i + 1], v]);
+  /* a test level: at a boundary between two ranges the higher one applies */
+  E.milRS = (id, svc, f) => { const r = E.milRSrows(id, svc).filter((x) => f >= x[0] && f <= x[1]); return r.length ? Math.max(...r.map((x) => x[2])) : null; };
+  const CSK = [0, 77, 83, 89, 97, 109]; // flat part of curves 1–5; 40 dB lower at 10 kHz, 8 dB lower at 200 MHz (Fig. CS114-1)
+  E.csLine = (k) => [[10e3, CSK[k] - 40], [1e6, CSK[k]], [30e6, CSK[k]], [200e6, CSK[k] - 8]];
+  E.milCS = (id, svc, f) => {
+    const c = E.milPlat(id).cs[svc]; if (!c) return null;
+    const r = c.filter((k, i) => f >= CSF[i] && f <= CSF[i + 1]).map((k) => E.logLine(E.csLine(k), f));
+    return r.length ? Math.max(...r) : null;
+  };
+  E.milCScurve = (id, svc) => {
+    const c = E.milPlat(id).cs[svc], x = [], y = [];
+    (c || []).forEach((k, i) => { for (const f of [CSF[i], ...(i ? [] : [1e6]), CSF[i + 1]]) { x.push(f); y.push(E.logLine(E.csLine(k), f)); } });
+    return { x, y };
+  };
+  E.milCSpower = (id, svc) => ((E.milPlat(id).pw || '').includes(svc) ? 77 : null);
+  /* 6 dB receiver bandwidth (Table II) */
+  E.milRBW = (f) => { const r = [[1e3, 10], [10e3, 100], [150e3, 1e3], [30e6, 10e3], [1e9, 100e3], [Infinity, 1e6]]; return f < 30 ? null : r.find((x) => f <= x[0])[1]; };
+  /* CE102 as a conducted limit; one peak limit, so both detectors return the same line */
+  E.CE_IDS = [[28, 0], [115, 6], [220, 9], [270, 10], [440, 12]].map(([u, r]) => {
+    const rows = [[10e3, 500e3, 94 + r, 60 + r], [500e3, 10e6, 60 + r, 60 + r]];
+    LIMITS['ce' + u] = { name: `MIL-STD-461H CE102, ${u} V supply`, short: 'CE102', ref: 'MIL-STD-461H, Figure CE102-1', peakOnly: true, qp: rows, av: rows };
+    return 'ce' + u;
+  });
+  E.condOptions = [...E.limitOptions, ...E.CE_IDS.map((k) => [k, LIMITS[k].name])];
+
   /* ---------- logic families (Tables 12.1–12.3): [id, name, tr = tf (s), ΔI (A)] ---------- */
   E.FAMILIES = [
     ['4000b', '4000B CMOS, 5 V', 40e-9, 6e-3], ['hc', '74HC', 6e-9, 20e-3], ['ls', '74LS', 6e-9, 50e-3], ['als', '74ALS', 3.5e-9, 50e-3],

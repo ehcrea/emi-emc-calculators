@@ -279,7 +279,6 @@ TK_I18N.de = {
   "195ydw1": "Quellen", // Sources
   "oc7qxc": "CISPR 32:2015+A1:2019 / EN 55032:2015+A11:2020, Anhang A: Abstrahlungsgrenzwerte 30 MHz–6 GHz, leitungsgebundene Grenzwerte am Wechselstrom-Netzanschluss.", // CISPR 32:2015+A1:2019 / EN 55032:2015+A11:2020, Annex A: radiated limits 30 MHz–6 GHz, conducted limits on the AC mains port.
   "shs6e7": "FCC 47 CFR Part 15: §15.109 abgestrahlt, §15.107 leitungsgebunden, §15.35 Spitzenwert-Grenzwert 20 dB über dem Mittelwert-Grenzwert oberhalb von 1 GHz.", // FCC 47 CFR Part 15: §15.109 radiated, §15.107 conducted, §15.35 peak limit 20 dB above the average limit above 1 GHz.
-  "aw9upw": "Produktnormen für andere Geräte (CISPR 11, CISPR 14-1, CISPR 25, MIL-STD-461) haben eigene Grenzwerte. Prüfen Sie die Ausgabe, die für Ihr Produkt gilt.", // Product standards for other equipment (CISPR 11, CISPR 14-1, CISPR 25, MIL-STD-461) have their own limits. Check the edition that applies to your product.
   "6caj0": "Buch: 4.8 (HF-Emissionsgrenzwerte), 6.4 (Prüfverfahren), 6.4.3 (Prüfungen über 1 GHz).", // Book: 4.8 (RF emissions limits), 6.4 (test methods), 6.4.3 (tests above 1 GHz).
   "1iurf27": "Abstrahlungsgrenzwert in # [dBµV/m]", // Radiated limit at # [dBµV/m]
   "yq720e": "Leitungsgebunden, Netzanschluss (CISPR # und FCC #)", // Conducted, mains port (CISPR # and FCC #)
@@ -585,8 +584,6 @@ TK_I18N.de = {
   "2ap0kw": "Weitere Ingenieurwerkzeuge", // More engineering tools
   "dpmjo6": "MIT-Lizenz", // MIT License
   "pzb6pw": "Version 1.3 · E. Tozlu", // Version 1.3 · by E. Tozlu
-  "lkxryo": "Ein kostenloser, browserbasierter Satz von Designrechnern für elektromagnetische Verträglichkeit, für Ingenieure, Konstrukteure und Studierende: dB- und Feldumrechnungen, Emissionsgrenzwerte, das Spektrum von Takt- und Schaltflanken, Abschätzungen der Abstrahlung von Leiterplattenschleifen und Kabeln, zulässige Schleifenfläche und Leiterbahnlänge, Leiterplatten-Induktivität und Leitungsimpedanz, Abblockung, Übersprechen, LC-Filter, Ferrite, Schirmung, Lüftungsgitter mit den Resonanzen des Gehäuses, Nah- und Fernfelder, Feldeinkopplung in Kabel, das Spektrum einer gemessenen Wellenform, Netzfilter, Überspannungsschutz, Netzoberschwingungen, Ableitstrom und Flicker am Netz, ESD-, Burst- und Surge-Impulse, die Messkette, die Messzeit des Empfängers und die 80/80-Regel für die Serie. Alle Berechnungen laufen in Ihrem Browser, und jeder Rechner zeigt seine Gleichungen. Entwürfe lassen sich in einer Datei speichern und daraus öffnen. Jeder Rechner hat einen Teilen-Link und einen druckbaren Bericht, und die Oberfläche gibt es auf Englisch, Deutsch, Niederländisch, Türkisch und Spanisch.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, near and far fields, field-to-cable coupling, the spectrum of a measured waveform, mains filters, transient suppressors, mains harmonics, mains leakage and flicker, ESD, burst and surge pulses, the measurement chain, receiver scan time and the 80/80 production rule. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
-  "n6jtdk": "Die Modelle folgen der öffentlichen Literatur zum EMV-Entwurf, hauptsächlich <i>EMC for Product Designers</i>, 4. Auflage, von Tim Williams (Newnes/Elsevier, 2007). Abschnittsnummern beziehen sich auf dieses Buch. Die Grenzwertlinien stammen aus den aktuellen Ausgaben von CISPR 32 / EN 55032 und FCC Part 15. Abbildungen sind neu gezeichnet und der Text ist sinngemäß wiedergegeben. Nicht mit dem Autor, dem Verlag oder den Normungsgremien verbunden oder von ihnen unterstützt.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "Erstellt von E. Tozlu. Weitere Ingenieurwerkzeuge auf <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> und <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "Open Source unter der <a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT-Lizenz</a>; der Quellcode liegt auf <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a>.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
   "hpuf1r": "<strong>Hilfreich?</strong> Das Werkzeug ist für alle kostenlos, und ich entwickle es in meiner Freizeit. Sie können die Entwicklung auf Patreon unterstützen.", // <strong>Finding it useful?</strong> The tool is free for everyone and I build it in my spare time. You can support its development on Patreon.
@@ -1217,7 +1214,6 @@ TK_I18N.de = {
   "1mv5xuu": "Die Filterwirkung über 1 MHz ist vor allem Aufbau: setzen Sie das Filter dorthin, wo das Kabel eintritt, verbinden Sie sein Gehäuse mit dem Chassis und halten Sie Eingangs- und Ausgangsverdrahtung getrennt.", // Filter performance above 1 MHz is mostly layout: mount the filter where the cable enters, bond its case to the chassis, and keep the input and output wiring apart.
   "8n98gu": "Um die Eckfrequenz aus einer geforderten Dämpfung A bei der Frequenz F zu bestimmen: ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (Anh. D.6.1); die Filterseite macht das für ein LC.", // To design the corner frequency from a required attenuation A at frequency F, ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (App. D.6.1); the filter page does this for an LC.
   "12n2rl7": "Das Modell ist linear: der Kern einer echten Drossel verliert Induktivität mit Gleichstrom oder Netzstrom durch eine unsymmetrische Wicklung und mit der Temperatur. Die Zweige der Netznachbildung gelten als ideale 50 Ω // 50 µH; die Geräteimpedanzen sind feste Werte und ändern sich in Wirklichkeit mit Last und Frequenz.", // The model is linear: the core of a real choke loses inductance with DC or mains current through an unbalanced winding, and with temperature. The LISN arms are taken as ideal 50 Ω // 50 µH; the equipment impedances are fixed values, and in reality vary with load and frequency.
-  "5wjqfz": "Buch: 13.2.3.2 (typisches Netzfilter, Abb. 13.25, Abb. 13.26), 13.2.3.4 (Einfügungsdämpfung und Impedanz, Abb. 13.27), Anh. D.6 (Filter). Netznachbildung: CISPR 16-1-2.", // Book: 13.2.3.2 (typical mains filter, Fig. 13.25, Fig. 13.26), 13.2.3.4 (insertion loss against impedance, Fig. 13.27), App. D.6 (filters). LISN: CISPR 16-1-2.
   "1qnlwry": "Netzfilter: X-Kondensatoren über der Leitung, eine stromkompensierte Drossel und Y-Kondensatoren gegen Erde", // Mains filter: X capacitors across the line, a common-mode choke, and Y capacitors to earth
   "vo1282": "Netzseite", // LISN side
   "xf0uxa": "Geräteseite", // Equipment side
@@ -1850,5 +1846,112 @@ TK_I18N.de = {
   "1qcg6mb": "Nur offene Punkte zeigen", // Show open points only
   "17mub94": "Ihre Markierungen und Notizen bleiben in diesem Browser und werden in der Entwurfsdatei gespeichert. Die Punkte sind nach Anhang A und Abschnitt 11.2.4 von <i>EMC for Product Designers</i> umschrieben, ergänzt um einige Punkte guter Praxis. Eine fertige Liste ersetzt keine Konformitätsprüfung.", // Your marks and notes stay in this browser and are saved in the design file. The points are
   "1s16lak": "Vom ersten Plan bis zur Serie: was zu entscheiden ist, was zu prüfen ist und welcher Rechner hilft.", // From the first plan to series production: what to decide, what to check, and which calcula
-  "9js9y2": "Version 1.5 · von E. Tozlu", // Version 1.5 · by E. Tozlu
+  // v1.6
+  "eeikfo": "Produktnormen für andere Geräte (CISPR 11, CISPR 14-1, CISPR 25) haben eigene Grenzwerte. Die militärischen Grenzwerte der MIL-STD-461H haben eine eigene Seite. Prüfen Sie die Ausgabe, die für Ihr Produkt gilt.", // Product standards for other equipment (CISPR 11, CISPR 14-1, CISPR 25) have their own limi
+  "1nj4uof": "Niedrigste Störfrequenz", // Lowest noise frequency
+  "7jo24i": "Meist die Schaltfrequenz. Der Abstand wird ab hier geprüft; CISPR-Grenzwerte beginnen bei 150 kHz, CE102 bei 10 kHz.", // Usually the switching frequency. The margin is checked from here up; CISPR limits start at
+  "p88izp": "MIL-STD-461H CE102, Versorgung 28 V", // MIL-STD-461H CE102, 28 V supply
+  "18c84s0": "MIL-STD-461H CE102, Versorgung 115 V", // MIL-STD-461H CE102, 115 V supply
+  "qnc75f": "MIL-STD-461H CE102, Versorgung 220 V", // MIL-STD-461H CE102, 220 V supply
+  "f23h8o": "MIL-STD-461H CE102, Versorgung 270 V", // MIL-STD-461H CE102, 270 V supply
+  "17er09j": "MIL-STD-461H CE102, Versorgung 440 V", // MIL-STD-461H CE102, 440 V supply
+  "kj7jep": "Militärische 28-V-Versorgung, 100 kHz, gegen CE102", // 28 V military supply, 100 kHz, against CE102
+  "k9ncj9": "Buch: 13.2.3.2 (typisches Netzfilter, Abb. 13.25, Abb. 13.26), 13.2.3.4 (Einfügungsdämpfung und Impedanz, Abb. 13.27), Anh. D.6 (Filter). Netznachbildung: CISPR 16-1-2. CE102: MIL-STD-461H, Bild CE102-1.", // Book: 13.2.3.2 (typical mains filter, Fig. 13.25, Fig. 13.26), 13.2.3.4 (insertion loss ag
+  "7iy4yt": "CE#-Grenzwert", // CE# limit
+  "cte07u": "Ungünstigste Reserve zum CE#-Grenzwert", // Worst margin to the CE# limit
+  "10y56f6": "Militärische Grenzwerte: MIL-STD-461H", // Military limits: MIL-STD-461H
+  "1d4blzv": "MIL-STD-461H", // MIL-STD-461H
+  "lfit8y": "Die Emissionsgrenzwerte RE102 und CE102 und die Prüfpegel RS103 und CS114 der MIL-STD-461H für Geräte in Flugzeugen, Schiffen, U-Booten, am Boden und im Weltraum, und die Schirmung und Filterung, die sie verlangen.", // Emission limits RE102 and CE102 and test levels RS103 and CS114 of MIL-STD-461H for aircra
+  "kbj6nl": "Militärische Geräte werden in 1 m Abstand, mit Spitzenwertdetektor und gegen nahe Funksender geprüft. Wählen Sie die Plattform und sehen Sie, wie streng das ist und wie viel Schirmung Ihre Schaltung braucht.", // Military equipment is tested at 1 m, with a peak detector, and against radio transmitters 
+  "ye3aoi": "Plattform", // Platform
+  "1vvgpzw": "Einsatzort", // Where it is used
+  "ri64k4": "Flächenflugzeug, außen", // Fixed-wing aircraft, external
+  "1364aaq": "Flächenflugzeug, innen, 25 m oder länger", // Fixed-wing aircraft, internal, 25 m or longer
+  "co5ro0": "Flächenflugzeug, innen, kürzer als 25 m", // Fixed-wing aircraft, internal, shorter than 25 m
+  "tqtuz": "Hubschrauber, außen", // Helicopter, external
+  "1p8a345": "Hubschrauber, innen", // Helicopter, internal
+  "ssn6uk": "Schiff, an Deck oder ungeschützt unter Deck", // Ship, above deck or exposed below deck
+  "15aqerk": "Metallschiff, unter Deck", // Metal ship, below deck
+  "lnjl3m": "Nichtmetallisches Schiff, unter Deck", // Non-metallic ship, below deck
+  "1g4ijdj": "U-Boot, außerhalb des Druckkörpers", // Submarine, outside the pressure hull
+  "1vg9hkq": "U-Boot, innerhalb des Druckkörpers", // Submarine, inside the pressure hull
+  "r54v5g": "Boden, mobil", // Ground, mobile
+  "j5fr4c": "Boden, ortsfest", // Ground, fixed
+  "1hrh82t": "Weltraum", // Space
+  "1eklb0k": "Teilstreitkraft", // Service
+  "afx16s": "Heer", // Army
+  "9w638x": "Marine", // Navy
+  "1b3cx78": "Luftwaffe", // Air Force
+  "lg83d4": "Versorgungsspannung", // Supply voltage
+  "1nnrmap": "Für eine Spannung zwischen zwei Zeilen ist die niedrigere Zeile die sichere Wahl.", // For a voltage between two rows, the lower row is the safe choice.
+  "4yup1y": "Ihr Gerät", // Your equipment
+  "1r04nux": "Sein Feld in 1 m, Spitzenwert", // Its field at 1 m, peak
+  "14jl3uc": "Feld, das die Schaltung ohne Schirm aushält", // Field the circuit withstands without a shield
+  "1ii1cwf": "Kabelstrom, den die Schaltung ohne Filter aushält", // Cable current the circuit withstands without a filter
+  "1rxpmcg": "Heeresfahrzeug, 28 V", // Army vehicle, 28 V
+  "4mj9i3": "Hubschrauber, Gerät außen", // Helicopter, external equipment
+  "12v2ye0": "Großes Transportflugzeug, innen, Luftwaffe", // Large transport aircraft, inside, Air Force
+  "dhay3a": "Metallschiff, unter Deck, 440 V", // Metal ship, below deck, 440 V
+  "8ed11t": "Raumfahrtgerät, 28 V", // Spacecraft unit, 28 V
+  "80t7m0": "Vier Anforderungen, die den Entwurf prägen", // Four requirements that shape the design
+  "12eyreu": "<b>RE102</b> begrenzt das elektrische Feld, das das Gerät und seine Kabel abstrahlen. Die Antenne steht 1 m entfernt, weil auf einem Fahrzeug oder Flugzeug eine Funkantenne genauso nah sein kann. Der Grenzwert hängt von der Plattform ab: Er ist dort am niedrigsten, wo Antennen das Gerät direkt sehen.", // <b>RE102</b> limits the electric field the equipment and its cables radiate. The antenna s
+  "1ygw34y": "<b>CE102</b> begrenzt die Störspannung auf den Versorgungsleitungen von 10 kHz bis 10 MHz, gemessen an einer 50-µH-Netznachbildung. Die Grundkurve gilt für 28 V; höhere Versorgungsspannungen erhalten 6 bis 12 dB mehr. Laut der Begründung in der Norm erzeugt eine Versorgungsleitung mit x dBµV bis 10 MHz etwa x − 40 dBµV/m an der Stabantenne, sodass ein schlechtes Filter auch RE102 verletzen kann.", // <b>CE102</b> limits the noise voltage on the power leads from 10 kHz to 10 MHz, measured a
+  "1w5a6td": "<b>RS103</b> ist das Feld, das das Gerät aushalten muss, <b>CS114</b> der Hochfrequenzstrom, der in seine Kabel eingespeist wird. Beide sind mit 1 kHz und 50 % Tastverhältnis pulsmoduliert.", // <b>RS103</b> is the field the equipment must withstand, <b>CS114</b> the radio-frequency c
+  "xa5wo3": "Die gezeigte Schirmung und Filterung ist das reine Verhältnis zwischen dem Prüfpegel und dem, was Ihre Schaltung aushält. Fügen Sie eine Reserve für Toleranzen hinzu. Der in der CS114-Vorrichtung kalibrierte Strom ist nicht genau der Strom in Ihrem Kabel.", // The shielding and filtering shown are the plain ratio between the test level and what your
+  "c20k5y": "Vergleich mit CISPR", // Comparing with CISPR
+  "164vauj": "Die gestrichelte CISPR-32-Linie ist mit der 1/d-Regel auf 1 m umgerechnet. Das ist nur ein grober Vergleich: Detektoren und Bandbreiten sind verschieden, und in 1 m steht die Antenne bei niedrigen Frequenzen im Nahfeld. Aus demselben Grund sollte eine Fernfeld-Abschätzung der Emission nicht direkt mit RE102 verglichen werden.", // The dashed CISPR 32 line is converted to 1 m with the 1/d rule. That is only a rough compa
+  "1rpl4y9": "Woher die Zahlen stammen", // Where the numbers come from
+  "1tz3b3f": "RE102: Bilder RE102-1 bis RE102-4. Der Knick der U-Boot-Kurve bei etwa 0,8 MHz ist aus dem Bild abgelesen.", // RE102: Figures RE102-1 to RE102-4. The corner of the submarine curve near 0.8 MHz is read 
+  "mbd0hr": "CE102: Bild CE102-1.", // CE102: Figure CE102-1.
+  "m9krg7": "RS103: Tabelle XI. CS114: Tabelle VI und Bild CS114-1.", // RS103: Table XI. CS114: Table VI and Figure CS114-1.
+  "1lsfdm5": "Messbandbreite: Tabelle II.", // Receiver bandwidth: Table II.
+  "pltxnw": "Der Vertrag legt fest, welche Anforderungen gelten, und kann die Grenzwerte ändern. Diese Seite behandelt 4 der 19 Anforderungen. Für Geräte im Aufbau eines U-Boots und auf dem Hangardeck eines Flugzeugträgers gelten eigene Regeln, die unter den Tabellen der Norm stehen.", // The contract decides which requirements apply and may change the limits. This page covers 
+  "dwpvm3": "Quelle: MIL-STD-461H, 17. April 2026, Abschnitte 4.3.10, 5.5, 5.12, 5.18, 5.21 und Anhang A.", // Source: MIL-STD-461H, 17 April 2026, sections 4.3.10, 5.5, 5.12, 5.18, 5.21 and Appendix A
+  "6jakvx": "RE#: abgestrahlte Emissionen", // RE#: radiated emissions
+  "spvgqo": "Feld in # [dBµV/m]", // Field at # [dBµV/m]
+  "lbsr9y": "RE#-Grenzwert", // RE# limit
+  "c7wyt5": "CISPR # Klasse B in #", // CISPR # Class B at #
+  "aloawr": "Ihres", // Yours
+  "1h3lj3i": "CE#: Störungen auf den Versorgungsleitungen", // CE#: noise on the power leads
+  "7bn7ug": "Spannung an der Netznachbildung [dBµV]", // Voltage at the LISN [dBµV]
+  "p18188": "CISPR # Klasse B, Quasi-Spitzenwert", // CISPR # Class B, quasi-peak
+  "1nes5tk": "RS#: Feld, das auszuhalten ist", // RS#: field to withstand
+  "bgwaik": "Feldstärke [V/m]", // Field strength [V/m]
+  "1u19ya9": "RS#-Pegel", // RS# level
+  "u92bx7": "Ihre Schaltung ohne Schirm", // Your circuit without a shield
+  "hxemw1": "CS#: in Kabel eingespeister Strom", // CS#: current injected into cables
+  "112baza": "Strom [dBµA]", // Current [dBµA]
+  "x61sqe": "CS#-Pegel", // CS# level
+  "1i0w1bk": "Ihre Schaltung ohne Filter", // Your circuit without a filter
+  "131xnm0": "Anforderung", // Requirement
+  "17uumi7": "Pegel bei #", // Level at #
+  "7ni5db": "RE#, abgestrahlte Emissionen", // RE#, radiated emissions
+  "ljcjrn": "CE#, leitungsgebundene Emissionen", // CE#, conducted emissions
+  "qq7jiu": "RS#, Störfestigkeit gegen Felder", // RS#, radiated susceptibility
+  "fkymx8": "CS#, Einspeisung in Kabel", // CS#, cable injection
+  "1l84irv": "RS# ist oberhalb von # optional, für die Luftwaffe auch unterhalb von #: Dort gilt es nur, wenn der Vertrag es verlangt.", // RS# is optional above #, and for the Air Force also below #: it applies there only if the 
+  "1oze7n1": "in #, #, Spitzenwert", // at #, #, peak
+  "yqpjdj": "Abstand Ihres Geräts", // Margin of your equipment
+  "ui0ws4": "unter dem RE#-Grenzwert", // below the RE# limit
+  "1o6orle": "RS#: #/m", // RS#: #/m
+  "ya9ek9": "Nötige Kabelfilterung", // Cable filtering needed
+  "1pj9vkr": "CS#: #", // CS#: #
+  "j9nzwx": "Messbandbreite", // Receiver bandwidth
+  "1uqla2c": "#-dB-Bandbreite, Spitzenwertdetektor", // # dB bandwidth, peak detector
+  "pgpkm7": "CS# gilt für #–#", // CS# covers #–#
+  "w9gh38": "Ganzes Versorgungskabel, Gleichtakt", // Whole power cable, common mode
+  "wnkh18": "RS# beginnt bei #", // RS# starts at #
+  "11lf2ri": "Versorgung #, Spitzenwert", // # supply, peak
+  "bfv5vk": "gilt von # bis #", // applies from # to #
+  "1ux34ak": "RS#: #/m, hier optional", // RS#: #/m, optional here
+  "1wgwzzx": "über dem RE#-Grenzwert", // over the RE# limit
+  "wfmxqm": "für diese Teilstreitkraft und Plattform nicht festgelegt", // not specified for this service and platform
+  "1qkzx4h": "Dasselbe Gerät kann den Grenzwert auf einer Plattform einhalten und auf einer anderen um 20 dB verfehlen. Klären Sie also zuerst die Plattform.", // The same equipment can meet the limit on one platform and miss it by 20 dB on another, so 
+  "1liii2m": "Das Gerät wechselt von einem Heeresfahrzeug an einen Bodenstandort der Luftwaffe. Wie stark ändert sich der RE102-Grenzwert?", // The unit moves from an Army vehicle to an Air Force ground site. How much does the RE102 l
+  "1tz8unq": "Er steigt um 20 dB. Heeresgeräte arbeiten neben den eigenen Funkantennen, deshalb ist ihr Grenzwert viel niedriger.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
+  "qnre0q": "Montieren Sie es stattdessen außen an einem Hubschrauber, in 200 V/m. Wie viel mehr Schirmung braucht die Schaltung?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
+  "m4de5c": "12 dB mehr: Das Feld ist viermal so hoch wie die 50 V/m für Bodengeräte.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
+  "1pojd2z": "Version 1.6 · von E. Tozlu", // Version 1.6 · by E. Tozlu
+  "an6urq": "Ein kostenloser, browserbasierter Satz von Designrechnern für elektromagnetische Verträglichkeit, für Ingenieure, Konstrukteure und Studierende: dB- und Feldumrechnungen, zivile und militärische Emissionsgrenzwerte, das Spektrum von Takt- und Schaltflanken, Abschätzungen der Abstrahlung von Leiterplattenschleifen und Kabeln, zulässige Schleifenfläche und Leiterbahnlänge, Leiterplatten-Induktivität und Leitungsimpedanz, Abblockung, Übersprechen, LC-Filter, Ferrite, Schirmung, Lüftungsgitter mit den Resonanzen des Gehäuses, Nah- und Fernfelder, Feldeinkopplung in Kabel, das Spektrum einer gemessenen Wellenform, Netzfilter, Überspannungsschutz, Netzoberschwingungen, Ableitstrom und Flicker am Netz, ESD-, Burst- und Surge-Impulse, die Messkette, die Messzeit des Empfängers und die 80/80-Regel für die Serie. Alle Berechnungen laufen in Ihrem Browser, und jeder Rechner zeigt seine Gleichungen. Entwürfe lassen sich in einer Datei speichern und daraus öffnen. Jeder Rechner hat einen Teilen-Link und einen druckbaren Bericht, und die Oberfläche gibt es auf Englisch, Deutsch, Niederländisch, Türkisch und Spanisch.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
+  "8cu8ky": "Die Modelle folgen der öffentlichen Literatur zum EMV-Entwurf, hauptsächlich <i>EMC for Product Designers</i>, 4. Auflage, von Tim Williams (Newnes/Elsevier, 2007). Abschnittsnummern beziehen sich auf dieses Buch. Die Grenzwertlinien stammen aus den aktuellen Ausgaben von CISPR 32 / EN 55032, FCC Part 15 und MIL-STD-461H. Abbildungen sind neu gezeichnet und der Text ist sinngemäß wiedergegeben. Nicht mit dem Autor, dem Verlag oder den Normungsgremien verbunden oder von ihnen unterstützt.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
 };

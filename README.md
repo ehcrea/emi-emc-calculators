@@ -12,6 +12,7 @@ The models follow *EMC for Product Designers*, 4th edition (Tim Williams, Newnes
 |---|---|---|
 | Units, fields and lines | D.1–D.3, 10.1.4, 6.5 | dBµV, dBm, V and W in any impedance; V/m, dBµV/m, A/m, T and W/m²; wavelength, near/far boundary λ/2π, Rayleigh distance; wave impedance against distance; VSWR, return loss and mismatch uncertainty |
 | Emission limits | 4.8, 6.4 | CISPR 32 / EN 55032 and FCC Part 15, Class A and B: radiated limits at any measuring distance (1/d), above 1 GHz average and peak; conducted QP and average limits on the mains port |
+| Military limits: MIL-STD-461H | standard 5.5, 5.12, 5.18, 5.21 | RE102 and CE102 emission limits and RS103 and CS114 test levels for 13 platforms and three services, next to CISPR 32; margin of your equipment, and the shielding and cable filtering the test levels ask for |
 | Clock and switching spectrum | 12.1.1, D.7 | exact harmonics of a trapezoid with any duty cycle and unequal edges, the 20/40 dB-per-decade envelope, comparison with another edge time, critical line length |
 | Radiated emission estimate | 10.2.1, 12.1.2 | differential mode from a PCB loop and common mode from ground noise onto a cable, harmonic by harmonic against the limit; shielding and cable attenuation needed |
 | Layout budget | 12.1.2, Tables 12.1–12.2 | the largest loop area and the longest ground track a logic family may have at a given clock; all families at 4/10/30/100 MHz |
@@ -66,6 +67,7 @@ Examples of what is checked:
 - Limits of CISPR 32 and FCC 15 at 3 and 10 m, the step rule and the conducted slope; LC filter design meets the required attenuation; a filter rated in 50 Ω gives its rating in 50 Ω.
 - Every "predict, then check" experiment and every step of the worked example is run, and the change its answer states is checked.
 - The checklist points to existing calculators and readouts, survives a design file, and rejects invalid data; a share link leaves it alone.
+- MIL-STD-461H: corner values of Figures RE102-1 to -4, CE102-1 and CS114-1, and the entries of Tables II, VI and XI; the mains filter against CE102.
 - Every module runs with its defaults, presets and options without non-finite results; design files and share links round-trip; every interface string is translated in each language with the same HTML tags and placeholders.
 
 ## Files

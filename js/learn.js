@@ -7,7 +7,7 @@
     { id: 'pcb', name: 'PCB layout', lead: 'Loops, tracks and capacitors: the cheapest place to solve a problem.', ids: ['budget', 'pcb', 'decouple', 'coupling'] },
     { id: 'filt', name: 'Filters and mains', lead: 'Keep noise off the cables, and stay within the rules of the mains port.', ids: ['filter', 'ferrite', 'mainsfilter', 'mains', 'harmonics'] },
     { id: 'imm', name: 'Shielding and immunity', lead: 'Keep fields in or out, and survive discharges and surges.', ids: ['shield', 'vent', 'fieldline', 'transient', 'suppressor'] },
-    { id: 'test', name: 'Limits and measurement', lead: 'What the standards ask, and what a test receiver really shows.', ids: ['units', 'limits', 'chain', 'scan', 'sampling'] },
+    { id: 'test', name: 'Limits and measurement', lead: 'What the standards ask, and what a test receiver really shows.', ids: ['units', 'limits', 'mil', 'chain', 'scan', 'sampling'] },
   ];
   TK.groupOf = (id) => TK.groups.find((g) => g.ids.includes(id));
 
@@ -64,8 +64,11 @@
       { q: 'The same 2 kV surge arrives through 12 Ω instead of 2 Ω. How much energy must the varistor absorb?', set: { Zs: 12 }, ro: 'Energy absorbed', x: 0.167, a: 'About one sixth: the current is that much smaller, while the clamping voltage changes little.' }] },
     units: { idea: 'The boundary between near and far field moves with frequency: half the wavelength, half the distance.', next: ['limits', 'fields', 'chain'], tries: [
       { q: 'Go from 100 MHz to 200 MHz. Where does the far field begin now?', set: { f: 200 }, ro: 'Near/far boundary', x: 0.5, a: 'At half the distance, 24 cm.' }] },
-    limits: { idea: 'A limit means nothing without its distance, its detector and its bandwidth.', next: ['chain', 'scan', 'emission'], tries: [
+    limits: { idea: 'A limit means nothing without its distance, its detector and its bandwidth.', next: ['chain', 'mil', 'emission'], tries: [
       { q: 'Measure at 3 m instead of 10 m. How much does the Class B limit change?', set: { d: 3 }, ro: 'Class B radiated', d: 10.5, a: 'It rises by 10.5 dB, since the field falls as 1/distance: 20·log(10/3).' }] },
+    mil: { idea: 'The same equipment can meet the limit on one platform and miss it by 20 dB on another, so settle the platform first.', next: ['shield', 'mainsfilter', 'fieldline'], tries: [
+      { q: 'The unit moves from an Army vehicle to an Air Force ground site. How much does the RE102 limit change?', set: { svc: 'af' }, ro: 'RE102 limit', d: 20, a: 'It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is far lower.' },
+      { q: 'Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circuit need?', set: { plat: 'helx' }, ro: 'Shielding needed', d: 12, a: '12 dB more: the field is four times higher than the 50 V/m for ground equipment.' }] },
     chain: { idea: 'You can only prove compliance if the noise floor of the whole chain is well below the limit.', next: ['scan', 'limits', 'sampling'], tries: [
       { q: 'Add a 20 dB preamplifier at the antenna. How far does the noise floor of the system drop?', set: { G: 20 }, ro: 'System noise floor', d: -18.6, a: 'Almost 19 dB. The first amplifier sets the noise of the chain, so it belongs before the cable loss. The field now reads 20 dB lower, because the reading was kept and the gain is subtracted.' }] },
     scan: { idea: 'A quasi-peak scan is slow because the detector needs time at every step, so scan with peak first.', next: ['chain', 'limits', 'waveform'], tries: [
@@ -137,6 +140,7 @@
     transient: ln('M12 62H150', 'ad') + ln('M12 60H26L32 8L42 38C50 30 60 30 70 42S110 58 150 60', 'aa m-draw') + ln('M112 6L102 24H112L104 42', 'ao m-y'),
     suppressor: ln('M12 60C20 60 22 8 34 8S70 48 150 58', 'ad') + ln('M12 60C16 60 18 36 24 36H56C80 40 110 56 150 60', 'aa m-draw') + ln('M12 26H150', 'ao'),
     units: ln('M14 58H146') + [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => ln(`M${20 + i * 12} 58V${i % 5 ? 50 : 42}`)).join('') + `<g class="m-xr">${ln('M92 38V20m-5 12l5 6l5 -6', 'ao')}</g>` + `<text x="24" y="30" style="font:600 18px system-ui;fill:var(--s1)">dBµV</text>`,
+    mil: ln('M12 62H150M12 62V8') + ln('M12 20L52 44H92L148 12', 'ao m-dr') + bars([10, 14, 8, 12, 9, 16, 12, 20, 14], 20, 14, 5, 'afa'),
     limits: ln('M12 62H150M12 62V8') + ln('M12 40H84V26H148', 'ao') + bars([12, 18, 9, 22, 14, 30, 16, 26, 11], 20, 14, 5, 'afa'),
     chain: ln('M22 60V22M12 22H32M15 14H29M18 30H26') + ln('M22 44H54M82 44H104', 'ai') + ln('M54 32V56L82 44Z', 'ab') + box(104, 26, 44, 36) + ln('M110 52L118 50L124 34L130 50L142 52', 'aa m-draw'),
     scan: ln('M12 62H150') + bars([10, 34, 14, 24, 42, 12, 20, 9], 18, 16, 6, 'afa') + `<g class="m-x">${ln('M74 8V62', 'ao')}${box(66, 4, 16, 8, 'ah', 2)}</g>`,

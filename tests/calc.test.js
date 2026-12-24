@@ -132,6 +132,47 @@ test('Limits: CISPR 32 and FCC 15 values, the 1/d conversion and the lower limit
   close(dB(ro['Distance correction']), 10.46, 0.05, 'distance correction');
 });
 
+/* ---------------- MIL-STD-461H ---------------- */
+test('MIL-STD-461H emissions: corner values of Figures RE102-1 to RE102-4 and CE102-1, straight lines in log f between them', () => {
+  const re = (p, s, f) => E.logLine(E.milRE(p, s), f);
+  // [platform, service, frequency, dBµV/m]
+  for (const [p, s, f, x] of [['sha', 'n', 10e3, 70], ['sha', 'n', 100e6, 36], ['sha', 'n', 18e9, 82], ['shb', 'n', 10e3, 90], ['shn', 'a', 100e6, 56], ['shb', 'n', 18e9, 102],
+    ['subi', 'n', 10e3, 88], ['subi', 'n', 10e6, 50], ['subi', 'n', 18e9, 95], ['subx', 'n', 10e3, 60], ['subx', 'n', 2e6, 24], ['subx', 'n', 18e9, 69],
+    ['fwx', 'a', 2e6, 24], ['fwx', 'n', 18e9, 69], ['fws', 'n', 50e6, 34], ['fws', 'af', 18e9, 79], ['fwl', 'af', 100e6, 44], ['fwl', 'a', 18e9, 89], ['helx', 'a', 10e3, 60], ['spc', 'af', 10e3, 60],
+    ['gndm', 'a', 2e6, 24], ['gndm', 'n', 100e6, 24], ['gndm', 'af', 100e6, 44], ['gndf', 'n', 100e6, 44], ['gndf', 'a', 100e6, 24], ['gndf', 'af', 18e9, 89]]) close(re(p, s, f), x, 1e-9, `${p} ${s} ${f}`);
+  close(re('fwx', 'a', 1e9), 44, 0.2, 'about 20 dB per decade above 100 MHz');
+  assert.equal(re('gndm', 'a', 1e6), null, 'ground equipment starts at 2 MHz'); assert.equal(re('helx', 'af', 1e6), null, 'Air Force aircraft start at 2 MHz'); assert.equal(re('fwx', 'a', 19e9), null);
+  for (const [u, r] of [[28, 0], [115, 6], [220, 9], [270, 10], [440, 12]]) {
+    close(E.condLimit('ce' + u, 10e3), 94 + r, 1e-9); close(E.condLimit('ce' + u, 500e3), 60 + r, 1e-9); close(E.condLimit('ce' + u, 10e6), 60 + r, 1e-9);
+  }
+  close(E.condLimit('ce28', 100e3), 74, 0.05, 'the figure passes 74 dBµV at 100 kHz');
+  assert.equal(E.condLimit('ce28', 11e6), null); assert.equal(E.condLimit('ce28', 9e3), null);
+  assert.deepEqual([500, 5e3, 100e3, 1e6, 100e6, 2e9].map(E.milRBW), [10, 100, 1e3, 10e3, 100e3, 1e6], 'bandwidths of Table II');
+});
+test('MIL-STD-461H test levels: RS103 of Table XI, CS114 curves of Figure CS114-1 chosen by Table VI, higher level at a boundary', () => {
+  const rs = (p, s) => [10e6, 100e6, 5e9, 30e9].map((f) => E.milRS(p, s, f)).join(' ');
+  for (const [p, s, x] of [['fwx', 'af', '200 200 200 200'], ['fwl', 'a', '200 200 200 200'], ['fws', 'n', '200 200 200 60'], ['heli', 'af', '20 20 60 60'], ['sha', 'n', '200 200 200 200'], ['subx', 'n', '200 200 200 200'],
+    ['shb', 'n', '10 10 10 10'], ['shn', 'n', '50 10 10 10'], ['subi', 'n', '5 10 10 10'], ['gndm', 'a', '50 50 50 50'], ['gndf', 'n', '10 10 50 50'], ['gndm', 'af', '10 10 50 50'], ['spc', 'n', '20 20 20 20']]) assert.equal(rs(p, s), x, `${p} ${s}`);
+  assert.equal(E.milRS('subi', 'n', 30e6), 10); assert.equal(E.milRS('gndm', 'a', 1e6), null);
+  // flat part and end points of the five curves
+  [[37, 77, 69], [43, 83, 75], [49, 89, 81], [57, 97, 89], [69, 109, 101]].forEach(([a, b, c], i) => { const L = E.csLine(i + 1); close(E.logLine(L, 10e3), a, 1e-9); close(E.logLine(L, 5e6), b, 1e-9); close(E.logLine(L, 200e6), c, 1e-9); });
+  const cs = (p, s) => (E.milPlat(p).cs[s] || ['none']).join(' ');
+  for (const [p, s, x] of [['fwx', 'a', '5 5 5'], ['fwl', 'a', '5 5 5'], ['fwl', 'n', '3 5 5'], ['fwl', 'af', '3 3 3'], ['sha', 'a', '2 5 5'], ['subx', 'n', '2 5 5'], ['shb', 'n', '2 2 2'], ['shn', 'n', '2 4 2'], ['subi', 'n', '1 1 2'],
+    ['gndm', 'a', '3 4 4'], ['gndf', 'n', '2 2 2'], ['gndf', 'af', '2 2 2'], ['spc', 'a', '3 3 3'], ['shb', 'af', 'none']]) assert.equal(cs(p, s), x, `${p} ${s}`);
+  assert.equal(E.milCSpower('shb', 'a'), 77); assert.equal(E.milCSpower('subi', 'n'), 77); assert.equal(E.milCSpower('subi', 'a'), null); assert.equal(E.milCSpower('gndm', 'n'), null);
+  const { ro } = h.run('mil', 0);
+  close(dB(ro['Margin of your equipment']), 4, 0.01); close(dB(ro['Shielding needed']), 20 * Math.log10(50 / 3), 0.05);
+  close(dB(ro['Cable filtering needed']), 97 - (8 * Math.log(100 / 30)) / Math.log(200 / 30) - 60, 0.05);
+  for (const p of E.MIL) for (const svc of ['a', 'n', 'af']) for (const f of [0.004, 0.01, 2, 30, 1000, 18000, 40000]) for (const x of Object.values(h.run('mil', null, { plat: p.id, svc, f }).ro)) assert.ok(!/NaN|undefined|Infinity|null/.test(x), `${p.id} ${svc} ${f}: ${x}`);
+});
+test('Mains filter against CE102: checked from the lowest noise frequency, and CISPR never below 150 kHz', () => {
+  const m = (o) => { const r = h.run('mainsfilter', null, o); return [dB(Object.values(r.ro)[0]), Object.values(r.sub)[0]]; };
+  assert.ok(Object.keys(h.run('mainsfilter', null, { lim: 'ce28' }).ro)[0].includes('CE102'));
+  close(m({ lim: 'ce115' })[0] - m({ lim: 'ce28' })[0], 6, 0.02, '115 V has 6 dB more');
+  assert.equal(m({ fs: 20 })[0], m({ fs: 150 })[0], 'CISPR starts at 150 kHz');
+  assert.ok(m({ lim: 'ce28', fs: 20 })[0] < m({ lim: 'ce28', fs: 150 })[0] - 10, 'a lower switching frequency is harder to filter');
+});
+
 /* ---------------- units ---------------- */
 test('Units: 0 dBm = 107 dBµV in 50 Ω, E = H + 51.5 dB, near/far boundary λ/2π, mismatch uncertainty', () => {
   close(E.dBm2dBuV(0, 50), 107, 0.02, '0 dBm');

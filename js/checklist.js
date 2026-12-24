@@ -42,7 +42,7 @@
       { id: 'g4', t: 'Make earth straps short and wide', w: 'At high frequency their inductance counts, not their resistance.', c: 'pcb', ro: 'Track inductance' },
       { id: 'g5', t: 'Make metal contacts that stay good', w: 'Keep paint off the contact surfaces, give them a conductive finish, and pair metals that do not corrode each other.', need: 'metal' }] },
     { id: 'filter', name: 'Filters and protection', ref: 'App. A, 13.2', items: [
-      { id: 'f1', t: 'Plan a mains filter for this product', w: 'Assume that you need one, and design it for the impedances of your equipment, not for 50 Ω.', need: 'mains', c: 'mainsfilter', ro: 'Worst margin to the average limit' },
+      { id: 'f1', t: 'Plan a mains filter for this product', w: 'Assume that you need one, and design it for the impedances of your equipment, not for 50 Ω.', need: 'mains', c: 'mainsfilter', ro: 'Worst margin to the average limit', ro2: 'Worst margin to the CE102 limit' },
       { id: 'f2', t: 'Check the earth leakage of the Y capacitors', w: 'Larger capacitors filter better, but safety limits the current through them.', need: 'mains', c: 'mains', ro: 'Earth leakage current' },
       { id: 'f3', t: 'Check the harmonic currents of the mains input', w: 'A rectifier without correction can exceed the limits of EN 61000-3-2.', need: 'mains', c: 'harmonics', ro: 'Worst harmonic against its limit' },
       { id: 'f4', t: 'Filter every input and output line', w: 'Use capacitors to the interface ground, common mode chokes, or both.', need: 'cable', c: 'filter', ro: 'Attenuation at the requirement' },
@@ -98,14 +98,15 @@
     const key = JSON.stringify(v);
     if (!runs[x.c] || runs[x.c].key !== key) runs[x.c] = { key, r: TK.capOf(x.c, v) };
     const r = runs[x.c].r;
-    return r.ro[x.ro] ? { value: r.ro[x.ro], warn: !!r.warn[x.ro] } : null;
+    const k = [x.ro, x.ro2].find((n) => n && r.ro[n]); // ro2: the same result under its name for another limit
+    return k ? { label: k, value: r.ro[k], warn: !!r.warn[k] } : null;
   };
 
   /* ---------- page ---------- */
   C.count = (p) => TK.td(`${p.done} of ${p.all} done`);
   const STATES = [['', 'Open'], ['done', 'Done'], ['na', 'Not needed']];
   const bar = (p) => `<span class="ck-bar" aria-hidden="true"><i style="width:${p.all ? (100 * p.done) / p.all : 100}%"></i></span>`;
-  C.resHTML = (x, r) => (r ? `${TK.t('Your result')}: ${TK.td(x.ro)} <strong>${r.value}</strong>` : '');
+  C.resHTML = (x, r) => (r ? `${TK.t('Your result')}: ${TK.td(r.label || x.ro)} <strong>${r.value}</strong>` : '');
   C.itemHTML = (x, s) => {
     const { t, esc } = TK, st = s.st[x.id] || '', n = s.note[x.id] || '', m = x.c && TK.byId[x.c];
     return `<li class="ck-i${st ? ' ck-' + st : ''}" id="ck-${x.id}" data-i="${x.id}"><div class="ck-tx"><b>${t(x.t)}</b><p>${t(x.w)}</p>

@@ -279,7 +279,6 @@ TK_I18N.tr = {
   "195ydw1": "Kaynaklar", // Sources
   "oc7qxc": "CISPR 32:2015+A1:2019 / EN 55032:2015+A11:2020, Ek A: 30 MHz–6 GHz ışınım sınırları, AC şebeke girişindeki iletim sınırları.", // CISPR 32:2015+A1:2019 / EN 55032:2015+A11:2020, Annex A: radiated limits 30 MHz–6 GHz, conducted limits on the AC mains port.
   "shs6e7": "FCC 47 CFR Part 15: §15.109 ışınım, §15.107 iletim, §15.35 1 GHz üzerinde ortalama sınırının 20 dB üzerinde tepe sınırı.", // FCC 47 CFR Part 15: §15.109 radiated, §15.107 conducted, §15.35 peak limit 20 dB above the average limit above 1 GHz.
-  "aw9upw": "Diğer cihazların ürün standartlarının (CISPR 11, CISPR 14-1, CISPR 25, MIL-STD-461) kendi sınırları vardır. Ürününüz için geçerli baskıyı kontrol edin.", // Product standards for other equipment (CISPR 11, CISPR 14-1, CISPR 25, MIL-STD-461) have their own limits. Check the edition that applies to your product.
   "6caj0": "Kitap: 4.8 (RF emisyon sınırları), 6.4 (test yöntemleri), 6.4.3 (1 GHz üzeri testler).", // Book: 4.8 (RF emissions limits), 6.4 (test methods), 6.4.3 (tests above 1 GHz).
   "1iurf27": "#'de ışınım sınırı [dBµV/m]", // Radiated limit at # [dBµV/m]
   "yq720e": "İletim, şebeke girişi (CISPR # ve FCC #)", // Conducted, mains port (CISPR # and FCC #)
@@ -585,8 +584,6 @@ TK_I18N.tr = {
   "2ap0kw": "Daha fazla mühendislik aracı", // More engineering tools
   "dpmjo6": "MIT Lisansı", // MIT License
   "pzb6pw": "Sürüm 1.3 · E. Tozlu", // Version 1.3 · by E. Tozlu
-  "lkxryo": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, karışma, LC filtreler, ferritler, ekranlama, kasa rezonanslarıyla havalandırma ızgaraları, yakın ve uzak alanlar, alandan kabloya kuplaj, ölçülen bir dalga biçiminin spektrumu, şebeke filtreleri, geçici olay bastırıcıları, şebeke harmonikleri, şebeke kaçak akımı ve kırpışma, ESD, burst ve surge darbeleri, ölçüm zinciri, alıcı tarama süresi ve üretim için 80/80 kuralı. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, near and far fields, field-to-cable coupling, the spectrum of a measured waveform, mains filters, transient suppressors, mains harmonics, mains leakage and flicker, ESD, burst and surge pulses, the measurement chain, receiver scan time and the 80/80 production rule. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.
-  "n6jtdk": "Modeller EMC tasarımı üzerine açık literatürü, esas olarak Tim Williams'ın <i>EMC for Product Designers</i> kitabının 4. baskısını (Newnes/Elsevier, 2007) izler. Bölüm numaraları bu kitaba atıfta bulunur. Sınır çizgileri CISPR 32 / EN 55032 ve FCC Part 15'in güncel baskılarından alınmıştır. Şekiller yeniden çizilmiş ve metin yeniden ifade edilmiştir. Yazar, yayıncı veya standart kuruluşlarıyla bağlantılı değildir ve onlar tarafından onaylanmamıştır.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032 and FCC Part 15. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.
   "vtlv41": "E. Tozlu tarafından yapılmıştır. Daha fazla mühendislik aracı: <a href=\"https://tools.ehcrea.com\" target=\"_blank\" rel=\"noopener\">tools.ehcrea.com</a> ve <a href=\"https://ehcrea.com\" target=\"_blank\" rel=\"noopener\">ehcrea.com</a>.", // Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.
   "1dbvl7a": "<a href=\"https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">MIT Lisansı</a> altında açık kaynak; kaynak kodu <a href=\"https://github.com/ehcrea/emi-emc-calculators\" target=\"_blank\" rel=\"noopener\">GitHub</a> üzerinde.", // Open source under the <a href="https://github.com/ehcrea/emi-emc-calculators/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>; the source code is on <a href="https://github.com/ehcrea/emi-emc-calculators" target="_blank" rel="noopener">GitHub</a>.
   "hpuf1r": "<strong>İşinize yaradı mı?</strong> Bu araç herkes için ücretsizdir ve onu boş zamanlarımda geliştiriyorum. Gelişimini Patreon'da destekleyebilirsiniz.", // <strong>Finding it useful?</strong> The tool is free for everyone and I build it in my spare time. You can support its development on Patreon.
@@ -1217,7 +1214,6 @@ TK_I18N.tr = {
   "1mv5xuu": "1 MHz üzerindeki filtre başarımı çoğunlukla yerleşimdir: filtreyi kablonun girdiği yere monte edin, kutusunu şasiye bağlayın ve giriş ile çıkış kablolarını ayrı tutun.", // Filter performance above 1 MHz is mostly layout: mount the filter where the cable enters, bond its case to the chassis, and keep the input and output wiring apart.
   "8n98gu": "F frekansında gereken A zayıflatmasından köşe frekansını tasarlamak için ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (Ek D.6.1); filtre sayfası bunu bir LC için yapar.", // To design the corner frequency from a required attenuation A at frequency F, ω<sub>n</sub> = 2πF / 10<sup>A/40</sup> (App. D.6.1); the filter page does this for an LC.
   "12n2rl7": "Model doğrusaldır: gerçek bir bobinin çekirdeği dengesiz bir sargıdan geçen DC veya şebeke akımıyla ve sıcaklıkla endüktans kaybeder. LISN kolları ideal 50 Ω // 50 µH kabul edilir; cihaz empedansları sabit değerlerdir ve gerçekte yük ve frekansla değişir.", // The model is linear: the core of a real choke loses inductance with DC or mains current through an unbalanced winding, and with temperature. The LISN arms are taken as ideal 50 Ω // 50 µH; the equipment impedances are fixed values, and in reality vary with load and frequency.
-  "5wjqfz": "Kitap: 13.2.3.2 (tipik şebeke filtresi, Şekil 13.25, Şekil 13.26), 13.2.3.4 (empedansa karşı araya girme kaybı, Şekil 13.27), Ek D.6 (filtreler). LISN: CISPR 16-1-2.", // Book: 13.2.3.2 (typical mains filter, Fig. 13.25, Fig. 13.26), 13.2.3.4 (insertion loss against impedance, Fig. 13.27), App. D.6 (filters). LISN: CISPR 16-1-2.
   "1qnlwry": "Şebeke filtresi: hat boyunca X kondansatörleri, bir ortak mod bobini ve toprağa Y kondansatörleri", // Mains filter: X capacitors across the line, a common-mode choke, and Y capacitors to earth
   "vo1282": "LISN tarafı", // LISN side
   "xf0uxa": "Cihaz tarafı", // Equipment side
@@ -1850,5 +1846,112 @@ TK_I18N.tr = {
   "1qcg6mb": "Yalnızca açık maddeleri göster", // Show open points only
   "17mub94": "İşaretleriniz ve notlarınız bu tarayıcıda kalır ve tasarım dosyasına kaydedilir. Maddeler <i>EMC for Product Designers</i> kitabının Ek A ve 11.2.4 bölümünden kendi sözcüklerimizle aktarılmış, birkaç iyi uygulama maddesi eklenmiştir. Tamamlanan bir liste uygunluk testinin yerini tutmaz.", // Your marks and notes stay in this browser and are saved in the design file. The points are
   "1s16lak": "İlk plandan seri üretime: neye karar verilecek, ne denetlenecek ve hangi hesaplayıcı yardımcı olur.", // From the first plan to series production: what to decide, what to check, and which calcula
-  "9js9y2": "Sürüm 1.5 · E. Tozlu", // Version 1.5 · by E. Tozlu
+  // v1.6
+  "eeikfo": "Diğer cihazların ürün standartlarının (CISPR 11, CISPR 14-1, CISPR 25) kendi sınırları vardır. MIL-STD-461H askeri sınırlarının kendi sayfası vardır. Ürününüz için geçerli baskıyı kontrol edin.", // Product standards for other equipment (CISPR 11, CISPR 14-1, CISPR 25) have their own limi
+  "1nj4uof": "En düşük gürültü frekansı", // Lowest noise frequency
+  "7jo24i": "Genellikle anahtarlama frekansı. Pay buradan yukarısı için denetlenir; CISPR sınırları 150 kHz'de, CE102 10 kHz'de başlar.", // Usually the switching frequency. The margin is checked from here up; CISPR limits start at
+  "p88izp": "MIL-STD-461H CE102, 28 V besleme", // MIL-STD-461H CE102, 28 V supply
+  "18c84s0": "MIL-STD-461H CE102, 115 V besleme", // MIL-STD-461H CE102, 115 V supply
+  "qnc75f": "MIL-STD-461H CE102, 220 V besleme", // MIL-STD-461H CE102, 220 V supply
+  "f23h8o": "MIL-STD-461H CE102, 270 V besleme", // MIL-STD-461H CE102, 270 V supply
+  "17er09j": "MIL-STD-461H CE102, 440 V besleme", // MIL-STD-461H CE102, 440 V supply
+  "kj7jep": "28 V askeri besleme, 100 kHz, CE102'ye göre", // 28 V military supply, 100 kHz, against CE102
+  "k9ncj9": "Kitap: 13.2.3.2 (tipik şebeke filtresi, Şekil 13.25, Şekil 13.26), 13.2.3.4 (empedansa karşı araya girme kaybı, Şekil 13.27), Ek D.6 (filtreler). LISN: CISPR 16-1-2. CE102: MIL-STD-461H, Şekil CE102-1.", // Book: 13.2.3.2 (typical mains filter, Fig. 13.25, Fig. 13.26), 13.2.3.4 (insertion loss ag
+  "7iy4yt": "CE# sınırı", // CE# limit
+  "cte07u": "CE# sınırına en kötü pay", // Worst margin to the CE# limit
+  "10y56f6": "Askeri sınırlar: MIL-STD-461H", // Military limits: MIL-STD-461H
+  "1d4blzv": "MIL-STD-461H", // MIL-STD-461H
+  "lfit8y": "MIL-STD-461H'nin uçak, gemi, denizaltı, kara ve uzay donanımı için RE102 ve CE102 emisyon sınırları ile RS103 ve CS114 test seviyeleri ve bunların gerektirdiği ekranlama ve filtreleme.", // Emission limits RE102 and CE102 and test levels RS103 and CS114 of MIL-STD-461H for aircra
+  "kbj6nl": "Askeri donanım 1 m'de, tepe dedektörüyle ve yakındaki radyo vericilerine karşı test edilir. Platformu seçin; bunun ne kadar sıkı olduğunu ve devrenizin ne kadar ekranlama gerektirdiğini görün.", // Military equipment is tested at 1 m, with a peak detector, and against radio transmitters 
+  "ye3aoi": "Platform", // Platform
+  "1vvgpzw": "Kullanıldığı yer", // Where it is used
+  "ri64k4": "Sabit kanatlı uçak, dışarıda", // Fixed-wing aircraft, external
+  "1364aaq": "Sabit kanatlı uçak, içeride, 25 m veya daha uzun", // Fixed-wing aircraft, internal, 25 m or longer
+  "co5ro0": "Sabit kanatlı uçak, içeride, 25 m'den kısa", // Fixed-wing aircraft, internal, shorter than 25 m
+  "tqtuz": "Helikopter, dışarıda", // Helicopter, external
+  "1p8a345": "Helikopter, içeride", // Helicopter, internal
+  "ssn6uk": "Gemi, güverte üstü veya güverte altında açıkta", // Ship, above deck or exposed below deck
+  "15aqerk": "Metal gemi, güverte altı", // Metal ship, below deck
+  "lnjl3m": "Metal olmayan gemi, güverte altı", // Non-metallic ship, below deck
+  "1g4ijdj": "Denizaltı, basınç gövdesinin dışında", // Submarine, outside the pressure hull
+  "1vg9hkq": "Denizaltı, basınç gövdesinin içinde", // Submarine, inside the pressure hull
+  "r54v5g": "Kara, hareketli", // Ground, mobile
+  "j5fr4c": "Kara, sabit", // Ground, fixed
+  "1hrh82t": "Uzay", // Space
+  "1eklb0k": "Kuvvet", // Service
+  "afx16s": "Kara Kuvvetleri", // Army
+  "9w638x": "Deniz Kuvvetleri", // Navy
+  "1b3cx78": "Hava Kuvvetleri", // Air Force
+  "lg83d4": "Besleme gerilimi", // Supply voltage
+  "1nnrmap": "İki satır arasındaki bir gerilim için düşük olan satır güvenli seçimdir.", // For a voltage between two rows, the lower row is the safe choice.
+  "4yup1y": "Cihazınız", // Your equipment
+  "1r04nux": "1 m'deki alanı, tepe", // Its field at 1 m, peak
+  "14jl3uc": "Devrenin ekransız dayandığı alan", // Field the circuit withstands without a shield
+  "1ii1cwf": "Devrenin filtresiz dayandığı kablo akımı", // Cable current the circuit withstands without a filter
+  "1rxpmcg": "Kara Kuvvetleri aracı, 28 V", // Army vehicle, 28 V
+  "4mj9i3": "Helikopter, dış donanım", // Helicopter, external equipment
+  "12v2ye0": "Büyük nakliye uçağı, içeride, Hava Kuvvetleri", // Large transport aircraft, inside, Air Force
+  "dhay3a": "Metal gemi, güverte altı, 440 V", // Metal ship, below deck, 440 V
+  "8ed11t": "Uzay aracı birimi, 28 V", // Spacecraft unit, 28 V
+  "80t7m0": "Tasarımı belirleyen dört gereksinim", // Four requirements that shape the design
+  "12eyreu": "<b>RE102</b>, cihazın ve kablolarının yaydığı elektrik alanını sınırlar. Anten 1 m uzaktadır, çünkü bir araçta veya uçakta radyo anteni de bu kadar yakın olabilir. Sınır platforma bağlıdır: antenlerin cihazı doğrudan gördüğü yerde en düşüktür.", // <b>RE102</b> limits the electric field the equipment and its cables radiate. The antenna s
+  "1ygw34y": "<b>CE102</b>, besleme hatlarındaki gürültü gerilimini 10 kHz ile 10 MHz arasında sınırlar; ölçüm 50 µH'lik bir LISN'de yapılır. Temel eğri 28 V içindir; daha yüksek besleme gerilimlerine 6 ile 12 dB fazlası tanınır. Standardın gerekçesine göre x dBµV taşıyan bir besleme hattı, 10 MHz'e kadar çubuk antende yaklaşık x − 40 dBµV/m üretir; bu yüzden zayıf bir filtre RE102'yi de aşırabilir.", // <b>CE102</b> limits the noise voltage on the power leads from 10 kHz to 10 MHz, measured a
+  "1w5a6td": "<b>RS103</b> cihazın dayanması gereken alandır, <b>CS114</b> ise kablolarına enjekte edilen radyo frekansı akımıdır. İkisi de 1 kHz'de, %50 görev oranıyla darbe modülasyonludur.", // <b>RS103</b> is the field the equipment must withstand, <b>CS114</b> the radio-frequency c
+  "xa5wo3": "Gösterilen ekranlama ve filtreleme, test seviyesi ile devrenizin dayandığı değer arasındaki yalın orandır. Toleranslar için bir pay ekleyin. CS114 düzeneğinde kalibre edilen akım, kablonuzdaki akımla tam aynı değildir.", // The shielding and filtering shown are the plain ratio between the test level and what your
+  "c20k5y": "CISPR ile karşılaştırma", // Comparing with CISPR
+  "164vauj": "Kesikli CISPR 32 çizgisi 1/d kuralıyla 1 m'ye çevrilmiştir. Bu yalnızca kaba bir karşılaştırmadır: dedektörler ve bant genişlikleri farklıdır ve 1 m'de anten düşük frekanslarda yakın alandadır. Aynı nedenle uzak alana dayalı bir emisyon tahmini RE102 ile doğrudan karşılaştırılmamalıdır.", // The dashed CISPR 32 line is converted to 1 m with the 1/d rule. That is only a rough compa
+  "1rpl4y9": "Sayıların kaynağı", // Where the numbers come from
+  "1tz3b3f": "RE102: Şekil RE102-1 ile RE102-4 arası. Denizaltı eğrisinin 0,8 MHz yakınındaki köşesi şekilden okunmuştur.", // RE102: Figures RE102-1 to RE102-4. The corner of the submarine curve near 0.8 MHz is read 
+  "mbd0hr": "CE102: Şekil CE102-1.", // CE102: Figure CE102-1.
+  "m9krg7": "RS103: Tablo XI. CS114: Tablo VI ve Şekil CS114-1.", // RS103: Table XI. CS114: Table VI and Figure CS114-1.
+  "1lsfdm5": "Alıcı bant genişliği: Tablo II.", // Receiver bandwidth: Table II.
+  "pltxnw": "Hangi gereksinimlerin geçerli olduğuna sözleşme karar verir ve sınırları değiştirebilir. Bu sayfa 19 gereksinimin 4'ünü kapsar. Denizaltının üst yapısındaki ve uçak gemisinin hangar güvertesindeki donanım için, standardın tablolarının altında verilen ayrı kurallar vardır.", // The contract decides which requirements apply and may change the limits. This page covers 
+  "dwpvm3": "Kaynak: MIL-STD-461H, 17 Nisan 2026, bölüm 4.3.10, 5.5, 5.12, 5.18, 5.21 ve Ek A.", // Source: MIL-STD-461H, 17 April 2026, sections 4.3.10, 5.5, 5.12, 5.18, 5.21 and Appendix A
+  "6jakvx": "RE#: ışınım emisyonları", // RE#: radiated emissions
+  "spvgqo": "# uzaklıktaki alan [dBµV/m]", // Field at # [dBµV/m]
+  "lbsr9y": "RE# sınırı", // RE# limit
+  "c7wyt5": "CISPR # Sınıf B, # uzaklıkta", // CISPR # Class B at #
+  "aloawr": "Sizinki", // Yours
+  "1h3lj3i": "CE#: besleme hatlarındaki gürültü", // CE#: noise on the power leads
+  "7bn7ug": "LISN'deki gerilim [dBµV]", // Voltage at the LISN [dBµV]
+  "p18188": "CISPR # Sınıf B, yarı tepe", // CISPR # Class B, quasi-peak
+  "1nes5tk": "RS#: dayanılması gereken alan", // RS#: field to withstand
+  "bgwaik": "Alan şiddeti [V/m]", // Field strength [V/m]
+  "1u19ya9": "RS# seviyesi", // RS# level
+  "u92bx7": "Ekransız devreniz", // Your circuit without a shield
+  "hxemw1": "CS#: kablolara enjekte edilen akım", // CS#: current injected into cables
+  "112baza": "Akım [dBµA]", // Current [dBµA]
+  "x61sqe": "CS# seviyesi", // CS# level
+  "1i0w1bk": "Filtresiz devreniz", // Your circuit without a filter
+  "131xnm0": "Gereksinim", // Requirement
+  "17uumi7": "# için seviye", // Level at #
+  "7ni5db": "RE#, ışınım emisyonları", // RE#, radiated emissions
+  "ljcjrn": "CE#, iletim emisyonları", // CE#, conducted emissions
+  "qq7jiu": "RS#, alana karşı bağışıklık", // RS#, radiated susceptibility
+  "fkymx8": "CS#, kabloya enjeksiyon", // CS#, cable injection
+  "1l84irv": "RS#, # üzerinde, Hava Kuvvetleri için ayrıca # altında isteğe bağlıdır: orada yalnızca sözleşme isterse geçerlidir.", // RS# is optional above #, and for the Air Force also below #: it applies there only if the 
+  "1oze7n1": "# uzaklıkta, #, tepe", // at #, #, peak
+  "yqpjdj": "Cihazınızın payı", // Margin of your equipment
+  "ui0ws4": "RE# sınırının altında", // below the RE# limit
+  "1o6orle": "RS#: #/m", // RS#: #/m
+  "ya9ek9": "Gereken kablo filtrelemesi", // Cable filtering needed
+  "1pj9vkr": "CS#: #", // CS#: #
+  "j9nzwx": "Alıcı bant genişliği", // Receiver bandwidth
+  "1uqla2c": "# dB bant genişliği, tepe dedektörü", // # dB bandwidth, peak detector
+  "pgpkm7": "CS#, #–# aralığını kapsar", // CS# covers #–#
+  "w9gh38": "Tüm besleme kablosu, ortak mod", // Whole power cable, common mode
+  "wnkh18": "RS#, # frekansında başlar", // RS# starts at #
+  "11lf2ri": "# besleme, tepe", // # supply, peak
+  "bfv5vk": "# ile # arasında geçerli", // applies from # to #
+  "1ux34ak": "RS#: #/m, burada isteğe bağlı", // RS#: #/m, optional here
+  "1wgwzzx": "RE# sınırının üzerinde", // over the RE# limit
+  "wfmxqm": "bu kuvvet ve platform için belirtilmemiş", // not specified for this service and platform
+  "1qkzx4h": "Aynı cihaz bir platformda sınırı karşılayıp başka birinde 20 dB aşabilir; bu yüzden önce platformu kesinleştirin.", // The same equipment can meet the limit on one platform and miss it by 20 dB on another, so 
+  "1liii2m": "Cihaz bir Kara Kuvvetleri aracından bir Hava Kuvvetleri kara tesisine taşınıyor. RE102 sınırı ne kadar değişir?", // The unit moves from an Army vehicle to an Air Force ground site. How much does the RE102 l
+  "1tz8unq": "20 dB yükselir. Kara Kuvvetleri donanımı kendi radyo antenlerinin yanında çalışır, bu yüzden sınırı çok daha düşüktür.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
+  "qnre0q": "Bunun yerine bir helikopterin dışına, 200 V/m alana takın. Devre ne kadar daha fazla ekranlama ister?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
+  "m4de5c": "12 dB daha fazla: alan, kara donanımı için geçerli 50 V/m'nin dört katıdır.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
+  "1pojd2z": "Sürüm 1.6 · E. Tozlu", // Version 1.6 · by E. Tozlu
+  "an6urq": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, sivil ve askeri emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, karışma, LC filtreler, ferritler, ekranlama, kasa rezonanslarıyla havalandırma ızgaraları, yakın ve uzak alanlar, alandan kabloya kuplaj, ölçülen bir dalga biçiminin spektrumu, şebeke filtreleri, geçici olay bastırıcıları, şebeke harmonikleri, şebeke kaçak akımı ve kırpışma, ESD, burst ve surge darbeleri, ölçüm zinciri, alıcı tarama süresi ve üretim için 80/80 kuralı. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
+  "8cu8ky": "Modeller EMC tasarımı üzerine açık literatürü, esas olarak Tim Williams'ın <i>EMC for Product Designers</i> kitabının 4. baskısını (Newnes/Elsevier, 2007) izler. Bölüm numaraları bu kitaba atıfta bulunur. Sınır çizgileri CISPR 32 / EN 55032, FCC Part 15 ve MIL-STD-461H'nin güncel baskılarından alınmıştır. Şekiller yeniden çizilmiş ve metin yeniden ifade edilmiştir. Yazar, yayıncı veya standart kuruluşlarıyla bağlantılı değildir ve onlar tarafından onaylanmamıştır.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
 };
