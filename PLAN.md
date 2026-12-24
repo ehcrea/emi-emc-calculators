@@ -104,8 +104,23 @@ Checks: eq. 10.7/10.8 by hand; Fig. 10.4 shape; 0.2·I/r; −15.6 dB and −2.5 
 ## Phase 3
 P2 (G4 and G6 moved to v1.1; the hole-array box model stays here): field equations (A7), field-to-line coupling (E6), DFT of a pasted waveform (B3), resonant cable (C5), mains filter DM/CM (F5), transient suppressors (F6), mains harmonics (H5), 80/80 rule (I4), noise floor and scan time (I2, I3).
 
-## Phase 4
-P3, the interactive design checklist (Appendix A), animations (a pulse becoming a spectrum, a wave hitting a shield, a cable resonating).
+## Phase 4: review for engagement and learning (v1.4, built 2026-12-24)
+Same pattern as Phase 10 of the Mechatronics Design Toolkit. Content lives in `js/learn.js`.
+
+| Finding | Improvement |
+|---|---|
+| Static plot on the overview page | live hero: edge-time slider, harmonics swept against the Class B limit |
+| 23 text-only cards in one flat grid | cards in five topics, each with a picture that moves on hover |
+| 23 tabs in one row, most off screen | "All calculators" menu by topic; the tabs show the current topic only |
+| No path between calculators | worked example in 7 steps (clock to production), "Continue with" cards, guided tour |
+| Explanations at the bottom, nothing to try | main idea in one sentence, "predict, then check" experiments; own inputs are kept |
+| No animations | pulse built from harmonics, wave on a shield, resonating cable, crosstalk, surge clamp, wave over a line |
+| Legends and marker labels covered curves and each other | legend above the plot, marker labels in rows |
+
+Also fixed: negative inductance on the PCB page for a wire closer to the plane than its radius (default height now 1.6 mm), readout values cut off, about 15 Turkish strings with their numbers in the wrong order.
+
+The tests run every experiment and check the change its answer names.
+Still open from the old Phase 4: the interactive design checklist (Appendix A).
 
 ## Phase 3 (v1.3, built 2026-12-14)
 

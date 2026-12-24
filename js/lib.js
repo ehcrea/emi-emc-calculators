@@ -165,7 +165,10 @@
     for (let v = Math.ceil(a / step) * step; v <= b + step * 1e-9; v += step) t.push(+v.toPrecision(12));
     return t;
   };
-  const fmtTick = (v, log) => {
+  /* digits after the point that the ticks of a linear axis need in exponent form, so that no two labels read the same */
+  const tickDigits = (t) => { for (let d = 0; d < 4; d++) if (t.every((v) => Math.abs(+v.toExponential(d) - v) <= 1e-6 * Math.abs(v))) return d; return 4; };
+  TK.tickLabels = (t, log) => { const d = log ? 0 : tickDigits(t); return t.map((v) => fmtTick(v, log, d)); };
+  const fmtTick = (v, log, d = 0) => {
     if (log) {
       const e = Math.round(Math.log10(v));
       if (Math.abs(v - Math.pow(10, e)) / v < 1e-6) {
@@ -175,7 +178,7 @@
       return '';
     }
     const a = Math.abs(v);
-    if (a !== 0 && (a >= 1e5 || a < 1e-3)) return v.toExponential(0).replace('e', 'e');
+    if (a !== 0 && (a >= 1e5 || a < 1e-3)) return v.toExponential(d);
     return String(+v.toPrecision(4));
   };
   TK.palette = ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)', 'var(--s5)', 'var(--s6)'];
@@ -249,11 +252,24 @@
   }
   function draw(host) {
     const cfg = host._cfg, svg = host.querySelector('svg');
-    const W = host.clientWidth, H = host.clientHeight;
+    const W = host.clientWidth; let H = host.clientHeight;
     if (!W || !H) return;
     const narrow = W < 440;
     const m = { l: narrow ? 44 : 58, r: 12, t: cfg.title ? 24 : 10, b: cfg.xlabel ? 38 : 22 };
-    const iw = W - m.l - m.r, ih = H - m.t - m.b;
+    // the legend has its own space above the plot, so that it hides no curve and no label
+    let lg = host.querySelector('.legend');
+    const named = cfg.series.filter((s) => s.name);
+    if (!cfg.noLegend && (named.length > 1 || cfg.legend)) {
+      if (!lg) { lg = document.createElement('div'); lg.className = 'legend'; host.appendChild(lg); }
+      lg.innerHTML = cfg.series.map((s, i) => (s.name ? `<span><i style="background:${s.color || TK.palette[i % 6]}"></i>${TK.esc(s.name)}</span>` : '')).join('');
+      const above = true;
+      lg.classList.toggle('above', above);
+      lg.style.left = m.l + (above ? -8 : 8) + 'px'; lg.style.top = m.t + (above ? -2 : 6) + 'px';
+      const room = above ? lg.offsetHeight + 4 : 0;
+      if ((host._room || 0) !== room) { host._room = room; host.style.minHeight = ''; if (room) host.style.minHeight = parseFloat(getComputedStyle(host).minHeight) + room + 'px'; }
+      if (above) { m.t += room; H = host.clientHeight; }
+    } else if (lg) lg.remove();
+    let iw = W - m.l - m.r; const ih = H - m.t - m.b;
     let xr = cfg.xr || extent(cfg.series.map((s) => s.x), cfg.xlog);
     let yr = cfg.yr || extent(cfg.series.map((s) => s.y), cfg.ylog);
     if (!cfg.yr && !cfg.ylog) { const pad = (yr[1] - yr[0]) * 0.06; yr = [yr[0] - pad, yr[1] + pad]; }
@@ -262,10 +278,6 @@
       if (yr[1] / yr[0] > 1e12) yr[0] = yr[1] / 1e12;
       yr = [yr[0] / 1.5, yr[1] * 1.5];
     }
-    const tx = (v) => m.l + (cfg.xlog ? (Math.log10(v) - Math.log10(xr[0])) / (Math.log10(xr[1]) - Math.log10(xr[0])) : (v - xr[0]) / (xr[1] - xr[0])) * iw;
-    const ty = (v) => m.t + ih - (cfg.ylog ? (Math.log10(v) - Math.log10(yr[0])) / (Math.log10(yr[1]) - Math.log10(yr[0])) : (v - yr[0]) / (yr[1] - yr[0])) * ih;
-    host._map = { tx, ty, xr, yr, m, iw, ih, cfg };
-    let o = '';
     const ticks = (r, log, n) => {
       if (!log) return niceTicksLin(r[0], r[1], n);
       const t = [], e0 = Math.floor(Math.log10(r[0])), e1 = Math.ceil(Math.log10(r[1]));
@@ -273,14 +285,22 @@
       for (let e = e0; e <= e1; e += stepE) { const v = Math.pow(10, e); if (v >= r[0] * 0.999 && v <= r[1] * 1.001) t.push(v); }
       return t;
     };
-    const xt = ticks(xr, cfg.xlog, narrow ? 4 : 8), yt = ticks(yr, cfg.ylog, Math.max(3, Math.floor(ih / 42)));
+    const yt = ticks(yr, cfg.ylog, Math.max(3, Math.floor(ih / 42))), yl = TK.tickLabels(yt, cfg.ylog);
+    // wide tick labels push the plot to the right, clear of the axis title
+    const need = (cfg.ylabel ? 26 : 10) + 7 * Math.max(0, ...yl.map((x) => x.length));
+    if (need > m.l) { m.l = need; iw = W - m.l - m.r; if (lg && lg.isConnected) lg.style.left = m.l + (lg.classList.contains('above') ? -8 : 8) + 'px'; }
+    const tx = (v) => m.l + (cfg.xlog ? (Math.log10(v) - Math.log10(xr[0])) / (Math.log10(xr[1]) - Math.log10(xr[0])) : (v - xr[0]) / (xr[1] - xr[0])) * iw;
+    const ty = (v) => m.t + ih - (cfg.ylog ? (Math.log10(v) - Math.log10(yr[0])) / (Math.log10(yr[1]) - Math.log10(yr[0])) : (v - yr[0]) / (yr[1] - yr[0])) * ih;
+    host._map = { tx, ty, xr, yr, m, iw, ih, cfg };
+    let o = '';
+    const xt = ticks(xr, cfg.xlog, narrow ? 4 : 8), xl = TK.tickLabels(xt, cfg.xlog);
     // minor log grid
     if (cfg.xlog) {
       const e0 = Math.floor(Math.log10(xr[0])), e1 = Math.ceil(Math.log10(xr[1]));
       if (e1 - e0 <= 8) for (let e = e0; e <= e1; e++) for (let k = 2; k < 10; k++) { const v = k * Math.pow(10, e); if (v > xr[0] && v < xr[1]) o += `<line class="gm" x1="${tx(v)}" x2="${tx(v)}" y1="${m.t}" y2="${m.t + ih}"/>`; }
     }
-    xt.forEach((v) => { const x = tx(v); o += `<line class="g" x1="${x}" x2="${x}" y1="${m.t}" y2="${m.t + ih}"/><text class="tk" x="${x}" y="${m.t + ih + 15}" text-anchor="middle">${fmtTick(v, cfg.xlog)}</text>`; });
-    yt.forEach((v) => { const y = ty(v); o += `<line class="g" x1="${m.l}" x2="${m.l + iw}" y1="${y}" y2="${y}"/><text class="tk" x="${m.l - 6}" y="${y + 4}" text-anchor="end">${fmtTick(v, cfg.ylog)}</text>`; });
+    xt.forEach((v, i) => { const x = tx(v); o += `<line class="g" x1="${x}" x2="${x}" y1="${m.t}" y2="${m.t + ih}"/><text class="tk" x="${x}" y="${m.t + ih + 15}" text-anchor="middle">${xl[i]}</text>`; });
+    yt.forEach((v, i) => { const y = ty(v); o += `<line class="g" x1="${m.l}" x2="${m.l + iw}" y1="${y}" y2="${y}"/><text class="tk" x="${m.l - 6}" y="${y + 4}" text-anchor="end">${yl[i]}</text>`; });
     o += `<rect class="frame" x="${m.l}" y="${m.t}" width="${iw}" height="${ih}"/>`;
     const cp = host._cp || (host._cp = TK.uid('cp')); // unique: the same module can be on the page twice (combined report)
     o += `<clipPath id="${cp}"><rect x="${m.l}" y="${m.t}" width="${iw}" height="${ih}"/></clipPath><g clip-path="url(#${cp})">`;
@@ -299,7 +319,14 @@
     });
     (cfg.points || []).forEach((p) => { o += `<circle class="pt" cx="${tx(p.x)}" cy="${ty(p.y)}" r="4.5"/>`; });
     o += '</g>';
-    (cfg.vlines || []).forEach((v) => { if (v.label) { const x = tx(v.x); if (x > m.l && x < m.l + iw) o += `<text class="rl" x="${x + 4}" y="${m.t + 12}">${TK.esc(v.label)}</text>`; } });
+    // marker labels: a label that would touch another one moves down a row
+    const rows = [];
+    (cfg.vlines || []).filter((v) => v.label).map((v) => ({ v, x: tx(v.x) })).filter(({ x }) => x > m.l && x < m.l + iw).sort((p, q) => p.x - q.x).forEach(({ v, x }) => {
+      const w = 6.8 * String(v.label).length, left = x + 4 + w > W && x - m.l > W - x, x0 = left ? x - 4 - w : x + 4;
+      let k = 0; while (rows[k] && rows[k].some(([p, q]) => x0 < q + 4 && x0 + w > p - 4)) k++;
+      (rows[k] = rows[k] || []).push([x0, x0 + w]);
+      o += `<text class="rl" x="${left ? x - 4 : x + 4}" y="${m.t + 12 + 14 * k}"${left ? ' text-anchor="end"' : ''}>${TK.esc(v.label)}</text>`;
+    });
     (cfg.hlines || []).forEach((h) => { if (h.label) { const y = ty(h.y); if (y > m.t && y < m.t + ih) o += `<text class="rl" x="${m.l + iw - 4}" y="${y - 4}" text-anchor="end">${TK.esc(h.label)}</text>`; } });
     (cfg.points || []).forEach((p) => { if (p.label) { const x = tx(p.x), y = ty(p.y); if (x > m.l && x < m.l + iw && y > m.t && y < m.t + ih) o += `<text class="rl" x="${x + 7}" y="${y - 7}">${TK.esc(p.label)}</text>`; } });
     if (cfg.title) o += `<text class="pt-title" x="${m.l}" y="15">${TK.esc(cfg.title)}</text>`;
@@ -308,14 +335,9 @@
     o += `<line class="cross" x1="0" x2="0" y1="${m.t}" y2="${m.t + ih}" style="display:none"/>`;
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
     svg.innerHTML = o;
-    // legend
-    let lg = host.querySelector('.legend');
-    const named = cfg.series.filter((s) => s.name);
-    if (!cfg.noLegend && (named.length > 1 || cfg.legend)) {
-      if (!lg) { lg = document.createElement('div'); lg.className = 'legend'; host.appendChild(lg); }
-      lg.innerHTML = cfg.series.map((s, i) => (s.name ? `<span><i style="background:${s.color || TK.palette[i % 6]}"></i>${TK.esc(s.name)}</span>` : '')).join('');
-      lg.style.left = m.l + 8 + 'px'; lg.style.top = m.t + 6 + 'px';
-    } else if (lg) lg.remove();
+    // a long title shrinks to stay clear of the CSV button
+    const ti = svg.querySelector('.pt-title'), room = W - m.l - 48, len = ti && ti.getComputedTextLength ? ti.getComputedTextLength() : 0;
+    if (len > room) ti.style.fontSize = Math.max(10, (parseFloat(getComputedStyle(ti).fontSize) * room) / len) + 'px';
   }
   function hover(host, ev) {
     const mp = host._map; if (!mp) return;
@@ -497,6 +519,7 @@
     host.querySelector('[data-design-save]').addEventListener('click', TK.designSave);
     host.querySelector('[data-design-open]').addEventListener('click', TK.designOpen);
     sync();
+    host._set = (o) => { Object.assign(vals, o); sync(); fire(); }; // set inputs from outside (experiments, worked example)
     return vals;
   };
 

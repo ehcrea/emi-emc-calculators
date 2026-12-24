@@ -64,7 +64,7 @@
       const band = E.bandOf(f0), qpd = band[5] ? 3 * band[5] : 0;
       TK.readouts(el.querySelector('.readouts'), [
         { label: 'Scan time', value: fmt(T), big: true, warn: T > 3600, sub: v.pos > 1 ? `${fmt(T1)} per position × ${TK.num(v.pos, 3)} positions` : `${n} frequencies × ${TK.si(v.dwell * 1e-3, 's')}` },
-        { label: 'Steps', value: TK.num(n, 4), sub: `${TK.si(step, 'Hz')} each over ${TK.si(f1 - f0, 'Hz')}` },
+        { label: 'Steps', value: String(n), sub: `${TK.si(step, 'Hz')} each over ${TK.si(f1 - f0, 'Hz')}` },
         { label: 'Noise floor', value: `${TK.num(E.noiseFloor(B, v.nf), 3)} dBµV`, sub: `in ${TK.si(B, 'Hz')} with NF ${TK.num(v.nf, 3)} dB; 9 → 120 kHz adds ${TK.num(10 * Math.log10(120e3 / 9e3), 3)} dB (eq. 6.1)` },
         { label: 'CISPR band at the start', value: band[0], sub: band[3] ? `bandwidth ${TK.si(band[3], 'Hz')}${band[5] ? `; quasi-peak discharge ${TK.si(band[5], 's')}, 3 time constants ${TK.si(qpd, 's')}` : '; peak and average only'}` : '' },
         { label: 'Bandwidth', value: +v.rbw === band[3] ? 'as the standard asks' : 'not the standard bandwidth', warn: +v.rbw !== band[3], sub: `this band asks for ${TK.si(band[3], 'Hz')}` },

@@ -36,7 +36,7 @@
       { id: 'r', label: 'Distance', unit: 'm', value: 3, min: 0.001, max: 1000, log: true, group: 'Observer' },
       { id: 'th', label: 'Angle from the wire, or from the loop axis', unit: '°', value: 90, min: 1, max: 179 },
     ],
-    layout: `<div class="grid2"><div class="fig" id="fd-r"></div><div class="fig" id="fd-z"></div></div>
+    layout: `<div class="card"><h3>The wire as an antenna</h3><div id="fd-an"></div><p class="an-cap">The frequency rises from a tenth of a wavelength to two and a half. At half a wavelength the current just fits the cable: it resonates, and a small noise voltage drives a large current. Well above that the pattern splits into lobes. The field curve assumes the same largest current at every frequency.</p></div><div class="grid2"><div class="fig" id="fd-r"></div><div class="fig" id="fd-z"></div></div>
       <h3>The wire as a resonant cable</h3>
       <div class="grid2"><div class="schem" id="fd-p"></div><div class="fig" id="fd-f"></div></div>`,
     explain: `<div><h2>The field equations</h2>
@@ -80,6 +80,7 @@
       });
       const pk = E.cablePeak(f, v.L, I, v.r), near = v.r < nf;
       const far = kind === 'e' ? (E.Z0 * beta(f) * m) / (4 * Math.PI * v.r) * Math.sin(th) : 131.6e-16 * f * f * v.A * 1e-4 * I / v.r * Math.sin(th);
+      TK.scene.fields(el.querySelector('#fd-an'), { L: v.L, I, r: v.r });
       TK.readouts(el.querySelector('.readouts'), [
         { label: 'Electric field', value: `${TK.num(E.dBuV(here.E), 3)} dBµV/m`, big: true, sub: `${TK.si(here.E, 'V/m')} at ${TK.si(v.r, 'm')}` },
         { label: 'Magnetic field', value: `${TK.num(E.dBuV(here.H), 3)} dBµA/m`, sub: `${TK.si(here.H, 'A/m')}, B = ${TK.si(here.H * E.MU0, 'T')}` },

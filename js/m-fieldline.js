@@ -38,7 +38,7 @@
       { id: 'E', label: 'Incident field strength', unit: 'V/m', value: 10, min: 0.1, max: 1000, log: true, group: 'Field' },
       { id: 'f', label: 'Frequency', unit: 'MHz', value: 100, min: 0.01, max: 6000, log: true },
     ],
-    layout: `<div class="grid2"><div class="schem" id="fl-g"></div><div class="fig" id="fl-v"></div></div>`,
+    layout: `<div class="card"><h3>A wave rolls over the line</h3><div id="fl-an"></div><p class="an-cap">Arrows show the electric field at one moment, the bar the voltage at the load for the direction you choose. The size of the bar compares the three directions.</p></div><div class="grid2"><div class="schem" id="fl-g"></div><div class="fig" id="fl-v"></div></div>`,
     explain: `<div><h2>Smith's three cases</h2>
       <p>A two-wire line of length s and spacing b, terminated by Z<sub>1</sub> and Z<sub>2</sub>, has the characteristic impedance Z<sub>0</sub> = 276·log₁₀(2b/a). A plane wave of field E drives a voltage V<sub>2</sub> = X·E across the load, where (App. D.5.4):</p>
       <div class="eq"><div data-tex="D=Z_0(Z_1+Z_2)\\cos\\beta s+j\\,(Z_0^2+Z_1Z_2)\\sin\\beta s"></div>
@@ -65,6 +65,7 @@
         vlines: [{ x: E.c0 / (2 * o.s), label: 'λ/2' }, { x: f, label: TK.si(f, 'Hz') }],
       });
       const worst = Math.max(here.a, here.b, here.c), wk = here.a === worst ? 'a' : here.b === worst ? 'b' : 'c';
+      TK.scene.fieldline(el.querySelector('#fl-an'), { s: v.s, f, E: v.E, V: { a: here.a * v.E, b: here.b * v.E, c: here.c * v.E } });
       TK.readouts(el.querySelector('.readouts'), [
         { label: 'Worst-case voltage at the load', value: TK.si(worst * v.E, 'V'), big: true, warn: worst * v.E > 0.1, sub: `${TK.num(dB(worst), 3)} dBµV, case (${wk}), at ${TK.si(f, 'Hz')} in ${TK.si(v.E, 'V/m')}` },
         ...CASES.map(([k, n]) => ({ label: `(${k}) ${n}`, value: TK.si(here[k] * v.E, 'V'), sub: `X = ${TK.si(here[k], 'm')}` })),

@@ -510,6 +510,54 @@ test('Translations: every interface string is translated in DE/NL/TR/ES, with th
   }
 });
 
+test('Experiments: every one changes its readout as the answer says', () => {
+  const T = load().TK;
+  assert.deepEqual([...T.groups].flatMap((x) => [...x.ids]).sort(), [...T.modules].map((m) => m.id).sort(), 'every module is in one group');
+  for (const m of T.modules) {
+    const L = T.learn[m.id], ids = m.inputs.map((d) => d.id);
+    assert.ok(L && L.idea && L.tries.length && L.next.every((i) => T.byId[i] && i !== m.id), m.id);
+    assert.ok(T.art(m.id).length > 200, `picture for ${m.id}`);
+    for (const x of L.tries) {
+      assert.ok(Object.keys(x.set).every((k) => ids.includes(k)), `${m.id}: ${x.q}`);
+      const [ka, kb] = Array.isArray(x.ro) ? x.ro : [x.ro, x.ro], a = T.roOf(m.id, {})[ka], b = T.roOf(m.id, x.set)[kb];
+      assert.ok(a && b, `${m.id}: readout ${ka}`);
+      if (x.same) assert.equal(a, b, `${m.id}: ${x.q}`);
+      else if (x.x) near(parse(b) / parse(a), x.x, 0.02, `${m.id}: ${x.q}`);
+      else assert.ok(Math.abs(parse(b) - parse(a) - x.d) < 0.15, `${m.id}: ${x.q}: ${a} -> ${b}`);
+    }
+  }
+});
+
+test('Worked example: the seven steps fit together', () => {
+  const T = load().TK, r = T.path.map((s) => T.roOf(s.id, s.set)), P = T.path;
+  P.forEach((s, i) => s.ro.forEach((k) => assert.ok(r[i][k], `${s.id}: ${k}`)));
+  assert.ok(parse(r[1]['Worst margin to the limit']) < 0, 'the first layout fails');
+  assert.ok(P[4].set.A < parse(r[2]['Allowed loop area']) && P[4].set.trk < parse(r[2]['Allowed ground track']), 'the new layout stays within the budget');
+  assert.ok(P[4].set.cma <= parse(r[3].Attenuation) + 0.05, `the ferrite gives what step 5 uses: ${r[3].Attenuation}`);
+  const m = parse(r[4]['Worst margin to the limit']);
+  assert.ok(m > 6 && Math.abs(parse(r[5]['Margin to the limit']) - m) < 0.2, `the reading is the estimate: ${m}`);
+  assert.equal(P[6].set.X, P[5].set.V + 18 + 2 - P[5].set.G, 'the series has the same level');
+  assert.ok(parse(r[6]['X + k·S']) < P[6].set.L);
+});
+
+test('Hero: margin against edge time', () => {
+  const T = load().TK, m = [0.5, 1, 2, 4, 8, 12].map((x) => T.heroSim(x).m);
+  assert.ok(m[0] < 0 && m[5] > 6, `${m}`); for (let i = 1; i < m.length; i++) assert.ok(m[i] > m[i - 1], 'slower edges are quieter');
+  assert.match(T.heroVerdict(T.heroSim(0.6)), /Over/); assert.match(T.heroVerdict(T.heroSim(9)), /good compromise/);
+});
+
+test('Scenes: the harmonics add up to the pulse, and every scene runs in all its modes', () => {
+  const g = load(), T = g.TK, w = T.emc.trapezoid(25e6, 0.3, 4e-9, 7e-9, 2);
+  for (const x of [1e-9, 5e-9, 13e-9, 30e-9]) assert.ok(Math.abs(T.scene.partial(w, 200, x) - T.scene.shape(w, x)) < 0.01, `t = ${x}`);
+  near(Math.hypot(...T.scene.coef(w, 7)), T.emc.harmonic(w, 7), 1e-9, 'same amplitude as the model');
+  for (const id of ['spectrum', 'shield', 'fields', 'coupling', 'suppressor', 'fieldline']) { for (const i of [null, ...T.byId[id].presets.map((_, k) => k)]) g.run(id, i); assert.ok(T._anims[id], id); }
+});
+
+test('Wire over a plane: no result when the wire would touch the plane', () => {
+  assert.equal(h.run('pcb', null, { hp: 0.2, d: 0.5 }).ro['Over a ground plane'], '—');
+  assert.ok(parse(h.run('pcb').ro['Over a ground plane']) > 0);
+});
+
 test('Translations: modules render with translated labels when a language is chosen', () => {
   const de = load({ 'ehcrea.lang': 'de' });
   const { list } = de.run('emission');

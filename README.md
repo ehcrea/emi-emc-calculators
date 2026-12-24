@@ -34,6 +34,12 @@ The models follow *EMC for Product Designers*, 4th edition (Tim Williams, Newnes
 | Receiver scan time | 6.1.3, Table 6.1 | noise floor and narrowband, noise and impulse readings against bandwidth (eq. 6.1); stepped scan time with each detector and the number of antenna positions |
 | 80/80 rule | 2.2.4.1, eq. 2.1, Table 2.1 | whether a sample of 3–12 units meets L ≥ X + k·S, the margin needed, the share of production above the limit, and the failures allowed by the binomial scheme |
 
+## Learning by trying
+
+- **Overview:** a live example (how fast may the clock edges be?), the calculators in five topics, and a worked example that takes one board from its clock to series production in 7 steps.
+- **On each calculator:** the main idea in one sentence, "predict, then check" experiments that load example values and put your own back afterwards, and links to the calculators that come next.
+- **Animations** computed from your inputs: a pulse built from its harmonics, a wave meeting a shield, a cable resonating, crosstalk during an edge, a surge meeting a suppressor, a wave rolling over a line.
+
 ## Validation
 
 `tests/calc.test.js` runs the real module code headless in Node (`tests/harness.js` stands in for the browser) and checks it against the book's worked examples and tables, the limits of the standards and closed-form results. It runs on every push (GitHub Actions). Run it locally with:
@@ -54,6 +60,7 @@ Examples of what is checked:
 - Phase 2: about 50 pF/m for two insulated wires 0.1 in apart (§10.1.1.3); eqs. 10.7–10.8 by hand; the IEC ESD current (3.75 A/kV, 0.8 ns, 2 and 1 A/kV at 30 and 60 ns) and the 1.2/50, 8/20 µs and 5/50 ns front and half-value times; B = 0.2·I/r; a ferrite of 100 Ω gives 15.6 dB between 10 Ω and 2.5 dB between 150 Ω (eqs. 13.2–13.3); 23 A inrush gives dmax 4 % (eq. 8.1); an analyser alone floors at 41 dBµV/m at 1 GHz (Fig. 6.7).
 - Phase 3: the loop and monopole fields of App. D.3.5 and the near-field wave impedances; a half-wave cable gives 60·I/R; Smith's case (c) tends to β·E·s·b at low frequency; a 600 MHz ringing on a clock stands 11 dB above the trapezoid's envelope; a quasi-peak scan of 150 kHz – 30 MHz in 4.5 kHz steps with 3 time constants takes 53 minutes (§6.1.3.4); 10 → 120 kHz raises the noise floor by 10.8 dB (eq. 6.1); k = 2.04 for 3 units and 1.20 for 12 (eq. 2.1); EN 61000-3-2 Class A, C and D limits; varistor energies for the Table 13.3 cases.
 - Limits of CISPR 32 and FCC 15 at 3 and 10 m, the step rule and the conducted slope; LC filter design meets the required attenuation; a filter rated in 50 Ω gives its rating in 50 Ω.
+- Every "predict, then check" experiment and every step of the worked example is run, and the change its answer states is checked.
 - Every module runs with its defaults, presets and options without non-finite results; design files and share links round-trip; every interface string is translated in each language with the same HTML tags and placeholders.
 
 ## Files
@@ -63,6 +70,8 @@ index.html            shell, hash router (#emission, #shield, …), About dialog
 css/style.css         shared ehcrea tools palette, light/dark theme
 js/lib.js             complex maths, SVG plots, input UI, design files, share links, reports
 js/emc.js             EMC models (TK.emc): dB, fields, spectrum, emission, limits, inductance, lines, filters, shielding
+js/learn.js           topics, experiments, worked example, card pictures and the overview's live example
+js/scenes.js          the animated scenes (TK.scene)
 js/m-*.js             one file per module (TK.register → inputs, update, explainer)
 js/i18n/*.js          interface strings per language (keys are TK.key(English); list them with node tools/i18n-strings.js de)
 tests/                calculation tests (node tests/calc.test.js) and the headless harness

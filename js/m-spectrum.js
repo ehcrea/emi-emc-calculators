@@ -27,7 +27,7 @@
       { id: 'er', label: 'PCB relative permittivity', unit: '', value: 4.2, min: 1, max: 12, group: 'Transmission line check' },
       { id: 'layer', label: 'Track', type: 'select', value: 'ms', options: [['ms', 'Surface microstrip'], ['sl', 'Embedded stripline']] },
     ],
-    layout: `<div class="fig tall" id="sp-f"></div><div class="fig short" id="sp-t"></div>`,
+    layout: `<div class="card"><h3>From pulse to harmonics</h3><div id="sp-an"></div><p class="an-cap">Each harmonic adds one sine wave. A few of them already give the pulse its shape; the high ones only sharpen the edges. That is why a slower edge removes high harmonics and leaves the signal usable.</p></div><div class="fig tall" id="sp-f"></div><div class="fig short" id="sp-t"></div>`,
     explain: `<div><h2>From edges to harmonics</h2>
       <p>A periodic wave is a sum of sine waves at whole multiples of its fundamental frequency. For a trapezoid with equal rise and fall times t<sub>r</sub>, pulse width τ = d·T at half amplitude and peak-to-peak amplitude I, the n-th harmonic has the amplitude</p>
       <div class="eq"><div data-tex="I_n=2I\\,d\\,\\left|\\frac{\\sin(n\\pi d)}{n\\pi d}\\right|\\left|\\frac{\\sin(n\\pi t_r/T)}{n\\pi t_r/T}\\right|"></div></div>
@@ -73,6 +73,7 @@
       const amp = (x) => (uA ? TK.si(x, 'A') : TK.si(x, 'V'));
       const zero = w.fits && an < 1e-6 * a1, zero2 = !(an2 >= 1e-6 * a1);
       const why = n % 2 === 0 ? 'zero: even harmonics vanish at 50 % duty with equal edges' : 'zero: a null of the duty cycle';
+      TK.scene.spectrum(el.querySelector('#sp-an'), w);
       TK.readouts(el.querySelector('.readouts'), [
         { label: 'Fundamental', value: w.fits ? amp(a1) : '—', big: true, sub: w.fits ? `${TK.num(E.dBuV(a1), 3)} ${dbu} at ${TK.si(v.f0 * 1e6, 'Hz')}` : 'The edges do not fit in the period: shorten them or change the duty cycle', warn: !w.fits },
         { label: 'Envelope corners', value: `${TK.si(cr.f1, 'Hz')} · ${TK.si(cr.f2, 'Hz')}`, sub: '1/πτ · 1/πtr (faster edge)' },

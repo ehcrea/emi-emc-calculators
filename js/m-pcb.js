@@ -17,7 +17,7 @@
       { id: 'w', label: 'Track width', unit: 'mm', value: 0.3, min: 0.05, max: 20, log: true },
       { id: 't', label: 'Copper thickness', unit: 'µm', value: 35, min: 5, max: 200, log: true },
       { id: 'D', label: 'Distance to the return conductor', unit: 'mm', value: 2, min: 0.1, max: 200, log: true },
-      { id: 'hp', label: 'Height over a ground plane', unit: 'mm', value: 0.2, min: 0.02, max: 100, log: true },
+      { id: 'hp', label: 'Height over a ground plane', unit: 'mm', value: 1.6, min: 0.02, max: 100, log: true },
       { id: 'f', label: 'Frequency for the impedance', unit: 'MHz', value: 100, min: 0.001, max: 5000, log: true },
       { id: 'dc', label: 'Coax: inner diameter of the screen', unit: 'mm', value: 3, min: 0.2, max: 50, log: true, group: 'Capacitance' },
       { id: 'rs', label: 'Sphere: radius (a heat sink or a knob, roughly)', unit: 'mm', value: 20, min: 1, max: 1000, log: true },
@@ -44,7 +44,7 @@
       <p class="ref-tag">Book: 11.2.1 (track impedance, eq. 11.2), 11.2.2 (ground plane, eqs. 11.3, 11.4), App. D.5.1 (capacitance), D.5.2 (inductance), D.5.3 (propagation delay and impedance). Track self-inductance: F. W. Grover, Inductance Calculations.</p></div>`,
     update(v, el) {
       const mm = 1e-3, l = v.l * mm, d = v.d * mm, w = v.w * mm, t = v.t * 1e-6, D = v.D * mm, hp = v.hp * mm, f = v.f * 1e6, om = 2 * Math.PI * f;
-      const Lw = E.Lwire(l, d), Lt = E.Ltrack(l, w, t), Lp = E.Lpair(l, d, D), M = E.Mpair(l, D), Lo = E.LoverPlane(hp, d) * l, Lpl = E.LplaneReturn(hp, Math.max(w, 1e-6)) * l;
+      const Lw = E.Lwire(l, d), Lt = E.Ltrack(l, w, t), Lp = E.Lpair(l, d, D), M = E.Mpair(l, D), Lo = hp > d / 2 ? E.LoverPlane(hp, d) * l : NaN, Lpl = E.LplaneReturn(hp, Math.max(w, 1e-6)) * l;
       const Rw = (RHO_CU * l) / (Math.PI * d * d / 4), Rt = (RHO_CU * l) / (w * t);
       const pairOK = D / l < 0.3, planeOK = hp > d / 2;
       const ms = E.microstrip(v.h * mm, w, t, v.er), sl = E.stripline(v.b * mm, w, t, v.er);
@@ -55,7 +55,7 @@
           'The return path is far away: this is the worst case.'),
         card('Go-and-return pair (two wires)', [['Loop inductance', TK.si(Lp, 'H'), !pairOK], ['Mutual inductance M', TK.si(M, 'H')], ['L₁ + L₂ − 2M', TK.si(2 * Lw - 2 * M, 'H')], ['Saved by bringing the return close', `${TK.num(100 * (1 - Lp / (2 * Lw)), 3)} %`]],
           pairOK ? '' : 'The spacing is not small compared with the length: the formula is rough here.'),
-        card('Over a ground plane', [['Wire over the plane', TK.si(Lo, 'H'), !planeOK], ['Per length', `${TK.num(E.LoverPlane(hp, d) * 1e9 / 100, 3)} nH/cm`], ['Plane return path ≈ 5·h/w', TK.si(Lpl, 'H')], [`Reactance at ${TK.si(f, 'Hz')}`, TK.si(om * Lo, 'Ω')]],
+        card('Over a ground plane', [['Wire over the plane', TK.si(Lo, 'H'), !planeOK], ['Per length', planeOK ? `${TK.num(E.LoverPlane(hp, d) * 1e9 / 100, 3)} nH/cm` : '—'], ['Plane return path ≈ 5·h/w', TK.si(Lpl, 'H')], [`Reactance at ${TK.si(f, 'Hz')}`, TK.si(om * Lo, 'Ω')]],
           'The return current flows in the plane right under the conductor.'),
         card('Capacitance (App. D.5.1)', [['Two wires, d and D apart', TK.si(E.Ctwin(d, Math.max(D, d * 1.001), v.er) * l, 'F')], ['Track over the plane (plates, no fringing)', TK.si(E.Cplates(w * l, hp, v.er), 'F')], ['Coax, inner d, screen', TK.si(E.Ccoax(d / 2, Math.max(v.dc * mm, d * 1.01) / 2, v.er) * l, 'F')], ['Sphere, alone in space', TK.si(E.Csphere(v.rs * mm), 'F')]],
           `Over the conductor length, with εr = ${TK.num(v.er, 3)}. ε₀ = 0.0885 pF/cm; a sphere of radius r cm has about 1.1·r pF.`),
@@ -70,7 +70,7 @@
       });
       TK.readouts(el.querySelector('.readouts'), [
         { label: 'Track inductance', value: TK.si(Lt, 'H'), big: true, sub: `${TK.num(v.l, 3)} mm long, ${TK.si(om * Lt, 'Ω')} at ${TK.si(f, 'Hz')}` },
-        { label: 'Over a ground plane', value: TK.si(Lo, 'H'), sub: `${TK.num(100 * (1 - Lo / Lt), 3)} % less than the track alone` },
+        { label: 'Over a ground plane', value: TK.si(Lo, 'H'), warn: !planeOK, sub: planeOK ? `${TK.num(100 * (1 - Lo / Lt), 3)} % less than the track alone` : 'the wire would touch the plane: the height must be more than d/2' },
         { label: 'Microstrip Z₀', value: TK.si(ms.Z0, 'Ω'), warn: wh > 2 || wh < 0.1, sub: `delay ${ps(ms.tpd)}` },
         { label: 'Stripline Z₀', value: TK.si(sl.Z0, 'Ω'), sub: `delay ${ps(sl.tpd)}` },
       ]);

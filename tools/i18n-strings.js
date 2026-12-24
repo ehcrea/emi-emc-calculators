@@ -19,7 +19,9 @@ const UI = ['Preset', 'Choose a preset…', 'Reset to defaults', 'Download the i
   'Reference', 'Reference #', 'Keep these inputs as a reference: plots and results then show it next to your changes',
   'This is not an EMI/EMC Design Calculators file.', 'This file has no inputs for this module.', 'Could not open this file.', 'Choose at least one module.',
   'Dotted curves and the “Reference” lines show the reference design.', 'Download the plotted data as CSV',
-  'Play', 'Pause', 'Animation time', 'Animation speed', 'What the animation shows'];
+  'Play', 'Pause', 'Animation time', 'Animation speed', 'What the animation shows',
+  'All calculators', 'In one sentence', 'Continue with', 'Predict, then check', 'Try it', 'Again', 'Example values are loaded.', 'Put my inputs back', 'Keep these',
+  'Worked example, step # of #', 'Back', 'Next step', 'Leave the example', 'Finish'];
 
 /* Runs every module (defaults, every preset, every option of every select) in collection mode: each string the
    page would look up is recorded, values in dynamic texts replaced by # (TK.tpl). */
@@ -43,6 +45,12 @@ function strings() {
     for (const d of m.inputs) if (d.options) for (const o of d.options) runs.push([null, { [d.id]: o[0] }]);
     for (const [p, over] of runs) h.run(m.id, p, over);
   }
+  // the learning layer: groups, main ideas, experiments, worked example, and the hero over its whole range
+  TK.groups.forEach((g) => { out.add(g.name); out.add(g.lead); });
+  for (const L of Object.values(TK.learn)) { out.add(L.idea); L.tries.forEach((x) => { out.add(x.q); out.add(x.a); }); }
+  TK.path.forEach((x) => { out.add(x.q); out.add(x.d); });
+  { const el = { innerHTML: '', textContent: '', value: '', className: '', addEventListener() {} };
+    for (const p of ['0', '40', '80', '100']) TK.hero(el, { querySelector: (q) => (q === 'input' ? { ...el, value: p } : { ...el }) }); }
   TK._collect = null;
   // page text marked data-i18n (inner HTML, whitespace collapsed, as index.html looks it up)
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');

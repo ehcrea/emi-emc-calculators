@@ -1486,4 +1486,237 @@ TK_I18N.nl = {
   "fcp9vz": "plak of laad een golfvorm", // paste or load a waveform
   "1gsctfp": "Waarde [A]", // Value [A]
   "1dw4k8q": "Stroom", // Current
+  // v1.4
+  "yxhccj": "In één zin", // In one sentence
+  "pcl1hg": "Ga verder met", // Continue with
+  "1yc7mn1": "Eerst voorspellen, dan controleren", // Predict, then check
+  "1c7r8bb": "Probeer het", // Try it
+  "ootbe7": "Opnieuw", // Again
+  "1fydf1y": "Voorbeeldwaarden zijn geladen.", // Example values are loaded.
+  "qb37dg": "Mijn invoer terugzetten", // Put my inputs back
+  "18fqem7": "Deze houden", // Keep these
+  "1e30p3g": "Uitgewerkt voorbeeld, stap # van #", // Worked example, step # of #
+  "1hzmxtu": "Terug", // Back
+  "1bhqoze": "Volgende stap", // Next step
+  "1bnyhn9": "Voorbeeld verlaten", // Leave the example
+  "185ucaa": "Klaar", // Finish
+  "1esoh6h": "Rondleiding volgen", // Take the tour
+  "1rrxv6z": "<b>Nieuw hier?</b> Een rondleiding van een minuut laat zien waar alles staat.", // <b>New here?</b> A one-minute tour shows where everything is.
+  "13g1wjf": "Nee, bedankt", // No thanks
+  "1nccmit": "Rondleiding overslaan", // Skip the tour
+  "1padbm0": "Volgende", // Next
+  "13cn9g1": "Klaar", // Done
+  "134v75m": "Stap # van #", // Step # of #
+  "168ocb5": "Kies een rekenmodule", // Pick a calculator
+  "1x5tdqd": "Invoer en voorinstellingen", // Inputs and presets
+  "65ww37": "Wijzig elke waarde in het veld of met de schuifregelaar. Voorinstellingen laden uitgewerkte voorbeelden uit het boek. Uw invoer wordt in deze browser onthouden, ook na herladen.", // Change any value with the field or the slider. Presets load worked examples from the book.
+  "17jx85x": "Resultaten", // Results
+  "x9hkye": "De belangrijkste resultaten worden bijgewerkt terwijl u typt. Een rode waarde schendt een eis of een ontwerpregel; de kleine tekst onder elke waarde zegt hoe die is bepaald.", // The key results update as you type. A red value breaks a requirement or a design rule; the
+  "mp0vu5": "Kleine experimenten: raad eerst het antwoord en druk dan op de knop. De voorbeeldwaarden worden geladen, en je kunt je eigen invoer altijd terugzetten.", // Small experiments: guess the answer first, then press the button. The example values are l
+  "1cs0rdv": "Grafieken", // Plots
+  "x1iw4z": "Beweeg over een grafiek of tik erop om waarden af te lezen. De knop in de hoek downloadt de getoonde gegevens als CSV.", // Hover over a plot, or touch it, to read values. The button in the corner downloads the plo
+  "jr4rd6": "Animaties", // Animations
+  "b1zmjl": "Veel modules tonen de fysica in beweging, berekend uit uw invoer. Afspelen, pauzeren, de tijdschuif slepen of de snelheid wijzigen. Ze lopen alleen zolang ze in beeld zijn.", // Many modules show the physics in motion, computed from your inputs. Play, pause, drag the 
+  "8kq6dd": "Vergelijken, delen en afdrukken", // Compare, share and print
+  "1lsenh5": "Bewaar een ontwerp als referentie om het naast uw wijzigingen te zien. Een gedeelde link bevat alle invoer van de module, en afdrukken geeft een net rapport met de invoer.", // Keep a design as a reference to see it next to your changes. A share link carries all inpu
+  "e8giz8": "De fysica erachter", // The physics behind it
+  "4td0ca": "Onder de rekenmodule legt elke module zijn model, de vergelijkingen en de ontwerpregels van het boek uit, met de sectienummers om ze op te zoeken.", // Below the calculator, each module explains its model, the equations and the book's design 
+  "iec1b4": "Taal, hulp en thema", // Language, help and theme
+  "15gjhiy": "Wissel hier de taal of tussen licht en donker. Over geeft achtergrond en start deze rondleiding opnieuw. Het ontwerpbestand op de overzichtspagina bewaart alle modules tegelijk.", // Switch the language or between light and dark here. About has background and starts this t
+  "1lrfcr9": "Alle rekenmodules", // All calculators
+  "1yi8ahg": "Een flank passeert de buur", // An edge passes the neighbour
+  "co2gt6": "Koppeling ontstaat alleen zolang spanning en stroom veranderen. De capacitieve stroom verdeelt zich over beide uiteinden, de inductieve spanning drijft de stroom één kant op. Aan het nabije eind tellen de twee op, aan het verre eind trekken ze van elkaar af.", // Coupling happens only while the voltage and current change. The capacitive current splits 
+  "f53a9x": "bronlijn: spanning en stroom stijgen", // source line: voltage and current step up
+  "1gpn3rn": "capacitief: beide kanten op", // capacitive: both ways
+  "1xli6z5": "inductief: één kant op", // inductive: one way
+  "1qpspw8": "Een spanningssprong op de ene geleider duwt een puls in de buurgeleider, zichtbaar aan beide uiteinden", // A voltage step on one conductor pushes a pulse into its neighbour, seen at both ends
+  "525crr": "stationair: geen koppeling", // steady: nothing couples
+  "1ye7sta": "tijdens de flank loopt er stroom naar de buur", // during the edge, current flows into the neighbour
+  "1er96wo": "weer stationair: de overspraak is voorbij", // steady again: the crosstalk is over
+  "9hmlu8": "Een golf loopt over de lijn", // A wave rolls over the line
+  "1o2e89": "De pijlen tonen het elektrische veld op één moment, de balk de spanning op de belasting voor de gekozen richting. De hoogte van de balk vergelijkt de drie richtingen.", // Arrows show the electric field at one moment, the bar the voltage at the load for the dire
+  "vxfwar": "belastingsspanning", // load voltage
+  "o4zyv5": "lijn # = # λ", // line # = # λ
+  "ongs5q": "de hele lijn wordt op hetzelfde moment aangestoten", // the whole line is pushed at the same moment
+  "1ysrwuf": "Veldpijlen van een golf over een tweedraadslijn, en de spanning die ze op de belasting achterlaten", // Field arrows of a passing wave over a two-wire line, and the voltage they leave at the loa
+  "mpg6fe": "# bij #/m", // # at #/m
+  "1m8ue79": "E verticaal, golf van opzij", // E vertical, wave from the side
+  "1n1os6t": "E verticaal, golf langs de lijn", // E vertical, wave along the line
+  "11fxg0u": "E langs de draden, golf van boven", // E along the wires, wave from above
+  "5bwa8": "de golf loopt langs de lijn: het verre eind wordt later aangestoten", // the wave runs along the line: the push arrives later at the far end
+  "1gw9i0p": "E langs de draden: beide draden krijgen bijna dezelfde duw, alleen het verschil telt", // E along the wires: both wires get nearly the same push, only the difference counts
+  "1dlvtrx": "De draad als antenne", // The wire as an antenna
+  "ben3b9": "De frequentie stijgt tot de draad niet een tiende maar tweeënhalve golflengte lang is. Bij een halve golflengte past de stroom precies op de kabel: die is in resonantie, en een kleine stoorspanning drijft een grote stroom. Ver daarboven splitst het patroon zich in lobben. De veldcurve gaat bij elke frequentie uit van dezelfde grootste stroom.", // The frequency rises from a tenth of a wavelength to two and a half. At half a wavelength t
+  "1qavoqx": "stroom langs de kabel", // current along the cable
+  "1ygi7gy": "stralingspatroon", // radiation pattern
+  "12uc04q": "sterkste veld", // strongest field
+  "a3qjjq": "# tot #", // # to #
+  "1b1aq83": "kabellengte #", // cable length #
+  "1uebgf8": "De stroom langs een kabel, het stralingspatroon en het sterkste veld terwijl de frequentie stijgt", // The current along a cable, its radiation pattern and the strongest field while the frequen
+  "m5b0ig": "L = # λ bij #", // L = # λ at #
+  "rxruod": "kort: een zwakke antenne met één brede lob", // short: a weak antenna, one broad lobe
+  "wbq9fa": "een halve golf: de kabel is in resonantie", // half a wave: the cable resonates
+  "vanz7a": "lang: meerdere lobben in verschillende richtingen", // long: several lobes in different directions
+  "1aiakov": "Een golf raakt de afscherming", // A wave meets the shield
+  "1sjsbxf": "Het metaal weerkaatst bijna de hele golf, en wat erin dringt dooft binnen enkele indringdieptes uit. De sleuf trekt zich niets van het metaal aan: hij laat het veld door, en meer naarmate zijn lengte dichter bij een halve golflengte komt. Schematisch getekend; de getallen komen uit je invoer.", // The metal reflects nearly all of the wave, and what enters dies out within a few skin dept
+  "1xi9x22": "invallende golf", // incoming wave
+  "o3fn60": "gereflecteerde golf", // reflected wave
+  "1rmi2oc": "achter de afscherming: # dB", // behind the shield: # dB
+  "p0xylt": "sleuf #, λ/# = #", // slot #, λ/# = #
+  "pxago6": "in het metaal, de eerste # van # indringdieptes: # dB over de hele dikte", // inside the metal, first # of # skin depths: # dB over the whole thickness
+  "7qfxqd": "Een golf komt van links, wordt door de afscherming weerkaatst en lekt door de sleuf", // A wave comes in from the left, is reflected by the shield and leaks through the slot
+  "ikxz5c": "de sleuf lekt meer dan het metaal", // the slot leaks more than the metal
+  "1mivy5h": "Van puls naar harmonischen", // From pulse to harmonics
+  "1c0roos": "Elke harmonische voegt één sinusgolf toe. Een paar geven de puls al zijn vorm; de hoge maken alleen de flanken scherper. Daarom haalt een tragere flank hoge harmonischen weg en blijft het signaal bruikbaar.", // Each harmonic adds one sine wave. A few of them already give the pulse its shape; the high
+  "4uhusd": "Som van de harmonischen tot nu toe", // Sum of the harmonics so far
+  "dbf6f4": "Harmonischen, bereik 60 dB", // Harmonics, 60 dB range
+  "11d1y7p": "Een klokpuls, opgebouwd uit zijn harmonischen, naast de balken van zijn spectrum", // A clock pulse built up from its harmonics, next to the bars of its spectrum
+  "1yevaem": "harmonischen # tot #", // harmonics # to #
+  "1q4hh85": "Een stootspanning raakt de onderdrukker", // A surge meets the suppressor
+  "1nvn1q5": "De tijd loopt eerst langzaam, zodat het front van de stoot te zien is. De onderdrukker voert de stroom. Je schakeling ziet de klemspanning plus de spanningsval over de aansluitdraden, die in het resultaat is meegeteld.", // Time runs slowly at first, so that the front of the surge can be seen. The suppressor carr
+  "1b4qhjs": "bronimpedantie", // source impedance
+  "68swob": "onderdrukker", // suppressor
+  "1ku2whd": "je schakeling", // your circuit
+  "6nrccr": "spanning zonder en met de onderdrukker", // voltage without and with the suppressor
+  "1uxf60d": "houdspanning", // withstand level
+  "lnh11t": "De stootstroom loopt door de onderdrukker terwijl de spanning over de beschermde schakeling laag blijft", // The surge current flows through the suppressor while the voltage across the protected circ
+  "1avt4o8": "Bronnen en emissies", // Sources and emissions
+  "1g79vwa": "Van een klokflank tot het veld bij de testantenne.", // From a clock edge to the field at the test antenna.
+  "1vlw5t7": "Lussen, sporen en condensatoren: de goedkoopste plek om een probleem op te lossen.", // Loops, tracks and capacitors: the cheapest place to solve a problem.
+  "pkpjc7": "Filters en net", // Filters and mains
+  "s8ddv6": "Houd storing van de kabels en blijf binnen de regels voor de netaansluiting.", // Keep noise off the cables, and stay within the rules of the mains port.
+  "ym4zz5": "Afscherming en immuniteit", // Shielding and immunity
+  "1n6rc7v": "Houd velden binnen of buiten, en doorsta ontladingen en stootspanningen.", // Keep fields in or out, and survive discharges and surges.
+  "23mddo": "Limieten en meting", // Limits and measurement
+  "16lj1l1": "Wat de normen vragen, en wat een testontvanger werkelijk laat zien.", // What the standards ask, and what a test receiver really shows.
+  "hfg14j": "De klokfrequentie bepaalt waar de harmonischen liggen, maar de flanken bepalen tot hoe hoog ze sterk blijven.", // The clock frequency sets where the harmonics are, but the edges decide how far up they sta
+  "1814kg6": "Maak de flanken drie keer zo traag, 6 ns in plaats van 2 ns. Hoeveel zwakker wordt de 11e harmonische?", // Make the edges three times slower, 6 ns instead of 2 ns. How much weaker is the 11th harmo
+  "63znbp": "Ongeveer 10 dB zwakker, terwijl de grondgolf nauwelijks verandert. Tragere flanken zijn vaak de goedkoopste EMC-maatregel.", // About 10 dB weaker, while the fundamental hardly changes. Slower edges are often the cheap
+  "4xkctv": "Verdubbel de schakelstroom. Wat gebeurt er met elke harmonische?", // Double the switching current. What happens to every harmonic?
+  "e990ko": "Elke harmonische stijgt 6 dB. De stroom telt één keer, de frequentie meer: het veld van een lus groeit ook met het kwadraat van de frequentie.", // Each one rises by 6 dB. Current counts once, frequency counts more: the field of a loop al
+  "15mtzn9": "Uitslingering op een flank brengt de harmonischen terug die een rustige flank had weggenomen.", // Ringing on an edge puts back the harmonics that a gentle edge had removed.
+  "1e4z9ti": "Laad de schone trapezium in plaats van de klok met uitslingering. Hoe ver steken de harmonischen boven de omhullende uit?", // Load the clean trapezoid instead of the ringing clock. How far do its harmonics stick out 
+  "rz88r0": "Veel minder. De klok met uitslingering ligt bijna 11 dB boven de omhullende van een schone flank, bij de frequentie waarop hij uitslingert.", // Much less. The ringing clock stands almost 11 dB above the envelope of a clean edge, at th
+  "1e5dpmo": "Microampères op een kabel stralen evenveel als milliampères in een lus op de print.", // Microamps on a cable radiate as much as milliamps in a loop on the board.
+  "1hwxm9j": "Zet de print in een behuizing met 20 dB afscherming, maar laat de kabel zoals hij is. Hoeveel verbetert de kleinste marge?", // Put the board in a case with 20 dB of shielding, but leave the cable as it is. How much do
+  "nzhz0u": "Minder dan 1 dB. De kabel verlaat de afscherming en blijft stralen. Pak eerst het sterkste pad aan.", // Less than 1 dB. The cable leaves the shield and keeps radiating. Treat the stronger path f
+  "wxk20a": "Halveer het lusoppervlak. Hoeveel wint de marge in differential mode?", // Halve the loop area. How much does the differential mode margin gain?
+  "w83hyr": "De helft van het oppervlak is 6 dB, bij elke frequentie en zonder kosten. Een massavlak onder het spoor doet nog veel meer.", // Half the area is 6 dB, at every frequency and at no cost. A ground plane under the track d
+  "183iqy9": "Dicht bij een bron gaan het elektrische en het magnetische veld hun eigen weg; vanaf ongeveer een zesde golflengte reizen ze samen als één golf.", // Close to a source the electric and magnetic fields go their own way; from about a sixth of
+  "bwfozg": "Ga tien keer dichter bij de draad staan, van 3 m naar 0,3 m. Stijgt het veld met 20 dB?", // Move ten times closer to the wire, from 3 m to 0.3 m. Does the field rise by 20 dB?
+  "11ex2hh": "Het stijgt met ongeveer 50 dB. In het nabije veld van een korte draad daalt het elektrische veld met de derde macht van de afstand, dus de 1/r-regel gaat daar niet op.", // It rises by about 50 dB. In the near field of a short wire the electric field falls with t
+  "e2lzmw": "Ga nu tien keer verder weg, naar 30 m. Wat wordt de golfimpedantie?", // Now go ten times further away, to 30 m. What does the wave impedance become?
+  "x49i9h": "376 Ω, bijna precies de 377 Ω van de vrije ruimte: op deze afstand is het een vlakke golf.", // 376 Ω, almost exactly the 377 Ω of free space: at this distance it is a plane wave.
+  "1efodqj": "Een snellere logicafamilie verkleint het lusoppervlak en het massaspoor die je mag gebruiken, zelfs bij dezelfde klokfrequentie.", // A faster logic family shrinks the loop area and ground track you may use, even at the same
+  "okdyam": "Vervang HC-logica door de snellere AC-familie bij dezelfde 10 MHz. Hoeveel lusoppervlak blijft er over?", // Replace HC logic with the faster AC family at the same 10 MHz. How much loop area is left?
+  "1j5s5k8": "Een achtste. De klok is gelijk; de snellere flanken en de hogere stroom nemen de rest van het budget.", // One eighth. The clock is the same; the faster edges and the higher current take the rest o
+  "jh0b7e": "Test op 3 m in plaats van 10 m. De antenne staat dichterbij: moet de lus kleiner worden?", // Test at 3 m instead of 10 m. The antenna is closer: must the loop get smaller?
+  "3yuu2y": "Nee. Het veld is op 3 m hoger, maar de limiet ligt dezelfde 10,5 dB hoger.", // No. The field is higher at 3 m, but the limit is raised by the same 10.5 dB.
+  "17008pp": "Boven enkele kilohertz is een spoor een spoel, en je maakt die klein door de retourstroom dichtbij te brengen.", // Above a few kilohertz a track is an inductor, and bringing the return current close is the
+  "1ownvhs": "Maak het spoor twee keer zo breed. Halveert de inductantie?", // Make the track twice as wide. Does its inductance halve?
+  "1gvb3qx": "Die daalt maar 10 %. De breedte telt logaritmisch mee: een retourpad dichtbij helpt veel meer.", // It falls by only 10 %. Width enters through a logarithm: a close return path helps far mor
+  "u32y4w": "Breng het massavlak dichterbij, 0,4 mm onder de draad in plaats van 1,6 mm. Wat gebeurt er met de inductantie boven het vlak?", // Move the ground plane closer, 0.4 mm below the wire instead of 1.6 mm. What happens to the
+  "1nueua0": "Die daalt tot minder dan de helft, omdat de retourstroom nu vlak naast de draad loopt.", // It more than halves, because the return current now flows right next to the wire.
+  "iuqk1": "Bij hoge frequentie is een ontkoppelcondensator zo goed als de inductantie van zijn aansluitingen.", // At high frequency a decoupling capacitor is only as good as the inductance of its connecti
+  "un6nje": "Neem lokale condensatoren die tien keer zo groot zijn. Werken ze tot een hogere frequentie?", // Use local capacitors that are ten times larger. Do they work up to a higher frequency?
+  "m9k0c": "Nee, de resonantie schuift omlaag. Daarboven bepaalt de inductantie, en die is niet veranderd.", // No, the resonance moves down. Above it the inductance rules, and that has not changed.
+  "u5th9z": "Maak in plaats daarvan de aansluitingen korter: 0,5 nH in plaats van 1,5 nH. Waar gaat de eigenresonantie heen?", // Shorten the connections instead: 0.5 nH rather than 1.5 nH. Where does the self-resonance 
+  "1tk4jhb": "Die stijgt met een factor 1,4, en de impedantie blijft tot bijna de dubbele frequentie onder het doel.", // It rises by a factor of 1.4, and the impedance stays below the target up to almost twice t
+  "dbs6sa": "Overspraak ontstaat door verandering: ze duurt zo lang als de flank en groeit als de flank sneller wordt.", // Crosstalk is made by change: it lasts as long as the edge and grows as the edge gets faste
+  "e841ip": "Maak de flank twee keer zo snel. Wat gebeurt er met de overspraak aan het nabije eind?", // Make the edge twice as fast. What happens to the near-end crosstalk?
+  "c3ukxm": "Die verdubbelt: de capacitieve stroom en de inductieve spanning volgen allebei de snelheid van verandering.", // It doubles: both the capacitive current and the inductive voltage follow the rate of chang
+  "1oyg91a": "Verlaag de weerstand aan het nabije eind van de stille lijn van 100 Ω naar 10 Ω. Wat blijft er over aan het nabije eind?", // Lower the near-end resistor of the quiet line from 100 Ω to 10 Ω. What is left at the near
+  "deoq0c": "Een tiende. Maar kijk naar het verre eind: daar overheerst nu het inductieve deel, en de puls is groter dan eerst.", // A tenth. But look at the far end: there the inductive part now dominates, and the pulse is
+  "1smczhr": "Een filter heeft geen eigen demping: die hangt af van de impedanties aan beide kanten.", // A filter has no attenuation of its own: it depends on the impedances on both sides.
+  "199dpnb": "Een catalogus belooft 40 dB. Zet het filter tussen 50 Ω en 50 Ω in plaats van 1 Ω en 1000 Ω. Hoeveel win je?", // A catalogue promises 40 dB. Put the filter between 50 Ω and 50 Ω instead of 1 Ω and 1000 Ω
+  "eo51t9": "Pas nu krijg je de 40 dB. Tussen 1 Ω en 1000 Ω geeft hetzelfde filter 14 dB.", // Only now do you get the 40 dB. Between 1 Ω and 1000 Ω the same filter gives 14 dB.
+  "r2ktkw": "Een ferriet voegt zo'n honderd ohm toe, en dat telt alleen waar de circuitimpedantie laag is.", // A ferrite adds a hundred ohms or so, which matters only where the circuit impedance is low
+  "3z22ld": "Haal de kabel twee keer door het ferriet. Wat gebeurt er met de impedantie?", // Loop the cable through the ferrite twice. What happens to its impedance?
+  "96ggh6": "Ongeveer vier keer zo hoog, want die groeit met het kwadraat van het aantal windingen. De piek schuift tegelijk naar een lagere frequentie.", // About four times higher, since it grows with the square of the turns. The peak moves to a 
+  "e2ac7u": "Gebruik het ferriet tussen 5 Ω en 5 Ω in plaats van op een open kabel van 150 Ω. Hoeveel meer dempt het?", // Use the ferrite between 5 Ω and 5 Ω instead of on an open 150 Ω cable. How much more does 
+  "16jgun4": "Ongeveer 20 dB meer. Zet een ferriet naast een filtercondensator of een schermaansluiting, waar de impedantie laag is.", // About 20 dB more. Place a ferrite next to a filter capacitor or a screen bond, where the i
+  "fapgv6": "Een netfilter is twee filters in één, omdat differential-mode- en common-mode-storing verschillende paden nemen.", // A mains filter is two filters in one, because differential and common mode noise take diff
+  "1no6fax": "Halveer de Y-condensatoren, bijvoorbeeld om de aardlekstroom te verlagen. Hoeveel marge verlies je?", // Halve the Y capacitors, for example to lower the earth leakage. How much margin do you los
+  "11s9f52": "Ongeveer 3,5 dB, hier genoeg om over de limiet te gaan. De smoorspoel moet kleine Y-condensatoren goedmaken.", // About 3.5 dB, enough to go over the limit here. The choke has to make up for small Y capac
+  "19t0hfz": "De Y-condensatoren die storing filteren voeren ook aardlekstroom, en de veiligheid begrenst hoe groot ze mogen zijn.", // The Y capacitors that filter noise also carry earth leakage, and safety limits how large t
+  "1uaxsj5": "Verkoop hetzelfde product in een land met 60 Hz bij dezelfde spanning. Wat gebeurt er met de aardlekstroom?", // Sell the same product in a 60 Hz country at the same voltage. What happens to the earth le
+  "5z0icw": "Die stijgt 16 %: het deel door de condensator volgt de frequentie.", // It rises by 16 %: the part through the capacitor follows the frequency.
+  "1tnnvw0": "Halveer de inschakelstroom. Blijft de spanningsdip onder de limiet van 4 %?", // Halve the inrush current. Does the voltage dip pass the 4 % limit?
+  "1kep6rb": "Ja, met 2,2 %. De dip volgt de inschakelstroom rechtstreeks, dus een inschakelstroombegrenzer is de gebruikelijke oplossing.", // Yes, at 2.2 %. The dip follows the inrush current directly, so an inrush limiter is the us
+  "9pdhuh": "Een gelijkrichter neemt zijn stroom op in korte pieken, en hoe korter de piek, hoe sterker de harmonischen.", // A rectifier draws its current in short peaks, and the shorter the peak, the stronger the h
+  "267pbd": "Laat de gelijkrichter 90° geleiden in plaats van 60°. Wat gebeurt er met de totale harmonische vervorming?", // Let the rectifier conduct for 90° instead of 60°. What happens to the total harmonic disto
+  "130duxd": "Die daalt van 97 % naar 62 %, en deze voeding voldoet nu aan de limiet.", // It falls from 97 % to 62 %, and this supply now meets the limit.
+  "1ts9f4g": "Een afscherming is zo goed als haar grootste gat; het metaal is bijna nooit de zwakke plek.", // A shield is as good as its largest hole; the metal is almost never the weak point.
+  "kuzjqf": "Neem aluminium dat drie keer zo dik is. Hoeveel beter is de behuizing?", // Use aluminium that is three times thicker. How much better is the case?
+  "w2thf0": "Helemaal niet. De plaat was al veel beter dan nodig: de sleuf bepaalt het.", // Not at all. The sheet was already far better than needed: the slot decides.
+  "1afxjee": "Houd de plaat en halveer de sleuf, van 50 mm naar 25 mm. En nu?", // Keep the sheet and halve the slot, from 50 mm to 25 mm. What now?
+  "w4fqo2": "6 dB beter. Elke halvering van de langste sleuf geeft nog eens 6 dB.", // 6 dB better. Every halving of the longest slot gives another 6 dB.
+  "x632c5": "Veel kleine gaten laten evenveel lucht door en houden meer veld tegen dan een paar grote.", // Many small holes let the same air through and hold back more field than a few large ones.
+  "1oq0pib": "Halveer de gatgrootte en de steek, zodat het open oppervlak gelijk blijft. Hoeveel afscherming komt erbij?", // Halve the hole size and the pitch, so that the open area stays the same. How much shieldin
+  "hhdy3f": "8 dB meer bij hetzelfde open oppervlak. De kleinere gaten zijn in verhouding ook dieper, en dat geeft extra demping.", // 8 dB more with the same open area. Relative to their size the smaller holes are also deepe
+  "15z37cn": "Neem een rooster van 3 mm dik in plaats van 1 mm. Wat voegt de diepte toe?", // Use a 3 mm thick grille instead of 1 mm. What does the depth add?
+  "mqoxe8": "16 dB. Elk gat werkt als een korte golfpijp onder zijn afsnijfrequentie. Daarom werken honingraatpanelen.", // 16 dB. Each hole acts as a short waveguide below its cut-off, which is why honeycomb panel
+  "znv286": "Een kabel vangt een veld het best op als hij ongeveer een halve golflengte lang is; nog langer voegt weinig toe.", // A cable picks up a field best when its length is near half a wavelength; making it longer 
+  "fyri63": "Maak de lijn bij 100 MHz twee keer zo lang. Verdubbelt de spanning in het ongunstigste geval?", // Make the line twice as long at 100 MHz. Does the worst-case voltage double?
+  "ebbh4u": "Die blijft gelijk. De lijn is niet meer kort ten opzichte van de golflengte, dus werken de delen elkaar tegen.", // It stays the same. The line is no longer short against the wavelength, so its parts work a
+  "1hxqlfo": "Halveer de afstand tussen de twee draden. Hoeveel spanning blijft er over?", // Halve the spacing of the two wires. How much voltage is left?
+  "4acb96": "Hier ongeveer twee derde. Een getwist paar gaat verder, omdat de lussen elkaar opheffen.", // About two thirds here. A twisted pair goes further, because the loops cancel each other.
+  "a0s4ee": "Een ontlading is in nanoseconden voorbij, en juist die snelheid induceert spanningen in lussen in de buurt.", // A discharge is over in nanoseconds, and that speed is what induces voltages in loops nearb
+  "13etfgh": "Een stootstroom is ruim 20 keer zo groot als die van de ontlading. Induceert hij meer spanning in dezelfde lus?", // A surge carries over 20 times the current of the discharge. Does it induce more voltage in
+  "hviyw6": "Nee, veel minder: 0,17 V tegen 63 V. De stoot stijgt duizenden keren trager. Hij vernielt door energie, de ontlading stoort door snelheid.", // No, far less: 0.17 V against 63 V. The surge rises thousands of times more slowly. It dest
+  "mzu27w": "Zet de lus twee keer zo ver van het stroompad. Hoeveel spanning blijft er over?", // Move the loop twice as far from the current path. How much voltage is left?
+  "1357rf9": "Ongeveer de helft. Afstand helpt, maar een kleinere lus helpt recht evenredig.", // Roughly half. Distance helps, but a smaller loop helps in direct proportion.
+  "wc0k0f": "Een onderdrukker neemt niet de hele stoot op: de bronimpedantie begrenst de stroom en neemt de meeste energie op.", // A suppressor does not absorb the whole surge: the source impedance limits the current and 
+  "wcqh1d": "Dezelfde stoot van 2 kV komt binnen via 12 Ω in plaats van 2 Ω. Hoeveel energie moet de varistor opnemen?", // The same 2 kV surge arrives through 12 Ω instead of 2 Ω. How much energy must the varistor
+  "1bjxzo2": "Ongeveer een zesde: zoveel kleiner is de stroom, terwijl de klemspanning weinig verandert.", // About one sixth: the current is that much smaller, while the clamping voltage changes litt
+  "1g5tb34": "De grens tussen nabij en ver veld schuift met de frequentie: halve golflengte, halve afstand.", // The boundary between near and far field moves with frequency: half the wavelength, half th
+  "m709wj": "Ga van 100 MHz naar 200 MHz. Waar begint het verre veld nu?", // Go from 100 MHz to 200 MHz. Where does the far field begin now?
+  "d2maz1": "Op de helft van de afstand, 24 cm.", // At half the distance, 24 cm.
+  "fmf5qv": "Een limiet zegt niets zonder zijn afstand, zijn detector en zijn bandbreedte.", // A limit means nothing without its distance, its detector and its bandwidth.
+  "wbgyfa": "Meet op 3 m in plaats van 10 m. Hoeveel verandert de limiet voor klasse B?", // Measure at 3 m instead of 10 m. How much does the Class B limit change?
+  "dxjofi": "Die stijgt 10,5 dB, omdat het veld daalt met 1/afstand: 20·log(10/3).", // It rises by 10.5 dB, since the field falls as 1/distance: 20·log(10/3).
+  "16brhry": "Je kunt conformiteit alleen aantonen als de ruisvloer van de hele keten ruim onder de limiet ligt.", // You can only prove compliance if the noise floor of the whole chain is well below the limi
+  "gfpnom": "Zet een voorversterker van 20 dB bij de antenne. Hoeveel daalt de ruisvloer van het systeem?", // Add a 20 dB preamplifier at the antenna. How far does the noise floor of the system drop?
+  "1mh1hu2": "Bijna 19 dB. De eerste versterker bepaalt de ruis van de keten, dus die hoort vóór het kabelverlies. Het veld is nu 20 dB lager, omdat de aflezing gelijk bleef en de versterking eraf gaat.", // Almost 19 dB. The first amplifier sets the noise of the chain, so it belongs before the ca
+  "cyrsbq": "Een quasi-piekscan is traag omdat de detector bij elke stap tijd nodig heeft, dus scan eerst met piek.", // A quasi-peak scan is slow because the detector needs time at every step, so scan with peak
+  "13gevjn": "Scan met een piekdetector van 20 ms in plaats van 480 ms quasi-piek. Hoe lang duurt het?", // Scan with a 20 ms peak detector instead of 480 ms of quasi-peak. How long does it take?
+  "zwmynx": "Ongeveer 2 minuten in plaats van 53. Piek wijst nooit lager aan dan quasi-piek, dus alleen de paar kritische frequenties hebben de trage detector nodig.", // About 2 minutes instead of 53. Peak never reads lower than quasi-peak, so only the few cri
+  "1m1rhn": "Eén geslaagd exemplaar bewijst weinig over een serie: ook de spreiding tussen exemplaren vraagt marge.", // One sample that passes proves little about a series: the spread between units needs margin
+  "v2aloc": "Meet 3 exemplaren in plaats van 5, met hetzelfde gemiddelde en dezelfde spreiding. Hoeveel meer marge heb je nodig?", // Measure 3 units instead of 5, with the same mean and spread. How much more margin do you n
+  "e7whds": "Een derde meer. Met minder exemplaren weet je minder over de spreiding, en de factor k maakt dat goed.", // A third more. With fewer samples you know less about the spread, and the factor k makes up
+  "1lqkble": "Hoe sterk zijn de harmonischen?", // How strong are the harmonics?
+  "1xgj6kd": "Een klok van 25 MHz met flanken van 2 ns schakelt 30 mA. De 11e harmonische is nog ongeveer een twintigste van de grondgolf.", // A 25 MHz clock with 2 ns edges switches 30 mA. The 11th harmonic is still about a twentiet
+  "1lycfrb": "Wat bereikt de testantenne?", // What reaches the test antenna?
+  "9v2tq2": "De eerste lay-out heeft een lus van 4 cm², 2 cm massaspoor en een kabel van 1 m. Hij gaat via beide paden over de limiet van klasse B.", // The first layout has a 4 cm² loop, 2 cm of ground track and a 1 m cable. It is over the Cl
+  "1we6iv6": "Welke lay-out is toegestaan?", // What layout is allowed?
+  "16q8tua": "Draai de vraag om: hoe groot mogen de lus en het massaspoor zijn bij deze klok?", // Turn the question around: how large may the loop and the ground track be for this clock?
+  "1hdjngl": "Wat voegt een ferriet op de kabel toe?", // What does a ferrite on the cable add?
+  "girovk": "De kabel is het slechtst rond 75 MHz. Twee windingen door een huls geven daar bruikbare demping.", // The cable is worst near 75 MHz. Two turns through a sleeve give useful attenuation there.
+  "y8d4xz": "Slaagt de nieuwe print?", // Does the new board pass?
+  "nj26v9": "Met een lus van 0,5 cm² boven een massavlak, 3 mm massaspoor en het ferriet ligt de schatting ruim onder de limiet.", // With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is we
+  "p5dv07": "Kan de meetopstelling het zien?", // Can the test see it?
+  "6k2u6i": "Controleer de meetopstelling: met een voorversterker ligt de ruisvloer ver genoeg onder de limiet om de aflezing te vertrouwen.", // Check the test setup: with a preamplifier the noise floor lies far enough below the limit 
+  "y8ztz": "Slaagt de serie ook?", // Will the series pass too?
+  "yn84pl": "Vijf exemplaren uit productie hebben een spreiding van 2 dB. De 80/80-regel telt daar een marge voor op, en er is nog ruimte over.", // Five units from production spread by 2 dB. The 80/80 rule adds a margin for that spread, a
+  "s5um74": "marge tot de limiet", // margin to the limit
+  "k32v0n": "harmonischen over de limiet", // harmonics over the limit
+  "3eabrv": "Over de limiet: de snelle flanken brengen hun energie te ver omhoog in het spectrum.", // Over the limit: the fast edges carry their energy too far up the spectrum.
+  "1ljtao3": "Een print met een kabel straalt naar een testantenne, en een ontvanger vergelijkt de harmonischen van de klok met de limiet", // A circuit board with a cable radiates towards a test antenna, and a receiver sweeps the ha
+  "1e4v4vs": "print met een klok van 25 MHz", // board with a 25 MHz clock
+  "1tnnkwa": "1 m kabel", // 1 m cable
+  "umc09h": "antenne op 10 m", // antenna at 10 m
+  "1vp6n2p": "Veld tegen de limiet van klasse B [dBµV/m]", // Field against the Class B limit [dBµV/m]
+  "16pukv8": "ontvanger op #", // receiver at #
+  "1gczd1z": "het dichtst bij de limiet op #", // closest to the limit at #
+  "zj1abq": "Op papier onder de limiet, maar met minder marge dan de onzekerheid van de schatting.", // Under the limit on paper, but with less margin than the uncertainty of the estimate.
+  "nmbpvr": "Heel stil, maar de flanken nemen nu een groot deel van de klokperiode in.", // Very quiet, but the edges now take up a large part of the clock period.
+  "zi0zc5": "Verander een getal en zie wat het doet met het veld bij de testantenne. Elke rekenmodule staat naast de natuurkunde erachter, met animaties, kleine experimenten en de ontwerpregels.", // Change a number and see what it does to the field at the test antenna. Each calculator sit
+  "2ow9c8": "Van klok tot conformiteit in 7 stappen", // From clock to compliance in 7 steps
+  "jxk3kl": "Probeer het: hoe snel mogen de klokflanken zijn?", // Try it: how fast may the clock edges be?
+  "w74hj3": "Stijg- en daaltijd", // Rise and fall time
+  "5du32": "Een klok van 25 MHz op een kleine print met een kabel van 1 m, ongunstigste geval op 10 m. Een schatting om ontwerpen te vergelijken, geen testresultaat. <a href=\"#emission\">Schat je eigen print</a>", // A 25 MHz clock on a small board with a 1 m cable, worst case at 10 m. An estimate to compa
+  "5cymcc": "Voorbeeld: van klok tot conformiteit in 7 stappen", // Worked example: from clock to compliance in 7 steps
+  "whttzz": "Eén besturingsprint, van de klokflanken tot serieproductie. Elke stap opent een rekenmodule met de voorbeeldwaarden, en je eigen invoer blijft bewaard.", // One controller board, from its clock edges to series production. Each step opens a calcula
+  "15cxpvp": "Versie 1.4 · door E. Tozlu", // Version 1.4 · by E. Tozlu
+  "1yl7nls": "Dit menu toont alle rekenmodules per onderwerp, en de tabbladen ernaast tonen de rekenmodules van het huidige onderwerp. De rondleiding gaat verder bij de rekenmodule voor het spectrum.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
 };

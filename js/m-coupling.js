@@ -44,7 +44,7 @@
       { id: 'lg', label: 'Shared ground track: length (0 = separate grounds)', unit: 'mm', value: 20, min: 0, max: 1000, group: 'Common impedance' },
       { id: 'wg', label: 'Shared ground track: width', unit: 'mm', value: 0.5, min: 0.05, max: 20, log: true },
     ],
-    layout: `<div class="grid2"><div class="schem" id="cp-sec"></div><div class="fig" id="cp-t"></div></div><div class="grid2"><div class="fig" id="cp-x"></div><div class="fig" id="cp-g"></div></div>`,
+    layout: `<div class="card"><h3>An edge passes the neighbour</h3><div id="cp-an"></div><p class="an-cap">Coupling happens only while the voltage and current change. The capacitive current splits to both ends, the inductive voltage drives current one way, so the two add at the near end and subtract at the far end.</p></div><div class="grid2"><div class="schem" id="cp-sec"></div><div class="fig" id="cp-t"></div></div><div class="grid2"><div class="fig" id="cp-x"></div><div class="fig" id="cp-g"></div></div>`,
     explain: `<div><h2>Two ways a conductor couples to its neighbour</h2>
       <p>A changing current in the source sets up a magnetic field; it induces a voltage in series with the victim (eq. 10.2). A changing voltage sets up an electric field; it injects a current into the victim's impedance to ground (eq. 10.3). A common impedance, such as a shared ground track, adds a third path (eq. 10.1).</p>
       <div class="eq"><div data-tex="V_N=-L\\,\\frac{dI_L}{dt}\\ \\ (10.1),\\qquad V_M=M\\,\\frac{dI_L}{dt}\\ \\ (10.2),\\qquad I_C=C_C\\,\\frac{dV_L}{dt}\\ \\ (10.3)"></div></div>
@@ -91,6 +91,7 @@
         series: [{ x: DD, y: cy, name: 'Mutual capacitance [pF/cm]', color: 'var(--s1)' }, { x: DD, y: my, name: 'Mutual inductance [nH/cm]', color: 'var(--s2)' }],
         points: [{ x: D, y: E.Ctwin(d, D, v.er) * 1e10, label: TK.td(`${TK.num(E.Ctwin(d, D, v.er) * 1e10, 3)} pF/cm`) }, { x: D, y: E.Mplane(D, h) * 1e7, label: TK.td(`${TK.num(E.Mplane(D, h) * 1e7, 3)} nH/cm`) }],
       });
+      TK.scene.coupling(el.querySelector('#cp-an'), { tr, VL, x });
       const Lg = v.lg > 0 ? E.Ltrack(v.lg * mm, v.wg * mm, 35e-6) : 0, Vg = Lg * I / tr;
       const capDom = Math.abs(x.neC) > Math.abs(x.neL);
       TK.readouts(el.querySelector('.readouts'), [

@@ -31,7 +31,7 @@
       { id: 'Vw', label: 'Voltage the protected circuit withstands', unit: 'V', value: 1500, min: 5, max: 10000, log: true },
       { id: 'Lp', label: 'Inductance of the suppressor leads and tracks', unit: 'nH', value: 20, min: 0, max: 500 },
     ],
-    layout: `<div class="grid2"><div class="fig" id="ts-v"></div><div class="fig" id="ts-i"></div></div><div class="fig" id="ts-iv"></div>`,
+    layout: `<div class="card"><h3>A surge meets the suppressor</h3><div id="ts-an"></div><p class="an-cap">Time runs slowly at first, so that the front of the surge can be seen. The suppressor carries the current; the voltage your circuit sees is the clamping voltage plus the drop across the leads, which the readout adds.</p></div><div class="grid2"><div class="fig" id="ts-v"></div><div class="fig" id="ts-i"></div></div><div class="fig" id="ts-iv"></div>`,
     explain: `<div><h2>Load line and clamp</h2>
       <p>The suppressor sits across the line (Fig. 13.33). The transient generator is an open-circuit voltage v(t) behind a source impedance Z<sub>S</sub>, so at every instant the current solves</p>
       <div class="eq"><div data-tex="v(t)=Z_S\\,i+V_{clamp}(i)"></div></div>
@@ -69,6 +69,7 @@
       if (d.type === 'mov') { const al = Math.log(d.Ic / 1e-3) / Math.log(d.Vc / d.Vn), il = 1e-3 * Math.pow(crest / d.Vn, al); wok = il < 0.1e-3; wk = { value: TK.si(il, 'A'), sub: `leakage at the working peak ${TK.num(crest, 3)} V; keep it below 0.1 mA` }; }
       else if (d.type === 'tvs') { wok = d.Vbr >= 1.1 * crest; wk = { value: wok ? 'OK' : 'too low', sub: `breakdown ${TK.num(d.Vbr, 3)} V against 1.1 × the working peak ${TK.num(crest, 3)} V` }; }
       else { wok = crest < d.Varc; wk = { value: wok ? 'OK' : 'follow current', sub: `the arc (${TK.num(d.Varc, 3)} V) is below the working peak ${TK.num(crest, 3)} V: put a varistor or a current limit in series` }; if (wok) wk.sub = 'the arc voltage is above the working voltage, so the arc goes out'; if (d.Vs < 1.2 * crest) { wok = false; wk.sub = `the sparkover voltage is too close to the working peak ${TK.num(crest, 3)} V`; } }
+      TK.scene.suppressor(el.querySelector('#ts-an'), r, { Vw: v.Vw });
       TK.readouts(el.querySelector('.readouts'), [
         { label: 'Peak across the protected circuit', value: TK.si(vtot, 'V'), big: true, warn: vtot > v.Vw, ok: vtot <= v.Vw, sub: `clamp ${TK.si(r.vpk, 'V')} + L·di/dt ${TK.si(vL, 'V')}; withstands ${TK.si(v.Vw, 'V')}` },
         { label: 'Peak current', value: TK.si(r.ipk, 'A'), warn: r.ipk > v.Imax, sub: `rated ${TK.si(v.Imax, 'A')}; short-circuit ${TK.si((v.Vp * 1e3) / v.Zs, 'A')}` },

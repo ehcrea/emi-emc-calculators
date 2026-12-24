@@ -1486,4 +1486,237 @@ TK_I18N.es = {
   "fcp9vz": "pegue o cargue una forma de onda", // paste or load a waveform
   "1gsctfp": "Valor [A]", // Value [A]
   "1dw4k8q": "Corriente", // Current
+  // v1.4
+  "yxhccj": "En una frase", // In one sentence
+  "pcl1hg": "Continuar con", // Continue with
+  "1yc7mn1": "Primero prediga, luego compruebe", // Predict, then check
+  "1c7r8bb": "Probar", // Try it
+  "ootbe7": "Otra vez", // Again
+  "1fydf1y": "Hay valores de ejemplo cargados.", // Example values are loaded.
+  "qb37dg": "Recuperar mis entradas", // Put my inputs back
+  "18fqem7": "Conservar estos", // Keep these
+  "1e30p3g": "Ejemplo resuelto, paso # de #", // Worked example, step # of #
+  "1hzmxtu": "Atrás", // Back
+  "1bhqoze": "Paso siguiente", // Next step
+  "1bnyhn9": "Salir del ejemplo", // Leave the example
+  "185ucaa": "Terminar", // Finish
+  "1esoh6h": "Hacer el recorrido", // Take the tour
+  "1rrxv6z": "<b>¿Es nuevo aquí?</b> Un recorrido de un minuto muestra dónde está todo.", // <b>New here?</b> A one-minute tour shows where everything is.
+  "13g1wjf": "No, gracias", // No thanks
+  "1nccmit": "Saltar el recorrido", // Skip the tour
+  "1padbm0": "Siguiente", // Next
+  "13cn9g1": "Hecho", // Done
+  "134v75m": "Paso # de #", // Step # of #
+  "168ocb5": "Elija una calculadora", // Pick a calculator
+  "1x5tdqd": "Entradas y preajustes", // Inputs and presets
+  "65ww37": "Cambie cualquier valor en el campo o con el deslizador. Los preajustes cargan ejemplos resueltos del libro. Sus entradas se guardan en este navegador, también tras recargar.", // Change any value with the field or the slider. Presets load worked examples from the book.
+  "17jx85x": "Resultados", // Results
+  "x9hkye": "Los resultados clave se actualizan mientras escribe. Un valor en rojo incumple un requisito o una regla de diseño; el texto pequeño bajo cada valor dice cómo se obtuvo.", // The key results update as you type. A red value breaks a requirement or a design rule; the
+  "mp0vu5": "Pequeños experimentos: adivine primero la respuesta y luego pulse el botón. Se cargan los valores del ejemplo, y puede recuperar sus propias entradas cuando quiera.", // Small experiments: guess the answer first, then press the button. The example values are l
+  "1cs0rdv": "Gráficas", // Plots
+  "x1iw4z": "Pase el ratón sobre una gráfica, o tóquela, para leer valores. El botón de la esquina descarga los datos representados como CSV.", // Hover over a plot, or touch it, to read values. The button in the corner downloads the plo
+  "jr4rd6": "Animaciones", // Animations
+  "b1zmjl": "Muchos módulos muestran la física en movimiento, calculada a partir de sus entradas. Reproduzca, pause, arrastre el deslizador de tiempo o cambie la velocidad. Solo se ejecutan mientras están en pantalla.", // Many modules show the physics in motion, computed from your inputs. Play, pause, drag the 
+  "8kq6dd": "Comparar, compartir e imprimir", // Compare, share and print
+  "1lsenh5": "Guarde un diseño como referencia para verlo junto a sus cambios. Un enlace compartido lleva todas las entradas del módulo, e imprimir da un informe limpio con las entradas.", // Keep a design as a reference to see it next to your changes. A share link carries all inpu
+  "e8giz8": "La física detrás", // The physics behind it
+  "4td0ca": "Bajo la calculadora, cada módulo explica su modelo, las ecuaciones y las reglas de diseño del libro, con los números de sección para consultarlas.", // Below the calculator, each module explains its model, the equations and the book's design 
+  "iec1b4": "Idioma, ayuda y tema", // Language, help and theme
+  "15gjhiy": "Cambie aquí el idioma o entre claro y oscuro. Acerca de da contexto y vuelve a iniciar este recorrido. El archivo de diseño de la página de resumen guarda todos los módulos a la vez.", // Switch the language or between light and dark here. About has background and starts this t
+  "1lrfcr9": "Todas las calculadoras", // All calculators
+  "1yi8ahg": "Un flanco pasa junto al conductor vecino", // An edge passes the neighbour
+  "co2gt6": "Solo hay acoplamiento mientras cambian la tensión y la corriente. La corriente capacitiva se reparte entre los dos extremos y la tensión inductiva empuja la corriente en un solo sentido, así que ambas se suman en el extremo cercano y se restan en el lejano.", // Coupling happens only while the voltage and current change. The capacitive current splits 
+  "f53a9x": "línea fuente: suben la tensión y la corriente", // source line: voltage and current step up
+  "1gpn3rn": "capacitivo: en ambos sentidos", // capacitive: both ways
+  "1xli6z5": "inductivo: en un sentido", // inductive: one way
+  "1qpspw8": "Un escalón de tensión en un conductor empuja un pulso hacia su vecino, visible en ambos extremos", // A voltage step on one conductor pushes a pulse into its neighbour, seen at both ends
+  "525crr": "estable: no hay acoplamiento", // steady: nothing couples
+  "1ye7sta": "durante el flanco, entra corriente en el conductor vecino", // during the edge, current flows into the neighbour
+  "1er96wo": "estable de nuevo: la diafonía ha terminado", // steady again: the crosstalk is over
+  "9hmlu8": "Una onda pasa sobre la línea", // A wave rolls over the line
+  "1o2e89": "Las flechas muestran el campo eléctrico en un instante y la barra, la tensión en la carga para la dirección que elija. La altura de la barra compara las tres direcciones.", // Arrows show the electric field at one moment, the bar the voltage at the load for the dire
+  "vxfwar": "tensión en la carga", // load voltage
+  "o4zyv5": "línea # = # λ", // line # = # λ
+  "ongs5q": "toda la línea recibe el empuje en el mismo instante", // the whole line is pushed at the same moment
+  "1ysrwuf": "Flechas de campo de una onda que pasa sobre una línea de dos hilos, y la tensión que dejan en la carga", // Field arrows of a passing wave over a two-wire line, and the voltage they leave at the loa
+  "mpg6fe": "# a #/m", // # at #/m
+  "1m8ue79": "E vertical, onda desde el lado", // E vertical, wave from the side
+  "1n1os6t": "E vertical, onda a lo largo de la línea", // E vertical, wave along the line
+  "11fxg0u": "E a lo largo de los hilos, onda desde arriba", // E along the wires, wave from above
+  "5bwa8": "la onda recorre la línea: el empuje llega más tarde al extremo lejano", // the wave runs along the line: the push arrives later at the far end
+  "1gw9i0p": "E a lo largo de los hilos: ambos hilos reciben casi el mismo empuje, solo cuenta la diferencia", // E along the wires: both wires get nearly the same push, only the difference counts
+  "1dlvtrx": "El hilo como antena", // The wire as an antenna
+  "ben3b9": "La frecuencia sube hasta que el hilo pasa de medir una décima de longitud de onda a dos y media. A media longitud de onda la corriente encaja justo en el cable: entra en resonancia, y una pequeña tensión de ruido produce una gran corriente. Muy por encima, el diagrama se divide en lóbulos. La curva de campo supone la misma corriente máxima a cada frecuencia.", // The frequency rises from a tenth of a wavelength to two and a half. At half a wavelength t
+  "1qavoqx": "corriente a lo largo del cable", // current along the cable
+  "1ygi7gy": "diagrama de radiación", // radiation pattern
+  "12uc04q": "campo más intenso", // strongest field
+  "a3qjjq": "# a #", // # to #
+  "1b1aq83": "longitud del cable #", // cable length #
+  "1uebgf8": "La corriente a lo largo de un cable, su diagrama de radiación y el campo más intenso mientras sube la frecuencia", // The current along a cable, its radiation pattern and the strongest field while the frequen
+  "m5b0ig": "L = # λ a #", // L = # λ at #
+  "rxruod": "corto: una antena débil, un lóbulo ancho", // short: a weak antenna, one broad lobe
+  "wbq9fa": "media onda: el cable resuena", // half a wave: the cable resonates
+  "vanz7a": "largo: varios lóbulos en distintas direcciones", // long: several lobes in different directions
+  "1aiakov": "Una onda llega al blindaje", // A wave meets the shield
+  "1sjsbxf": "El metal refleja casi toda la onda, y lo que entra se extingue en unas pocas profundidades de penetración. A la ranura no le importa el metal: deja pasar el campo, y más cuanto más se acerca su longitud a media longitud de onda. Dibujo esquemático; los números salen de sus entradas.", // The metal reflects nearly all of the wave, and what enters dies out within a few skin dept
+  "1xi9x22": "onda incidente", // incoming wave
+  "o3fn60": "onda reflejada", // reflected wave
+  "1rmi2oc": "detrás del blindaje: # dB", // behind the shield: # dB
+  "p0xylt": "ranura #, λ/# = #", // slot #, λ/# = #
+  "pxago6": "dentro del metal, primeras # de # profundidades de penetración: # dB en todo el espesor", // inside the metal, first # of # skin depths: # dB over the whole thickness
+  "7qfxqd": "Una onda llega desde la izquierda, se refleja en el blindaje y se filtra por la ranura", // A wave comes in from the left, is reflected by the shield and leaks through the slot
+  "ikxz5c": "la ranura deja pasar más que el metal", // the slot leaks more than the metal
+  "1mivy5h": "Del pulso a los armónicos", // From pulse to harmonics
+  "1c0roos": "Cada armónico añade una onda sinusoidal. Unos pocos ya dan al pulso su forma; los altos solo hacen más abruptos los flancos. Por eso un flanco más lento elimina armónicos altos y deja la señal utilizable.", // Each harmonic adds one sine wave. A few of them already give the pulse its shape; the high
+  "4uhusd": "Suma de los armónicos hasta ahora", // Sum of the harmonics so far
+  "dbf6f4": "Armónicos, margen de 60 dB", // Harmonics, 60 dB range
+  "11d1y7p": "Un pulso de reloj construido con sus armónicos, junto a las barras de su espectro", // A clock pulse built up from its harmonics, next to the bars of its spectrum
+  "1yevaem": "armónicos # a #", // harmonics # to #
+  "1q4hh85": "Una sobretensión llega al supresor", // A surge meets the suppressor
+  "1nvn1q5": "El tiempo avanza despacio al principio para que se vea el frente de la sobretensión. El supresor conduce la corriente. La tensión que ve su circuito es la de limitación más la caída en los terminales, que el resultado incluye.", // Time runs slowly at first, so that the front of the surge can be seen. The suppressor carr
+  "1b4qhjs": "impedancia de la fuente", // source impedance
+  "68swob": "supresor", // suppressor
+  "1ku2whd": "su circuito", // your circuit
+  "6nrccr": "tensión sin y con el supresor", // voltage without and with the suppressor
+  "1uxf60d": "nivel soportado", // withstand level
+  "lnh11t": "La corriente de choque pasa por el supresor mientras la tensión en el circuito protegido se mantiene baja", // The surge current flows through the suppressor while the voltage across the protected circ
+  "1avt4o8": "Fuentes y emisiones", // Sources and emissions
+  "1g79vwa": "Del flanco de un reloj al campo en la antena de ensayo.", // From a clock edge to the field at the test antenna.
+  "1vlw5t7": "Bucles, pistas y condensadores: el lugar más barato para resolver un problema.", // Loops, tracks and capacitors: the cheapest place to solve a problem.
+  "pkpjc7": "Filtros y red", // Filters and mains
+  "s8ddv6": "Mantenga el ruido fuera de los cables y cumpla las reglas de la conexión a la red.", // Keep noise off the cables, and stay within the rules of the mains port.
+  "ym4zz5": "Blindaje e inmunidad", // Shielding and immunity
+  "1n6rc7v": "Mantenga los campos dentro o fuera, y resista descargas y sobretensiones.", // Keep fields in or out, and survive discharges and surges.
+  "23mddo": "Límites y medición", // Limits and measurement
+  "16lj1l1": "Lo que piden las normas y lo que muestra de verdad un receptor de medida.", // What the standards ask, and what a test receiver really shows.
+  "hfg14j": "La frecuencia de reloj fija dónde están los armónicos, pero los flancos deciden hasta dónde siguen siendo fuertes.", // The clock frequency sets where the harmonics are, but the edges decide how far up they sta
+  "1814kg6": "Haga los flancos tres veces más lentos, 6 ns en lugar de 2 ns. ¿Cuánto se debilita el armónico 11?", // Make the edges three times slower, 6 ns instead of 2 ns. How much weaker is the 11th harmo
+  "63znbp": "Unos 10 dB, mientras que la fundamental apenas cambia. Unos flancos más lentos suelen ser la medida de CEM más barata.", // About 10 dB weaker, while the fundamental hardly changes. Slower edges are often the cheap
+  "4xkctv": "Duplique la corriente de conmutación. ¿Qué le pasa a cada armónico?", // Double the switching current. What happens to every harmonic?
+  "e990ko": "Cada uno sube 6 dB. La corriente cuenta una vez y la frecuencia, más: el campo de un bucle crece también con el cuadrado de la frecuencia.", // Each one rises by 6 dB. Current counts once, frequency counts more: the field of a loop al
+  "15mtzn9": "La oscilación en un flanco devuelve los armónicos que un flanco suave había eliminado.", // Ringing on an edge puts back the harmonics that a gentle edge had removed.
+  "1e4z9ti": "Cargue el trapecio limpio en lugar del reloj con oscilación. ¿Cuánto sobresalen sus armónicos de la envolvente?", // Load the clean trapezoid instead of the ringing clock. How far do its harmonics stick out 
+  "rz88r0": "Mucho menos. El reloj con oscilación queda casi 11 dB por encima de la envolvente de un flanco limpio, a la frecuencia a la que oscila.", // Much less. The ringing clock stands almost 11 dB above the envelope of a clean edge, at th
+  "1e5dpmo": "Unos microamperios en un cable radian tanto como unos miliamperios en un bucle de la placa.", // Microamps on a cable radiate as much as milliamps in a loop on the board.
+  "1hwxm9j": "Ponga la placa en una caja con 20 dB de blindaje, pero deje el cable como está. ¿Cuánto mejora el peor margen?", // Put the board in a case with 20 dB of shielding, but leave the cable as it is. How much do
+  "nzhz0u": "Menos de 1 dB. El cable sale del blindaje y sigue radiando. Trate primero el camino más fuerte.", // Less than 1 dB. The cable leaves the shield and keeps radiating. Treat the stronger path f
+  "wxk20a": "Reduzca a la mitad el área del bucle. ¿Cuánto gana el margen en modo diferencial?", // Halve the loop area. How much does the differential mode margin gain?
+  "w83hyr": "La mitad del área son 6 dB, a cualquier frecuencia y sin coste. Un plano de masa bajo la pista consigue mucho más.", // Half the area is 6 dB, at every frequency and at no cost. A ground plane under the track d
+  "183iqy9": "Cerca de una fuente, los campos eléctrico y magnético van cada uno por su lado; a partir de más o menos un sexto de longitud de onda viajan juntos como una sola onda.", // Close to a source the electric and magnetic fields go their own way; from about a sixth of
+  "bwfozg": "Acérquese diez veces más al hilo, de 3 m a 0,3 m. ¿Sube el campo 20 dB?", // Move ten times closer to the wire, from 3 m to 0.3 m. Does the field rise by 20 dB?
+  "11ex2hh": "Sube unos 50 dB. En el campo cercano de un hilo corto, el campo eléctrico cae con el cubo de la distancia, así que la regla 1/r no se cumple.", // It rises by about 50 dB. In the near field of a short wire the electric field falls with t
+  "e2lzmw": "Ahora aléjese diez veces más, a 30 m. ¿Cuál es la impedancia de onda?", // Now go ten times further away, to 30 m. What does the wave impedance become?
+  "x49i9h": "376 Ω, casi exactamente los 377 Ω del espacio libre: a esta distancia es una onda plana.", // 376 Ω, almost exactly the 377 Ω of free space: at this distance it is a plane wave.
+  "1efodqj": "Una familia lógica más rápida reduce el área de bucle y la pista de masa permitidas, incluso con la misma frecuencia de reloj.", // A faster logic family shrinks the loop area and ground track you may use, even at the same
+  "okdyam": "Sustituya la lógica HC por la familia AC, más rápida, a los mismos 10 MHz. ¿Cuánta área de bucle queda?", // Replace HC logic with the faster AC family at the same 10 MHz. How much loop area is left?
+  "1j5s5k8": "Una octava parte. El reloj es el mismo; los flancos más rápidos y la mayor corriente consumen el resto del presupuesto.", // One eighth. The clock is the same; the faster edges and the higher current take the rest o
+  "jh0b7e": "Ensaye a 3 m en lugar de 10 m. La antena está más cerca: ¿hay que reducir el bucle?", // Test at 3 m instead of 10 m. The antenna is closer: must the loop get smaller?
+  "3yuu2y": "No. El campo es mayor a 3 m, pero el límite sube los mismos 10,5 dB.", // No. The field is higher at 3 m, but the limit is raised by the same 10.5 dB.
+  "17008pp": "Por encima de unos kilohercios una pista es una inductancia, y la forma de hacerla pequeña es acercar la corriente de retorno.", // Above a few kilohertz a track is an inductor, and bringing the return current close is the
+  "1ownvhs": "Haga la pista el doble de ancha. ¿Se reduce su inductancia a la mitad?", // Make the track twice as wide. Does its inductance halve?
+  "1gvb3qx": "Solo baja un 10 %. La anchura entra a través de un logaritmo: un retorno cercano ayuda mucho más.", // It falls by only 10 %. Width enters through a logarithm: a close return path helps far mor
+  "u32y4w": "Acerque el plano de masa, a 0,4 mm bajo el hilo en lugar de 1,6 mm. ¿Qué pasa con la inductancia sobre el plano?", // Move the ground plane closer, 0.4 mm below the wire instead of 1.6 mm. What happens to the
+  "1nueua0": "Baja a menos de la mitad, porque la corriente de retorno circula ahora justo al lado del hilo.", // It more than halves, because the return current now flows right next to the wire.
+  "iuqk1": "A alta frecuencia, un condensador de desacoplo solo es tan bueno como la inductancia de sus conexiones.", // At high frequency a decoupling capacitor is only as good as the inductance of its connecti
+  "un6nje": "Use condensadores locales diez veces mayores. ¿Funcionan hasta una frecuencia más alta?", // Use local capacitors that are ten times larger. Do they work up to a higher frequency?
+  "m9k0c": "No, la resonancia baja. Por encima de ella manda la inductancia, y esa no ha cambiado.", // No, the resonance moves down. Above it the inductance rules, and that has not changed.
+  "u5th9z": "Acorte en cambio las conexiones: 0,5 nH en lugar de 1,5 nH. ¿Adónde va la autorresonancia?", // Shorten the connections instead: 0.5 nH rather than 1.5 nH. Where does the self-resonance 
+  "1tk4jhb": "Sube por un factor de 1,4, y la impedancia queda por debajo del objetivo hasta casi el doble de frecuencia.", // It rises by a factor of 1.4, and the impedance stays below the target up to almost twice t
+  "dbs6sa": "La diafonía nace del cambio: dura lo que dura el flanco y crece cuando el flanco es más rápido.", // Crosstalk is made by change: it lasts as long as the edge and grows as the edge gets faste
+  "e841ip": "Haga el flanco el doble de rápido. ¿Qué le pasa a la diafonía en el extremo cercano?", // Make the edge twice as fast. What happens to the near-end crosstalk?
+  "c3ukxm": "Se duplica: tanto la corriente capacitiva como la tensión inductiva siguen la velocidad de cambio.", // It doubles: both the capacitive current and the inductive voltage follow the rate of chang
+  "1oyg91a": "Baje la resistencia del extremo cercano de la línea en reposo de 100 Ω a 10 Ω. ¿Qué queda en el extremo cercano?", // Lower the near-end resistor of the quiet line from 100 Ω to 10 Ω. What is left at the near
+  "deoq0c": "Una décima parte. Pero mire el extremo lejano: allí domina ahora la parte inductiva, y el pulso es mayor que antes.", // A tenth. But look at the far end: there the inductive part now dominates, and the pulse is
+  "1smczhr": "Un filtro no tiene una atenuación propia: depende de las impedancias a ambos lados.", // A filter has no attenuation of its own: it depends on the impedances on both sides.
+  "199dpnb": "Un catálogo promete 40 dB. Ponga el filtro entre 50 Ω y 50 Ω en lugar de 1 Ω y 1000 Ω. ¿Cuánto gana?", // A catalogue promises 40 dB. Put the filter between 50 Ω and 50 Ω instead of 1 Ω and 1000 Ω
+  "eo51t9": "Solo ahora obtiene los 40 dB. Entre 1 Ω y 1000 Ω el mismo filtro da 14 dB.", // Only now do you get the 40 dB. Between 1 Ω and 1000 Ω the same filter gives 14 dB.
+  "r2ktkw": "Una ferrita añade unos cien ohmios, y eso solo importa donde la impedancia del circuito es baja.", // A ferrite adds a hundred ohms or so, which matters only where the circuit impedance is low
+  "3z22ld": "Pase el cable dos veces por la ferrita. ¿Qué le ocurre a su impedancia?", // Loop the cable through the ferrite twice. What happens to its impedance?
+  "96ggh6": "Se hace unas cuatro veces mayor, porque crece con el cuadrado de las vueltas. Al mismo tiempo, el máximo baja de frecuencia.", // About four times higher, since it grows with the square of the turns. The peak moves to a 
+  "e2ac7u": "Use la ferrita entre 5 Ω y 5 Ω en lugar de en un cable abierto de 150 Ω. ¿Cuánto más atenúa?", // Use the ferrite between 5 Ω and 5 Ω instead of on an open 150 Ω cable. How much more does 
+  "16jgun4": "Unos 20 dB más. Ponga la ferrita junto a un condensador de filtro o a la conexión de una pantalla, donde la impedancia es baja.", // About 20 dB more. Place a ferrite next to a filter capacitor or a screen bond, where the i
+  "fapgv6": "Un filtro de red es dos filtros en uno, porque el ruido diferencial y el de modo común siguen caminos distintos.", // A mains filter is two filters in one, because differential and common mode noise take diff
+  "1no6fax": "Reduzca a la mitad los condensadores Y, por ejemplo para bajar la corriente de fuga a tierra. ¿Cuánto margen pierde?", // Halve the Y capacitors, for example to lower the earth leakage. How much margin do you los
+  "11s9f52": "Unos 3,5 dB, aquí suficientes para superar el límite. El choque debe compensar unos condensadores Y pequeños.", // About 3.5 dB, enough to go over the limit here. The choke has to make up for small Y capac
+  "19t0hfz": "Los condensadores Y que filtran el ruido también llevan corriente de fuga a tierra, y la seguridad limita su tamaño.", // The Y capacitors that filter noise also carry earth leakage, and safety limits how large t
+  "1uaxsj5": "Venda el mismo producto en un país con 60 Hz y la misma tensión. ¿Qué pasa con la corriente de fuga a tierra?", // Sell the same product in a 60 Hz country at the same voltage. What happens to the earth le
+  "5z0icw": "Sube un 16 %: la parte que pasa por el condensador sigue la frecuencia.", // It rises by 16 %: the part through the capacitor follows the frequency.
+  "1tnnvw0": "Reduzca a la mitad la corriente de arranque. ¿Cumple la caída de tensión el límite del 4 %?", // Halve the inrush current. Does the voltage dip pass the 4 % limit?
+  "1kep6rb": "Sí, con un 2,2 %. La caída sigue directamente la corriente de arranque, así que lo habitual es un limitador de esa corriente.", // Yes, at 2.2 %. The dip follows the inrush current directly, so an inrush limiter is the us
+  "9pdhuh": "Un rectificador toma su corriente en picos cortos, y cuanto más corto es el pico, más fuertes son los armónicos.", // A rectifier draws its current in short peaks, and the shorter the peak, the stronger the h
+  "267pbd": "Deje que el rectificador conduzca 90° en lugar de 60°. ¿Qué pasa con la distorsión armónica total?", // Let the rectifier conduct for 90° instead of 60°. What happens to the total harmonic disto
+  "130duxd": "Baja del 97 % al 62 %, y esta fuente cumple ahora el límite.", // It falls from 97 % to 62 %, and this supply now meets the limit.
+  "1ts9f4g": "Un blindaje es tan bueno como su agujero más grande; el metal casi nunca es el punto débil.", // A shield is as good as its largest hole; the metal is almost never the weak point.
+  "kuzjqf": "Use aluminio tres veces más grueso. ¿Cuánto mejora la caja?", // Use aluminium that is three times thicker. How much better is the case?
+  "w2thf0": "Nada. La chapa ya era mucho mejor de lo necesario: decide la ranura.", // Not at all. The sheet was already far better than needed: the slot decides.
+  "1afxjee": "Mantenga la chapa y reduzca la ranura a la mitad, de 50 mm a 25 mm. ¿Y ahora?", // Keep the sheet and halve the slot, from 50 mm to 25 mm. What now?
+  "w4fqo2": "6 dB mejor. Cada vez que la ranura más larga se reduce a la mitad se ganan otros 6 dB.", // 6 dB better. Every halving of the longest slot gives another 6 dB.
+  "x632c5": "Muchos agujeros pequeños dejan pasar el mismo aire y retienen más campo que unos pocos grandes.", // Many small holes let the same air through and hold back more field than a few large ones.
+  "1oq0pib": "Reduzca a la mitad el tamaño de los agujeros y el paso, para que el área abierta no cambie. ¿Cuánto blindaje añade?", // Halve the hole size and the pitch, so that the open area stays the same. How much shieldin
+  "hhdy3f": "8 dB más con la misma área abierta. En proporción a su tamaño, los agujeros pequeños también son más profundos, lo que añade atenuación.", // 8 dB more with the same open area. Relative to their size the smaller holes are also deepe
+  "15z37cn": "Use una rejilla de 3 mm de espesor en lugar de 1 mm. ¿Qué añade la profundidad?", // Use a 3 mm thick grille instead of 1 mm. What does the depth add?
+  "mqoxe8": "16 dB. Cada agujero actúa como una guía de onda corta por debajo de su corte, y por eso funcionan los paneles de nido de abeja.", // 16 dB. Each hole acts as a short waveguide below its cut-off, which is why honeycomb panel
+  "znv286": "Un cable capta mejor un campo cuando su longitud ronda media longitud de onda; hacerlo más largo añade poco.", // A cable picks up a field best when its length is near half a wavelength; making it longer 
+  "fyri63": "Haga la línea el doble de larga a 100 MHz. ¿Se duplica la tensión en el peor caso?", // Make the line twice as long at 100 MHz. Does the worst-case voltage double?
+  "ebbh4u": "Se queda igual. La línea ya no es corta frente a la longitud de onda, así que sus tramos se contrarrestan.", // It stays the same. The line is no longer short against the wavelength, so its parts work a
+  "1hxqlfo": "Reduzca a la mitad la separación de los dos hilos. ¿Cuánta tensión queda?", // Halve the spacing of the two wires. How much voltage is left?
+  "4acb96": "Aquí, unos dos tercios. Un par trenzado va más allá, porque los bucles se anulan entre sí.", // About two thirds here. A twisted pair goes further, because the loops cancel each other.
+  "a0s4ee": "Una descarga termina en nanosegundos, y esa velocidad es la que induce tensiones en los bucles cercanos.", // A discharge is over in nanoseconds, and that speed is what induces voltages in loops nearb
+  "13etfgh": "Una sobretensión lleva más de 20 veces la corriente de la descarga. ¿Induce más tensión en el mismo bucle?", // A surge carries over 20 times the current of the discharge. Does it induce more voltage in
+  "hviyw6": "No, mucha menos: 0,17 V frente a 63 V. La sobretensión sube miles de veces más despacio. Destruye por energía; la descarga perturba por velocidad.", // No, far less: 0.17 V against 63 V. The surge rises thousands of times more slowly. It dest
+  "mzu27w": "Aleje el bucle al doble de distancia del camino de la corriente. ¿Cuánta tensión queda?", // Move the loop twice as far from the current path. How much voltage is left?
+  "1357rf9": "Más o menos la mitad. La distancia ayuda, pero un bucle más pequeño ayuda en proporción directa.", // Roughly half. Distance helps, but a smaller loop helps in direct proportion.
+  "wc0k0f": "Un supresor no absorbe toda la sobretensión: la impedancia de la fuente limita la corriente y se lleva la mayor parte de la energía.", // A suppressor does not absorb the whole surge: the source impedance limits the current and 
+  "wcqh1d": "La misma sobretensión de 2 kV llega a través de 12 Ω en lugar de 2 Ω. ¿Cuánta energía debe absorber el varistor?", // The same 2 kV surge arrives through 12 Ω instead of 2 Ω. How much energy must the varistor
+  "1bjxzo2": "Alrededor de un sexto: la corriente se reduce en esa proporción, mientras que la tensión de limitación cambia poco.", // About one sixth: the current is that much smaller, while the clamping voltage changes litt
+  "1g5tb34": "El límite entre campo cercano y lejano se mueve con la frecuencia: mitad de longitud de onda, mitad de distancia.", // The boundary between near and far field moves with frequency: half the wavelength, half th
+  "m709wj": "Pase de 100 MHz a 200 MHz. ¿Dónde empieza ahora el campo lejano?", // Go from 100 MHz to 200 MHz. Where does the far field begin now?
+  "d2maz1": "A la mitad de distancia, 24 cm.", // At half the distance, 24 cm.
+  "fmf5qv": "Un límite no significa nada sin su distancia, su detector y su ancho de banda.", // A limit means nothing without its distance, its detector and its bandwidth.
+  "wbgyfa": "Mida a 3 m en lugar de 10 m. ¿Cuánto cambia el límite de la clase B?", // Measure at 3 m instead of 10 m. How much does the Class B limit change?
+  "dxjofi": "Sube 10,5 dB, porque el campo cae con 1/distancia: 20·log(10/3).", // It rises by 10.5 dB, since the field falls as 1/distance: 20·log(10/3).
+  "16brhry": "Solo se puede demostrar la conformidad si el ruido de fondo de toda la cadena está muy por debajo del límite.", // You can only prove compliance if the noise floor of the whole chain is well below the limi
+  "gfpnom": "Añada un preamplificador de 20 dB en la antena. ¿Cuánto baja el ruido de fondo del sistema?", // Add a 20 dB preamplifier at the antenna. How far does the noise floor of the system drop?
+  "1mh1hu2": "Casi 19 dB. El primer amplificador fija el ruido de la cadena, así que debe ir antes de la pérdida del cable. El campo sale ahora 20 dB más bajo, porque la lectura se ha mantenido y se resta la ganancia.", // Almost 19 dB. The first amplifier sets the noise of the chain, so it belongs before the ca
+  "cyrsbq": "Un barrido de cuasi-pico es lento porque el detector necesita tiempo en cada paso, así que barra primero con pico.", // A quasi-peak scan is slow because the detector needs time at every step, so scan with peak
+  "13gevjn": "Barra con un detector de pico de 20 ms en lugar de 480 ms de cuasi-pico. ¿Cuánto tarda?", // Scan with a 20 ms peak detector instead of 480 ms of quasi-peak. How long does it take?
+  "zwmynx": "Unos 2 minutos en lugar de 53. El pico nunca marca menos que el cuasi-pico, así que solo las pocas frecuencias críticas necesitan el detector lento.", // About 2 minutes instead of 53. Peak never reads lower than quasi-peak, so only the few cri
+  "1m1rhn": "Una muestra que pasa demuestra poco sobre una serie: la dispersión entre unidades también necesita margen.", // One sample that passes proves little about a series: the spread between units needs margin
+  "v2aloc": "Mida 3 unidades en lugar de 5, con la misma media y dispersión. ¿Cuánto margen más necesita?", // Measure 3 units instead of 5, with the same mean and spread. How much more margin do you n
+  "e7whds": "Un tercio más. Con menos muestras sabe menos sobre la dispersión, y el factor k lo compensa.", // A third more. With fewer samples you know less about the spread, and the factor k makes up
+  "1lqkble": "¿Qué fuerza tienen los armónicos?", // How strong are the harmonics?
+  "1xgj6kd": "Un reloj de 25 MHz con flancos de 2 ns conmuta 30 mA. El armónico 11 es todavía alrededor de una vigésima parte de la fundamental.", // A 25 MHz clock with 2 ns edges switches 30 mA. The 11th harmonic is still about a twentiet
+  "1lycfrb": "¿Qué llega a la antena de ensayo?", // What reaches the test antenna?
+  "9v2tq2": "El primer diseño tiene un bucle de 4 cm², 2 cm de pista de masa y un cable de 1 m. Supera el límite de la clase B por ambos caminos.", // The first layout has a 4 cm² loop, 2 cm of ground track and a 1 m cable. It is over the Cl
+  "1we6iv6": "¿Qué diseño está permitido?", // What layout is allowed?
+  "16q8tua": "Dé la vuelta a la pregunta: ¿qué tamaño pueden tener el bucle y la pista de masa con este reloj?", // Turn the question around: how large may the loop and the ground track be for this clock?
+  "1hdjngl": "¿Qué añade una ferrita en el cable?", // What does a ferrite on the cable add?
+  "girovk": "El cable está peor cerca de 75 MHz. Dos vueltas por un manguito dan allí una atenuación útil.", // The cable is worst near 75 MHz. Two turns through a sleeve give useful attenuation there.
+  "y8d4xz": "¿Pasa la nueva placa?", // Does the new board pass?
+  "nj26v9": "Con un bucle de 0,5 cm² sobre un plano, 3 mm de pista de masa y la ferrita, la estimación queda muy por debajo del límite.", // With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is we
+  "p5dv07": "¿Puede verlo el ensayo?", // Can the test see it?
+  "6k2u6i": "Compruebe el montaje: con un preamplificador, el ruido de fondo queda lo bastante por debajo del límite para fiarse de la lectura.", // Check the test setup: with a preamplifier the noise floor lies far enough below the limit 
+  "y8ztz": "¿Pasará también la serie?", // Will the series pass too?
+  "yn84pl": "Cinco unidades de producción tienen una dispersión de 2 dB. La regla 80/80 añade un margen para ella, y aún queda sitio.", // Five units from production spread by 2 dB. The 80/80 rule adds a margin for that spread, a
+  "s5um74": "margen respecto al límite", // margin to the limit
+  "k32v0n": "armónicos por encima del límite", // harmonics over the limit
+  "3eabrv": "Por encima del límite: los flancos rápidos llevan su energía demasiado arriba en el espectro.", // Over the limit: the fast edges carry their energy too far up the spectrum.
+  "1ljtao3": "Una placa con un cable radia hacia una antena de ensayo, y un receptor compara los armónicos de su reloj con el límite", // A circuit board with a cable radiates towards a test antenna, and a receiver sweeps the ha
+  "1e4v4vs": "placa con un reloj de 25 MHz", // board with a 25 MHz clock
+  "1tnnkwa": "cable de 1 m", // 1 m cable
+  "umc09h": "antena a 10 m", // antenna at 10 m
+  "1vp6n2p": "Campo frente al límite de la clase B [dBµV/m]", // Field against the Class B limit [dBµV/m]
+  "16pukv8": "receptor en #", // receiver at #
+  "1gczd1z": "lo más cerca del límite en #", // closest to the limit at #
+  "zj1abq": "Por debajo del límite sobre el papel, pero con menos margen que la incertidumbre de la estimación.", // Under the limit on paper, but with less margin than the uncertainty of the estimate.
+  "nmbpvr": "Muy silencioso, pero los flancos ocupan ahora gran parte del periodo de reloj.", // Very quiet, but the edges now take up a large part of the clock period.
+  "zi0zc5": "Cambie un número y vea qué le hace al campo en la antena de ensayo. Cada calculadora está junto a la física de la que procede, con animaciones, pequeños experimentos y las reglas de diseño.", // Change a number and see what it does to the field at the test antenna. Each calculator sit
+  "2ow9c8": "Del reloj a la conformidad en 7 pasos", // From clock to compliance in 7 steps
+  "jxk3kl": "Pruébelo: ¿cómo de rápidos pueden ser los flancos del reloj?", // Try it: how fast may the clock edges be?
+  "w74hj3": "Tiempo de subida y bajada", // Rise and fall time
+  "5du32": "Un reloj de 25 MHz en una placa pequeña con un cable de 1 m, peor caso a 10 m. Una estimación para comparar diseños, no un resultado de ensayo. <a href=\"#emission\">Estime su propia placa</a>", // A 25 MHz clock on a small board with a 1 m cable, worst case at 10 m. An estimate to compa
+  "5cymcc": "Ejemplo: del reloj a la conformidad en 7 pasos", // Worked example: from clock to compliance in 7 steps
+  "whttzz": "Una placa de control, desde los flancos de su reloj hasta la producción en serie. Cada paso abre una calculadora con los valores del ejemplo, y sus propias entradas se conservan.", // One controller board, from its clock edges to series production. Each step opens a calcula
+  "15cxpvp": "Versión 1.4 · por E. Tozlu", // Version 1.4 · by E. Tozlu
+  "1yl7nls": "Este menú muestra todas las calculadoras por tema, y las pestañas de al lado, las del tema actual. La visita continúa en la calculadora de espectro.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
 };

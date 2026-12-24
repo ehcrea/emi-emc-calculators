@@ -26,7 +26,7 @@
       { id: 'fmin', label: 'Plot from', type: 'select', value: '1e4', options: [['1e3', '1 kHz'], ['1e4', '10 kHz'], ['1e6', '1 MHz'], ['3e7', '30 MHz']] },
       { id: 'f', label: 'Frequency of interest', unit: 'MHz', value: 300, min: 0.001, max: 10000, log: true },
     ],
-    layout: `<div class="fig tall" id="sh-se"></div>`,
+    layout: `<div class="card"><h3>A wave meets the shield</h3><div id="sh-an"></div><p class="an-cap">The metal reflects nearly all of the wave, and what enters dies out within a few skin depths. The slot does not care about the metal: it passes the field on, more so as its length nears half a wavelength. Drawn schematically; the numbers come from your inputs.</p></div><div class="fig tall" id="sh-se"></div>`,
     explain: `<div><h2>A sheet of infinite extent</h2>
       <p>An incoming wave is partly reflected at the surface of a conductor, and what enters is absorbed as it travels through the thickness. Shielding effectiveness is the sum of the reflection loss R, the absorption loss A and a (negative) correction B for re-reflections inside thin sheets:</p>
       <div class="eq"><div data-tex="SE=R+A+B,\\qquad \\delta=\\frac{0.0661}{\\sqrt{f\\,\\mu_r\\,\\sigma_r}}\\ \\text{m},\\qquad A=8.69\\,\\frac{t}{\\delta},\\qquad B=20\\log_{10}\\left(1-e^{-2\\sqrt2\\,t/\\delta}\\right)"></div>
@@ -61,6 +61,7 @@
       });
       const f = v.f * 1e6, s = at(f, v.src), a = E.apertureSE(f, Lap, v.n), T = E.combineSE(s.SE, a), mu = E.muAt(M.mr, f, roll);
       const fSlot = E.c0 / (2 * Lap);
+      TK.scene.shield(el.querySelector('#sh-an'), { f, SE: T, sheet: s.SE, ap: a, delta: s.delta, t, L: Lap });
       TK.readouts(el.querySelector('.readouts'), [
         { label: 'Practical shielding', value: `${TK.num(T, 3)} dB`, big: true, sub: `at ${TK.si(f, 'Hz')}; ${a < s.SE ? 'the apertures decide' : 'the sheet decides'}` },
         { label: 'Sheet alone', value: s.SE > 300 ? '> 300 dB' : `${TK.num(s.SE, 3)} dB`, sub: `R ${TK.num(s.R, 3)} + A ${TK.num(s.A, 3)} + B ${TK.num(s.B, 3)} dB` },

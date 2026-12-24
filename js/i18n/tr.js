@@ -235,7 +235,7 @@ TK_I18N.tr = {
   "2rua5t": "Tasarım, ζ = #", // Design, ζ = #
   "1n4zpl5": "Gerçek devre: # µH, # nF", // Real circuit: # µH, # nF
   "15v2d9": "# dB gerekli", // # dB required
-  "1tq2yzn": "#'da # dB derecelendirilmiş katalog filtresi", // Catalogue filter rated # dB in #
+  "1tq2yzn": "# dB derecelendirilmiş katalog filtresi (# sistemde)", // Catalogue filter rated # dB in #
   "19f25av": "Kaynak empedansı Z_S [Ω]", // Source impedance Z_S [Ω]
   "w4lfip": "Araya girme kaybı [dB]", // Insertion loss [dB]
   "1e2cy6f": "# derecelendirmesi", // # rating
@@ -365,7 +365,7 @@ TK_I18N.tr = {
   "1qeeoxc": "Gidiş-dönüş çifti", // Go-and-return pair
   "drgw4y": "Toprak düzlemi üzerinde tel", // Wire over a ground plane
   "p49gvc": "Yol endüktansı", // Track inductance
-  "8542gf": "# uzunluk, #'de #", // # long, # at #
+  "8542gf": "# uzunluk, #, # frekansında", // # long, # at #
   "gsvd12": "yalnız yoldan % # daha az", // # % less than the track alone
   "17cwjz6": "gecikme #/cm", // delay #/cm
   "c746nu": "Ekranlama etkinliği", // Shielding effectiveness
@@ -427,7 +427,7 @@ TK_I18N.tr = {
   "1au244c": "kalınlık = # deri kalınlığı; µr = #", // thickness = # skin depths; µr = #
   "j221zl": "L = λ/# değeri # frekansında", // L = λ/# at #
   "m3wst2": "Ekrandaki alan bölgesi", // Field region at the shield
-  "1niqc8y": "r = # için sınır # frekansında", // boundary at # for r = #
+  "1niqc8y": "sınır # frekansında (r = # için)", // boundary at # for r = #
   "k0louo": "uzak alan (düzlem dalga)", // far field (plane wave)
   "cjc938": "Levha, düzlem dalga", // Sheet, plane wave source
   "1lvf2rv": "düzlem dalga (seçildiği gibi)", // plane wave (as chosen)
@@ -482,16 +482,16 @@ TK_I18N.tr = {
   "1o46ljx": "Zaman [s]", // Time [s]
   "kg37l4": "Akım [mA]", // Current [mA]
   "ijmkv4": "Temel bileşen", // Fundamental
-  "kbiw6y": "#'de # dBµA", // # dBµA at #
+  "kbiw6y": "# dBµA, # frekansında", // # dBµA at #
   "105095b": "Zarf köşeleri", // Envelope corners
   "1vw2mjz": "#/πτ · #/πtr (daha hızlı kenar)", // #/πτ · #/πtr (faster edge)
   "10fmwwt": "# harmoniği, # frekansında", // Harmonic # at #
   "1fq5l92": "Karşılaştırma şu kadar daha düşük", // Comparison is lower by
-  "1u4kxli": "# harmoniğinde, # yerine # kenarlarla", // at harmonic #, edges of # instead of #
+  "1u4kxli": "# harmoniğinde; kenarlar #, karşılaştırılan #", // at harmonic #, edges of # instead of #
   "1u4gc04": "t_pd = #/cm; daha uzun yollar eşlenmiş bir hat gerektirir", // t_pd = #/cm; longer tracks need a matched line
   "1r7q6l2": "Harmonik genliği [dBµV]", // Harmonic amplitude [dBµV]
   "e35d61": "Gerilim [V]", // Voltage [V]
-  "s65d41": "#'de # dBµV", // # dBµV at #
+  "s65d41": "# dBµV, # frekansında", // # dBµV at #
   "n0d3f8": "karşılaştırmayı açın", // switch the comparison on
   "19kk365": "sıfır: doluluk oranının bir sıfırı", // zero: a null of the duty cycle
   "10ohy1": "sıfır: eşit kenarlarla % # doluluk oranında çift harmonikler kaybolur", // zero: even harmonics vanish at # % duty with equal edges
@@ -554,9 +554,9 @@ TK_I18N.tr = {
   "1v78ngz": "Dalga empedansı [Ω]", // Wave impedance [Ω]
   "j4m89y": "Elektrik kaynak (tel, dipol)", // Electric source (wire, dipole)
   "1myhs29": "Manyetik kaynak (döngü)", // Magnetic source (loop)
-  "ndmy4s": "#'da # dBµV · # dBm", // # dBµV · # dBm in #
+  "ndmy4s": "# dBµV · # dBm (#)", // # dBµV · # dBm in #
   "18j0oqt": "Yakın/uzak alan sınırı", // Near/far boundary
-  "630fb0": "#'de λ = #", // λ = # at #
+  "630fb0": "λ = #, # frekansında", // λ = # at #
   "1i0846d": "Uyumsuzluk belirsizliği", // Mismatch uncertainty
   "1pq2l78": "# nT", // # nT
   "52mhhu": "# pT", // # pT
@@ -745,23 +745,23 @@ TK_I18N.tr = {
   "5u06tz": "Kablodan sonra", // After the cable
   "z5i05l": "Ölçüm zincirinin seviye diyagramı: her aşamada sinyal, gürültü tabanı ve sınır", // Level diagram of the measurement chain: signal, noise floor and limit at each stage
   "1h76xr1": "Çubuklar: sinyaliniz; yeşil çizgi: her noktaya göre zincirin gürültü tabanı; kesikli: sınır.", // Bars: your signal; green line: the noise floor of the chain referred to each point; dashed: the limit.
-  "19txgvp": "#'de CISPR # B", // CISPR # B at #
+  "19txgvp": "CISPR # B, # uzaklıkta", // CISPR # B at #
   "hm24jr": "Alan şiddeti [dBµV/m]", // Field strength [dBµV/m]
   "1qgj90c": "Sistem gürültü tabanı (bu AF ve kayıpla)", // System noise floor (this AF and loss)
   "y6e9c6": "# dB içinde ölçülebilen en düşük seviye", // Lowest level measurable within # dB
   "7bxji8": "Sınıra kalan pay", // Margin to the limit
-  "8x9vp6": "sınır #'de # dBµV/m (QP)", // limit # dBµV/m at # (QP)
+  "8x9vp6": "sınır # dBµV/m, # frekansında (QP)", // limit # dBµV/m at # (QP)
   "y3a41f": "sınırın # dB altında; en az # dB gerekli (CISPR ###)", // # dB below the limit; at least # dB needed (CISPR ###)
   "16hy35i": "Zincirin gürültü faktörü", // Noise figure of the chain
-  "zvte1w": "yalnız alıcı: #'de # dBµV", // the receiver alone: # dBµV in #
+  "zvte1w": "yalnız alıcı: # dBµV (#)", // the receiver alone: # dBµV in #
   "uh8x84": "Sınırdaki okuma", // Reading at the limit
   "7oge94": "tam sınırdaki bir alan için alıcının gösterdiği", // what the receiver shows for a field exactly at the limit
   "1po4vjn": "Anten kazancı", // Antenna gain
   "qs1vjn": "anten faktöründen (Ek D.#)", // from the antenna factor (App. D.#)
   "r6twen": "# dBi", // # dBi
-  "1hq63ug": "sınır #'de # dBµV/m (AV)", // limit # dBµV/m at # (AV)
+  "1hq63ug": "sınır # dBµV/m, # frekansında (AV)", // limit # dBµV/m at # (AV)
   "y9wr2e": "Ön yükselteçten sonra", // After the preamplifier
-  "11b9wdn": "#'de CISPR #", // CISPR # at #
+  "11b9wdn": "CISPR #, # uzaklıkta", // CISPR # at #
   "1ndi6xj": "#'de FCC B", // FCC B at #
   "ry58gg": "#'de FCC A", // FCC A at #
   "mmts9p": "Kuplaj ve karışma", // Coupling and crosstalk
@@ -831,7 +831,7 @@ TK_I18N.tr = {
   "1jc36wd": "kurbanın empedansını düşürün, ekranlayın veya aralığı artırın", // lower the victim impedance, screen it, or increase the spacing
   "1g93juw": "kapasitif", // capacitive
   "ox029d": "Ortak toprak bağlantısı", // Shared ground connection
-  "15qvjqr": "L = # nH, V = L·dI/dt, #'de # ile", // L = # nH, V = L·dI/dt with # in #
+  "15qvjqr": "L = # nH, V = L·dI/dt, # değişim, # içinde", // L = # nH, V = L·dI/dt with # in #
   "1h2kcqb": "Düşük frekans modeli geçerli", // Low-frequency model holds up to
   "ojf2u5": "kuplajlı uzunluk orada λ/#; kenar içeriği yaklaşık #'e ulaşır", // the coupled length is λ/# there; edge content reaches about #
   "y3lzlk": "dönüş yollarını yaklaştırın (bir toprak düzlemi) veya aralığı artırın", // bring the return paths closer (a ground plane), or increase the spacing
@@ -878,7 +878,7 @@ TK_I18N.tr = {
   "12n8srb": "Zayıflatma", // Attenuation
   "6se3yq": "#'de, # ile # arasında", // at #, between # and #
   "1v12f4": "Bileşenin empedansı", // Impedance of the component
-  "gwwqzf": "#'de R #, X #", // R #, X # at #
+  "gwwqzf": "R #, X #, # frekansında", // R #, X # at #
   "4yvjju": "Tepe empedansı", // Peak impedance
   "129yvqb": "#'de; # sarım: × #", // at #; # turns: × #
   "coefgj": "# devrede", // In a # circuit
@@ -1486,4 +1486,237 @@ TK_I18N.tr = {
   "fcp9vz": "bir dalga biçimi yapıştırın veya yükleyin", // paste or load a waveform
   "1gsctfp": "Değer [A]", // Value [A]
   "1dw4k8q": "Akım", // Current
+  // v1.4
+  "yxhccj": "Tek cümleyle", // In one sentence
+  "pcl1hg": "Şununla devam edin", // Continue with
+  "1yc7mn1": "Önce tahmin edin, sonra bakın", // Predict, then check
+  "1c7r8bb": "Deneyin", // Try it
+  "ootbe7": "Yeniden", // Again
+  "1fydf1y": "Örnek değerler yüklü.", // Example values are loaded.
+  "qb37dg": "Girdilerimi geri getir", // Put my inputs back
+  "18fqem7": "Bunları koru", // Keep these
+  "1e30p3g": "Çözümlü örnek, adım # / #", // Worked example, step # of #
+  "1hzmxtu": "Geri", // Back
+  "1bhqoze": "Sonraki adım", // Next step
+  "1bnyhn9": "Örnekten çık", // Leave the example
+  "185ucaa": "Bitir", // Finish
+  "1esoh6h": "Turu başlat", // Take the tour
+  "1rrxv6z": "<b>Yeni misiniz?</b> Bir dakikalık bir tur her şeyin nerede olduğunu gösterir.", // <b>New here?</b> A one-minute tour shows where everything is.
+  "13g1wjf": "Hayır, teşekkürler", // No thanks
+  "1nccmit": "Turu atla", // Skip the tour
+  "1padbm0": "İleri", // Next
+  "13cn9g1": "Bitti", // Done
+  "134v75m": "Adım # / #", // Step # of #
+  "168ocb5": "Bir hesaplayıcı seçin", // Pick a calculator
+  "1x5tdqd": "Girdiler ve ön ayarlar", // Inputs and presets
+  "65ww37": "Her değeri alanda veya kaydırıcıyla değiştirin. Ön ayarlar kitaptan çözülmüş örnekleri yükler. Girdileriniz bu tarayıcıda, yeniden yüklemeden sonra da hatırlanır.", // Change any value with the field or the slider. Presets load worked examples from the book.
+  "17jx85x": "Sonuçlar", // Results
+  "x9hkye": "Temel sonuçlar siz yazarken güncellenir. Kırmızı bir değer bir gereksinimi veya tasarım kuralını ihlal eder; her değerin altındaki küçük metin nasıl bulunduğunu söyler.", // The key results update as you type. A red value breaks a requirement or a design rule; the
+  "mp0vu5": "Küçük deneyler: önce yanıtı tahmin edin, sonra düğmeye basın. Örnek değerler yüklenir ve kendi girdilerinizi istediğiniz zaman geri alabilirsiniz.", // Small experiments: guess the answer first, then press the button. The example values are l
+  "1cs0rdv": "Grafikler", // Plots
+  "x1iw4z": "Değerleri okumak için bir grafiğin üzerine gelin veya dokunun. Köşedeki düğme çizilen verileri CSV olarak indirir.", // Hover over a plot, or touch it, to read values. The button in the corner downloads the plo
+  "jr4rd6": "Animasyonlar", // Animations
+  "b1zmjl": "Birçok modül fiziği girdilerinizden hesaplanmış olarak hareket halinde gösterir. Oynatın, duraklatın, zaman kaydırıcısını sürükleyin veya hızı değiştirin. Yalnızca ekrandayken çalışırlar.", // Many modules show the physics in motion, computed from your inputs. Play, pause, drag the 
+  "8kq6dd": "Karşılaştır, paylaş ve yazdır", // Compare, share and print
+  "1lsenh5": "Bir tasarımı, değişikliklerinizin yanında görmek için referans olarak saklayın. Paylaşım bağlantısı modülün tüm girdilerini taşır ve yazdırma girdilerle birlikte temiz bir rapor verir.", // Keep a design as a reference to see it next to your changes. A share link carries all inpu
+  "e8giz8": "Arkasındaki fizik", // The physics behind it
+  "4td0ca": "Hesaplayıcının altında her modül modelini, denklemleri ve kitabın tasarım kurallarını, bakmanız için bölüm numaralarıyla birlikte açıklar.", // Below the calculator, each module explains its model, the equations and the book's design 
+  "iec1b4": "Dil, yardım ve tema", // Language, help and theme
+  "15gjhiy": "Dili veya açık ile koyu arasında burada geçiş yapın. Hakkında arka plan bilgisi verir ve bu turu yeniden başlatır. Genel bakış sayfasındaki tasarım dosyası tüm modülleri bir kerede kaydeder.", // Switch the language or between light and dark here. About has background and starts this t
+  "1lrfcr9": "Tüm hesaplayıcılar", // All calculators
+  "1yi8ahg": "Bir kenar komşusunun yanından geçiyor", // An edge passes the neighbour
+  "co2gt6": "Kuplaj yalnızca gerilim ve akım değişirken oluşur. Kapasitif akım iki uca bölünür, endüktif gerilim akımı tek yöne sürer. Bu yüzden ikisi yakın uçta toplanır, uzak uçta birbirinden çıkar.", // Coupling happens only while the voltage and current change. The capacitive current splits 
+  "f53a9x": "kaynak hattı: gerilim ve akım yükseliyor", // source line: voltage and current step up
+  "1gpn3rn": "kapasitif: iki yöne", // capacitive: both ways
+  "1xli6z5": "endüktif: tek yöne", // inductive: one way
+  "1qpspw8": "Bir iletkendeki gerilim basamağı komşu iletkene bir darbe iter; darbe iki uçta da görülür", // A voltage step on one conductor pushes a pulse into its neighbour, seen at both ends
+  "525crr": "durağan: kuplaj yok", // steady: nothing couples
+  "1ye7sta": "kenar boyunca komşuya akım akar", // during the edge, current flows into the neighbour
+  "1er96wo": "yeniden durağan: karışma bitti", // steady again: the crosstalk is over
+  "9hmlu8": "Bir dalga hattın üzerinden geçiyor", // A wave rolls over the line
+  "1o2e89": "Oklar bir andaki elektrik alanını, çubuk ise seçtiğiniz yön için yükteki gerilimi gösterir. Çubuğun boyu üç yönü karşılaştırır.", // Arrows show the electric field at one moment, the bar the voltage at the load for the dire
+  "vxfwar": "yük gerilimi", // load voltage
+  "o4zyv5": "hat # = # λ", // line # = # λ
+  "ongs5q": "hattın tamamı aynı anda itilir", // the whole line is pushed at the same moment
+  "1ysrwuf": "İki telli bir hattın üzerinden geçen dalganın alan okları ve yükte bıraktıkları gerilim", // Field arrows of a passing wave over a two-wire line, and the voltage they leave at the loa
+  "mpg6fe": "#, alan #/m", // # at #/m
+  "1m8ue79": "E dikey, dalga yandan", // E vertical, wave from the side
+  "1n1os6t": "E dikey, dalga hat boyunca", // E vertical, wave along the line
+  "11fxg0u": "E teller boyunca, dalga yukarıdan", // E along the wires, wave from above
+  "5bwa8": "dalga hat boyunca ilerler: itme uzak uca daha geç ulaşır", // the wave runs along the line: the push arrives later at the far end
+  "1gw9i0p": "E teller boyunca: iki tel de neredeyse aynı itmeyi alır, yalnızca fark önemlidir", // E along the wires: both wires get nearly the same push, only the difference counts
+  "1dlvtrx": "Anten olarak tel", // The wire as an antenna
+  "ben3b9": "Frekans, tel dalga boyunun onda birinden iki buçuk dalga boyuna çıkana kadar yükselir. Yarım dalga boyunda akım kabloya tam oturur: kablo rezonansa girer ve küçük bir gürültü gerilimi büyük bir akım sürer. Bunun çok üstünde desen loblara ayrılır. Alan eğrisi her frekansta aynı en büyük akımı varsayar.", // The frequency rises from a tenth of a wavelength to two and a half. At half a wavelength t
+  "1qavoqx": "kablo boyunca akım", // current along the cable
+  "1ygi7gy": "ışıma deseni", // radiation pattern
+  "12uc04q": "en güçlü alan", // strongest field
+  "a3qjjq": "# ile # arası", // # to #
+  "1b1aq83": "kablo uzunluğu #", // cable length #
+  "1uebgf8": "Frekans yükselirken bir kablo boyunca akım, ışıma deseni ve en güçlü alan", // The current along a cable, its radiation pattern and the strongest field while the frequen
+  "m5b0ig": "L = # λ, frekans #", // L = # λ at #
+  "rxruod": "kısa: zayıf bir anten, tek geniş lob", // short: a weak antenna, one broad lobe
+  "wbq9fa": "yarım dalga: kablo rezonansta", // half a wave: the cable resonates
+  "vanz7a": "uzun: farklı yönlerde birkaç lob", // long: several lobes in different directions
+  "1aiakov": "Bir dalga ekrana çarpıyor", // A wave meets the shield
+  "1sjsbxf": "Metal dalganın neredeyse tamamını yansıtır, içeri giren kısım birkaç deri kalınlığında söner. Yarık metale aldırmaz: alanı geçirir, uzunluğu yarım dalga boyuna yaklaştıkça daha da fazla. Çizim şematiktir; sayılar girdilerinizden gelir.", // The metal reflects nearly all of the wave, and what enters dies out within a few skin dept
+  "1xi9x22": "gelen dalga", // incoming wave
+  "o3fn60": "yansıyan dalga", // reflected wave
+  "1rmi2oc": "ekranın arkası: # dB", // behind the shield: # dB
+  "p0xylt": "yarık #, λ/# = #", // slot #, λ/# = #
+  "pxago6": "metalin içi, ilk # / # deri kalınlığı: tüm kalınlıkta # dB", // inside the metal, first # of # skin depths: # dB over the whole thickness
+  "7qfxqd": "Soldan bir dalga gelir, ekrandan yansır ve yarıktan sızar", // A wave comes in from the left, is reflected by the shield and leaks through the slot
+  "ikxz5c": "yarık metalden daha çok sızdırıyor", // the slot leaks more than the metal
+  "1mivy5h": "Darbeden harmoniklere", // From pulse to harmonics
+  "1c0roos": "Her harmonik bir sinüs dalgası ekler. Birkaçı darbeye biçimini vermeye yeter; yüksek olanlar yalnızca kenarları keskinleştirir. Bu yüzden daha yavaş bir kenar yüksek harmonikleri kaldırır ve sinyali kullanılabilir bırakır.", // Each harmonic adds one sine wave. A few of them already give the pulse its shape; the high
+  "4uhusd": "Şimdiye kadarki harmoniklerin toplamı", // Sum of the harmonics so far
+  "dbf6f4": "Harmonikler, 60 dB aralık", // Harmonics, 60 dB range
+  "11d1y7p": "Harmoniklerinden kurulan bir saat darbesi ve yanında spektrumunun çubukları", // A clock pulse built up from its harmonics, next to the bars of its spectrum
+  "1yevaem": "harmonikler # ile # arası", // harmonics # to #
+  "1q4hh85": "Bir darbe gerilimi bastırıcıyla karşılaşıyor", // A surge meets the suppressor
+  "1nvn1q5": "Darbenin cephesi görülebilsin diye zaman başta yavaş akar. Akımı bastırıcı taşır. Devrenizin gördüğü gerilim, kenetleme gerilimi ile bağlantı uçlarındaki düşümün toplamıdır; sonuç bu düşümü ekler.", // Time runs slowly at first, so that the front of the surge can be seen. The suppressor carr
+  "1b4qhjs": "kaynak empedansı", // source impedance
+  "68swob": "bastırıcı", // suppressor
+  "1ku2whd": "devreniz", // your circuit
+  "6nrccr": "bastırıcısız ve bastırıcılı gerilim", // voltage without and with the suppressor
+  "1uxf60d": "dayanma düzeyi", // withstand level
+  "lnh11t": "Darbe akımı bastırıcıdan geçerken korunan devrenin üzerindeki gerilim düşük kalır", // The surge current flows through the suppressor while the voltage across the protected circ
+  "1avt4o8": "Kaynaklar ve emisyonlar", // Sources and emissions
+  "1g79vwa": "Bir saat kenarından test antenindeki alana.", // From a clock edge to the field at the test antenna.
+  "1vlw5t7": "Döngüler, yollar ve kondansatörler: bir sorunu çözmenin en ucuz yeri.", // Loops, tracks and capacitors: the cheapest place to solve a problem.
+  "pkpjc7": "Filtreler ve şebeke", // Filters and mains
+  "s8ddv6": "Gürültüyü kablolardan uzak tutun ve şebeke girişinin kurallarına uyun.", // Keep noise off the cables, and stay within the rules of the mains port.
+  "ym4zz5": "Ekranlama ve bağışıklık", // Shielding and immunity
+  "1n6rc7v": "Alanları içeride ya da dışarıda tutun, boşalmalara ve darbelere dayanın.", // Keep fields in or out, and survive discharges and surges.
+  "23mddo": "Sınırlar ve ölçüm", // Limits and measurement
+  "16lj1l1": "Standartların ne istediği ve bir test alıcısının gerçekte ne gösterdiği.", // What the standards ask, and what a test receiver really shows.
+  "hfg14j": "Saat frekansı harmoniklerin yerini belirler, ama ne kadar yükseğe kadar güçlü kalacaklarına kenarlar karar verir.", // The clock frequency sets where the harmonics are, but the edges decide how far up they sta
+  "1814kg6": "Kenarları üç kat yavaşlatın, 2 ns yerine 6 ns. 11. harmonik ne kadar zayıflar?", // Make the edges three times slower, 6 ns instead of 2 ns. How much weaker is the 11th harmo
+  "63znbp": "Yaklaşık 10 dB zayıflar, temel bileşen ise neredeyse hiç değişmez. Daha yavaş kenarlar çoğu zaman en ucuz EMC önlemidir.", // About 10 dB weaker, while the fundamental hardly changes. Slower edges are often the cheap
+  "4xkctv": "Anahtarlama akımını iki katına çıkarın. Her harmoniğe ne olur?", // Double the switching current. What happens to every harmonic?
+  "e990ko": "Her biri 6 dB yükselir. Akım bir kez, frekans daha çok sayılır: bir döngünün alanı frekansın karesiyle de büyür.", // Each one rises by 6 dB. Current counts once, frequency counts more: the field of a loop al
+  "15mtzn9": "Bir kenardaki çınlama, yumuşak bir kenarın kaldırdığı harmonikleri geri getirir.", // Ringing on an edge puts back the harmonics that a gentle edge had removed.
+  "1e4z9ti": "Çınlayan saat yerine temiz trapezi yükleyin. Harmonikleri zarfın ne kadar üstüne çıkar?", // Load the clean trapezoid instead of the ringing clock. How far do its harmonics stick out 
+  "rz88r0": "Çok daha az. Çınlayan saat, çınladığı frekansta temiz bir kenarın zarfının neredeyse 11 dB üstündedir.", // Much less. The ringing clock stands almost 11 dB above the envelope of a clean edge, at th
+  "1e5dpmo": "Bir kablodaki mikroamperler, karttaki bir döngüdeki miliamperler kadar ışıma yapar.", // Microamps on a cable radiate as much as milliamps in a loop on the board.
+  "1hwxm9j": "Kartı 20 dB ekranlamalı bir kasaya koyun, ama kabloyu olduğu gibi bırakın. En kötü pay ne kadar iyileşir?", // Put the board in a case with 20 dB of shielding, but leave the cable as it is. How much do
+  "nzhz0u": "1 dB'den az. Kablo ekrandan dışarı çıkar ve ışımaya devam eder. Önce güçlü olan yolu ele alın.", // Less than 1 dB. The cable leaves the shield and keeps radiating. Treat the stronger path f
+  "wxk20a": "Döngü alanını yarıya indirin. Diferansiyel mod payı ne kadar kazanır?", // Halve the loop area. How much does the differential mode margin gain?
+  "w83hyr": "Alanın yarısı 6 dB demektir, her frekansta ve ek maliyetsiz. Yolun altındaki bir toprak düzlemi bundan çok daha fazlasını yapar.", // Half the area is 6 dB, at every frequency and at no cost. A ground plane under the track d
+  "183iqy9": "Kaynağa yakınken elektrik ve manyetik alanlar kendi yollarına gider; dalga boyunun yaklaşık altıda birinden sonra tek bir dalga olarak birlikte ilerler.", // Close to a source the electric and magnetic fields go their own way; from about a sixth of
+  "bwfozg": "Tele on kat yaklaşın, 3 m'den 0,3 m'ye. Alan 20 dB mi yükselir?", // Move ten times closer to the wire, from 3 m to 0.3 m. Does the field rise by 20 dB?
+  "11ex2hh": "Yaklaşık 50 dB yükselir. Kısa bir telin yakın alanında elektrik alanı uzaklığın küpüyle azalır, bu yüzden 1/r kuralı geçmez.", // It rises by about 50 dB. In the near field of a short wire the electric field falls with t
+  "e2lzmw": "Şimdi on kat uzaklaşın, 30 m'ye. Dalga empedansı ne olur?", // Now go ten times further away, to 30 m. What does the wave impedance become?
+  "x49i9h": "376 Ω, boşluğun 377 Ω değerine neredeyse tam eşit: bu uzaklıkta düzlem dalgadır.", // 376 Ω, almost exactly the 377 Ω of free space: at this distance it is a plane wave.
+  "1efodqj": "Daha hızlı bir lojik ailesi, saat frekansı aynı kalsa bile izin verilen döngü alanını ve toprak yolunu küçültür.", // A faster logic family shrinks the loop area and ground track you may use, even at the same
+  "okdyam": "HC lojiği aynı 10 MHz'te daha hızlı AC ailesiyle değiştirin. Ne kadar döngü alanı kalır?", // Replace HC logic with the faster AC family at the same 10 MHz. How much loop area is left?
+  "1j5s5k8": "Sekizde biri. Saat aynıdır; bütçenin geri kalanını daha hızlı kenarlar ve daha yüksek akım alır.", // One eighth. The clock is the same; the faster edges and the higher current take the rest o
+  "jh0b7e": "10 m yerine 3 m'de test edin. Anten daha yakın: döngü küçülmeli mi?", // Test at 3 m instead of 10 m. The antenna is closer: must the loop get smaller?
+  "3yuu2y": "Hayır. 3 m'de alan daha yüksektir, ama sınır da aynı 10,5 dB kadar yükselir.", // No. The field is higher at 3 m, but the limit is raised by the same 10.5 dB.
+  "17008pp": "Birkaç kilohertzin üstünde bir yol endüktanstır ve onu küçültmenin yolu dönüş akımını yakına getirmektir.", // Above a few kilohertz a track is an inductor, and bringing the return current close is the
+  "1ownvhs": "Yolu iki kat genişletin. Endüktansı yarıya iner mi?", // Make the track twice as wide. Does its inductance halve?
+  "1gvb3qx": "Yalnızca % 10 azalır. Genişlik logaritmayla girer: yakın bir dönüş yolu çok daha fazla yardımcı olur.", // It falls by only 10 %. Width enters through a logarithm: a close return path helps far mor
+  "u32y4w": "Toprak düzlemini yaklaştırın, telin 1,6 mm yerine 0,4 mm altına. Düzlem üzerindeki endüktansa ne olur?", // Move the ground plane closer, 0.4 mm below the wire instead of 1.6 mm. What happens to the
+  "1nueua0": "Yarısından da aza iner, çünkü dönüş akımı artık telin hemen yanında akar.", // It more than halves, because the return current now flows right next to the wire.
+  "iuqk1": "Yüksek frekansta bir dekuplaj kondansatörü ancak bağlantılarının endüktansı kadar iyidir.", // At high frequency a decoupling capacitor is only as good as the inductance of its connecti
+  "un6nje": "On kat büyük yerel kondansatörler kullanın. Daha yüksek bir frekansa kadar çalışırlar mı?", // Use local capacitors that are ten times larger. Do they work up to a higher frequency?
+  "m9k0c": "Hayır, rezonans aşağı kayar. Onun üstünde endüktans belirleyicidir ve o değişmedi.", // No, the resonance moves down. Above it the inductance rules, and that has not changed.
+  "u5th9z": "Bunun yerine bağlantıları kısaltın: 1,5 nH yerine 0,5 nH. Öz rezonans nereye gider?", // Shorten the connections instead: 0.5 nH rather than 1.5 nH. Where does the self-resonance 
+  "1tk4jhb": "1,4 kat yükselir ve empedans neredeyse iki kat frekansa kadar hedefin altında kalır.", // It rises by a factor of 1.4, and the impedance stays below the target up to almost twice t
+  "dbs6sa": "Karışmayı değişim yaratır: kenar kadar sürer ve kenar hızlandıkça büyür.", // Crosstalk is made by change: it lasts as long as the edge and grows as the edge gets faste
+  "e841ip": "Kenarı iki kat hızlandırın. Yakın uçtaki karışmaya ne olur?", // Make the edge twice as fast. What happens to the near-end crosstalk?
+  "c3ukxm": "İki katına çıkar: hem kapasitif akım hem endüktif gerilim değişim hızını izler.", // It doubles: both the capacitive current and the inductive voltage follow the rate of chang
+  "1oyg91a": "Sessiz hattın yakın uç direncini 100 Ω'dan 10 Ω'a düşürün. Yakın uçta ne kalır?", // Lower the near-end resistor of the quiet line from 100 Ω to 10 Ω. What is left at the near
+  "deoq0c": "Onda biri. Ama uzak uca bakın: orada artık endüktif kısım baskındır ve darbe öncekinden büyüktür.", // A tenth. But look at the far end: there the inductive part now dominates, and the pulse is
+  "1smczhr": "Bir filtrenin kendine ait bir zayıflatması yoktur: iki yanındaki empedanslara bağlıdır.", // A filter has no attenuation of its own: it depends on the impedances on both sides.
+  "199dpnb": "Bir katalog 40 dB vaat ediyor. Filtreyi 1 Ω ve 1000 Ω yerine 50 Ω ve 50 Ω arasına koyun. Ne kadar kazanırsınız?", // A catalogue promises 40 dB. Put the filter between 50 Ω and 50 Ω instead of 1 Ω and 1000 Ω
+  "eo51t9": "40 dB'yi ancak şimdi elde edersiniz. 1 Ω ile 1000 Ω arasında aynı filtre 14 dB verir.", // Only now do you get the 40 dB. Between 1 Ω and 1000 Ω the same filter gives 14 dB.
+  "r2ktkw": "Bir ferrit yüz ohm kadar ekler; bu da ancak devre empedansının düşük olduğu yerde işe yarar.", // A ferrite adds a hundred ohms or so, which matters only where the circuit impedance is low
+  "3z22ld": "Kabloyu ferritten iki kez geçirin. Empedansına ne olur?", // Loop the cable through the ferrite twice. What happens to its impedance?
+  "96ggh6": "Yaklaşık dört kat artar, çünkü sarım sayısının karesiyle büyür. Tepe de aynı anda daha düşük bir frekansa kayar.", // About four times higher, since it grows with the square of the turns. The peak moves to a 
+  "e2ac7u": "Ferriti 150 Ω'luk açık bir kablo yerine 5 Ω ile 5 Ω arasında kullanın. Ne kadar daha fazla zayıflatır?", // Use the ferrite between 5 Ω and 5 Ω instead of on an open 150 Ω cable. How much more does 
+  "16jgun4": "Yaklaşık 20 dB daha fazla. Ferriti empedansın düşük olduğu yere, bir filtre kondansatörünün ya da ekran bağlantısının yanına koyun.", // About 20 dB more. Place a ferrite next to a filter capacitor or a screen bond, where the i
+  "fapgv6": "Şebeke filtresi tek gövdede iki filtredir, çünkü diferansiyel ve ortak mod gürültüsü farklı yollar izler.", // A mains filter is two filters in one, because differential and common mode noise take diff
+  "1no6fax": "Örneğin toprak kaçağını azaltmak için Y kondansatörlerini yarıya indirin. Ne kadar pay kaybedersiniz?", // Halve the Y capacitors, for example to lower the earth leakage. How much margin do you los
+  "11s9f52": "Yaklaşık 3,5 dB; burada sınırı aşmaya yeter. Küçük Y kondansatörlerinin açığını bobin kapatmalıdır.", // About 3.5 dB, enough to go over the limit here. The choke has to make up for small Y capac
+  "19t0hfz": "Gürültüyü süzen Y kondansatörleri toprak kaçağı da taşır ve ne kadar büyük olabileceklerini güvenlik sınırlar.", // The Y capacitors that filter noise also carry earth leakage, and safety limits how large t
+  "1uaxsj5": "Aynı ürünü aynı gerilimde 60 Hz kullanan bir ülkede satın. Toprak kaçağına ne olur?", // Sell the same product in a 60 Hz country at the same voltage. What happens to the earth le
+  "5z0icw": "% 16 artar: kondansatörden geçen kısım frekansı izler.", // It rises by 16 %: the part through the capacitor follows the frequency.
+  "1tnnvw0": "Kalkış akımını yarıya indirin. Gerilim düşümü % 4 sınırını sağlar mı?", // Halve the inrush current. Does the voltage dip pass the 4 % limit?
+  "1kep6rb": "Evet, % 2,2 ile. Düşüm kalkış akımını doğrudan izler, bu yüzden olağan çözüm bir kalkış akımı sınırlayıcıdır.", // Yes, at 2.2 %. The dip follows the inrush current directly, so an inrush limiter is the us
+  "9pdhuh": "Bir doğrultucu akımını kısa tepeler halinde çeker; tepe ne kadar kısaysa harmonikler o kadar güçlüdür.", // A rectifier draws its current in short peaks, and the shorter the peak, the stronger the h
+  "267pbd": "Doğrultucu 60° yerine 90° iletsin. Toplam harmonik bozulmaya ne olur?", // Let the rectifier conduct for 90° instead of 60°. What happens to the total harmonic disto
+  "130duxd": "% 97'den % 62'ye iner ve bu güç kaynağı artık sınırı sağlar.", // It falls from 97 % to 62 %, and this supply now meets the limit.
+  "1ts9f4g": "Bir ekran en büyük deliği kadar iyidir; metal neredeyse hiçbir zaman zayıf nokta değildir.", // A shield is as good as its largest hole; the metal is almost never the weak point.
+  "kuzjqf": "Üç kat kalın alüminyum kullanın. Kasa ne kadar iyileşir?", // Use aluminium that is three times thicker. How much better is the case?
+  "w2thf0": "Hiç. Levha zaten gerekenden çok daha iyiydi: belirleyici olan yarıktır.", // Not at all. The sheet was already far better than needed: the slot decides.
+  "1afxjee": "Levhayı koruyun ve yarığı yarıya indirin, 50 mm'den 25 mm'ye. Şimdi ne olur?", // Keep the sheet and halve the slot, from 50 mm to 25 mm. What now?
+  "w4fqo2": "6 dB daha iyi. En uzun yarığın her yarılanışı 6 dB daha kazandırır.", // 6 dB better. Every halving of the longest slot gives another 6 dB.
+  "x632c5": "Çok sayıda küçük delik aynı havayı geçirir ve birkaç büyük delikten daha çok alanı tutar.", // Many small holes let the same air through and hold back more field than a few large ones.
+  "1oq0pib": "Açık alan aynı kalacak şekilde delik boyutunu ve adımı yarıya indirin. Bu ne kadar ekranlama ekler?", // Halve the hole size and the pitch, so that the open area stays the same. How much shieldin
+  "hhdy3f": "Aynı açık alanla 8 dB daha fazla. Küçük delikler boyutlarına göre daha derindir de, bu da zayıflatmayı artırır.", // 8 dB more with the same open area. Relative to their size the smaller holes are also deepe
+  "15z37cn": "1 mm yerine 3 mm kalınlıkta bir ızgara kullanın. Derinlik ne ekler?", // Use a 3 mm thick grille instead of 1 mm. What does the depth add?
+  "mqoxe8": "16 dB. Her delik kesim frekansının altında kısa bir dalga kılavuzu gibi davranır; petek paneller bu yüzden işe yarar.", // 16 dB. Each hole acts as a short waveguide below its cut-off, which is why honeycomb panel
+  "znv286": "Bir kablo alanı en iyi, boyu yarım dalga boyuna yakınken toplar; daha uzun yapmak pek bir şey eklemez.", // A cable picks up a field best when its length is near half a wavelength; making it longer 
+  "fyri63": "Hattı 100 MHz'te iki kat uzatın. En kötü durum gerilimi iki katına çıkar mı?", // Make the line twice as long at 100 MHz. Does the worst-case voltage double?
+  "ebbh4u": "Aynı kalır. Hat artık dalga boyuna göre kısa değildir, bu yüzden parçaları birbirine karşı çalışır.", // It stays the same. The line is no longer short against the wavelength, so its parts work a
+  "1hxqlfo": "İki telin aralığını yarıya indirin. Ne kadar gerilim kalır?", // Halve the spacing of the two wires. How much voltage is left?
+  "4acb96": "Burada yaklaşık üçte ikisi. Bükümlü çift daha da ileri gider, çünkü döngüler birbirini götürür.", // About two thirds here. A twisted pair goes further, because the loops cancel each other.
+  "a0s4ee": "Bir boşalma nanosaniyeler içinde biter ve yakındaki döngülerde gerilim endükleyen de bu hızdır.", // A discharge is over in nanoseconds, and that speed is what induces voltages in loops nearb
+  "13etfgh": "Bir darbe, boşalmanın 20 katından fazla akım taşır. Aynı döngüde daha çok gerilim endükler mi?", // A surge carries over 20 times the current of the discharge. Does it induce more voltage in
+  "hviyw6": "Hayır, çok daha az: 63 V'a karşı 0,17 V. Darbe binlerce kat daha yavaş yükselir. O enerjisiyle zarar verir, boşalma hızıyla bozar.", // No, far less: 0.17 V against 63 V. The surge rises thousands of times more slowly. It dest
+  "mzu27w": "Döngüyü akım yolundan iki kat uzağa taşıyın. Ne kadar gerilim kalır?", // Move the loop twice as far from the current path. How much voltage is left?
+  "1357rf9": "Kabaca yarısı. Uzaklık yardımcı olur, ama daha küçük bir döngü doğru orantılı yardımcı olur.", // Roughly half. Distance helps, but a smaller loop helps in direct proportion.
+  "wc0k0f": "Bir bastırıcı darbenin tamamını soğurmaz: akımı kaynak empedansı sınırlar ve enerjinin çoğunu o alır.", // A suppressor does not absorb the whole surge: the source impedance limits the current and 
+  "wcqh1d": "Aynı 2 kV'luk darbe 2 Ω yerine 12 Ω üzerinden geliyor. Varistör ne kadar enerji soğurmalı?", // The same 2 kV surge arrives through 12 Ω instead of 2 Ω. How much energy must the varistor
+  "1bjxzo2": "Yaklaşık altıda biri: akım o kadar küçülür, kenetleme gerilimi ise az değişir.", // About one sixth: the current is that much smaller, while the clamping voltage changes litt
+  "1g5tb34": "Yakın ve uzak alan arasındaki sınır frekansla kayar: yarım dalga boyu, yarım uzaklık.", // The boundary between near and far field moves with frequency: half the wavelength, half th
+  "m709wj": "100 MHz'ten 200 MHz'e çıkın. Uzak alan şimdi nerede başlar?", // Go from 100 MHz to 200 MHz. Where does the far field begin now?
+  "d2maz1": "Yarı uzaklıkta, 24 cm'de.", // At half the distance, 24 cm.
+  "fmf5qv": "Bir sınır; uzaklığı, dedektörü ve bant genişliği olmadan hiçbir şey ifade etmez.", // A limit means nothing without its distance, its detector and its bandwidth.
+  "wbgyfa": "10 m yerine 3 m'de ölçün. B sınıfı sınırı ne kadar değişir?", // Measure at 3 m instead of 10 m. How much does the Class B limit change?
+  "dxjofi": "10,5 dB yükselir, çünkü alan 1/uzaklık ile azalır: 20·log(10/3).", // It rises by 10.5 dB, since the field falls as 1/distance: 20·log(10/3).
+  "16brhry": "Uygunluğu ancak tüm zincirin gürültü tabanı sınırın epey altındaysa kanıtlayabilirsiniz.", // You can only prove compliance if the noise floor of the whole chain is well below the limi
+  "gfpnom": "Antene 20 dB'lik bir ön yükselteç ekleyin. Sistemin gürültü tabanı ne kadar iner?", // Add a 20 dB preamplifier at the antenna. How far does the noise floor of the system drop?
+  "1mh1hu2": "Neredeyse 19 dB. Zincirin gürültüsünü ilk yükselteç belirler, bu yüzden yeri kablo kaybından öncedir. Okuma aynı tutulup kazanç çıkarıldığı için alan şimdi 20 dB daha düşük görünür.", // Almost 19 dB. The first amplifier sets the noise of the chain, so it belongs before the ca
+  "cyrsbq": "Yarı tepe taraması yavaştır, çünkü dedektör her adımda zaman ister; bu yüzden önce tepe ile tarayın.", // A quasi-peak scan is slow because the detector needs time at every step, so scan with peak
+  "13gevjn": "480 ms yarı tepe yerine 20 ms tepe dedektörüyle tarayın. Ne kadar sürer?", // Scan with a 20 ms peak detector instead of 480 ms of quasi-peak. How long does it take?
+  "zwmynx": "53 dakika yerine yaklaşık 2 dakika. Tepe hiçbir zaman yarı tepeden düşük okumaz, bu yüzden yavaş dedektör yalnızca birkaç kritik frekansta gerekir.", // About 2 minutes instead of 53. Peak never reads lower than quasi-peak, so only the few cri
+  "1m1rhn": "Testi geçen tek bir örnek seri hakkında az şey kanıtlar: birimler arasındaki dağılım da pay ister.", // One sample that passes proves little about a series: the spread between units needs margin
+  "v2aloc": "Aynı ortalama ve dağılımla 5 yerine 3 birim ölçün. Ne kadar daha fazla pay gerekir?", // Measure 3 units instead of 5, with the same mean and spread. How much more margin do you n
+  "e7whds": "Üçte bir daha fazla. Daha az örnekle dağılım hakkında daha az şey bilirsiniz ve bunu k katsayısı karşılar.", // A third more. With fewer samples you know less about the spread, and the factor k makes up
+  "1lqkble": "Harmonikler ne kadar güçlü?", // How strong are the harmonics?
+  "1xgj6kd": "2 ns kenarlı 25 MHz'lik bir saat 30 mA anahtarlar. 11. harmonik hâlâ temel bileşenin yaklaşık yirmide biridir.", // A 25 MHz clock with 2 ns edges switches 30 mA. The 11th harmonic is still about a twentiet
+  "1lycfrb": "Test antenine ne ulaşır?", // What reaches the test antenna?
+  "9v2tq2": "İlk yerleşimde 4 cm² döngü, 2 cm toprak yolu ve 1 m kablo var. Her iki yoldan da B sınıfı sınırının üstünde.", // The first layout has a 4 cm² loop, 2 cm of ground track and a 1 m cable. It is over the Cl
+  "1we6iv6": "Hangi yerleşime izin var?", // What layout is allowed?
+  "16q8tua": "Soruyu tersine çevirin: bu saat için döngü ve toprak yolu ne kadar büyük olabilir?", // Turn the question around: how large may the loop and the ground track be for this clock?
+  "1hdjngl": "Kablodaki bir ferrit ne ekler?", // What does a ferrite on the cable add?
+  "girovk": "Kablo 75 MHz civarında en kötüdür. Bir ferrit halkadan geçen iki sarım orada işe yarar bir zayıflatma sağlar.", // The cable is worst near 75 MHz. Two turns through a sleeve give useful attenuation there.
+  "y8d4xz": "Yeni kart geçer mi?", // Does the new board pass?
+  "nj26v9": "Düzlem üzerinde 0,5 cm² döngü, 3 mm toprak yolu ve ferrit ile tahmin sınırın epey altındadır.", // With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is we
+  "p5dv07": "Test bunu görebilir mi?", // Can the test see it?
+  "6k2u6i": "Test düzeneğini denetleyin: bir ön yükselteçle gürültü tabanı, okumaya güvenecek kadar sınırın altındadır.", // Check the test setup: with a preamplifier the noise floor lies far enough below the limit 
+  "y8ztz": "Seri de geçer mi?", // Will the series pass too?
+  "yn84pl": "Üretimden alınan beş birimin dağılımı 2 dB. 80/80 kuralı bu dağılım için bir pay ekler ve hâlâ yer kalır.", // Five units from production spread by 2 dB. The 80/80 rule adds a margin for that spread, a
+  "s5um74": "sınıra kalan pay", // margin to the limit
+  "k32v0n": "sınırın üstündeki harmonikler", // harmonics over the limit
+  "3eabrv": "Sınırın üstünde: hızlı kenarlar enerjilerini spektrumda fazla yukarı taşıyor.", // Over the limit: the fast edges carry their energy too far up the spectrum.
+  "1ljtao3": "Kablolu bir devre kartı test antenine doğru ışıma yapar ve bir alıcı saatin harmoniklerini sınırla karşılaştırır", // A circuit board with a cable radiates towards a test antenna, and a receiver sweeps the ha
+  "1e4v4vs": "25 MHz saatli kart", // board with a 25 MHz clock
+  "1tnnkwa": "1 m kablo", // 1 m cable
+  "umc09h": "10 m'de anten", // antenna at 10 m
+  "1vp6n2p": "B sınıfı sınırına göre alan [dBµV/m]", // Field against the Class B limit [dBµV/m]
+  "16pukv8": "alıcı #", // receiver at #
+  "1gczd1z": "sınıra en yakın nokta #", // closest to the limit at #
+  "zj1abq": "Kâğıt üzerinde sınırın altında, ama pay tahminin belirsizliğinden küçük.", // Under the limit on paper, but with less margin than the uncertainty of the estimate.
+  "nmbpvr": "Çok sessiz, ama kenarlar artık saat periyodunun büyük bir kısmını kaplıyor.", // Very quiet, but the edges now take up a large part of the clock period.
+  "zi0zc5": "Bir sayıyı değiştirin ve test antenindeki alana ne yaptığını görün. Her hesaplayıcı, dayandığı fiziğin yanında durur; animasyonlar, küçük deneyler ve tasarım kurallarıyla.", // Change a number and see what it does to the field at the test antenna. Each calculator sit
+  "2ow9c8": "7 adımda saatten uygunluğa", // From clock to compliance in 7 steps
+  "jxk3kl": "Deneyin: saat kenarları ne kadar hızlı olabilir?", // Try it: how fast may the clock edges be?
+  "w74hj3": "Yükselme ve düşme süresi", // Rise and fall time
+  "5du32": "1 m kablolu küçük bir kartta 25 MHz'lik saat, 10 m'de en kötü durum. Tasarımları karşılaştırmak için bir tahmindir, test sonucu değildir. <a href=\"#emission\">Kendi kartınızı tahmin edin</a>", // A 25 MHz clock on a small board with a 1 m cable, worst case at 10 m. An estimate to compa
+  "5cymcc": "Örnek: 7 adımda saatten uygunluğa", // Worked example: from clock to compliance in 7 steps
+  "whttzz": "Saat kenarlarından seri üretime bir kontrol kartı. Her adım bir hesaplayıcıyı örnek değerlerle açar, kendi girdileriniz de saklanır.", // One controller board, from its clock edges to series production. Each step opens a calcula
+  "15cxpvp": "Sürüm 1.4 · E. Tozlu", // Version 1.4 · by E. Tozlu
+  "1yl7nls": "Bu menü tüm hesaplayıcıları konuya göre listeler, yanındaki sekmeler ise geçerli konunun hesaplayıcılarını gösterir. Tur, spektrum hesaplayıcısında devam eder.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
 };
