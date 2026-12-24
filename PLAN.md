@@ -120,7 +120,12 @@ Same pattern as Phase 10 of the Mechatronics Design Toolkit. Content lives in `j
 Also fixed: negative inductance on the PCB page for a wire closer to the plane than its radius (default height now 1.6 mm), readout values cut off, about 15 Turkish strings with their numbers in the wrong order.
 
 The tests run every experiment and check the change its answer names.
-Still open from the old Phase 4: the interactive design checklist (Appendix A).
+
+## Design checklist (v1.5, built 2026-12-24)
+
+Page `#checklist`, content and logic in `js/checklist.js`: 49 points in eight groups (Appendix A, §11.2.4, some good practice), product profile, status and note per point, progress, print, saved in the design file (`TK.extra.checklist`). Points link to calculators and show the user's own result; calculator pages link back.
+
+Decisions: nothing is ticked automatically, because a calculator result does not prove the point is done; example values from experiments do not count as own results; results are worked out after the page is shown and kept until the inputs change (Transients takes 0.5 s); a share link never changes the checklist.
 
 ## Phase 3 (v1.3, built 2026-12-14)
 

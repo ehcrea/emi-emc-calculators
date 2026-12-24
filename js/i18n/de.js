@@ -1719,4 +1719,136 @@ TK_I18N.de = {
   "whttzz": "Eine Steuerplatine, von den Taktflanken bis zur Serie. Jeder Schritt öffnet einen Rechner mit den Beispielwerten, und Ihre eigenen Eingaben bleiben erhalten.", // One controller board, from its clock edges to series production. Each step opens a calcula
   "15cxpvp": "Version 1.4 · von E. Tozlu", // Version 1.4 · by E. Tozlu
   "1yl7nls": "Dieses Menü listet alle Rechner nach Thema auf, und die Reiter daneben zeigen die Rechner des aktuellen Themas. Die Tour geht beim Spektrum-Rechner weiter.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
+  // v1.5
+  "5u6df4": "Externe Kabel", // External cables
+  "3ho55k": "Netzversorgung", // Mains supply
+  "1pzb34n": "Gehäuse aus Metall oder mit Beschichtung", // Metal or coated case
+  "9d9ios": "Analoge Eingänge", // Analogue inputs
+  "1xmzasb": "Serienfertigung", // Series production
+  "nhl5tt": "Planung und Aufteilung", // Plan and partition
+  "10hjhng": "Schaltungen und Bauteile", // Circuits and components
+  "jdnk33": "Kabel", // Cables
+  "1wsh9u": "Masse und Erdung", // Grounding
+  "w15tyo": "Filter und Schutz", // Filters and protection
+  "1qoykkz": "Gehäuse und Schirmung", // Case and shielding
+  "njfxf": "Prüfung und Fertigung", // Test and production
+  "rlfw1j": "Ihr Ergebnis", // Your result
+  "o6bvql": "Rechner", // Calculator
+  "5mau71": "Notiz", // Note
+  "n6hn1l": "Offen", // Open
+  "3bddjj": "Nicht nötig", // Not needed
+  "1welm89": "Keine offenen Punkte.", // No open points.
+  "yx8up9": "Alles Zutreffende ist erledigt.", // Everything that applies is done.
+  "11tqqpk": "Alle Markierungen und Notizen der Checkliste löschen?", // Clear all marks and notes of the checklist?
+  "1ryh8xf": "Auf der Entwurfs-Checkliste:", // On the design checklist:
+  "2ed3hr": "Checkliste", // Checklist
+  "1mb42im": "# von # erledigt", // # of # done
+  "15i747n": "Das EMV-Ziel vor dem Entwurf festlegen", // Set the EMC target before the design starts
+  "1yuygam": "Schreiben Sie auf, welche Normen, welche Klasse und welche Störfestigkeitspegel das Produkt einhalten muss. Daran wird jede spätere Entscheidung gemessen.", // Write down the standards, the class and the immunity levels the product must meet. Every l
+  "ot24nq": "Die Emissionen vor dem Layout abschätzen", // Estimate the emissions before the layout
+  "wpuwig": "Eine frühe Schätzung zeigt, ob Takte, Schleifen oder Kabel das Problem sind, solange eine Änderung noch wenig kostet.", // An early estimate shows whether clocks, loops or cables are the problem, while a change is
+  "ogulms": "Störende, empfindliche und Schnittstellenschaltungen trennen", // Separate noisy, sensitive and interface circuits
+  "w39tc9": "Markieren Sie, welche Schaltungen schnell schalten und welche leicht zu stören sind, und geben Sie jeder Gruppe einen eigenen Bereich auf der Platine.", // Mark which circuits switch fast and which are easily disturbed, and give each group its ow
+  "xr377z": "Die Steckverbinder an einer Stelle zusammenfassen", // Group the connectors in one place
+  "bwoiz8": "Wenn alle Kabel an einer Seite herausführen, muss kein Störstrom die Platine von einem Kabel zum anderen überqueren.", // When all cables leave at one side, no noise current has to cross the board from one cable 
+  "h1eyxi": "Die langsamsten Flanken verwenden, die noch genügen", // Use the slowest edges that still work
+  "1cs3pe6": "Wählen Sie langsame Logikfamilien und begrenzen Sie die Flankensteilheit von Datenleitungen. Die Flanke entscheidet, wie weit die Oberschwingungen hinaufreichen.", // Choose slow logic families and limit the slew rate of data lines. The edge decides how far
+  "1hv3w2q": "Serienwiderstände in schnelle Takt- und Datenleitungen setzen", // Put series resistors in fast clock and data lines
+  "xxn5up": "Ein kleiner Widerstand am Treiber macht die Flanke langsamer und dämpft das Überschwingen, das die Oberschwingungen zurückbringt.", // A small resistor at the driver slows the edge and damps the ringing that brings the harmon
+  "1klg3kd": "Jeden IC an seinen Versorgungsanschlüssen abblocken", // Decouple every IC at its power pins
+  "gh07xh": "Nehmen Sie kleine Kondensatoren mit kurzen Anschlüssen, damit die Versorgungsimpedanz unter dem Zielwert bleibt.", // Use small capacitors with short connections, so that the supply impedance stays below the 
+  "14p9b5p": "Die analoge Bandbreite nicht größer als nötig wählen", // Keep analogue bandwidth no higher than needed
+  "10ml1f8": "Eine Schaltung, die auf Hochfrequenz nicht reagiert, lässt sich damit kaum stören. Prüfen Sie Breitbandverstärker auch auf Stabilität.", // A circuit that does not respond to radio frequencies is hard to upset with them. Check wid
+  "1h5huqs": "Empfindliche analoge Eingänge filtern", // Filter sensitive analogue inputs
+  "d3rfan": "Ein Widerstand, ein Ferrit oder ein kleiner Kondensator hält Hochfrequenz vom ersten Halbleiter fern, der sie sonst gleichrichten würde.", // A resistor, a ferrite or a small capacitor keeps radio frequencies away from the first sem
+  "1cabbsu": "Keinen Eingang offen lassen", // Leave no input pin floating
+  "10dbzlg": "Legen Sie unbenutzte Eingänge auf 0 V oder an die Versorgung. Ein offener Anschluss fängt Felder ein und kann von selbst schalten.", // Tie unused inputs to 0 V or to the supply. A floating pin picks up fields and can switch b
+  "1633akv": "Jedem Prozessor einen Watchdog geben", // Give every processor a watchdog
+  "6hvai9": "Nach einer Entladung oder einem Burst kann das Programm hängen bleiben. Ein Watchdog startet das Produkt ohne Hilfe des Benutzers neu.", // After a discharge or a burst the program may hang. A watchdog restarts the product without
+  "lg0jro": "Flankengesteuerte Eingänge vermeiden oder schützen", // Avoid edge-triggered inputs, or protect them
+  "1v4nr6n": "Ein einziger kurzer Impuls genügt, um sie auszulösen. Lesen Sie den Pegel mehrmals oder filtern Sie die Leitung.", // One short pulse is enough to trigger them. Read the level more than once, or filter the li
+  "s7r6d0": "Eine Massefläche ohne Unterbrechung verwenden", // Use an unbroken ground plane
+  "pm9zgk": "Der Rückstrom fließt dann direkt unter seiner Leiterbahn. Lässt sich eine Lücke nicht vermeiden, darf keine schnelle Leiterbahn sie kreuzen.", // The return current then flows right under its track. If a gap cannot be avoided, no fast t
+  "duj05w": "Schnelle Schleifen innerhalb der erlaubten Fläche halten", // Keep fast loops within the allowed area
+  "fqlrta": "Die Schleifenfläche bestimmt das Feld im Gegentakt. Das Layout-Budget sagt, wie groß sie bei Ihrer Logik und Ihrem Takt sein darf.", // The loop area sets the differential mode field. The layout budget says how large it may be
+  "fyiicc": "Kritische Leiterbahnen über einer Fläche führen, fern von deren Rand", // Keep critical tracks over one plane, away from its edge
+  "10ybw5z": "Eine Leiterbahn, die zu einer anderen Fläche wechselt, verliert ihren Rückweg. Halten Sie zum Rand der Fläche mindestens das Zehnfache der Leiterbahnhöhe Abstand.", // A track that changes to another plane loses its return path. Stay at least ten times the t
+  "15iyzy5": "Empfindliche Leiterbahnen von schnellen fernhalten", // Keep sensitive tracks away from fast ones
+  "1tpmu3w": "Abstand, geringe Höhe über der Fläche und kurze Parallelführung verringern alle das Übersprechen.", // Distance, a low height over the plane and a short parallel run all lower the crosstalk.
+  "1b9sw4l": "Lange Leitungen abschließen", // Terminate long lines
+  "1t4a3pj": "Eine Leiterbahn, die länger als die kritische Länge ist, reflektiert ihre Flanken. Passen Sie sie an den Wellenwiderstand an.", // A track longer than the critical length reflects its edges. Match it to the line impedance
+  "pxxeg2": "Schaltknoten klein halten", // Keep switching nodes small
+  "1c8jvny": "Ein Knoten mit schnellem Spannungshub treibt Strom durch jede Streukapazität. Geben Sie ihm nicht mehr Kupfer als nötig.", // A node with a fast voltage swing drives current through every stray capacitance. Give it n
+  "1n2ge5n": "Jede Kupferfüllung mit 0 V verbinden", // Connect every copper fill to 0 V
+  "17yur2j": "Eine nicht angeschlossene Kupferfläche gibt Störungen weiter, statt sie abzuhalten.", // A floating copper area passes noise on instead of blocking it.
+  "1ttutki": "Massekontakte über die Platinensteckverbinder verteilen", // Spread ground pins along board connectors
+  "s3pdan": "Setzen Sie sie neben die schnellen und die empfindlichen Signale, damit jedes einen Rückweg in der Nähe hat.", // Place them next to the fast and the sensitive signals, so that each has a return path clos
+  "pguymg": "Signal- und Leistungskabel getrennt führen", // Keep signal and power cables apart
+  "19pagjq": "Eine lange Parallelführung koppelt Störungen vom einen ins andere.", // A long parallel run couples noise from one into the other.
+  "u5bnmk": "Kabelschirme rundum und an beiden Enden anschließen", // Connect cable screens all the way round, at both ends
+  "igp9js": "Ein Pigtail fügt Induktivität hinzu, und ein nur an einem Ende angeschlossener Schirm wirkt bei Hochfrequenz kaum.", // A pigtail adds inductance, and a screen connected at one end only does little at radio fre
+  "eq8ayj": "Paare mit schnellen oder symmetrischen Signalen verdrillen", // Twist pairs that carry fast or balanced signals
+  "up9gm3": "Benachbarte Windungen nehmen entgegengesetzte Spannungen auf, die sich aufheben.", // Neighbouring twists pick up opposite voltages, which cancel.
+  "c66nfb": "Ferrite dort einsetzen, wo Gleichtaktstrom fließt", // Fit ferrites where common mode current flows
+  "14ftyqq": "Sie dämpfen die Resonanz des Kabels und verringern den Strom, der am stärksten strahlt.", // They damp the resonance of the cable and lower the current that radiates most.
+  "a6mboj": "Interne Kabel von Schlitzen fern und nahe am Metall führen", // Keep internal cables away from slots and close to metal
+  "j4n7ao": "Ein Kabel nahe einer Öffnung trägt das Feld hindurch.", // A cable near an opening carries the field through it.
+  "kynt7y": "Das Massesystem als Rückwege zeichnen", // Draw the ground system as return paths
+  "70ifq0": "Masse ist der Ort, an dem der Strom zurückfließt, nicht nur ein 0-V-Symbol. Entscheiden Sie früh, welcher Strom welchen Weg nimmt.", // Ground is where the current flows back, not just a 0 V symbol. Decide early which current 
+  "1ol9zyf": "Keine gemeinsame Masseverbindung für störende und empfindliche Schaltungen", // Share no ground connection between noisy and sensitive circuits
+  "a2r1um": "Der Strom der einen Schaltung erzeugt am gemeinsamen Teil eine Spannung, und die andere sieht sie als Signal.", // The current of one circuit makes a voltage across the shared part, and the other circuit s
+  "1cybi4g": "Den Schnittstellen einen eigenen sauberen Massebereich geben", // Give the interfaces their own clean ground area
+  "46qm9r": "Filter und Kabelschirme werden dort angeschlossen, und kein Logikstrom fließt hindurch.", // Filters and cable screens connect there, and no logic current flows through it.
+  "pgrh4o": "Erdungsbänder kurz und breit ausführen", // Make earth straps short and wide
+  "1wdgj3i": "Bei hoher Frequenz zählt ihre Induktivität, nicht ihr Widerstand.", // At high frequency their inductance counts, not their resistance.
+  "1wnq4nw": "Für Metallkontakte sorgen, die gut bleiben", // Make metal contacts that stay good
+  "j273d2": "Halten Sie Kontaktflächen frei von Lack, geben Sie ihnen eine leitfähige Oberfläche und kombinieren Sie Metalle, die einander nicht korrodieren.", // Keep paint off the contact surfaces, give them a conductive finish, and pair metals that d
+  "1e14n2b": "Für dieses Produkt ein Netzfilter einplanen", // Plan a mains filter for this product
+  "ha65c": "Gehen Sie davon aus, dass Sie eines brauchen, und legen Sie es für die Impedanzen Ihres Geräts aus, nicht für 50 Ω.", // Assume that you need one, and design it for the impedances of your equipment, not for 50 Ω
+  "1ijdgq0": "Den Ableitstrom der Y-Kondensatoren prüfen", // Check the earth leakage of the Y capacitors
+  "1r9qca7": "Größere Kondensatoren filtern besser, aber die Sicherheit begrenzt den Strom durch sie.", // Larger capacitors filter better, but safety limits the current through them.
+  "1dz3ytx": "Die Oberschwingungsströme des Netzeingangs prüfen", // Check the harmonic currents of the mains input
+  "1uwzz08": "Ein Gleichrichter ohne Korrektur kann die Grenzwerte der EN 61000-3-2 überschreiten.", // A rectifier without correction can exceed the limits of EN 61000-3-2.
+  "1pt21c": "Jede Eingangs- und Ausgangsleitung filtern", // Filter every input and output line
+  "18xrhhq": "Verwenden Sie Kondensatoren zur Schnittstellenmasse, Gleichtaktdrosseln oder beides.", // Use capacitors to the interface ground, common mode chokes, or both.
+  "10peja2": "Filter direkt am Steckverbinder platzieren", // Place filters right at the connector
+  "1675gef": "Eine Leiterbahn zwischen Filter und Steckverbinder nimmt wieder Störungen auf. Halten Sie die Leitungen vor und nach dem Filter getrennt.", // A track between the filter and the connector picks up noise again. Keep the wires before a
+  "1p9wk1p": "Jedem Filter einen kurzen Weg zur Masse geben", // Give every filter a short path to ground
+  "175l13o": "Die Kondensatoren können Störungen nur ableiten, wenn ihre Masseverbindung wenig Induktivität hat.", // The capacitors can only divert noise if their ground connection has a low inductance.
+  "1aiooi7": "Schalter, Relais und Motoren an ihren Anschlüssen entstören", // Suppress switches, relays and motors at their terminals
+  "ilo4f0": "Stoppen Sie die Störung an der Quelle, bevor die Leitungen sie verteilen.", // Stop the noise at its source, before the wires spread it.
+  "5kf1zr": "Die Anschlüsse gegen Stoßspannungen und Entladungen schützen", // Protect the ports against surges and discharges
+  "32k2s9": "Wählen Sie ein Schutzelement, das unterhalb der Spannungsfestigkeit Ihrer Schaltung klemmt, und schließen Sie es kurz an.", // Choose a suppressor that clamps below what your circuit withstands, and connect it with sh
+  "awnv5q": "Den größten Schlitz oder die größte Fuge finden", // Find the largest slot or seam
+  "pxs2l3": "Die längste Öffnung bestimmt die Schirmung, nicht das Metall. Halten Sie sie weit unter der halben Wellenlänge.", // The longest opening decides the shielding, not the metal. Keep it far below half a wavelen
+  "1jv0c78": "Viele kleine Lüftungslöcher verwenden", // Use many small ventilation holes
+  "1ywp5pf": "Sie lassen gleich viel Luft durch wie wenige große und halten mehr Feld zurück.", // They let the same air through as a few large ones and hold back more field.
+  "1b3y7e9": "Bleche entlang der ganzen Fuge verbinden", // Join panels along the whole seam
+  "1yhym44": "Verwenden Sie leitfähige Dichtungen oder eng gesetzte Schrauben. Jede Lücke zwischen zwei Kontakten ist ein Schlitz.", // Use conductive gaskets or closely spaced screws. Every gap between two contacts is a slot.
+  "1xff490": "Das Gehäuse auf Resonanzen prüfen", // Check the case for resonances
+  "mwkfjk": "Bei seinen Resonanzen kann ein Gehäuse das Feld im Inneren verstärken. Mehrere Verbindungen zwischen Platine und Gehäuse helfen.", // At its resonances a case can strengthen the field inside. Several connections between boar
+  "wpff5l": "Entscheiden, wo 0 V mit dem Gehäuse verbunden wird", // Decide where 0 V connects to the case
+  "19o402q": "Wählen Sie die Punkte bewusst und entscheiden Sie, ob sie für Gleichstrom oder nur für Hochfrequenz verbinden.", // Choose the points on purpose, and decide whether they connect for DC or only for radio fre
+  "1lnxtzk": "Ein Kunststoffgehäuse für eine leitfähige Beschichtung vorbereiten", // Prepare a plastic case for a conductive coating
+  "199qtpb": "Entscheiden Sie das, bevor das Werkzeug gebaut wird, falls die Prüfungen zeigen, dass Sie einen Schirm brauchen.", // Decide this before the mould is made, in case the tests show that you need a shield.
+  "1pyqhs3": "Früh und oft prüfen", // Test early and often
+  "1i80hys": "Prüfen Sie jeden Prototyp mit einfachen Mitteln, etwa einer Nahfeldsonde oder einer Stromzange, statt auf das Prüflabor zu warten.", // Check each prototype with simple means, such as a near-field probe or a current clamp, ins
+  "e50qwp": "Prüfen, ob Ihr Messaufbau den Grenzwert sehen kann", // Check that your test setup can see the limit
+  "pt03uc": "Das Grundrauschen von Empfänger, Kabel und Antenne muss deutlich darunter liegen.", // The noise floor of receiver, cable and antenna must lie well below it.
+  "14l7oxs": "Entladungen, Bursts und Stoßspannungen an einem Prototyp ausprobieren", // Try discharges, bursts and surges on a prototype
+  "wrezmy": "Achten Sie auf Neustarts und falsche Daten, nicht nur auf Schäden.", // Look for resets and wrong data, not only for damage.
+  "9lslq": "Einen Zuschlag für die Serienfertigung einplanen", // Plan a margin for series production
+  "1udqmx1": "Die Geräte unterscheiden sich. Die 80/80-Regel sagt, wie viel Abstand diese Streuung braucht.", // Units differ from each other. The 80/80 rule says how much margin that spread needs.
+  "cuwdda": "Festhalten, warum es jede EMV-Maßnahme gibt", // Record why each EMC measure is there
+  "1vn35sq": "Sonst entfernt sie vielleicht eine spätere Kostensenkung.", // Otherwise a later cost reduction may remove it.
+  "11eyg47": "Entwurfs-Checkliste", // Design checklist
+  "70sa5h": "Checkliste leeren", // Clear the checklist
+  "zxdw3n": "Checkliste drucken", // Print the checklist
+  "12eesr8": "Gehen Sie diese Punkte durch, bevor das Layout eingefroren wird. Markieren Sie, was erledigt ist, notieren Sie den Grund und sehen Sie Ihre eigenen Ergebnisse aus den Rechnern neben den passenden Punkten.", // Go through these points before the layout is frozen. Mark what is done, note why, and see 
+  "1f0rhm5": "Ihr Produkt hat", // Your product has
+  "y8csbi": "Projekt", // Project
+  "1qcg6mb": "Nur offene Punkte zeigen", // Show open points only
+  "17mub94": "Ihre Markierungen und Notizen bleiben in diesem Browser und werden in der Entwurfsdatei gespeichert. Die Punkte sind nach Anhang A und Abschnitt 11.2.4 von <i>EMC for Product Designers</i> umschrieben, ergänzt um einige Punkte guter Praxis. Eine fertige Liste ersetzt keine Konformitätsprüfung.", // Your marks and notes stay in this browser and are saved in the design file. The points are
+  "1s16lak": "Vom ersten Plan bis zur Serie: was zu entscheiden ist, was zu prüfen ist und welcher Rechner hilft.", // From the first plan to series production: what to decide, what to check, and which calcula
+  "9js9y2": "Version 1.5 · von E. Tozlu", // Version 1.5 · by E. Tozlu
 };

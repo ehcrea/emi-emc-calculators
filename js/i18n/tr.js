@@ -1719,4 +1719,136 @@ TK_I18N.tr = {
   "whttzz": "Saat kenarlarından seri üretime bir kontrol kartı. Her adım bir hesaplayıcıyı örnek değerlerle açar, kendi girdileriniz de saklanır.", // One controller board, from its clock edges to series production. Each step opens a calcula
   "15cxpvp": "Sürüm 1.4 · E. Tozlu", // Version 1.4 · by E. Tozlu
   "1yl7nls": "Bu menü tüm hesaplayıcıları konuya göre listeler, yanındaki sekmeler ise geçerli konunun hesaplayıcılarını gösterir. Tur, spektrum hesaplayıcısında devam eder.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
+  // v1.5
+  "5u6df4": "Harici kablolar", // External cables
+  "3ho55k": "Şebeke beslemesi", // Mains supply
+  "1pzb34n": "Metal ya da kaplamalı kasa", // Metal or coated case
+  "9d9ios": "Analog girişler", // Analogue inputs
+  "1xmzasb": "Seri üretim", // Series production
+  "nhl5tt": "Planlama ve bölümleme", // Plan and partition
+  "10hjhng": "Devreler ve bileşenler", // Circuits and components
+  "jdnk33": "Kablolar", // Cables
+  "1wsh9u": "Topraklama", // Grounding
+  "w15tyo": "Filtreler ve koruma", // Filters and protection
+  "1qoykkz": "Kasa ve ekranlama", // Case and shielding
+  "njfxf": "Test ve üretim", // Test and production
+  "rlfw1j": "Sonucunuz", // Your result
+  "o6bvql": "Hesaplayıcı", // Calculator
+  "5mau71": "Not", // Note
+  "n6hn1l": "Açık", // Open
+  "3bddjj": "Gerekmiyor", // Not needed
+  "1welm89": "Açık madde yok.", // No open points.
+  "yx8up9": "Geçerli olan her şey tamamlandı.", // Everything that applies is done.
+  "11tqqpk": "Kontrol listesinin tüm işaretleri ve notları silinsin mi?", // Clear all marks and notes of the checklist?
+  "1ryh8xf": "Tasarım kontrol listesinde:", // On the design checklist:
+  "2ed3hr": "Kontrol listesi", // Checklist
+  "1mb42im": "#/# tamamlandı", // # of # done
+  "15i747n": "Tasarım başlamadan EMC hedefini belirleyin", // Set the EMC target before the design starts
+  "1yuygam": "Ürünün karşılaması gereken standartları, sınıfı ve bağışıklık düzeylerini yazın. Sonraki her karar bunlara göre ölçülür.", // Write down the standards, the class and the immunity levels the product must meet. Every l
+  "ot24nq": "Emisyonları yerleşimden önce tahmin edin", // Estimate the emissions before the layout
+  "wpuwig": "Erken bir tahmin, değişiklik henüz ucuzken sorunun saatlerde mi, döngülerde mi, kablolarda mı olduğunu gösterir.", // An early estimate shows whether clocks, loops or cables are the problem, while a change is
+  "ogulms": "Gürültülü, duyarlı ve arayüz devrelerini ayırın", // Separate noisy, sensitive and interface circuits
+  "w39tc9": "Hangi devrelerin hızlı anahtarladığını, hangilerinin kolay bozulduğunu işaretleyin ve her gruba kartta kendi alanını verin.", // Mark which circuits switch fast and which are easily disturbed, and give each group its ow
+  "xr377z": "Konektörleri tek yerde toplayın", // Group the connectors in one place
+  "bwoiz8": "Tüm kablolar aynı kenardan çıktığında hiçbir gürültü akımı bir kablodan diğerine kartı geçmek zorunda kalmaz.", // When all cables leave at one side, no noise current has to cross the board from one cable 
+  "h1eyxi": "İşi gören en yavaş kenarları kullanın", // Use the slowest edges that still work
+  "1cs3pe6": "Yavaş lojik aileleri seçin ve veri hatlarının yükselme hızını sınırlayın. Harmoniklerin ne kadar yükseğe ulaşacağını kenar belirler.", // Choose slow logic families and limit the slew rate of data lines. The edge decides how far
+  "1hv3w2q": "Hızlı saat ve veri hatlarına seri direnç koyun", // Put series resistors in fast clock and data lines
+  "xxn5up": "Sürücüdeki küçük bir direnç kenarı yavaşlatır ve harmonikleri geri getiren çınlamayı söndürür.", // A small resistor at the driver slows the edge and damps the ringing that brings the harmon
+  "1klg3kd": "Her entegreyi besleme bacaklarında dekuple edin", // Decouple every IC at its power pins
+  "gh07xh": "Kısa bağlantılı küçük kondansatörler kullanın ki besleme empedansı hedefin altında kalsın.", // Use small capacitors with short connections, so that the supply impedance stays below the 
+  "14p9b5p": "Analog bant genişliğini gerekenden yüksek tutmayın", // Keep analogue bandwidth no higher than needed
+  "10ml1f8": "Radyo frekanslarına yanıt vermeyen bir devreyi bunlarla bozmak zordur. Geniş bantlı yükselteçlerin kararlılığını da denetleyin.", // A circuit that does not respond to radio frequencies is hard to upset with them. Check wid
+  "1h5huqs": "Duyarlı analog girişleri filtreleyin", // Filter sensitive analogue inputs
+  "d3rfan": "Bir direnç, ferrit ya da küçük kondansatör, radyo frekanslarını onları doğrultacak ilk yarı iletkenden uzak tutar.", // A resistor, a ferrite or a small capacitor keeps radio frequencies away from the first sem
+  "1cabbsu": "Hiçbir giriş bacağını boşta bırakmayın", // Leave no input pin floating
+  "10dbzlg": "Kullanılmayan girişleri 0 V'a ya da beslemeye bağlayın. Boştaki bir bacak alanları toplar ve kendiliğinden anahtarlayabilir.", // Tie unused inputs to 0 V or to the supply. A floating pin picks up fields and can switch b
+  "1633akv": "Her işlemciye bir watchdog verin", // Give every processor a watchdog
+  "6hvai9": "Bir boşalma ya da burst sonrasında program takılabilir. Watchdog, kullanıcının yardımı olmadan ürünü yeniden başlatır.", // After a discharge or a burst the program may hang. A watchdog restarts the product without
+  "lg0jro": "Kenar tetiklemeli girişlerden kaçının ya da onları koruyun", // Avoid edge-triggered inputs, or protect them
+  "1v4nr6n": "Onları tetiklemek için tek bir kısa darbe yeter. Düzeyi birden çok kez okuyun ya da hattı filtreleyin.", // One short pulse is enough to trigger them. Read the level more than once, or filter the li
+  "s7r6d0": "Kesintisiz bir toprak düzlemi kullanın", // Use an unbroken ground plane
+  "pm9zgk": "Böylece dönüş akımı tam yolunun altından akar. Bir boşluk kaçınılmazsa üzerinden hızlı yol geçmemelidir.", // The return current then flows right under its track. If a gap cannot be avoided, no fast t
+  "duj05w": "Hızlı döngüleri izin verilen alan içinde tutun", // Keep fast loops within the allowed area
+  "fqlrta": "Diferansiyel mod alanını döngü alanı belirler. Yerleşim bütçesi, lojiğiniz ve saatiniz için ne kadar büyük olabileceğini söyler.", // The loop area sets the differential mode field. The layout budget says how large it may be
+  "fyiicc": "Kritik yolları tek bir düzlemin üzerinde, kenarından uzakta tutun", // Keep critical tracks over one plane, away from its edge
+  "10ybw5z": "Başka bir düzleme geçen yol dönüş yolunu kaybeder. Düzlemin kenarından en az yol yüksekliğinin on katı kadar uzak durun.", // A track that changes to another plane loses its return path. Stay at least ten times the t
+  "15iyzy5": "Duyarlı yolları hızlı olanlardan uzak tutun", // Keep sensitive tracks away from fast ones
+  "1tpmu3w": "Uzaklık, düzlem üzerinde düşük yükseklik ve kısa paralel uzunluk karışmayı azaltır.", // Distance, a low height over the plane and a short parallel run all lower the crosstalk.
+  "1b9sw4l": "Uzun hatları sonlandırın", // Terminate long lines
+  "1t4a3pj": "Kritik uzunluktan uzun bir yol kenarlarını yansıtır. Onu hat empedansına uydurun.", // A track longer than the critical length reflects its edges. Match it to the line impedance
+  "pxxeg2": "Anahtarlama düğümlerini küçük tutun", // Keep switching nodes small
+  "1c8jvny": "Gerilimi hızlı değişen bir düğüm her kaçak kapasitanstan akım sürer. Ona gerekenden fazla bakır vermeyin.", // A node with a fast voltage swing drives current through every stray capacitance. Give it n
+  "1n2ge5n": "Her bakır dolguyu 0 V'a bağlayın", // Connect every copper fill to 0 V
+  "17yur2j": "Boştaki bir bakır alan gürültüyü engellemek yerine aktarır.", // A floating copper area passes noise on instead of blocking it.
+  "1ttutki": "Toprak bacaklarını kart konektörlerine dağıtın", // Spread ground pins along board connectors
+  "s3pdan": "Onları hızlı ve duyarlı sinyallerin yanına koyun ki her birinin yakınında bir dönüş yolu olsun.", // Place them next to the fast and the sensitive signals, so that each has a return path clos
+  "pguymg": "Sinyal ve güç kablolarını ayrı tutun", // Keep signal and power cables apart
+  "19pagjq": "Uzun bir paralel uzunluk gürültüyü birinden diğerine aktarır.", // A long parallel run couples noise from one into the other.
+  "u5bnmk": "Kablo ekranlarını çepeçevre ve iki uçta bağlayın", // Connect cable screens all the way round, at both ends
+  "igp9js": "Örgü kuyruğu endüktans ekler; yalnızca bir uçta bağlı bir ekran ise radyo frekanslarında pek işe yaramaz.", // A pigtail adds inductance, and a screen connected at one end only does little at radio fre
+  "eq8ayj": "Hızlı ya da dengeli sinyal taşıyan çiftleri bükün", // Twist pairs that carry fast or balanced signals
+  "up9gm3": "Komşu bükümler zıt gerilimler toplar ve bunlar birbirini götürür.", // Neighbouring twists pick up opposite voltages, which cancel.
+  "c66nfb": "Ortak mod akımının aktığı yere ferrit takın", // Fit ferrites where common mode current flows
+  "14ftyqq": "Ferritler kablonun rezonansını söndürür ve en çok ışıma yapan akımı azaltır.", // They damp the resonance of the cable and lower the current that radiates most.
+  "a6mboj": "İç kabloları yarıklardan uzak, metale yakın tutun", // Keep internal cables away from slots and close to metal
+  "j4n7ao": "Bir açıklığın yakınındaki kablo alanı içinden taşır.", // A cable near an opening carries the field through it.
+  "kynt7y": "Toprak sistemini dönüş yolları olarak çizin", // Draw the ground system as return paths
+  "70ifq0": "Toprak, akımın geri aktığı yerdir, yalnızca bir 0 V simgesi değil. Hangi akımın hangi yolu izleyeceğine erken karar verin.", // Ground is where the current flows back, not just a 0 V symbol. Decide early which current 
+  "1ol9zyf": "Gürültülü ve duyarlı devreler ortak toprak bağlantısı kullanmasın", // Share no ground connection between noisy and sensitive circuits
+  "a2r1um": "Bir devrenin akımı ortak kısımda bir gerilim oluşturur ve diğer devre bunu sinyal olarak görür.", // The current of one circuit makes a voltage across the shared part, and the other circuit s
+  "1cybi4g": "Arayüzlere kendi temiz toprak alanını verin", // Give the interfaces their own clean ground area
+  "46qm9r": "Filtreler ve kablo ekranları oraya bağlanır ve içinden lojik akımı geçmez.", // Filters and cable screens connect there, and no logic current flows through it.
+  "pgrh4o": "Topraklama şeritlerini kısa ve geniş yapın", // Make earth straps short and wide
+  "1wdgj3i": "Yüksek frekansta dirençleri değil, endüktansları önemlidir.", // At high frequency their inductance counts, not their resistance.
+  "1wnq4nw": "İyi kalan metal temasları yapın", // Make metal contacts that stay good
+  "j273d2": "Temas yüzeylerini boyadan uzak tutun, iletken bir kaplama verin ve birbirini aşındırmayan metalleri eşleştirin.", // Keep paint off the contact surfaces, give them a conductive finish, and pair metals that d
+  "1e14n2b": "Bu ürün için bir şebeke filtresi planlayın", // Plan a mains filter for this product
+  "ha65c": "Gerekeceğini varsayın ve onu 50 Ω için değil, cihazınızın empedansları için tasarlayın.", // Assume that you need one, and design it for the impedances of your equipment, not for 50 Ω
+  "1ijdgq0": "Y kondansatörlerinin toprak kaçağını denetleyin", // Check the earth leakage of the Y capacitors
+  "1r9qca7": "Daha büyük kondansatörler daha iyi süzer, ama güvenlik içlerinden geçen akımı sınırlar.", // Larger capacitors filter better, but safety limits the current through them.
+  "1dz3ytx": "Şebeke girişinin harmonik akımlarını denetleyin", // Check the harmonic currents of the mains input
+  "1uwzz08": "Düzeltmesiz bir doğrultucu EN 61000-3-2 sınırlarını aşabilir.", // A rectifier without correction can exceed the limits of EN 61000-3-2.
+  "1pt21c": "Her giriş ve çıkış hattını filtreleyin", // Filter every input and output line
+  "18xrhhq": "Arayüz toprağına kondansatörler, ortak mod bobinleri ya da ikisini birden kullanın.", // Use capacitors to the interface ground, common mode chokes, or both.
+  "10peja2": "Filtreleri tam konektörün yanına yerleştirin", // Place filters right at the connector
+  "1675gef": "Filtre ile konektör arasındaki bir yol yeniden gürültü toplar. Filtreden önceki ve sonraki telleri ayrı tutun.", // A track between the filter and the connector picks up noise again. Keep the wires before a
+  "1p9wk1p": "Her filtreye toprağa kısa bir yol verin", // Give every filter a short path to ground
+  "175l13o": "Kondansatörler gürültüyü ancak toprak bağlantıları düşük endüktanslıysa saptırabilir.", // The capacitors can only divert noise if their ground connection has a low inductance.
+  "1aiooi7": "Anahtarları, röleleri ve motorları uçlarında bastırın", // Suppress switches, relays and motors at their terminals
+  "ilo4f0": "Gürültüyü teller yaymadan önce kaynağında durdurun.", // Stop the noise at its source, before the wires spread it.
+  "5kf1zr": "Bağlantı noktalarını darbelere ve boşalmalara karşı koruyun", // Protect the ports against surges and discharges
+  "32k2s9": "Devrenizin dayandığı değerin altında kenetleyen bir bastırıcı seçin ve onu kısa uçlarla bağlayın.", // Choose a suppressor that clamps below what your circuit withstands, and connect it with sh
+  "awnv5q": "En büyük yarığı ya da ek yerini bulun", // Find the largest slot or seam
+  "pxs2l3": "Ekranlamayı metal değil, en uzun açıklık belirler. Onu yarım dalga boyunun çok altında tutun.", // The longest opening decides the shielding, not the metal. Keep it far below half a wavelen
+  "1jv0c78": "Çok sayıda küçük havalandırma deliği kullanın", // Use many small ventilation holes
+  "1ywp5pf": "Birkaç büyük delik kadar hava geçirir ve daha çok alanı tutarlar.", // They let the same air through as a few large ones and hold back more field.
+  "1b3y7e9": "Panelleri tüm ek boyunca birleştirin", // Join panels along the whole seam
+  "1yhym44": "İletken contalar ya da sık aralıklı vidalar kullanın. İki temas arasındaki her boşluk bir yarıktır.", // Use conductive gaskets or closely spaced screws. Every gap between two contacts is a slot.
+  "1xff490": "Kasanın rezonanslarını denetleyin", // Check the case for resonances
+  "mwkfjk": "Bir kasa, rezonanslarında içerideki alanı güçlendirebilir. Kart ile kasa arasında birkaç bağlantı yardımcı olur.", // At its resonances a case can strengthen the field inside. Several connections between boar
+  "wpff5l": "0 V'un kasaya nerede bağlanacağına karar verin", // Decide where 0 V connects to the case
+  "19o402q": "Noktaları bilinçli seçin ve doğru akım için mi, yalnızca radyo frekansları için mi bağlayacaklarına karar verin.", // Choose the points on purpose, and decide whether they connect for DC or only for radio fre
+  "1lnxtzk": "Plastik kasayı iletken kaplamaya hazırlayın", // Prepare a plastic case for a conductive coating
+  "199qtpb": "Testler ekran gerektiğini gösterebilir; bu yüzden kararı kalıp yapılmadan önce verin.", // Decide this before the mould is made, in case the tests show that you need a shield.
+  "1pyqhs3": "Erken ve sık test edin", // Test early and often
+  "1i80hys": "Test laboratuvarını beklemek yerine her prototipi yakın alan probu ya da akım pensi gibi basit araçlarla denetleyin.", // Check each prototype with simple means, such as a near-field probe or a current clamp, ins
+  "e50qwp": "Test düzeneğinizin sınırı görebildiğini denetleyin", // Check that your test setup can see the limit
+  "pt03uc": "Alıcının, kablonun ve antenin gürültü tabanı sınırın epey altında olmalıdır.", // The noise floor of receiver, cable and antenna must lie well below it.
+  "14l7oxs": "Bir prototipte boşalma, burst ve darbe deneyin", // Try discharges, bursts and surges on a prototype
+  "wrezmy": "Yalnızca hasara değil, yeniden başlamalara ve yanlış verilere de bakın.", // Look for resets and wrong data, not only for damage.
+  "9lslq": "Seri üretim için pay planlayın", // Plan a margin for series production
+  "1udqmx1": "Birimler birbirinden farklıdır. 80/80 kuralı bu dağılımın ne kadar pay gerektirdiğini söyler.", // Units differ from each other. The 80/80 rule says how much margin that spread needs.
+  "cuwdda": "Her EMC önleminin nedenini kaydedin", // Record why each EMC measure is there
+  "1vn35sq": "Yoksa sonraki bir maliyet düşürme çalışması onu kaldırabilir.", // Otherwise a later cost reduction may remove it.
+  "11eyg47": "Tasarım kontrol listesi", // Design checklist
+  "70sa5h": "Listeyi temizle", // Clear the checklist
+  "zxdw3n": "Listeyi yazdır", // Print the checklist
+  "12eesr8": "Yerleşim kesinleşmeden önce bu maddeleri gözden geçirin. Tamamlananları işaretleyin, nedenini not edin ve hesaplayıcılardaki kendi sonuçlarınızı ilgili maddelerin yanında görün.", // Go through these points before the layout is frozen. Mark what is done, note why, and see 
+  "1f0rhm5": "Ürününüzde olanlar", // Your product has
+  "y8csbi": "Proje", // Project
+  "1qcg6mb": "Yalnızca açık maddeleri göster", // Show open points only
+  "17mub94": "İşaretleriniz ve notlarınız bu tarayıcıda kalır ve tasarım dosyasına kaydedilir. Maddeler <i>EMC for Product Designers</i> kitabının Ek A ve 11.2.4 bölümünden kendi sözcüklerimizle aktarılmış, birkaç iyi uygulama maddesi eklenmiştir. Tamamlanan bir liste uygunluk testinin yerini tutmaz.", // Your marks and notes stay in this browser and are saved in the design file. The points are
+  "1s16lak": "İlk plandan seri üretime: neye karar verilecek, ne denetlenecek ve hangi hesaplayıcı yardımcı olur.", // From the first plan to series production: what to decide, what to check, and which calcula
+  "9js9y2": "Sürüm 1.5 · E. Tozlu", // Version 1.5 · by E. Tozlu
 };

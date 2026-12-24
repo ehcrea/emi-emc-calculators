@@ -558,6 +558,51 @@ test('Wire over a plane: no result when the wire would touch the plane', () => {
   assert.ok(parse(h.run('pcb').ro['Over a ground plane']) > 0);
 });
 
+test('Checklist: items point to real calculators and readouts, and the profile hides what does not apply', () => {
+  const { TK: K } = load(), C = K.check;
+  assert.equal(new Set(C.items.map((x) => x.id)).size, C.items.length, 'ids are unique');
+  const all = C.clean({});
+  for (const x of C.items) {
+    if (x.c) assert.ok(K.byId[x.c], `${x.id}: calculator ${x.c}`);
+    if (!x.ro) continue;
+    assert.equal(C.result(x), null, `${x.id}: no result before the calculator is used`);
+  }
+  for (const x of C.items.filter((i) => i.ro)) K.store.set(x.c, K.moduleDefaults(x.c));
+  for (const x of C.items.filter((i) => i.ro)) assert.ok(/\d/.test(C.result(x).value), `${x.id}: readout "${x.ro}"`);
+  const p2 = C.items.find((x) => x.id === 'p2');
+  assert.equal(C.result(p2).warn, true, 'the default board is over the limit');
+  K.store.set('emission', { ...K.moduleDefaults('emission'), A: 0.5, trk: 0.3, cma: 9.5 });
+  assert.equal(C.result(p2).warn, false, 'a changed input gives a new result');
+  K.store.set('mine:emission', K.moduleDefaults('emission'));
+  assert.equal(C.result(p2).warn, true, 'example values do not replace the own result');
+  const applies = (on) => C.items.filter((x) => C.applies(x, { ...all.on, ...on })).map((x) => x.id);
+  assert.ok(applies({}).includes('s1') && !applies({}).includes('s6'));
+  assert.ok(!applies({ metal: false }).includes('s1') && applies({ metal: false }).includes('s6'));
+  assert.ok(applies({ cable: false }).includes('f8') && !applies({ cable: false, mains: false }).includes('f8'));
+});
+
+test('Checklist: progress, design file, and invalid or foreign data', () => {
+  const plain = (x) => JSON.parse(JSON.stringify(x));
+  const a = load().TK, C = a.check, s = C.clean({ on: { series: false }, name: 'Pump' });
+  const n = C.progress(s).all;
+  s.st.p1 = 'done'; s.st.p3 = 'na'; s.note.p1 = 'EN 55032 <b>Class B</b>';
+  assert.deepEqual(plain(C.progress(s)), { done: 1, all: n - 1 });
+  C.set(s);
+  assert.ok(!C.itemHTML(C.items[0], s).includes('<b>Class B'), 'notes are escaped');
+  const b = load().TK, r = b.designApply(plain(a.designData()));
+  assert.ok(r.applied.includes('checklist'));
+  assert.deepEqual(plain(b.check.get()), plain(s));
+  const bad = b.check.clean({ on: { cable: 'x', evil: true }, st: { p1: 'hacked', p2: 'done', zz: 'done' }, note: { p1: 5, p2: 'y'.repeat(900) }, name: 7 });
+  assert.deepEqual(plain(bad.st), { p2: 'done' });
+  assert.equal(bad.note.p2.length, 500);
+  assert.equal(bad.on.cable, true); assert.equal(bad.on.evil, undefined); assert.equal(bad.name, '');
+  assert.deepEqual(plain(b.designApply({ format: 'emi-emc-calculators', version: 1, data: { checklist: [1] } }).skipped), ['checklist']);
+  // a share link for a calculator must not overwrite the checklist
+  const link = '#filter?s=' + Buffer.from(JSON.stringify({ filter: { A: 30 }, checklist: { st: {} } })).toString('base64url');
+  assert.equal(b.shareApply(link), 'filter');
+  assert.equal(b.check.get().st.p1, 'done');
+});
+
 test('Translations: modules render with translated labels when a language is chosen', () => {
   const de = load({ 'ehcrea.lang': 'de' });
   const { list } = de.run('emission');

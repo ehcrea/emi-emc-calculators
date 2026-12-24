@@ -1719,4 +1719,136 @@ TK_I18N.es = {
   "whttzz": "Una placa de control, desde los flancos de su reloj hasta la producción en serie. Cada paso abre una calculadora con los valores del ejemplo, y sus propias entradas se conservan.", // One controller board, from its clock edges to series production. Each step opens a calcula
   "15cxpvp": "Versión 1.4 · por E. Tozlu", // Version 1.4 · by E. Tozlu
   "1yl7nls": "Este menú muestra todas las calculadoras por tema, y las pestañas de al lado, las del tema actual. La visita continúa en la calculadora de espectro.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
+  // v1.5
+  "5u6df4": "Cables externos", // External cables
+  "3ho55k": "Alimentación de red", // Mains supply
+  "1pzb34n": "Caja metálica o con recubrimiento", // Metal or coated case
+  "9d9ios": "Entradas analógicas", // Analogue inputs
+  "1xmzasb": "Producción en serie", // Series production
+  "nhl5tt": "Planificación y división", // Plan and partition
+  "10hjhng": "Circuitos y componentes", // Circuits and components
+  "jdnk33": "Cables", // Cables
+  "1wsh9u": "Masa y puesta a tierra", // Grounding
+  "w15tyo": "Filtros y protección", // Filters and protection
+  "1qoykkz": "Caja y blindaje", // Case and shielding
+  "njfxf": "Ensayo y producción", // Test and production
+  "rlfw1j": "Su resultado", // Your result
+  "o6bvql": "Calculadora", // Calculator
+  "5mau71": "Nota", // Note
+  "n6hn1l": "Abierto", // Open
+  "3bddjj": "No hace falta", // Not needed
+  "1welm89": "No hay puntos abiertos.", // No open points.
+  "yx8up9": "Todo lo que corresponde está hecho.", // Everything that applies is done.
+  "11tqqpk": "¿Borrar todas las marcas y notas de la lista?", // Clear all marks and notes of the checklist?
+  "1ryh8xf": "En la lista de comprobación:", // On the design checklist:
+  "2ed3hr": "Lista de comprobación", // Checklist
+  "1mb42im": "# de # hechos", // # of # done
+  "15i747n": "Fije el objetivo de CEM antes de empezar el diseño", // Set the EMC target before the design starts
+  "1yuygam": "Anote las normas, la clase y los niveles de inmunidad que debe cumplir el producto. Cada decisión posterior se mide con ellos.", // Write down the standards, the class and the immunity levels the product must meet. Every l
+  "ot24nq": "Estime las emisiones antes del trazado", // Estimate the emissions before the layout
+  "wpuwig": "Una estimación temprana muestra si el problema son los relojes, los bucles o los cables, mientras un cambio todavía es barato.", // An early estimate shows whether clocks, loops or cables are the problem, while a change is
+  "ogulms": "Separe los circuitos ruidosos, los sensibles y los de interfaz", // Separate noisy, sensitive and interface circuits
+  "w39tc9": "Marque qué circuitos conmutan rápido y cuáles se perturban con facilidad, y dé a cada grupo su propia zona en la placa.", // Mark which circuits switch fast and which are easily disturbed, and give each group its ow
+  "xr377z": "Agrupe los conectores en un solo lugar", // Group the connectors in one place
+  "bwoiz8": "Si todos los cables salen por un lado, ninguna corriente de ruido tiene que cruzar la placa de un cable a otro.", // When all cables leave at one side, no noise current has to cross the board from one cable 
+  "h1eyxi": "Use los flancos más lentos que aún funcionen", // Use the slowest edges that still work
+  "1cs3pe6": "Elija familias lógicas lentas y limite la pendiente de las líneas de datos. El flanco decide hasta dónde llegan los armónicos.", // Choose slow logic families and limit the slew rate of data lines. The edge decides how far
+  "1hv3w2q": "Ponga resistencias en serie en las líneas rápidas de reloj y datos", // Put series resistors in fast clock and data lines
+  "xxn5up": "Una pequeña resistencia en el excitador hace más lento el flanco y amortigua la oscilación que devuelve los armónicos.", // A small resistor at the driver slows the edge and damps the ringing that brings the harmon
+  "1klg3kd": "Desacople cada integrado en sus pines de alimentación", // Decouple every IC at its power pins
+  "gh07xh": "Use condensadores pequeños con conexiones cortas, para que la impedancia de alimentación quede por debajo del objetivo.", // Use small capacitors with short connections, so that the supply impedance stays below the 
+  "14p9b5p": "No use más ancho de banda analógico del necesario", // Keep analogue bandwidth no higher than needed
+  "10ml1f8": "Un circuito que no responde a las radiofrecuencias es difícil de perturbar con ellas. Compruebe también la estabilidad de los amplificadores de banda ancha.", // A circuit that does not respond to radio frequencies is hard to upset with them. Check wid
+  "1h5huqs": "Filtre las entradas analógicas sensibles", // Filter sensitive analogue inputs
+  "d3rfan": "Una resistencia, una ferrita o un condensador pequeño aleja las radiofrecuencias del primer semiconductor, que las rectificaría.", // A resistor, a ferrite or a small capacitor keeps radio frequencies away from the first sem
+  "1cabbsu": "No deje ningún pin de entrada al aire", // Leave no input pin floating
+  "10dbzlg": "Conecte las entradas sin usar a 0 V o a la alimentación. Un pin al aire capta campos y puede conmutar solo.", // Tie unused inputs to 0 V or to the supply. A floating pin picks up fields and can switch b
+  "1633akv": "Ponga un watchdog en cada procesador", // Give every processor a watchdog
+  "6hvai9": "Tras una descarga o una ráfaga, el programa puede quedarse bloqueado. Un watchdog reinicia el producto sin ayuda del usuario.", // After a discharge or a burst the program may hang. A watchdog restarts the product without
+  "lg0jro": "Evite las entradas activadas por flanco, o protéjalas", // Avoid edge-triggered inputs, or protect them
+  "1v4nr6n": "Basta un pulso corto para activarlas. Lea el nivel más de una vez o filtre la línea.", // One short pulse is enough to trigger them. Read the level more than once, or filter the li
+  "s7r6d0": "Use un plano de masa sin interrupciones", // Use an unbroken ground plane
+  "pm9zgk": "Así la corriente de retorno circula justo debajo de su pista. Si no se puede evitar un hueco, ninguna pista rápida debe cruzarlo.", // The return current then flows right under its track. If a gap cannot be avoided, no fast t
+  "duj05w": "Mantenga los bucles rápidos dentro del área permitida", // Keep fast loops within the allowed area
+  "fqlrta": "El área del bucle fija el campo en modo diferencial. El presupuesto de trazado dice qué tamaño puede tener con su lógica y su reloj.", // The loop area sets the differential mode field. The layout budget says how large it may be
+  "fyiicc": "Lleve las pistas críticas sobre un solo plano, lejos de su borde", // Keep critical tracks over one plane, away from its edge
+  "10ybw5z": "Una pista que cambia a otro plano pierde su camino de retorno. Manténgase a una distancia del borde del plano de al menos diez veces la altura de la pista.", // A track that changes to another plane loses its return path. Stay at least ten times the t
+  "15iyzy5": "Aleje las pistas sensibles de las rápidas", // Keep sensitive tracks away from fast ones
+  "1tpmu3w": "La distancia, una altura pequeña sobre el plano y un tramo paralelo corto reducen la diafonía.", // Distance, a low height over the plane and a short parallel run all lower the crosstalk.
+  "1b9sw4l": "Termine las líneas largas", // Terminate long lines
+  "1t4a3pj": "Una pista más larga que la longitud crítica refleja sus flancos. Adáptela a la impedancia de la línea.", // A track longer than the critical length reflects its edges. Match it to the line impedance
+  "pxxeg2": "Mantenga pequeños los nodos de conmutación", // Keep switching nodes small
+  "1c8jvny": "Un nodo cuya tensión varía rápido hace pasar corriente por cada capacitancia parásita. No le dé más cobre del que necesita.", // A node with a fast voltage swing drives current through every stray capacitance. Give it n
+  "1n2ge5n": "Conecte cada relleno de cobre a 0 V", // Connect every copper fill to 0 V
+  "17yur2j": "Una zona de cobre sin conectar transmite el ruido en lugar de bloquearlo.", // A floating copper area passes noise on instead of blocking it.
+  "1ttutki": "Reparta pines de masa por los conectores entre placas", // Spread ground pins along board connectors
+  "s3pdan": "Colóquelos junto a las señales rápidas y las sensibles, para que cada una tenga cerca un camino de retorno.", // Place them next to the fast and the sensitive signals, so that each has a return path clos
+  "pguymg": "Separe los cables de señal y los de potencia", // Keep signal and power cables apart
+  "19pagjq": "Un tramo paralelo largo acopla el ruido de uno a otro.", // A long parallel run couples noise from one into the other.
+  "u5bnmk": "Conecte las pantallas de los cables en todo su contorno y en ambos extremos", // Connect cable screens all the way round, at both ends
+  "igp9js": "Una conexión en coleta añade inductancia, y una pantalla conectada en un solo extremo sirve de poco a radiofrecuencia.", // A pigtail adds inductance, and a screen connected at one end only does little at radio fre
+  "eq8ayj": "Trence los pares que llevan señales rápidas o equilibradas", // Twist pairs that carry fast or balanced signals
+  "up9gm3": "Las vueltas vecinas captan tensiones opuestas, que se anulan.", // Neighbouring twists pick up opposite voltages, which cancel.
+  "c66nfb": "Ponga ferritas donde circula corriente de modo común", // Fit ferrites where common mode current flows
+  "14ftyqq": "Amortiguan la resonancia del cable y reducen la corriente que más radia.", // They damp the resonance of the cable and lower the current that radiates most.
+  "a6mboj": "Lleve los cables internos lejos de las ranuras y cerca del metal", // Keep internal cables away from slots and close to metal
+  "j4n7ao": "Un cable próximo a una abertura hace pasar el campo por ella.", // A cable near an opening carries the field through it.
+  "kynt7y": "Dibuje el sistema de masa como caminos de retorno", // Draw the ground system as return paths
+  "70ifq0": "La masa es por donde vuelve la corriente, no solo un símbolo de 0 V. Decida pronto qué corriente sigue qué camino.", // Ground is where the current flows back, not just a 0 V symbol. Decide early which current 
+  "1ol9zyf": "No comparta conexiones de masa entre circuitos ruidosos y sensibles", // Share no ground connection between noisy and sensitive circuits
+  "a2r1um": "La corriente de un circuito crea una tensión en la parte compartida, y el otro la ve como una señal.", // The current of one circuit makes a voltage across the shared part, and the other circuit s
+  "1cybi4g": "Dé a las interfaces su propia zona de masa limpia", // Give the interfaces their own clean ground area
+  "46qm9r": "Los filtros y las pantallas de los cables se conectan ahí, y por ella no circula corriente de la lógica.", // Filters and cable screens connect there, and no logic current flows through it.
+  "pgrh4o": "Haga cortas y anchas las trenzas de tierra", // Make earth straps short and wide
+  "1wdgj3i": "A alta frecuencia cuenta su inductancia, no su resistencia.", // At high frequency their inductance counts, not their resistance.
+  "1wnq4nw": "Haga contactos metálicos que se conserven bien", // Make metal contacts that stay good
+  "j273d2": "Mantenga la pintura fuera de las superficies de contacto, deles un acabado conductor y combine metales que no se corroan entre sí.", // Keep paint off the contact surfaces, give them a conductive finish, and pair metals that d
+  "1e14n2b": "Prevea un filtro de red para este producto", // Plan a mains filter for this product
+  "ha65c": "Suponga que lo necesita y diséñelo para las impedancias de su equipo, no para 50 Ω.", // Assume that you need one, and design it for the impedances of your equipment, not for 50 Ω
+  "1ijdgq0": "Compruebe la corriente de fuga a tierra de los condensadores Y", // Check the earth leakage of the Y capacitors
+  "1r9qca7": "Los condensadores mayores filtran mejor, pero la seguridad limita la corriente que los atraviesa.", // Larger capacitors filter better, but safety limits the current through them.
+  "1dz3ytx": "Compruebe las corrientes armónicas de la entrada de red", // Check the harmonic currents of the mains input
+  "1uwzz08": "Un rectificador sin corrección puede superar los límites de EN 61000-3-2.", // A rectifier without correction can exceed the limits of EN 61000-3-2.
+  "1pt21c": "Filtre todas las líneas de entrada y salida", // Filter every input and output line
+  "18xrhhq": "Use condensadores a la masa de la interfaz, choques de modo común o ambos.", // Use capacitors to the interface ground, common mode chokes, or both.
+  "10peja2": "Coloque los filtros justo en el conector", // Place filters right at the connector
+  "1675gef": "Una pista entre el filtro y el conector vuelve a captar ruido. Mantenga separados los hilos de antes y después del filtro.", // A track between the filter and the connector picks up noise again. Keep the wires before a
+  "1p9wk1p": "Dé a cada filtro un camino corto a masa", // Give every filter a short path to ground
+  "175l13o": "Los condensadores solo pueden desviar el ruido si su conexión a masa tiene poca inductancia.", // The capacitors can only divert noise if their ground connection has a low inductance.
+  "1aiooi7": "Suprima el ruido de interruptores, relés y motores en sus bornes", // Suppress switches, relays and motors at their terminals
+  "ilo4f0": "Detenga el ruido en su origen, antes de que los hilos lo extiendan.", // Stop the noise at its source, before the wires spread it.
+  "5kf1zr": "Proteja los puertos contra sobretensiones y descargas", // Protect the ports against surges and discharges
+  "32k2s9": "Elija un supresor que limite por debajo de lo que soporta su circuito, y conéctelo con terminales cortos.", // Choose a suppressor that clamps below what your circuit withstands, and connect it with sh
+  "awnv5q": "Busque la ranura o junta más grande", // Find the largest slot or seam
+  "pxs2l3": "La abertura más larga decide el blindaje, no el metal. Manténgala muy por debajo de media longitud de onda.", // The longest opening decides the shielding, not the metal. Keep it far below half a wavelen
+  "1jv0c78": "Use muchos agujeros de ventilación pequeños", // Use many small ventilation holes
+  "1ywp5pf": "Dejan pasar el mismo aire que unos pocos grandes y retienen más campo.", // They let the same air through as a few large ones and hold back more field.
+  "1b3y7e9": "Una los paneles a lo largo de toda la junta", // Join panels along the whole seam
+  "1yhym44": "Use juntas conductoras o tornillos poco separados. Cada hueco entre dos contactos es una ranura.", // Use conductive gaskets or closely spaced screws. Every gap between two contacts is a slot.
+  "1xff490": "Compruebe las resonancias de la caja", // Check the case for resonances
+  "mwkfjk": "En sus resonancias, una caja puede reforzar el campo interior. Ayudan varias conexiones entre la placa y la caja.", // At its resonances a case can strengthen the field inside. Several connections between boar
+  "wpff5l": "Decida dónde se conecta 0 V a la caja", // Decide where 0 V connects to the case
+  "19o402q": "Elija los puntos a propósito y decida si conectan para corriente continua o solo para radiofrecuencia.", // Choose the points on purpose, and decide whether they connect for DC or only for radio fre
+  "1lnxtzk": "Prepare una caja de plástico para un recubrimiento conductor", // Prepare a plastic case for a conductive coating
+  "199qtpb": "Decídalo antes de fabricar el molde, por si los ensayos muestran que necesita un blindaje.", // Decide this before the mould is made, in case the tests show that you need a shield.
+  "1pyqhs3": "Ensaye pronto y a menudo", // Test early and often
+  "1i80hys": "Compruebe cada prototipo con medios sencillos, como una sonda de campo cercano o una pinza de corriente, en lugar de esperar al laboratorio.", // Check each prototype with simple means, such as a near-field probe or a current clamp, ins
+  "e50qwp": "Compruebe que su montaje de medida puede ver el límite", // Check that your test setup can see the limit
+  "pt03uc": "El ruido de fondo del receptor, el cable y la antena debe quedar muy por debajo.", // The noise floor of receiver, cable and antenna must lie well below it.
+  "14l7oxs": "Pruebe descargas, ráfagas y sobretensiones en un prototipo", // Try discharges, bursts and surges on a prototype
+  "wrezmy": "Busque reinicios y datos erróneos, no solo daños.", // Look for resets and wrong data, not only for damage.
+  "9lslq": "Prevea un margen para la producción en serie", // Plan a margin for series production
+  "1udqmx1": "Las unidades difieren entre sí. La regla 80/80 dice cuánto margen necesita esa dispersión.", // Units differ from each other. The 80/80 rule says how much margin that spread needs.
+  "cuwdda": "Anote por qué existe cada medida de CEM", // Record why each EMC measure is there
+  "1vn35sq": "Si no, una reducción de costes posterior podría eliminarla.", // Otherwise a later cost reduction may remove it.
+  "11eyg47": "Lista de comprobación del diseño", // Design checklist
+  "70sa5h": "Borrar la lista", // Clear the checklist
+  "zxdw3n": "Imprimir la lista", // Print the checklist
+  "12eesr8": "Repase estos puntos antes de cerrar el trazado. Marque lo que está hecho, anote por qué y vea sus propios resultados de las calculadoras junto a los puntos correspondientes.", // Go through these points before the layout is frozen. Mark what is done, note why, and see 
+  "1f0rhm5": "Su producto tiene", // Your product has
+  "y8csbi": "Proyecto", // Project
+  "1qcg6mb": "Mostrar solo los puntos abiertos", // Show open points only
+  "17mub94": "Sus marcas y notas se quedan en este navegador y se guardan en el archivo de diseño. Los puntos parafrasean el apéndice A y la sección 11.2.4 de <i>EMC for Product Designers</i>, con algunos puntos de buena práctica añadidos. Una lista terminada no sustituye a un ensayo de conformidad.", // Your marks and notes stay in this browser and are saved in the design file. The points are
+  "1s16lak": "Del primer plan a la producción en serie: qué decidir, qué comprobar y qué calculadora ayuda.", // From the first plan to series production: what to decide, what to check, and which calcula
+  "9js9y2": "Versión 1.5 · por E. Tozlu", // Version 1.5 · by E. Tozlu
 };

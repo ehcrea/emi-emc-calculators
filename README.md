@@ -40,6 +40,10 @@ The models follow *EMC for Product Designers*, 4th edition (Tim Williams, Newnes
 - **On each calculator:** the main idea in one sentence, "predict, then check" experiments that load example values and put your own back afterwards, and links to the calculators that come next.
 - **Animations** computed from your inputs: a pulse built from its harmonics, a wave meeting a shield, a cable resonating, crosstalk during an edge, a surge meeting a suppressor, a wave rolling over a line.
 
+## Design checklist
+
+`#checklist` holds 49 points in eight groups, from the first plan to series production, paraphrased from Appendix A and section 11.2.4 of the book with a few points of good practice added. A short product profile hides what does not apply. Each point can be marked open, done or not needed and take a note, and shows the user's own result from the calculator that helps with it. Nothing is ticked automatically. Marks and notes are kept in the browser, saved in the design file, and can be printed.
+
 ## Validation
 
 `tests/calc.test.js` runs the real module code headless in Node (`tests/harness.js` stands in for the browser) and checks it against the book's worked examples and tables, the limits of the standards and closed-form results. It runs on every push (GitHub Actions). Run it locally with:
@@ -61,6 +65,7 @@ Examples of what is checked:
 - Phase 3: the loop and monopole fields of App. D.3.5 and the near-field wave impedances; a half-wave cable gives 60·I/R; Smith's case (c) tends to β·E·s·b at low frequency; a 600 MHz ringing on a clock stands 11 dB above the trapezoid's envelope; a quasi-peak scan of 150 kHz – 30 MHz in 4.5 kHz steps with 3 time constants takes 53 minutes (§6.1.3.4); 10 → 120 kHz raises the noise floor by 10.8 dB (eq. 6.1); k = 2.04 for 3 units and 1.20 for 12 (eq. 2.1); EN 61000-3-2 Class A, C and D limits; varistor energies for the Table 13.3 cases.
 - Limits of CISPR 32 and FCC 15 at 3 and 10 m, the step rule and the conducted slope; LC filter design meets the required attenuation; a filter rated in 50 Ω gives its rating in 50 Ω.
 - Every "predict, then check" experiment and every step of the worked example is run, and the change its answer states is checked.
+- The checklist points to existing calculators and readouts, survives a design file, and rejects invalid data; a share link leaves it alone.
 - Every module runs with its defaults, presets and options without non-finite results; design files and share links round-trip; every interface string is translated in each language with the same HTML tags and placeholders.
 
 ## Files
@@ -72,6 +77,7 @@ js/lib.js             complex maths, SVG plots, input UI, design files, share li
 js/emc.js             EMC models (TK.emc): dB, fields, spectrum, emission, limits, inductance, lines, filters, shielding
 js/learn.js           topics, experiments, worked example, card pictures and the overview's live example
 js/scenes.js          the animated scenes (TK.scene)
+js/checklist.js       the design checklist: points, saved state and page
 js/m-*.js             one file per module (TK.register → inputs, update, explainer)
 js/i18n/*.js          interface strings per language (keys are TK.key(English); list them with node tools/i18n-strings.js de)
 tests/                calculation tests (node tests/calc.test.js) and the headless harness

@@ -51,6 +51,13 @@ function strings() {
   TK.path.forEach((x) => { out.add(x.q); out.add(x.d); });
   { const el = { innerHTML: '', textContent: '', value: '', className: '', addEventListener() {} };
     for (const p of ['0', '40', '80', '100']) TK.hero(el, { querySelector: (q) => (q === 'input' ? { ...el, value: p } : { ...el }) }); }
+  // the design checklist, its results use the readout labels collected above
+  { const C = TK.check;
+    C.profile.forEach((x) => out.add(x[1]));
+    C.sections.forEach((s) => out.add(s.name));
+    ['Your result', 'Calculator', 'Note', 'Open', 'Done', 'Not needed', 'No open points.', 'Everything that applies is done.', 'Clear all marks and notes of the checklist?', 'On the design checklist:', 'Checklist'].forEach((x) => out.add(x));
+    C.count({ done: 1, all: 2 });
+    C.items.forEach((x) => { C.itemHTML(x, C.get()); if (x.ro) C.resHTML(x, { value: '1' }); }); }
   TK._collect = null;
   // page text marked data-i18n (inner HTML, whitespace collapsed, as index.html looks it up)
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');

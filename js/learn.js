@@ -87,18 +87,20 @@
 
   /* readouts of a module for given inputs, worked out on a detached copy of its output */
   const ghosts = {};
-  TK.roOf = (id, vals) => {
+  TK.capOf = (id, vals) => {
     const m = TK.byId[id];
     if (!ghosts[id]) {
       const g = (ghosts[id] = document.createElement('div'));
       g.innerHTML = '<div class="readouts"></div>' + (m.layout || '');
       if (m.init) try { m.init(g); } catch (e) { console.error(e); }
     }
-    const cap = { plots: {}, ro: {} }, was = TK._cap;
+    const cap = { plots: {}, ro: {}, warn: {} }, was = TK._cap;
     TK._cap = cap;
     try { m.update({ ...TK.moduleDefaults(id), ...vals }, ghosts[id]); } catch (e) { console.error(e); } finally { TK._cap = was; }
-    return Object.fromEntries(Object.entries(cap.ro).map(([k, x]) => [k.replace(/\s/g, ' '), x])); // plain spaces in the labels
+    const plain = (o) => Object.fromEntries(Object.entries(o).map(([k, x]) => [k.replace(/\s/g, ' '), x])); // plain spaces in the labels
+    return { ro: plain(cap.ro), warn: plain(cap.warn) };
   };
+  TK.roOf = (id, vals) => TK.capOf(id, vals).ro;
   /* example inputs replace the user's own: keep those until the user takes them back or keeps the example */
   TK.mine = {
     has: (id) => !!TK.store.get('mine:' + id),
@@ -140,6 +142,7 @@
     scan: ln('M12 62H150') + bars([10, 34, 14, 24, 42, 12, 20, 9], 18, 16, 6, 'afa') + `<g class="m-x">${ln('M74 8V62', 'ao')}${box(66, 4, 16, 8, 'ah', 2)}</g>`,
     sampling: ln('M12 60C50 60 52 14 76 14S102 60 140 60', 'aa') + ln('M118 8V62', 'ao') + [58, 70, 78, 88, 98].map((x) => dot(x, 52, 3.4, 'ac m-y')).join('') + ln('M12 62H150', 'ad'),
   };
+  art.checklist = [14, 32, 50].map((y, i) => box(34, y - 6, 12, 12, i < 2 ? 'ab' : 'af') + ln(`M56 ${y}H${[126, 112, 120][i]}`)).join('') + ln('M36 14l3 4l7 -9M36 32l3 4l7 -9', 'ao m-draw');
   TK.art = (id) => `<svg class="art" viewBox="0 0 160 72" aria-hidden="true" focusable="false">${art[id] || ''}</svg>`;
 
   /* ---------- live hero: a receiver sweeps the harmonics of a clock, and the edge time decides which ones pass ---------- */

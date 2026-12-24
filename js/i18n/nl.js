@@ -1719,4 +1719,136 @@ TK_I18N.nl = {
   "whttzz": "Eén besturingsprint, van de klokflanken tot serieproductie. Elke stap opent een rekenmodule met de voorbeeldwaarden, en je eigen invoer blijft bewaard.", // One controller board, from its clock edges to series production. Each step opens a calcula
   "15cxpvp": "Versie 1.4 · door E. Tozlu", // Version 1.4 · by E. Tozlu
   "1yl7nls": "Dit menu toont alle rekenmodules per onderwerp, en de tabbladen ernaast tonen de rekenmodules van het huidige onderwerp. De rondleiding gaat verder bij de rekenmodule voor het spectrum.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
+  // v1.5
+  "5u6df4": "Externe kabels", // External cables
+  "3ho55k": "Netvoeding", // Mains supply
+  "1pzb34n": "Behuizing van metaal of met coating", // Metal or coated case
+  "9d9ios": "Analoge ingangen", // Analogue inputs
+  "1xmzasb": "Serieproductie", // Series production
+  "nhl5tt": "Plannen en indelen", // Plan and partition
+  "10hjhng": "Schakelingen en componenten", // Circuits and components
+  "jdnk33": "Kabels", // Cables
+  "1wsh9u": "Massa en aarding", // Grounding
+  "w15tyo": "Filters en beveiliging", // Filters and protection
+  "1qoykkz": "Behuizing en afscherming", // Case and shielding
+  "njfxf": "Testen en productie", // Test and production
+  "rlfw1j": "Jouw resultaat", // Your result
+  "o6bvql": "Rekenmodule", // Calculator
+  "5mau71": "Notitie", // Note
+  "n6hn1l": "Open", // Open
+  "3bddjj": "Niet nodig", // Not needed
+  "1welm89": "Geen open punten.", // No open points.
+  "yx8up9": "Alles wat van toepassing is, is klaar.", // Everything that applies is done.
+  "11tqqpk": "Alle markeringen en notities van de checklist wissen?", // Clear all marks and notes of the checklist?
+  "1ryh8xf": "Op de ontwerpchecklist:", // On the design checklist:
+  "2ed3hr": "Checklist", // Checklist
+  "1mb42im": "# van # klaar", // # of # done
+  "15i747n": "Leg het EMC-doel vast voordat het ontwerp begint", // Set the EMC target before the design starts
+  "1yuygam": "Schrijf op aan welke normen, welke klasse en welke immuniteitsniveaus het product moet voldoen. Elke latere keuze wordt daaraan gemeten.", // Write down the standards, the class and the immunity levels the product must meet. Every l
+  "ot24nq": "Schat de emissies vóór de lay-out", // Estimate the emissions before the layout
+  "wpuwig": "Een vroege schatting laat zien of klokken, lussen of kabels het probleem zijn, zolang een wijziging nog goedkoop is.", // An early estimate shows whether clocks, loops or cables are the problem, while a change is
+  "ogulms": "Scheid storende, gevoelige en interfaceschakelingen", // Separate noisy, sensitive and interface circuits
+  "w39tc9": "Markeer welke schakelingen snel schakelen en welke makkelijk te storen zijn, en geef elke groep een eigen gebied op de print.", // Mark which circuits switch fast and which are easily disturbed, and give each group its ow
+  "xr377z": "Zet de connectoren bij elkaar", // Group the connectors in one place
+  "bwoiz8": "Als alle kabels aan één kant naar buiten gaan, hoeft geen stoorstroom de print over te steken van de ene kabel naar de andere.", // When all cables leave at one side, no noise current has to cross the board from one cable 
+  "h1eyxi": "Gebruik de traagste flanken die nog werken", // Use the slowest edges that still work
+  "1cs3pe6": "Kies trage logicafamilies en begrens de flanksteilheid van datalijnen. De flank bepaalt tot hoe hoog de harmonischen reiken.", // Choose slow logic families and limit the slew rate of data lines. The edge decides how far
+  "1hv3w2q": "Zet serieweerstanden in snelle klok- en datalijnen", // Put series resistors in fast clock and data lines
+  "xxn5up": "Een kleine weerstand bij de driver maakt de flank trager en dempt de uitslingering die de harmonischen terugbrengt.", // A small resistor at the driver slows the edge and damps the ringing that brings the harmon
+  "1klg3kd": "Ontkoppel elk IC bij zijn voedingspennen", // Decouple every IC at its power pins
+  "gh07xh": "Gebruik kleine condensatoren met korte aansluitingen, zodat de voedingsimpedantie onder het doel blijft.", // Use small capacitors with short connections, so that the supply impedance stays below the 
+  "14p9b5p": "Houd de analoge bandbreedte niet hoger dan nodig", // Keep analogue bandwidth no higher than needed
+  "10ml1f8": "Een schakeling die niet op radiofrequenties reageert, is er moeilijk mee te storen. Controleer breedbandversterkers ook op stabiliteit.", // A circuit that does not respond to radio frequencies is hard to upset with them. Check wid
+  "1h5huqs": "Filter gevoelige analoge ingangen", // Filter sensitive analogue inputs
+  "d3rfan": "Een weerstand, een ferriet of een kleine condensator houdt radiofrequenties weg van de eerste halfgeleider, die ze anders zou gelijkrichten.", // A resistor, a ferrite or a small capacitor keeps radio frequencies away from the first sem
+  "1cabbsu": "Laat geen ingang zweven", // Leave no input pin floating
+  "10dbzlg": "Verbind ongebruikte ingangen met 0 V of met de voeding. Een zwevende pen vangt velden op en kan vanzelf schakelen.", // Tie unused inputs to 0 V or to the supply. A floating pin picks up fields and can switch b
+  "1633akv": "Geef elke processor een watchdog", // Give every processor a watchdog
+  "6hvai9": "Na een ontlading of een burst kan het programma vastlopen. Een watchdog start het product opnieuw zonder hulp van de gebruiker.", // After a discharge or a burst the program may hang. A watchdog restarts the product without
+  "lg0jro": "Vermijd flankgestuurde ingangen, of bescherm ze", // Avoid edge-triggered inputs, or protect them
+  "1v4nr6n": "Eén korte puls is genoeg om ze te activeren. Lees het niveau meer dan eens, of filter de lijn.", // One short pulse is enough to trigger them. Read the level more than once, or filter the li
+  "s7r6d0": "Gebruik een ononderbroken massavlak", // Use an unbroken ground plane
+  "pm9zgk": "De retourstroom loopt dan precies onder zijn spoor. Is een onderbreking niet te vermijden, dan mag geen snel spoor die kruisen.", // The return current then flows right under its track. If a gap cannot be avoided, no fast t
+  "duj05w": "Houd snelle lussen binnen het toegestane oppervlak", // Keep fast loops within the allowed area
+  "fqlrta": "Het lusoppervlak bepaalt het differential-mode-veld. Het lay-outbudget zegt hoe groot het mag zijn voor jouw logica en klok.", // The loop area sets the differential mode field. The layout budget says how large it may be
+  "fyiicc": "Houd kritische sporen boven één vlak, weg van de rand", // Keep critical tracks over one plane, away from its edge
+  "10ybw5z": "Een spoor dat naar een ander vlak wisselt, verliest zijn retourpad. Blijf minstens tien keer de spoorhoogte van de rand van het vlak.", // A track that changes to another plane loses its return path. Stay at least ten times the t
+  "15iyzy5": "Houd gevoelige sporen weg van snelle", // Keep sensitive tracks away from fast ones
+  "1tpmu3w": "Afstand, een lage hoogte boven het vlak en een kort parallel stuk verlagen allemaal de overspraak.", // Distance, a low height over the plane and a short parallel run all lower the crosstalk.
+  "1b9sw4l": "Sluit lange lijnen af", // Terminate long lines
+  "1t4a3pj": "Een spoor dat langer is dan de kritische lengte reflecteert zijn flanken. Pas het aan de lijnimpedantie aan.", // A track longer than the critical length reflects its edges. Match it to the line impedance
+  "pxxeg2": "Houd schakelknooppunten klein", // Keep switching nodes small
+  "1c8jvny": "Een knooppunt met een snelle spanningszwaai drijft stroom door elke strooicapaciteit. Geef het niet meer koper dan nodig.", // A node with a fast voltage swing drives current through every stray capacitance. Give it n
+  "1n2ge5n": "Verbind elk kopervlak met 0 V", // Connect every copper fill to 0 V
+  "17yur2j": "Een zwevend kopervlak geeft storing door in plaats van die tegen te houden.", // A floating copper area passes noise on instead of blocking it.
+  "1ttutki": "Verdeel massapennen over de printconnectoren", // Spread ground pins along board connectors
+  "s3pdan": "Zet ze naast de snelle en de gevoelige signalen, zodat elk een retourpad dichtbij heeft.", // Place them next to the fast and the sensitive signals, so that each has a return path clos
+  "pguymg": "Houd signaal- en voedingskabels uit elkaar", // Keep signal and power cables apart
+  "19pagjq": "Een lang parallel stuk koppelt storing van de ene in de andere.", // A long parallel run couples noise from one into the other.
+  "u5bnmk": "Sluit kabelschermen rondom aan, aan beide uiteinden", // Connect cable screens all the way round, at both ends
+  "igp9js": "Een pigtail voegt inductantie toe, en een scherm dat maar aan één kant is aangesloten doet weinig bij radiofrequenties.", // A pigtail adds inductance, and a screen connected at one end only does little at radio fre
+  "eq8ayj": "Twist paren met snelle of gebalanceerde signalen", // Twist pairs that carry fast or balanced signals
+  "up9gm3": "Naburige slagen vangen tegengestelde spanningen op, die elkaar opheffen.", // Neighbouring twists pick up opposite voltages, which cancel.
+  "c66nfb": "Plaats ferrieten waar common-mode-stroom loopt", // Fit ferrites where common mode current flows
+  "14ftyqq": "Ze dempen de resonantie van de kabel en verlagen de stroom die het meest straalt.", // They damp the resonance of the cable and lower the current that radiates most.
+  "a6mboj": "Houd interne kabels weg van sleuven en dicht bij metaal", // Keep internal cables away from slots and close to metal
+  "j4n7ao": "Een kabel bij een opening draagt het veld erdoorheen.", // A cable near an opening carries the field through it.
+  "kynt7y": "Teken het massasysteem als retourpaden", // Draw the ground system as return paths
+  "70ifq0": "Massa is waar de stroom terugloopt, niet alleen een 0 V-symbool. Bepaal vroeg welke stroom welk pad neemt.", // Ground is where the current flows back, not just a 0 V symbol. Decide early which current 
+  "1ol9zyf": "Deel geen massaverbinding tussen storende en gevoelige schakelingen", // Share no ground connection between noisy and sensitive circuits
+  "a2r1um": "De stroom van de ene schakeling maakt een spanning over het gedeelde stuk, en de andere ziet die als signaal.", // The current of one circuit makes a voltage across the shared part, and the other circuit s
+  "1cybi4g": "Geef de interfaces een eigen schoon massagebied", // Give the interfaces their own clean ground area
+  "46qm9r": "Filters en kabelschermen worden daar aangesloten, en er loopt geen logicastroom doorheen.", // Filters and cable screens connect there, and no logic current flows through it.
+  "pgrh4o": "Maak aardstrips kort en breed", // Make earth straps short and wide
+  "1wdgj3i": "Bij hoge frequentie telt hun inductantie, niet hun weerstand.", // At high frequency their inductance counts, not their resistance.
+  "1wnq4nw": "Maak metaalcontacten die goed blijven", // Make metal contacts that stay good
+  "j273d2": "Houd verf van de contactvlakken, geef ze een geleidende afwerking en combineer metalen die elkaar niet aantasten.", // Keep paint off the contact surfaces, give them a conductive finish, and pair metals that d
+  "1e14n2b": "Reken op een netfilter voor dit product", // Plan a mains filter for this product
+  "ha65c": "Ga ervan uit dat je er een nodig hebt, en ontwerp het voor de impedanties van je apparaat, niet voor 50 Ω.", // Assume that you need one, and design it for the impedances of your equipment, not for 50 Ω
+  "1ijdgq0": "Controleer de aardlekstroom van de Y-condensatoren", // Check the earth leakage of the Y capacitors
+  "1r9qca7": "Grotere condensatoren filteren beter, maar de veiligheid begrenst de stroom erdoor.", // Larger capacitors filter better, but safety limits the current through them.
+  "1dz3ytx": "Controleer de harmonische stromen van de netingang", // Check the harmonic currents of the mains input
+  "1uwzz08": "Een gelijkrichter zonder correctie kan de limieten van EN 61000-3-2 overschrijden.", // A rectifier without correction can exceed the limits of EN 61000-3-2.
+  "1pt21c": "Filter elke in- en uitgangslijn", // Filter every input and output line
+  "18xrhhq": "Gebruik condensatoren naar de interfacemassa, common-mode-smoorspoelen, of beide.", // Use capacitors to the interface ground, common mode chokes, or both.
+  "10peja2": "Plaats filters direct bij de connector", // Place filters right at the connector
+  "1675gef": "Een spoor tussen het filter en de connector vangt opnieuw storing op. Houd de draden vóór en na het filter uit elkaar.", // A track between the filter and the connector picks up noise again. Keep the wires before a
+  "1p9wk1p": "Geef elk filter een kort pad naar massa", // Give every filter a short path to ground
+  "175l13o": "De condensatoren kunnen storing alleen afleiden als hun massaverbinding weinig inductantie heeft.", // The capacitors can only divert noise if their ground connection has a low inductance.
+  "1aiooi7": "Ontstoor schakelaars, relais en motoren bij hun aansluitingen", // Suppress switches, relays and motors at their terminals
+  "ilo4f0": "Stop de storing bij de bron, voordat de draden haar verspreiden.", // Stop the noise at its source, before the wires spread it.
+  "5kf1zr": "Bescherm de poorten tegen stootspanningen en ontladingen", // Protect the ports against surges and discharges
+  "32k2s9": "Kies een onderdrukker die klemt onder wat je schakeling verdraagt, en sluit hem met korte draden aan.", // Choose a suppressor that clamps below what your circuit withstands, and connect it with sh
+  "awnv5q": "Zoek de grootste sleuf of naad", // Find the largest slot or seam
+  "pxs2l3": "De langste opening bepaalt de afscherming, niet het metaal. Houd haar ver onder een halve golflengte.", // The longest opening decides the shielding, not the metal. Keep it far below half a wavelen
+  "1jv0c78": "Gebruik veel kleine ventilatiegaten", // Use many small ventilation holes
+  "1ywp5pf": "Ze laten evenveel lucht door als een paar grote en houden meer veld tegen.", // They let the same air through as a few large ones and hold back more field.
+  "1b3y7e9": "Verbind panelen langs de hele naad", // Join panels along the whole seam
+  "1yhym44": "Gebruik geleidende pakkingen of schroeven dicht bij elkaar. Elke opening tussen twee contacten is een sleuf.", // Use conductive gaskets or closely spaced screws. Every gap between two contacts is a slot.
+  "1xff490": "Controleer de behuizing op resonanties", // Check the case for resonances
+  "mwkfjk": "Bij zijn resonanties kan een behuizing het veld binnenin versterken. Meerdere verbindingen tussen print en behuizing helpen.", // At its resonances a case can strengthen the field inside. Several connections between boar
+  "wpff5l": "Bepaal waar 0 V met de behuizing wordt verbonden", // Decide where 0 V connects to the case
+  "19o402q": "Kies de punten bewust, en bepaal of ze voor gelijkstroom verbinden of alleen voor radiofrequenties.", // Choose the points on purpose, and decide whether they connect for DC or only for radio fre
+  "1lnxtzk": "Bereid een kunststof behuizing voor op een geleidende coating", // Prepare a plastic case for a conductive coating
+  "199qtpb": "Beslis dit voordat de matrijs wordt gemaakt, voor het geval de tests laten zien dat je een afscherming nodig hebt.", // Decide this before the mould is made, in case the tests show that you need a shield.
+  "1pyqhs3": "Test vroeg en vaak", // Test early and often
+  "1i80hys": "Controleer elk prototype met eenvoudige middelen, zoals een nabijveldsonde of een stroomtang, in plaats van op het testlab te wachten.", // Check each prototype with simple means, such as a near-field probe or a current clamp, ins
+  "e50qwp": "Controleer of je meetopstelling de limiet kan zien", // Check that your test setup can see the limit
+  "pt03uc": "De ruisvloer van ontvanger, kabel en antenne moet er ruim onder liggen.", // The noise floor of receiver, cable and antenna must lie well below it.
+  "14l7oxs": "Probeer ontladingen, bursts en stootspanningen op een prototype", // Try discharges, bursts and surges on a prototype
+  "wrezmy": "Let op herstarts en foute gegevens, niet alleen op schade.", // Look for resets and wrong data, not only for damage.
+  "9lslq": "Reken op marge voor serieproductie", // Plan a margin for series production
+  "1udqmx1": "Exemplaren verschillen van elkaar. De 80/80-regel zegt hoeveel marge die spreiding vraagt.", // Units differ from each other. The 80/80 rule says how much margin that spread needs.
+  "cuwdda": "Leg vast waarom elke EMC-maatregel er is", // Record why each EMC measure is there
+  "1vn35sq": "Anders verdwijnt die misschien bij een latere kostenbesparing.", // Otherwise a later cost reduction may remove it.
+  "11eyg47": "Ontwerpchecklist", // Design checklist
+  "70sa5h": "Checklist wissen", // Clear the checklist
+  "zxdw3n": "Checklist afdrukken", // Print the checklist
+  "12eesr8": "Loop deze punten na voordat de lay-out vastligt. Markeer wat klaar is, noteer waarom, en zie je eigen resultaten uit de rekenmodules naast de punten waar ze bij horen.", // Go through these points before the layout is frozen. Mark what is done, note why, and see 
+  "1f0rhm5": "Je product heeft", // Your product has
+  "y8csbi": "Project", // Project
+  "1qcg6mb": "Alleen open punten tonen", // Show open points only
+  "17mub94": "Je markeringen en notities blijven in deze browser en worden in het ontwerpbestand opgeslagen. De punten zijn geparafraseerd uit bijlage A en paragraaf 11.2.4 van <i>EMC for Product Designers</i>, aangevuld met enkele punten van goede praktijk. Een voltooide lijst vervangt geen conformiteitstest.", // Your marks and notes stay in this browser and are saved in the design file. The points are
+  "1s16lak": "Van het eerste plan tot serieproductie: wat je moet beslissen, wat je moet controleren en welke rekenmodule helpt.", // From the first plan to series production: what to decide, what to check, and which calcula
+  "9js9y2": "Versie 1.5 · door E. Tozlu", // Version 1.5 · by E. Tozlu
 };

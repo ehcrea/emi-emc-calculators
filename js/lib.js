@@ -389,7 +389,7 @@
 
   /* ---------- whole design as a JSON file ---------- */
   const DESIGN = 'emi-emc-calculators';
-  const EXTRA = {}; // non-input state (none yet)
+  const EXTRA = (TK.extra = {}); // state that is not a module's input: key → function that returns the valid part, or null
   TK.designData = () => {
     const data = {};
     for (const m of TK.modules) { const v = store.get(m.id); if (v && typeof v === 'object') data[m.id] = v; }
@@ -408,8 +408,8 @@
         if (!r.clean) continue;
         store.set(k, { ...(store.get(k) || {}), ...r.clean }); applied.push(k);
       } else if (EXTRA[k]) {
-        const ok = EXTRA[k] === 'array' ? Array.isArray(val) : val && typeof val === 'object' && !Array.isArray(val);
-        if (ok) { store.set(k, val); applied.push(k); } else skipped.push(k);
+        const ok = EXTRA[k](val);
+        if (ok) { store.set(k, ok); applied.push(k); } else skipped.push(k);
       } else skipped.push(k);
     }
     return { applied, skipped };
@@ -439,6 +439,7 @@
     const data = JSON.parse(b64d(m[2]));
     const own = data[m[1]];
     if (own && typeof own === 'object') store.set(m[1], {}); // a share link sets every input, not a mix with yours
+    for (const k of Object.keys(EXTRA)) if (!(SHARE_EXTRA[m[1]] || (() => []))(own || {}).includes(k)) delete data[k]; // a link to a calculator leaves the checklist alone
     TK.designApply({ format: DESIGN, version: 1, data });
     return m[1];
   };
@@ -526,7 +527,7 @@
   /* readouts: [{label, value(string), sub, big, warn}] */
   TK.tRO = (r) => ({ ...r, label: r.noT ? r.label : TK.td(r.label), sub: r.sub && (r.rawSub ? r.sub : TK.td(r.sub)), value: typeof r.value === 'string' && /[A-Za-z]{2}/.test(r.value.replace(/<[^>]*>/g, '')) ? TK.td(r.value) : r.value });
   TK.readouts = (host, list) => {
-    if (TK._cap) { list.forEach((r) => (TK._cap.ro[r.label] = TK.tRO(r).value)); return; }
+    if (TK._cap) { const w = (TK._cap.warn = TK._cap.warn || {}); list.forEach((r) => { TK._cap.ro[r.label] = TK.tRO(r).value; w[r.label] = !!r.warn; }); return; }
     const R = TK._ref || [];
     host.innerHTML = list.map((r0) => { const r = TK.tRO(r0);
       const refs = R.map((cap, k) => { const rv = cap.ro[r0.label]; return rv != null ? `<small class="refv r${k}">${TK.refName(k, R.length)}: ${rv}</small>` : ''; }).join('');

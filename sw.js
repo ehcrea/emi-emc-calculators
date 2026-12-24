@@ -10,7 +10,7 @@
  *   the cache.
  */
 'use strict';
-const CACHE = "emi-emc-calculators-da02ce71e5ae";
+const CACHE = "emi-emc-calculators-9186250b06b7";
 const PREFIX = "emi-emc-calculators-";
 const FILES = [
   "css/style.css",
@@ -22,6 +22,7 @@ const FILES = [
   "icons/favicon.svg",
   "./",
   "js/analytics.js",
+  "js/checklist.js",
   "js/emc.js",
   "js/i18n/de.js",
   "js/i18n/es.js",
