@@ -1,6 +1,6 @@
 # EMI/EMC Design Calculators
 
-**Live page:** https://ehcrea.github.io/emi-emc-calculators/
+**Live page:** https://tools.ehcrea.com/emi-emc-calculators/
 
 Free, browser-based design calculators for **electromagnetic compatibility**. Each module pairs a live calculator (inputs, readouts, spectrum and impedance plots) with the model behind it: the key equations, the design rules and the book section. The aim is to estimate emissions before the first test, from the clock edge to the field at 10 m and the margin to the limit, and to compare fixes. Everything runs in the browser, with no server and no build step. Inputs and results stay on your device; **Save design / Open design** store the inputs of all modules in one JSON file. **Share link** copies a link that opens a module with your inputs, **Print report** gives a one-module report (or PDF), **Compare** keeps up to three reference designs, every plot has a **CSV** button, and the **combined report** prints any set of modules in one document. The interface and the explanations are available in English, German, Dutch, Turkish and Spanish. It also works **offline** and can be installed as an app.
 
