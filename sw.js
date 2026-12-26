@@ -10,10 +10,11 @@
  *   the cache.
  */
 'use strict';
-const CACHE = "emi-emc-calculators-1618c5fdd45c";
+const CACHE = "emi-emc-calculators-fab208c9fee6";
 const PREFIX = "emi-emc-calculators-";
 const FILES = [
   "css/style.css",
+  "css/suite.css",
   "icons/app-icon-180.png",
   "icons/app-icon-192.png",
   "icons/app-icon-512.png",
@@ -24,6 +25,7 @@ const FILES = [
   "js/analytics.js",
   "js/checklist.js",
   "js/emc.js",
+  "js/help.js",
   "js/i18n/de.js",
   "js/i18n/es.js",
   "js/i18n/nl.js",
@@ -56,6 +58,7 @@ const FILES = [
   "js/m-waveform.js",
   "js/pwa.js",
   "js/scenes.js",
+  "js/suite.js",
   "manifest.webmanifest"
 ];
 const EXTERNAL = ["https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"];
