@@ -1714,7 +1714,7 @@ TK_I18N.tr = {
   "5cymcc": "Örnek: 7 adımda saatten uygunluğa", // Worked example: from clock to compliance in 7 steps
   "whttzz": "Saat kenarlarından seri üretime bir kontrol kartı. Her adım bir hesaplayıcıyı örnek değerlerle açar, kendi girdileriniz de saklanır.", // One controller board, from its clock edges to series production. Each step opens a calcula
   "15cxpvp": "Sürüm 1.4 · E. Tozlu", // Version 1.4 · by E. Tozlu
-  "1yl7nls": "Bu menü tüm hesaplayıcıları konuya göre listeler, yanındaki sekmeler ise geçerli konunun hesaplayıcılarını gösterir. Tur, spektrum hesaplayıcısında devam eder.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
+  "mqwbb6": "Bu menü tüm hesaplayıcıları konuya göre listeler, üst çubuğun altındaki satır ise geçerli konunun hesaplayıcılarını gösterir. Tur, spektrum hesaplayıcısında devam eder.", // This menu lists every calculator by topic, and the row below the top bar shows the calculators of the current topic. The
   // v1.5
   "5u6df4": "Harici kablolar", // External cables
   "3ho55k": "Şebeke beslemesi", // Mains supply
@@ -1951,10 +1951,18 @@ TK_I18N.tr = {
   "1tz8unq": "20 dB yükselir. Kara Kuvvetleri donanımı kendi radyo antenlerinin yanında çalışır, bu yüzden sınırı çok daha düşüktür.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Bunun yerine bir helikopterin dışına, 200 V/m alana takın. Devre ne kadar daha fazla ekranlama ister?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB daha fazla: alan, kara donanımı için geçerli 50 V/m'nin dört katıdır.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1biwv5c": "Sürüm 1.7 · E. Tozlu", // Version 1.7 · by E. Tozlu
+  "1a0ejl": "Sürüm 1.8 · E. Tozlu", // Version 1.8 · by E. Tozlu
   "an6urq": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, sivil ve askeri emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, karışma, LC filtreler, ferritler, ekranlama, kasa rezonanslarıyla havalandırma ızgaraları, yakın ve uzak alanlar, alandan kabloya kuplaj, ölçülen bir dalga biçiminin spektrumu, şebeke filtreleri, geçici olay bastırıcıları, şebeke harmonikleri, şebeke kaçak akımı ve kırpışma, ESD, burst ve surge darbeleri, ölçüm zinciri, alıcı tarama süresi ve üretim için 80/80 kuralı. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
   "8cu8ky": "Modeller EMC tasarımı üzerine açık literatürü, esas olarak Tim Williams'ın <i>EMC for Product Designers</i> kitabının 4. baskısını (Newnes/Elsevier, 2007) izler. Bölüm numaraları bu kitaba atıfta bulunur. Sınır çizgileri CISPR 32 / EN 55032, FCC Part 15 ve MIL-STD-461H'nin güncel baskılarından alınmıştır. Şekiller yeniden çizilmiş ve metin yeniden ifade edilmiştir. Yazar, yayıncı veya standart kuruluşlarıyla bağlantılı değildir ve onlar tarafından onaylanmamıştır.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
   "yr0bru": "Büyük olasılıkla sınırın üstünde: aşım, ±# dB belirsizlikten büyük.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
   "lxynct": "Büyük olasılıkla sınırın altında: pay, ±# dB belirsizlikten büyük.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
   "weei2r": "Karar vermek için çok yakın: tahminin belirsizliği ±# dB veya daha fazla.", // Too close to call: the estimate is uncertain by ±# dB or more.
+  "nr3cmq": "Daha az girdi göster", // Show fewer inputs
+  "adlsh1": "Tüm girdileri göster (+#)", // Show all inputs (+#)
+  "8pjvv": "Grafik", // Chart
+  "yq877z": "en yüksek", // highest
+  "1ska4zf": "en düşük", // lowest
+  "1dr8mv5": "İşaretli", // Marked
+  "il8y6e": "Bu konunun hesaplayıcıları", // Calculators of this topic
+  "u9hmxx": "İçeriğe geç", // Skip to the content
 };

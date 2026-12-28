@@ -148,4 +148,13 @@ An honest review of content and usability gave a ranked list; its first five poi
 4. CISPR 32 at 3 m: the tabulated 40/47 and 50/57 dBµV/m (`E.limitShift`), not 1/d from 10 m. Confirmed by several public sources that quote Table A.4; the standard itself was not at hand.
 5. Tour prompt: a line above the calculator in the page flow, not on the overview, instead of a box over the page.
 
-Still open from the review: DC-DC converters, ceramic capacitors under DC voltage, IEC 61000-4-3 and 4-6, CISPR 25 limits, a comparison with real measurements, a simple mode for calculators with many inputs, tabs that do not fit, MHz on the axes, text descriptions of charts and announcing results to screen readers.
+Still open from the review: DC-DC converters, ceramic capacitors under DC voltage, IEC 61000-4-3 and 4-6, CISPR 25 limits, and a comparison with real measurements.
+
+## Interface fixes (v1.8, built 2026-12-28)
+- Tabs: overview, checklist and report in the top bar; the calculators of the current topic in a row below it that scrolls away with the page. Up to 900 px the three top links are in the "All calculators" menu.
+- Axes (`TK.axis`): kHz, MHz, ns, mΩ instead of powers of ten, with steps at 3 or 2, 3 and 5 where the range is short and all labels fit. CSV files keep base units.
+- Short form (`TK.more` in js/learn.js): inputs with a sensible default are hidden until asked for, changed or needed by a choice. The choice "Show all inputs" applies to every calculator (`emc:allInputs`).
+- Screen readers and keyboard: every chart describes its axes, curves and marks (`TK.plotAlt`); the main result is announced 0.9 s after a change (`#live`); sliders say value and unit; a "Skip to the content" button.
+- Correction to the review: the cards on the overview do fit; the cut-off cards came from a cropped screenshot.
+
+Small points still open: "I_n" as plain text in tables, and a decimal comma in the input fields (set by the browser) next to a point in the results.

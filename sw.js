@@ -10,7 +10,7 @@
  *   the cache.
  */
 'use strict';
-const CACHE = "emi-emc-calculators-28082453cba2";
+const CACHE = "emi-emc-calculators-7e88e6f7d2e2";
 const PREFIX = "emi-emc-calculators-";
 const FILES = [
   "css/style.css",

@@ -1714,7 +1714,7 @@ TK_I18N.nl = {
   "5cymcc": "Voorbeeld: van klok tot conformiteit in 7 stappen", // Worked example: from clock to compliance in 7 steps
   "whttzz": "Eén besturingsprint, van de klokflanken tot serieproductie. Elke stap opent een rekenmodule met de voorbeeldwaarden, en je eigen invoer blijft bewaard.", // One controller board, from its clock edges to series production. Each step opens a calcula
   "15cxpvp": "Versie 1.4 · door E. Tozlu", // Version 1.4 · by E. Tozlu
-  "1yl7nls": "Dit menu toont alle rekenmodules per onderwerp, en de tabbladen ernaast tonen de rekenmodules van het huidige onderwerp. De rondleiding gaat verder bij de rekenmodule voor het spectrum.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
+  "mqwbb6": "Dit menu toont alle rekenmodules per onderwerp, en de rij onder de bovenste balk toont de rekenmodules van het huidige onderwerp. De rondleiding gaat verder bij de rekenmodule voor het spectrum.", // This menu lists every calculator by topic, and the row below the top bar shows the calculators of the current topic. The
   // v1.5
   "5u6df4": "Externe kabels", // External cables
   "3ho55k": "Netvoeding", // Mains supply
@@ -1951,10 +1951,18 @@ TK_I18N.nl = {
   "1tz8unq": "Hij stijgt met 20 dB. Landmachtapparatuur werkt naast de eigen radioantennes, dus is de limiet daar veel lager.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Monteer het in plaats daarvan buiten op een helikopter, in 200 V/m. Hoeveel meer afscherming heeft de schakeling nodig?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB meer: het veld is vier keer zo hoog als de 50 V/m voor grondapparatuur.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1biwv5c": "Versie 1.7 · door E. Tozlu", // Version 1.7 · by E. Tozlu
+  "1a0ejl": "Versie 1.8 · door E. Tozlu", // Version 1.8 · by E. Tozlu
   "an6urq": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, civiele en militaire emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, overspraak, LC-filters, ferrieten, afscherming, ventilatieroosters met de resonanties van de behuizing, nabije en verre velden, koppeling van velden naar kabels, het spectrum van een gemeten golfvorm, netfilters, transiëntonderdrukkers, netharmonischen, lekstroom en flikker op het net, ESD-, burst- en surgepulsen, de meetketen, de scantijd van de ontvanger en de 80/80-regel voor productie. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
   "8cu8ky": "De modellen volgen de openbare literatuur over EMC-ontwerp, vooral <i>EMC for Product Designers</i>, 4e druk, door Tim Williams (Newnes/Elsevier, 2007). Paragraafnummers verwijzen naar dat boek. De limietlijnen komen uit de huidige edities van CISPR 32 / EN 55032, FCC Part 15 en MIL-STD-461H. Figuren zijn opnieuw getekend en de tekst is in eigen woorden weergegeven. Niet verbonden aan of goedgekeurd door de auteur, de uitgever of de normalisatie-instellingen.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
   "yr0bru": "Waarschijnlijk over de limiet: de overschrijding is groter dan de onzekerheid van ±# dB.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
   "lxynct": "Waarschijnlijk onder de limiet: de marge is groter dan de onzekerheid van ±# dB.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
   "weei2r": "Te dichtbij voor een uitspraak: de schatting is ±# dB of meer onzeker.", // Too close to call: the estimate is uncertain by ±# dB or more.
+  "nr3cmq": "Minder invoer tonen", // Show fewer inputs
+  "adlsh1": "Alle invoer tonen (+#)", // Show all inputs (+#)
+  "8pjvv": "Grafiek", // Chart
+  "yq877z": "hoogste", // highest
+  "1ska4zf": "laagste", // lowest
+  "1dr8mv5": "Gemarkeerd", // Marked
+  "il8y6e": "Rekenmodules van dit onderwerp", // Calculators of this topic
+  "u9hmxx": "Naar de inhoud", // Skip to the content
 };

@@ -181,6 +181,50 @@
     if (a !== 0 && (a >= 1e5 || a < 1e-3)) return v.toExponential(d);
     return String(+v.toPrecision(4));
   };
+  /* axes in base units: ticks and titles with kHz, MHz, ns, … instead of powers of ten */
+  const AXU = / ?\[(Hz|s|Ω|F|H|V|A|m|W)\](?=$| \()/;
+  TK.axisUnit = (label) => (AXU.exec(label || '') || [])[1] || null;
+  const axPfx = (a, unit) => PFX.find(([k]) => a >= k * 0.9995 && !(unit === 's' && k > 1)) || PFX[PFX.length - 1];
+  const siTick = (v, unit) => { if (!v) return '0'; const [k, p] = axPfx(Math.abs(v), unit); return `${String(+(v / k).toPrecision(4)).replace('-', '−')} ${p}${unit}`; };
+  /* ticks of an axis over r = [from, to], len pixels long; size(label) is the room a label needs along it.
+     Returns { t: values, l: labels, title: the axis title to show } */
+  TK.axis = (r, log, title, len, size) => {
+    const unit = TK.axisUnit(title);
+    if (!unit) return null;
+    if (!log) {
+      const t = niceTicksLin(r[0], r[1], Math.max(3, Math.min(8, Math.floor(len / size('−0.25'))))), [k, p] = axPfx(Math.max(...t.map(Math.abs), 0) || 1, unit);
+      return k === 1 ? null : { t, l: t.map((v) => String(+(v / k).toPrecision(4)).replace('-', '−')), title: title.replace(AXU, ` [${p}${unit}]`) };
+    }
+    const L0 = Math.log10(r[0]), D = Math.log10(r[1]) - L0, got = [];
+    // decades first (left out where they would touch); then 3, then 5 and 2, each only if all of its labels fit, so that the steps stay even
+    for (const q of D > 3.5 ? [1] : D > 2 ? [1, 3] : [1, 3, 5, 2]) {
+      const add = [], free = (x) => [...got, ...add].every((g) => Math.abs(g.at - x.at) >= g.w + x.w);
+      let all = true;
+      for (let e = Math.floor(L0); e <= Math.ceil(L0 + D); e++) {
+        const v = +(q * Math.pow(10, e)).toPrecision(3);
+        if (v < r[0] * 0.999 || v > r[1] * 1.001) continue;
+        const l = siTick(v, unit), x = { v, l, at: ((Math.log10(v) - L0) / D) * len, w: size(l) / 2 };
+        if (free(x)) add.push(x); else all = false;
+      }
+      if (q === 1 || all) got.push(...add);
+    }
+    got.sort((a, b) => a.v - b.v);
+    return got.length > 1 ? { t: got.map((g) => g.v), l: got.map((g) => g.l), title: title.replace(AXU, '') } : null;
+  };
+  /* a chart in words, for screen readers: axes, range, the highest and lowest point of each curve and the marked values */
+  TK.plotAlt = (cfg, xr, yr) => {
+    const t = TK.t, ux = TK.axisUnit(cfg.xlabel), fx = cfg.xfmt || ((v) => (ux ? siTick(v, ux) : TK.num(v, 3))), fy = cfg.yfmt || ((v) => TK.num(v, 3));
+    const plain = (s) => String(s).replace(/<[^>]*>/g, ''), out = [`${t('Chart')}: ${[cfg.title, cfg.ylabel, `${cfg.xlabel || cfg.xname || 'x'} (${fx(xr[0])} – ${fx(xr[1])})`].filter(Boolean).join('; ')}`];
+    cfg.series.filter((s) => !s.noTip).forEach((s) => {
+      let hi = -1, lo = -1;
+      for (let k = 0; k < s.x.length; k++) { if (!(s.x[k] >= xr[0] && s.x[k] <= xr[1] && s.y[k] >= yr[0] && s.y[k] <= yr[1])) continue; if (hi < 0 || s.y[k] > s.y[hi]) hi = k; if (lo < 0 || s.y[k] < s.y[lo]) lo = k; }
+      if (hi < 0) return;
+      out.push(`${s.name ? s.name + ': ' : ''}${s.y[hi] === s.y[lo] ? fy(s.y[hi]) : `${t('highest')} ${fy(s.y[hi])} (${fx(s.x[hi])}), ${t('lowest')} ${fy(s.y[lo])} (${fx(s.x[lo])})`}`);
+    });
+    const marks = [...(cfg.vlines || []), ...(cfg.hlines || []), ...(cfg.points || [])].map((o) => o.label).filter(Boolean);
+    if (marks.length) out.push(`${t('Marked')}: ${marks.join(', ')}`);
+    return plain(out.join('. ')) + '.';
+  };
   TK.palette = ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)', 'var(--s5)', 'var(--s6)'];
 
   /* cfg: {xlog, ylog, xlabel, ylabel, series:[{x,y,name,color,dash,width}], xr:[a,b], yr:[a,b], vlines:[{x,label}], hlines:[{y,label}], points:[{x,y,label}], height} */
@@ -285,7 +329,8 @@
       for (let e = e0; e <= e1; e += stepE) { const v = Math.pow(10, e); if (v >= r[0] * 0.999 && v <= r[1] * 1.001) t.push(v); }
       return t;
     };
-    const yt = ticks(yr, cfg.ylog, Math.max(3, Math.floor(ih / 42))), yl = TK.tickLabels(yt, cfg.ylog);
+    const ay = TK.axis(yr, cfg.ylog, cfg.ylabel, ih, () => (cfg.ylog ? 22 : 42));
+    const yt = ay ? ay.t : ticks(yr, cfg.ylog, Math.max(3, Math.floor(ih / 42))), yl = ay ? ay.l : TK.tickLabels(yt, cfg.ylog);
     // wide tick labels push the plot to the right, clear of the axis title
     const need = (cfg.ylabel ? 26 : 10) + 7 * Math.max(0, ...yl.map((x) => x.length));
     if (need > m.l) { m.l = need; iw = W - m.l - m.r; if (lg && lg.isConnected) lg.style.left = m.l + (lg.classList.contains('above') ? -8 : 8) + 'px'; }
@@ -293,13 +338,14 @@
     const ty = (v) => m.t + ih - (cfg.ylog ? (Math.log10(v) - Math.log10(yr[0])) / (Math.log10(yr[1]) - Math.log10(yr[0])) : (v - yr[0]) / (yr[1] - yr[0])) * ih;
     host._map = { tx, ty, xr, yr, m, iw, ih, cfg };
     let o = '';
-    const xt = ticks(xr, cfg.xlog, narrow ? 4 : 8), xl = TK.tickLabels(xt, cfg.xlog);
+    const ax = TK.axis(xr, cfg.xlog, cfg.xlabel || (cfg.xlog && cfg.xname === 'f' ? '[Hz]' : ''), iw, (l) => 7.4 * l.length + 12);
+    const xt = ax ? ax.t : ticks(xr, cfg.xlog, narrow ? 4 : 8), xl = ax ? ax.l : TK.tickLabels(xt, cfg.xlog);
     // minor log grid
     if (cfg.xlog) {
       const e0 = Math.floor(Math.log10(xr[0])), e1 = Math.ceil(Math.log10(xr[1]));
       if (e1 - e0 <= 8) for (let e = e0; e <= e1; e++) for (let k = 2; k < 10; k++) { const v = k * Math.pow(10, e); if (v > xr[0] && v < xr[1]) o += `<line class="gm" x1="${tx(v)}" x2="${tx(v)}" y1="${m.t}" y2="${m.t + ih}"/>`; }
     }
-    xt.forEach((v, i) => { const x = tx(v); o += `<line class="g" x1="${x}" x2="${x}" y1="${m.t}" y2="${m.t + ih}"/><text class="tk" x="${x}" y="${m.t + ih + 15}" text-anchor="middle">${xl[i]}</text>`; });
+    xt.forEach((v, i) => { const x = tx(v); o += `<line class="g" x1="${x}" x2="${x}" y1="${m.t}" y2="${m.t + ih}"/><text class="tk" x="${Math.max(ax ? m.l - 14 + 3.6 * xl[i].length : 0, Math.min(x, W - 2 - 3.7 * xl[i].length))}" y="${m.t + ih + 15}" text-anchor="middle">${xl[i]}</text>`; });
     yt.forEach((v, i) => { const y = ty(v); o += `<line class="g" x1="${m.l}" x2="${m.l + iw}" y1="${y}" y2="${y}"/><text class="tk" x="${m.l - 6}" y="${y + 4}" text-anchor="end">${yl[i]}</text>`; });
     o += `<rect class="frame" x="${m.l}" y="${m.t}" width="${iw}" height="${ih}"/>`;
     const cp = host._cp || (host._cp = TK.uid('cp')); // unique: the same module can be on the page twice (combined report)
@@ -330,10 +376,11 @@
     (cfg.hlines || []).forEach((h) => { if (h.label) { const y = ty(h.y); if (y > m.t && y < m.t + ih) o += `<text class="rl" x="${m.l + iw - 4}" y="${y - 4}" text-anchor="end">${TK.esc(h.label)}</text>`; } });
     (cfg.points || []).forEach((p) => { if (p.label) { const x = tx(p.x), y = ty(p.y); if (x > m.l && x < m.l + iw && y > m.t && y < m.t + ih) o += `<text class="rl" x="${x + 7}" y="${y - 7}">${TK.esc(p.label)}</text>`; } });
     if (cfg.title) o += `<text class="pt-title" x="${m.l}" y="15">${TK.esc(cfg.title)}</text>`;
-    if (cfg.xlabel) o += `<text class="al" x="${m.l + iw / 2}" y="${H - 6}" text-anchor="middle">${TK.esc(cfg.xlabel)}</text>`;
-    if (cfg.ylabel) o += `<text class="al" transform="translate(12 ${m.t + ih / 2}) rotate(-90)" text-anchor="middle">${TK.esc(cfg.ylabel)}</text>`;
+    if (cfg.xlabel) o += `<text class="al" x="${m.l + iw / 2}" y="${H - 6}" text-anchor="middle">${TK.esc(ax ? ax.title : cfg.xlabel)}</text>`;
+    if (cfg.ylabel) o += `<text class="al" transform="translate(12 ${m.t + ih / 2}) rotate(-90)" text-anchor="middle">${TK.esc(ay ? ay.title : cfg.ylabel)}</text>`;
     o += `<line class="cross" x1="0" x2="0" y1="${m.t}" y2="${m.t + ih}" style="display:none"/>`;
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', TK.plotAlt(cfg, xr, yr));
     svg.innerHTML = o;
     // a long title shrinks to stay clear of the CSV button
     const ti = svg.querySelector('.pt-title'), room = W - m.l - 48, len = ti && ti.getComputedTextLength ? ti.getComputedTextLength() : 0;
@@ -476,14 +523,16 @@
     let html = '';
     const t = TK.t;
     if (mod.presets) html += `<label class="fld preset"><span>${t('Preset')}</span><select data-preset>${[`<option value="">${t('Choose a preset…')}</option>`].concat(mod.presets.map((p, i) => `<option value="${i}">${TK.esc(t(p.name))}</option>`)).join('')}</select></label>`;
+    const more = (TK.more && TK.more[mod.id]) || null;
+    if (more) html += '<button type="button" class="btn ghost more" data-more></button>';
     let grp = null;
     mod.inputs.forEach((d) => {
       if (d.group && d.group !== grp) { grp = d.group; html += `<h4>${TK.esc(t(grp))}</h4>`; }
       const id = `in-${mod.id}-${d.id}`;
       if (d.type === 'select') {
-        html += `<label class="fld" for="${id}"><span>${t(d.label)}</span><select id="${id}" data-k="${d.id}">${d.options.map((o) => `<option value="${o[0]}">${TK.esc(t(o[1]))}</option>`).join('')}</select></label>`;
+        html += `<label class="fld" data-f="${d.id}" for="${id}"><span>${t(d.label)}</span><select id="${id}" data-k="${d.id}">${d.options.map((o) => `<option value="${o[0]}">${TK.esc(t(o[1]))}</option>`).join('')}</select></label>`;
       } else {
-        html += `<div class="fld num"><label for="${id}">${t(d.label)}${d.help ? ` <small>${t(d.help)}</small>` : ''}</label><div class="nr"><input id="${id}" data-k="${d.id}" type="number" inputmode="decimal" step="any"><em>${d.unit || ''}</em></div>${d.min !== undefined ? `<input type="range" data-r="${d.id}" min="0" max="1000" aria-label="${TK.esc(t(d.label).replace(/<[^>]+>/g, ''))}">` : ''}</div>`;
+        html += `<div class="fld num" data-f="${d.id}"><label for="${id}">${t(d.label)}${d.help ? ` <small>${t(d.help)}</small>` : ''}</label><div class="nr"><input id="${id}" data-k="${d.id}" type="number" inputmode="decimal" step="any"><em>${d.unit || ''}</em></div>${d.min !== undefined ? `<input type="range" data-r="${d.id}" min="0" max="1000" aria-label="${TK.esc(t(d.label).replace(/<[^>]+>/g, ''))}">` : ''}</div>`;
       }
     });
     html += `<button class="btn ghost" data-reset>${t('Reset to defaults')}</button>
@@ -497,9 +546,27 @@
         const el = host.querySelector(`[data-k="${d.id}"]`);
         if (document.activeElement !== el) el.value = vals[d.id];
         const r = host.querySelector(`[data-r="${d.id}"]`);
-        if (r) r.value = Math.max(0, Math.min(1000, toR(d, +vals[d.id])));
+        if (r) { r.value = Math.max(0, Math.min(1000, toR(d, +vals[d.id]))); said(d); }
       });
+      fold();
     };
+    // the slider runs from 0 to 1000 inside: say the value and unit instead
+    const said = (d) => { const r = host.querySelector(`[data-r="${d.id}"]`); if (r) r.setAttribute('aria-valuetext', `${vals[d.id]} ${d.unit || ''}`.trim()); };
+    /* short form (TK.more): inputs that keep a sensible default stay out of the way until they are asked for, changed or needed */
+    const fold = () => {
+      if (!more) return;
+      const all = !!store.get('allInputs'), was = document.activeElement;
+      let n = 0;
+      const shut = (d) => { const q = more[d.id]; return q === undefined ? false : typeof q === 'function' ? !q(vals) : String(vals[d.id]) === String(d.value); };
+      mod.inputs.forEach((d) => { const f = host.querySelector(`[data-f="${d.id}"]`), s = shut(d) && !f.contains(was); if (s) n++; f.hidden = s && !all; });
+      host.querySelectorAll('h4').forEach((h) => { let e = h.nextElementSibling, on = false; while (e && e.dataset.f) { if (!e.hidden) on = true; e = e.nextElementSibling; } h.hidden = !on; });
+      const b = host.querySelector('[data-more]');
+      b.hidden = !all && !n; b.setAttribute('aria-expanded', all); b.textContent = all ? t('Show fewer inputs') : TK.td(`Show all inputs (+${n})`);
+    };
+    if (more) {
+      host.querySelector('[data-more]').addEventListener('click', () => { store.set('allInputs', !store.get('allInputs')); document.dispatchEvent(new CustomEvent('emc-inputs')); });
+      document.addEventListener('emc-inputs', fold);
+    }
     let raf = 0;
     const fire = () => { clearTimeout(raf); raf = setTimeout(() => { store.set(mod.id, vals); onChange({ ...vals }); }, 16); };
     host.addEventListener('input', (e) => {
@@ -507,9 +574,9 @@
       if (k) {
         const d = def[k];
         if (d.type === 'select') vals[k] = e.target.value;
-        else { const v = parseFloat(e.target.value); if (!isFinite(v)) return; vals[k] = v; const rr = host.querySelector(`[data-r="${k}"]`); if (rr) rr.value = toR(d, v); }
-        fire();
-      } else if (r) { vals[r] = fromR(def[r], +e.target.value); host.querySelector(`[data-k="${r}"]`).value = vals[r]; fire(); }
+        else { const v = parseFloat(e.target.value); if (!isFinite(v)) return; vals[k] = v; const rr = host.querySelector(`[data-r="${k}"]`); if (rr) rr.value = toR(d, v); said(d); }
+        fold(); fire();
+      } else if (r) { vals[r] = fromR(def[r], +e.target.value); host.querySelector(`[data-k="${r}"]`).value = vals[r]; said(def[r]); fold(); fire(); }
     });
     host.addEventListener('change', (e) => {
       if (e.target.dataset.preset !== undefined && e.target.value !== '') {

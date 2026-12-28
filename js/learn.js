@@ -88,6 +88,26 @@
     { id: 'sampling', q: 'Will the series pass too?', d: 'Five units from production spread by 2 dB. The 80/80 rule adds a margin for that spread, and there is still room.', set: { n: 5, X: 20.5, S: 2, L: 30 }, ro: ['X + k·S', 'Highest mean that passes'] },
   ];
 
+  /* inputs left out of the short form: true = shown once it differs from its default, a function = shown when it applies */
+  TK.more = {
+    emission: { duty: true, nl: true, nHcm: true, loss: true, Zc: true, cap: true },
+    budget: { tr: (v) => v.fam === 'custom', dI: (v) => v.fam === 'custom', nHcm: true, loss: true, Zc: true, cap: true },
+    spectrum: { unit: true, fmax: true, tr2: (v) => v.cmp === 'on', er: true, layer: true },
+    pcb: { dc: true, rs: true, cd: true, ll: true },
+    coupling: { er: true, wg: true },
+    decouple: { esr1: true, esl1: true, esr2: true, esl2: true },
+    filter: { zeta: true, ser: true },
+    ferrite: { Z: (v) => v.kind === 'sleeve', N: (v) => v.kind === 'sleeve', L: (v) => v.kind === 'choke', Q: (v) => v.kind === 'choke' },
+    mainsfilter: { Cw: true, esl: true, Rdm: true, Ccm: true, dmS: true, cmS: true },
+    mains: { io: true, tau: true, pf: true },
+    shield: { sr: (v) => v.mat === 'custom', mr: (v) => v.mat === 'custom', roll: true, fmin: true, n: true },
+    vent: { sl: (v) => v.shape === 's', pf: true, web: true, dmin: true, ws: true, pp: true },
+    suppressor: { Vn: (v) => v.dev !== 'gdt', Vc: (v) => v.dev !== 'gdt', Ic: (v) => v.dev !== 'gdt', Vs: (v) => v.dev === 'gdt', Varc: (v) => v.dev === 'gdt' },
+    chain: { NFp: (v) => +v.G > 0 },
+    scan: { step: true, nf: true },
+    units: { er: true, D: true },
+  };
+
   /* readouts of a module for given inputs, worked out on a detached copy of its output */
   const ghosts = {};
   TK.capOf = (id, vals) => {

@@ -590,6 +590,30 @@ test('Worked example: the seven steps fit together', () => {
   assert.ok(parse(r[6]['X + k·S']) < P[6].set.L);
 });
 
+test('Axes: ticks in kHz, MHz and ns, without labels that touch', () => {
+  const T = load().TK, size = (l) => 7 * l.length + 10;
+  const a = T.axis([30e6, 1e9], true, 'Frequency [Hz]', 600, size);
+  assert.deepEqual([...a.l], ['30 MHz', '50 MHz', '100 MHz', '200 MHz', '300 MHz', '500 MHz', '1 GHz']); assert.equal(a.title, 'Frequency');
+  for (const [r, len] of [[[30e6, 1e9], 230], [[1e3, 1e10], 260], [[10e3, 30e6], 400]]) {
+    const x = T.axis(r, true, 'f [Hz]', len, size), at = x.t.map((v) => (Math.log10(v / r[0]) / Math.log10(r[1] / r[0])) * len);
+    assert.ok(x.t.length >= 3); for (let i = 1; i < at.length; i++) assert.ok(at[i] - at[i - 1] >= (size(x.l[i]) + size(x.l[i - 1])) / 2 - 1e-6, x.l.join());
+  }
+  const n = T.axis([0, 8e-8], false, 'Time [s]', 500, size); assert.equal(n.title, 'Time [ns]'); near(n.t[1] * 1e9, +n.l[1], 1e-9);
+  assert.equal(T.axis([0, 40], false, 'Level [dB]', 500, size), null, 'other units keep their numbers');
+  const alt = T.plotAlt({ xlabel: 'Frequency [Hz]', ylabel: 'Level [dB]', series: [{ name: 'A', x: [1e6, 1e7, 1e8], y: [1, 5, 2] }], vlines: [{ x: 1e7, label: 'peak' }] }, [1e6, 1e8], [0, 10]);
+  assert.match(alt, /1 MHz – 100 MHz.*A: highest 5\.00 \(10 MHz\), lowest 1\.00 \(1 MHz\).*Marked: peak/);
+});
+
+test('Short form: only known inputs are left out, and none that a choice needs', () => {
+  const T = load().TK;
+  for (const [id, q] of Object.entries(T.more)) {
+    const ids = T.byId[id].inputs.map((d) => d.id); assert.ok(Object.keys(q).every((k) => ids.includes(k)), id);
+    assert.ok(ids.length - Object.keys(q).length >= 5, id);
+  }
+  const M = T.more;
+  assert.ok(M.shield.sr({ mat: 'custom' }) && !M.shield.sr({ mat: 'cu' }) && M.vent.sl({ shape: 's' }) && M.suppressor.Vs({ dev: 'gdt' }) && !M.suppressor.Vs({ dev: 'mov' }));
+});
+
 test('Hero: margin against edge time', () => {
   const T = load().TK, m = [0.5, 1, 2, 4, 8, 12].map((x) => T.heroSim(x).m);
   assert.ok(m[0] < 0 && m[5] > 6, `${m}`); for (let i = 1; i < m.length; i++) assert.ok(m[i] > m[i - 1], 'slower edges are quieter');

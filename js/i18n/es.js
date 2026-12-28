@@ -1714,7 +1714,7 @@ TK_I18N.es = {
   "5cymcc": "Ejemplo: del reloj a la conformidad en 7 pasos", // Worked example: from clock to compliance in 7 steps
   "whttzz": "Una placa de control, desde los flancos de su reloj hasta la producción en serie. Cada paso abre una calculadora con los valores del ejemplo, y sus propias entradas se conservan.", // One controller board, from its clock edges to series production. Each step opens a calcula
   "15cxpvp": "Versión 1.4 · por E. Tozlu", // Version 1.4 · by E. Tozlu
-  "1yl7nls": "Este menú muestra todas las calculadoras por tema, y las pestañas de al lado, las del tema actual. La visita continúa en la calculadora de espectro.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
+  "mqwbb6": "Este menú muestra todas las calculadoras por tema, y la fila bajo la barra superior, las del tema actual. La visita continúa en la calculadora de espectro.", // This menu lists every calculator by topic, and the row below the top bar shows the calculators of the current topic. The
   // v1.5
   "5u6df4": "Cables externos", // External cables
   "3ho55k": "Alimentación de red", // Mains supply
@@ -1951,10 +1951,18 @@ TK_I18N.es = {
   "1tz8unq": "Sube 20 dB. Los equipos del Ejército de Tierra trabajan junto a sus propias antenas de radio, así que su límite es mucho más bajo.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Móntelo en el exterior de un helicóptero, en 200 V/m. ¿Cuánto blindaje más necesita el circuito?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB más: el campo es cuatro veces mayor que los 50 V/m para equipos de tierra.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1biwv5c": "Versión 1.7 · por E. Tozlu", // Version 1.7 · by E. Tozlu
+  "1a0ejl": "Versión 1.8 · por E. Tozlu", // Version 1.8 · by E. Tozlu
   "an6urq": "Un conjunto gratuito de calculadoras de diseño para compatibilidad electromagnética en el navegador, para ingenieros, diseñadores y estudiantes: conversiones de dB y de campo, límites de emisión civiles y militares, el espectro de flancos de reloj y conmutación, estimaciones de emisión radiada de bucles de PCB y cables, área de bucle y longitud de pista permitidas, inductancia de PCB e impedancia de línea, desacoplo, diafonía, filtros LC, ferritas, blindaje, rejillas de ventilación con las resonancias de la caja, campos cercano y lejano, acoplamiento de campo a cable, el espectro de una forma de onda medida, filtros de red, supresores de transitorios, armónicos de red, fuga y flicker en la red, pulsos de ESD, ráfagas y onda de choque, la cadena de medida, el tiempo de barrido del receptor y la regla 80/80 de producción. Todos los cálculos se ejecutan en su navegador y cada calculadora muestra sus ecuaciones. Los diseños pueden guardarse en un archivo y abrirse desde él. Cada calculadora tiene un enlace para compartir y un informe imprimible, y la interfaz está disponible en inglés, alemán, neerlandés, turco y español.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
   "8cu8ky": "Los modelos siguen la literatura pública sobre diseño CEM, principalmente <i>EMC for Product Designers</i>, 4.ª edición, de Tim Williams (Newnes/Elsevier, 2007). Los números de sección remiten a ese libro. Las líneas de límite proceden de las ediciones actuales de CISPR 32 / EN 55032, FCC Part 15 y MIL-STD-461H. Las figuras están redibujadas y el texto parafraseado. Sin afiliación ni respaldo del autor, la editorial ni los organismos de normalización.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
   "yr0bru": "Probablemente por encima del límite: el exceso es mayor que la incertidumbre de ±# dB.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
   "lxynct": "Probablemente por debajo del límite: el margen es mayor que la incertidumbre de ±# dB.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
   "weei2r": "Demasiado justo para decidir: la estimación tiene una incertidumbre de ±# dB o más.", // Too close to call: the estimate is uncertain by ±# dB or more.
+  "nr3cmq": "Mostrar menos entradas", // Show fewer inputs
+  "adlsh1": "Mostrar todas las entradas (+#)", // Show all inputs (+#)
+  "8pjvv": "Gráfico", // Chart
+  "yq877z": "máximo", // highest
+  "1ska4zf": "mínimo", // lowest
+  "1dr8mv5": "Marcado", // Marked
+  "il8y6e": "Calculadoras de este tema", // Calculators of this topic
+  "u9hmxx": "Saltar al contenido", // Skip to the content
 };

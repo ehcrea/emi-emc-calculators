@@ -41,6 +41,8 @@ The models follow *EMC for Product Designers*, 4th edition (Tim Williams, Newnes
 - **On each calculator:** the main idea in one sentence, "predict, then check" experiments that load example values and put your own back afterwards, and links to the calculators that come next.
 - **Animations** computed from your inputs: a pulse built from its harmonics, a wave meeting a shield, a cable resonating, crosstalk during an edge, a surge meeting a suppressor, a wave rolling over a line.
 
+Calculators with many inputs start in a short form. "Show all inputs" brings back the rest; an input that differs from its default always stays visible.
+
 ## Design checklist
 
 `#checklist` holds 49 points in eight groups, from the first plan to series production, paraphrased from Appendix A and section 11.2.4 of the book with a few points of good practice added. A short product profile hides what does not apply. Each point can be marked open, done or not needed and take a note, and shows the user's own result from the calculator that helps with it. Nothing is ticked automatically. Marks and notes are kept in the browser, saved in the design file, and can be printed.

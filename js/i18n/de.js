@@ -1714,7 +1714,7 @@ TK_I18N.de = {
   "5cymcc": "Beispiel: in 7 Schritten vom Takt zur Konformität", // Worked example: from clock to compliance in 7 steps
   "whttzz": "Eine Steuerplatine, von den Taktflanken bis zur Serie. Jeder Schritt öffnet einen Rechner mit den Beispielwerten, und Ihre eigenen Eingaben bleiben erhalten.", // One controller board, from its clock edges to series production. Each step opens a calcula
   "15cxpvp": "Version 1.4 · von E. Tozlu", // Version 1.4 · by E. Tozlu
-  "1yl7nls": "Dieses Menü listet alle Rechner nach Thema auf, und die Reiter daneben zeigen die Rechner des aktuellen Themas. Die Tour geht beim Spektrum-Rechner weiter.", // This menu lists every calculator by topic, and the tabs next to it show the calculators of
+  "mqwbb6": "Dieses Menü listet alle Rechner nach Thema auf, und die Zeile unter der Kopfleiste zeigt die Rechner des aktuellen Themas. Die Tour geht beim Spektrum-Rechner weiter.", // This menu lists every calculator by topic, and the row below the top bar shows the calculators of the current topic. The
   // v1.5
   "5u6df4": "Externe Kabel", // External cables
   "3ho55k": "Netzversorgung", // Mains supply
@@ -1951,10 +1951,18 @@ TK_I18N.de = {
   "1tz8unq": "Er steigt um 20 dB. Heeresgeräte arbeiten neben den eigenen Funkantennen, deshalb ist ihr Grenzwert viel niedriger.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Montieren Sie es stattdessen außen an einem Hubschrauber, in 200 V/m. Wie viel mehr Schirmung braucht die Schaltung?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB mehr: Das Feld ist viermal so hoch wie die 50 V/m für Bodengeräte.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1biwv5c": "Version 1.7 · von E. Tozlu", // Version 1.7 · by E. Tozlu
+  "1a0ejl": "Version 1.8 · von E. Tozlu", // Version 1.8 · by E. Tozlu
   "an6urq": "Ein kostenloser, browserbasierter Satz von Designrechnern für elektromagnetische Verträglichkeit, für Ingenieure, Konstrukteure und Studierende: dB- und Feldumrechnungen, zivile und militärische Emissionsgrenzwerte, das Spektrum von Takt- und Schaltflanken, Abschätzungen der Abstrahlung von Leiterplattenschleifen und Kabeln, zulässige Schleifenfläche und Leiterbahnlänge, Leiterplatten-Induktivität und Leitungsimpedanz, Abblockung, Übersprechen, LC-Filter, Ferrite, Schirmung, Lüftungsgitter mit den Resonanzen des Gehäuses, Nah- und Fernfelder, Feldeinkopplung in Kabel, das Spektrum einer gemessenen Wellenform, Netzfilter, Überspannungsschutz, Netzoberschwingungen, Ableitstrom und Flicker am Netz, ESD-, Burst- und Surge-Impulse, die Messkette, die Messzeit des Empfängers und die 80/80-Regel für die Serie. Alle Berechnungen laufen in Ihrem Browser, und jeder Rechner zeigt seine Gleichungen. Entwürfe lassen sich in einer Datei speichern und daraus öffnen. Jeder Rechner hat einen Teilen-Link und einen druckbaren Bericht, und die Oberfläche gibt es auf Englisch, Deutsch, Niederländisch, Türkisch und Spanisch.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
   "8cu8ky": "Die Modelle folgen der öffentlichen Literatur zum EMV-Entwurf, hauptsächlich <i>EMC for Product Designers</i>, 4. Auflage, von Tim Williams (Newnes/Elsevier, 2007). Abschnittsnummern beziehen sich auf dieses Buch. Die Grenzwertlinien stammen aus den aktuellen Ausgaben von CISPR 32 / EN 55032, FCC Part 15 und MIL-STD-461H. Abbildungen sind neu gezeichnet und der Text ist sinngemäß wiedergegeben. Nicht mit dem Autor, dem Verlag oder den Normungsgremien verbunden oder von ihnen unterstützt.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
   "yr0bru": "Wahrscheinlich über dem Grenzwert: Die Überschreitung ist größer als die Unsicherheit von ±# dB.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
   "lxynct": "Wahrscheinlich unter dem Grenzwert: Der Abstand ist größer als die Unsicherheit von ±# dB.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
   "weei2r": "Zu knapp für eine Aussage: Die Schätzung ist um ±# dB oder mehr unsicher.", // Too close to call: the estimate is uncertain by ±# dB or more.
+  "nr3cmq": "Weniger Eingaben anzeigen", // Show fewer inputs
+  "adlsh1": "Alle Eingaben anzeigen (+#)", // Show all inputs (+#)
+  "8pjvv": "Diagramm", // Chart
+  "yq877z": "Höchstwert", // highest
+  "1ska4zf": "Tiefstwert", // lowest
+  "1dr8mv5": "Markiert", // Marked
+  "il8y6e": "Rechner dieses Themas", // Calculators of this topic
+  "u9hmxx": "Zum Inhalt springen", // Skip to the content
 };

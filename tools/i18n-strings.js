@@ -21,7 +21,8 @@ const UI = ['Preset', 'Choose a preset…', 'Reset to defaults', 'Download the i
   'Dotted curves and the “Reference” lines show the reference design.', 'Download the plotted data as CSV',
   'Play', 'Pause', 'Animation time', 'Animation speed', 'What the animation shows',
   'All calculators', 'In one sentence', 'Continue with', 'Predict, then check', 'Try it', 'Again', 'Example values are loaded.', 'Put my inputs back', 'Keep these',
-  'Worked example, step # of #', 'Back', 'Next step', 'Leave the example', 'Finish'];
+  'Worked example, step # of #', 'Back', 'Next step', 'Leave the example', 'Finish',
+  'Show fewer inputs', 'Show all inputs (+#)', 'Chart', 'highest', 'lowest', 'Marked', 'Calculators of this topic'];
 
 /* Runs every module (defaults, every preset, every option of every select) in collection mode: each string the
    page would look up is recorded, values in dynamic texts replaced by # (TK.tpl). */
