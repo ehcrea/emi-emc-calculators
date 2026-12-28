@@ -3,12 +3,16 @@
  * Builds sw.js, the service worker that makes this calculator work offline and lets it be
  * installed as an app (Chrome/Edge "Install", Safari "Add to Dock").
  *
- *   node tools/build-sw.js          write sw.js
- *   node tools/build-sw.js --check  exit 1 if sw.js is out of date (used by the tests)
+ *   node tools/build-sw.js          write sw.js and the version tags in index.html
+ *   node tools/build-sw.js --check  exit 1 if either is out of date (used by the tests)
  *
  * Run it after changing, adding or removing any file of the site. The cache version in sw.js is
  * a hash of every cached file, so any change gives a new version: browsers then download the
  * new files in the background and drop the old cache.
+ *
+ * The stylesheets and scripts in index.html are loaded as "js/lib.js?v=<tag>", where the tag is a
+ * hash of all of them. Browsers keep files for 10 minutes; with a new tag, a new page never runs
+ * with the older files a visitor still has.
  */
 'use strict';
 const fs = require('fs');
@@ -47,14 +51,28 @@ function walk(dir, out) {
   return out;
 }
 
-function build() {
-  const files = walk(ROOT, []);
+const files = walk(ROOT, []);
+const TAGGED = /^(css|js)\/.*\.(css|js)$/;
+const PAGE = path.join(ROOT, 'index.html');
+
+// index.html with the current tag on every stylesheet and script of the site
+function stampPage() {
+  const h = crypto.createHash('sha256');
+  for (const f of files.filter((f) => TAGGED.test(f))) { h.update(f + '\0'); h.update(fs.readFileSync(path.join(ROOT, f))); }
+  const tag = h.digest('hex').slice(0, 8);
+  const page = fs.readFileSync(PAGE, 'utf8')
+    .replace(/((?:src|href)="(?:css|js)\/[\w./-]+\.(?:css|js))(?:\?v=\w*)?"/g, `$1?v=${tag}"`)
+    .replace(/(\+ '\.js)(?:\?v=\w*)?"/g, `$1?v=${tag}"`); // the language file, whose name is put together in the page
+  return { tag, page };
+}
+
+function build({ tag, page }) {
   const hash = crypto.createHash('sha256');
   hash.update(JSON.stringify(CONFIG));
-  for (const f of files) { hash.update(f + '\0'); hash.update(fs.readFileSync(path.join(ROOT, f))); }
+  for (const f of files) { hash.update(f + '\0'); hash.update(f === 'index.html' ? page : fs.readFileSync(path.join(ROOT, f))); }
   const version = hash.digest('hex').slice(0, 12);
   // Pages are cached under their folder URL ("de/" rather than "de/index.html").
-  const urls = files.map((f) => (f === 'index.html' ? './' : f.replace(/(^|\/)index\.html$/, '$1')));
+  const urls = files.map((f) => (f === 'index.html' ? './' : f.replace(/(^|\/)index\.html$/, '$1') + (TAGGED.test(f) ? '?v=' + tag : '')));
   const template = fs.readFileSync(path.join(__dirname, 'sw.template.js'), 'utf8');
   return template
     .replace('__VERSION__', JSON.stringify(CONFIG.name + '-' + version))
@@ -64,16 +82,18 @@ function build() {
     .replace('__FONT_CSS__', JSON.stringify(CONFIG.fontCss || []));
 }
 
-const out = build();
+const stamped = stampPage();
+const out = build(stamped);
 const target = path.join(ROOT, 'sw.js');
 if (process.argv.includes('--check')) {
   const current = fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : '';
-  if (current !== out) {
-    console.error('sw.js is out of date: run `node tools/build-sw.js` and commit the result.');
+  if (current !== out || fs.readFileSync(PAGE, 'utf8') !== stamped.page) {
+    console.error('sw.js or the version tags in index.html are out of date: run `node tools/build-sw.js` and commit the result.');
     process.exit(1);
   }
   console.log('sw.js is up to date.');
 } else {
+  fs.writeFileSync(PAGE, stamped.page);
   fs.writeFileSync(target, out);
   console.log('Wrote sw.js (' + (out.match(/^ {2}"/gm) || []).length + ' files).');
 }

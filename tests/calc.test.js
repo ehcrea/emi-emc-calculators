@@ -590,6 +590,55 @@ test('Worked example: the seven steps fit together', () => {
   assert.ok(parse(r[6]['X + k·S']) < P[6].set.L);
 });
 
+const DC = (T, o) => T.dcdcIn({ ...Object.fromEntries(T.byId.dcdc.inputs.map((d) => [d.id, d.value])), ...o });
+
+test('DC-DC: the hot-loop model matches a simulation in time', () => {
+  const T = load().TK, E = T.emc, TAU = 2 * Math.PI, fs = 2e6, P = 1 / fs, te = 5e-9, D = 0.3;
+  const w = E.trapezoid(fs, D, te, te, 1), s = (t) => { t = ((t % P) + P) % P; return t < te ? t / te : t < te + w.th ? 1 : t < 2 * te + w.th ? 1 - (t - te - w.th) / te : 0; };
+  for (const [V, I, snub] of [[12, 0, 'off'], [12, 0, 'on'], [0, 3, 'off'], [0, 3, 'on']]) {
+    const o = DC(T, { snub }), N = 12500, dt = P / N, out = [];
+    const g = (t, [i, v, q]) => { const is = o.snub ? (v - q) / o.Rsn : 0; return [(V * s(t) - v - o.R * i) / o.L, (i - I * s(t) - is) / o.C, o.snub ? is / o.Csn : 0]; };
+    const to = (a, b, h) => a.map((x, j) => x + h * b[j]);
+    let x = [0, 0, 0];
+    for (let k = 0; k < 4 * N; k++) {
+      const t = k * dt, a = g(t, x), b = g(t + dt / 2, to(x, a, dt / 2)), c = g(t + dt / 2, to(x, b, dt / 2)), d = g(t + dt, to(x, c, dt));
+      x = x.map((y, j) => y + (dt / 6) * (a[j] + 2 * b[j] + 2 * c[j] + d[j]));
+      if (k >= 3 * N) out.push(x[0]);
+    }
+    for (const n of [1, 7, 47, 77, 83]) { // up to the ringing at 168 MHz
+      let re = 0, im = 0;
+      out.forEach((y, k) => { re += y * Math.cos((TAU * n * k) / N); im += y * Math.sin((TAU * n * k) / N); });
+      const k = E.dcdcLoop(o, n * fs), h = T.C.abs(k.H), m = E.harmonic(w, n) * (V * T.C.abs(k.Y) + I) * h;
+      near((2 * Math.hypot(re, im)) / N / m, 1, 0.01);
+    }
+  }
+});
+
+test('DC-DC: input filter, stability and ringing by hand', () => {
+  const T = load().TK, E = T.emc, dB = (x) => 20 * Math.log10(x);
+  // far above resonance the filter divides twice: Z(Cin)·Z(Cf)/Z(Lf), half of it on each LISN arm
+  const o = DC(T, { Cd: 0, esr: 0.001, esl: 0.0001, Cwf: 0.001 }), f = 500e3, w = 2 * Math.PI * f, zc = 1 / (w * 5e-6);
+  near(dB(E.dcdcDM(o, f)), dB((zc * zc) / (w * 4.7e-6 - 2 * zc) / 2), 0.1);
+  near(dB(E.dcdcDM(o, f, false)), dB(zc / 2), 0.1);
+  // buck at 12 V, 3.3 V × 3 A, 90 %: D = 0.275, Pin = 11 W, Rin = 13.1 Ω
+  const p = E.dcdcOp(DC(T, {})); near(p.D, 0.275, 1e-9); near(p.Pin, 11, 1e-9); near(p.Rin, 13.09, 0.01);
+  near(p.ripple, (3 * 0.275 * 0.725) / (500e3 * 5e-6), 1e-9);
+  const b = E.dcdcOp(DC(T, { topo: 'boost', Vin: 5, Vout: 12, Iout: 1 })); near(b.D, 7 / 12, 1e-9); near(b.Isw, 12 / 0.9 / 5, 1e-9);
+  // an undamped step overshoots to nearly twice the voltage; a slow edge does not
+  const u = E.dcdcEdge(DC(T, { te: 0.5, Rp: 0.01 }), 12).peak; assert.ok(u > 23 && u < 24, String(u));
+  assert.ok(E.dcdcEdge(DC(T, { te: 100 }), 12).peak < 12.5);
+  assert.ok(E.dcdcEdge(DC(T, { te: 0.5, snub: 'on' }), 12).peak < E.dcdcEdge(DC(T, { te: 0.5 }), 12).peak - 3);
+});
+
+test('DC-DC: extreme inputs stay finite, impossible ones are explained', () => {
+  const h = load(), m = h.TK.byId.dcdc;
+  for (const d of m.inputs.filter((q) => q.min !== undefined)) for (const x of [d.min, d.max]) {
+    const r = h.run('dcdc', null, { [d.id]: x, snub: 'on' }); assert.ok(!/NaN|undefined|Infinity/.test(JSON.stringify([r.ro, r.sub])), `${d.id}=${x}`);
+  }
+  assert.match(h.run('dcdc', null, { Vout: 15 }).sub['Worst margin to the limit'], /below its input/);
+  assert.match(h.run('dcdc', null, { topo: 'boost' }).sub['Worst margin to the limit'], /above its input/);
+});
+
 test('Axes: ticks in kHz, MHz and ns, without labels that touch', () => {
   const T = load().TK, size = (l) => 7 * l.length + 10;
   const a = T.axis([30e6, 1e9], true, 'Frequency [Hz]', 600, size);

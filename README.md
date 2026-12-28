@@ -15,6 +15,7 @@ The models follow *EMC for Product Designers*, 4th edition (Tim Williams, Newnes
 | Military limits: MIL-STD-461H | standard 5.5, 5.12, 5.18, 5.21 | RE102 and CE102 emission limits and RS103 and CS114 test levels for 13 platforms and three services, next to CISPR 32; margin of your equipment, and the shielding and cable filtering the test levels ask for |
 | Clock and switching spectrum | 12.1.1, D.7 | exact harmonics of a trapezoid with any duty cycle and unequal edges, the 20/40 dB-per-decade envelope, comparison with another edge time, critical line length |
 | Radiated emission estimate | 10.2.1, 12.1.2 | differential mode from a PCB loop and common mode from ground noise onto a cable, harmonic by harmonic against the limit; shielding and cable attenuation needed |
+| DC-DC converter | 12.1.5, D.7 | buck or boost: conducted harmonics through a damped input filter against the average limit, the field of the hot loop and the switch node, ringing and an RC snubber, ceramic capacitance lost under DC voltage, and the filter's output impedance against the converter's input resistance |
 | Layout budget | 12.1.2, Tables 12.1–12.2 | the largest loop area and the longest ground track a logic family may have at a given clock; all families at 4/10/30/100 MHz |
 | PCB inductance and line impedance | 11.2, D.5 | capacitance of plates, a sphere, coax and two wires; wire, track, go-and-return pair and conductor over a plane; microstrip and stripline Z₀ and delay, also loaded with device capacitance |
 | Decoupling capacitors | 12.1.3 | minimum capacitance and target impedance from ΔI, Δt and ΔV; impedance of local and bulk capacitors with ESR, ESL and mounting inductance; self- and parallel resonance |
@@ -94,7 +95,7 @@ icons/, manifest.webmanifest, sitemap.xml
 PLAN.md               build plan and roadmap
 ```
 
-After changing, adding or removing any site file, run `node tools/build-sw.js` and commit the new `sw.js` (CI checks this with `--check`).
+After changing, adding or removing any site file, run `node tools/build-sw.js` and commit the new `sw.js` and `index.html` (CI checks this with `--check`). It also updates the version tags (`?v=…`) on the stylesheets and scripts, so that a new page never runs with older files a browser still has.
 
 To change an interface text, edit the English in the module or `index.html`, then run `node tools/i18n-strings.js de` (and nl, tr, es): it lists the strings each language file is missing. Until a translation is added the English text is shown. The tests fail while a string is untranslated.
 

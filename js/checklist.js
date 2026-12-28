@@ -26,7 +26,7 @@
       { id: 'b3', t: 'Keep critical tracks over one plane, away from its edge', w: 'A track that changes to another plane loses its return path. Stay at least ten times the track height away from the edge of the plane.' },
       { id: 'b4', t: 'Keep sensitive tracks away from fast ones', w: 'Distance, a low height over the plane and a short parallel run all lower the crosstalk.', c: 'coupling', ro: 'Near-end crosstalk' },
       { id: 'b5', t: 'Terminate long lines', w: 'A track longer than the critical length reflects its edges. Match it to the line impedance.', c: 'spectrum', ro: 'Critical line length' },
-      { id: 'b6', t: 'Keep switching nodes small', w: 'A node with a fast voltage swing drives current through every stray capacitance. Give it no more copper than it needs.' },
+      { id: 'b6', t: 'Keep switching nodes small', w: 'A node with a fast voltage swing drives current through every stray capacitance. Give it no more copper than it needs.', c: 'dcdc', ro: 'Radiated margin' },
       { id: 'b7', t: 'Connect every copper fill to 0 V', w: 'A floating copper area passes noise on instead of blocking it.' },
       { id: 'b8', t: 'Spread ground pins along board connectors', w: 'Place them next to the fast and the sensitive signals, so that each has a return path close by.' }] },
     { id: 'cable', name: 'Cables', ref: 'App. A', items: [

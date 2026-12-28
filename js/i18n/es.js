@@ -1951,8 +1951,8 @@ TK_I18N.es = {
   "1tz8unq": "Sube 20 dB. Los equipos del Ejército de Tierra trabajan junto a sus propias antenas de radio, así que su límite es mucho más bajo.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Móntelo en el exterior de un helicóptero, en 200 V/m. ¿Cuánto blindaje más necesita el circuito?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB más: el campo es cuatro veces mayor que los 50 V/m para equipos de tierra.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1a0ejl": "Versión 1.8 · por E. Tozlu", // Version 1.8 · by E. Tozlu
-  "an6urq": "Un conjunto gratuito de calculadoras de diseño para compatibilidad electromagnética en el navegador, para ingenieros, diseñadores y estudiantes: conversiones de dB y de campo, límites de emisión civiles y militares, el espectro de flancos de reloj y conmutación, estimaciones de emisión radiada de bucles de PCB y cables, área de bucle y longitud de pista permitidas, inductancia de PCB e impedancia de línea, desacoplo, diafonía, filtros LC, ferritas, blindaje, rejillas de ventilación con las resonancias de la caja, campos cercano y lejano, acoplamiento de campo a cable, el espectro de una forma de onda medida, filtros de red, supresores de transitorios, armónicos de red, fuga y flicker en la red, pulsos de ESD, ráfagas y onda de choque, la cadena de medida, el tiempo de barrido del receptor y la regla 80/80 de producción. Todos los cálculos se ejecutan en su navegador y cada calculadora muestra sus ecuaciones. Los diseños pueden guardarse en un archivo y abrirse desde él. Cada calculadora tiene un enlace para compartir y un informe imprimible, y la interfaz está disponible en inglés, alemán, neerlandés, turco y español.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
+  "1tf4f6e": "Versión 1.9 · por E. Tozlu", // Version 1.9 · by E. Tozlu
+  "86m6ow": "Un conjunto gratuito de calculadoras de diseño para compatibilidad electromagnética en el navegador, para ingenieros, diseñadores y estudiantes: conversiones de dB y de campo, límites de emisión civiles y militares, el espectro de flancos de reloj y conmutación, estimaciones de emisión radiada de bucles de PCB y cables, el ruido de los convertidores DC-DC, área de bucle y longitud de pista permitidas, inductancia de PCB e impedancia de línea, desacoplo, diafonía, filtros LC, ferritas, blindaje, rejillas de ventilación con las resonancias de la caja, campos cercano y lejano, acoplamiento de campo a cable, el espectro de una forma de onda medida, filtros de red, supresores de transitorios, armónicos de red, fuga y flicker en la red, pulsos de ESD, ráfagas y onda de choque, la cadena de medida, el tiempo de barrido del receptor y la regla 80/80 de producción. Todos los cálculos se ejecutan en su navegador y cada calculadora muestra sus ecuaciones. Los diseños pueden guardarse en un archivo y abrirse desde él. Cada calculadora tiene un enlace para compartir y un informe imprimible, y la interfaz está disponible en inglés, alemán, neerlandés, turco y español.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students
   "8cu8ky": "Los modelos siguen la literatura pública sobre diseño CEM, principalmente <i>EMC for Product Designers</i>, 4.ª edición, de Tim Williams (Newnes/Elsevier, 2007). Los números de sección remiten a ese libro. Las líneas de límite proceden de las ediciones actuales de CISPR 32 / EN 55032, FCC Part 15 y MIL-STD-461H. Las figuras están redibujadas y el texto parafraseado. Sin afiliación ni respaldo del autor, la editorial ni los organismos de normalización.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
   "yr0bru": "Probablemente por encima del límite: el exceso es mayor que la incertidumbre de ±# dB.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
   "lxynct": "Probablemente por debajo del límite: el margen es mayor que la incertidumbre de ±# dB.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
@@ -1965,4 +1965,109 @@ TK_I18N.es = {
   "1dr8mv5": "Marcado", // Marked
   "il8y6e": "Calculadoras de este tema", // Calculators of this topic
   "u9hmxx": "Saltar al contenido", // Skip to the content
+  "1ynk7kh": "Convertidor DC-DC: reductor y elevador", // DC-DC converter: buck and boost
+  "1tt3q6a": "Convertidor DC-DC", // DC-DC converter
+  "31g6lh": "Un convertidor reductor o elevador frente a los límites: el rizado que sale por el filtro de entrada, el campo del bucle caliente y del nodo de conmutación, la oscilación y su snubber, y si el convertidor sigue estable con el filtro.", // A buck or boost converter against the limits: the ripple that leaves through the input filter, the field of the hot loop
+  "1wg6oiw": "Un convertidor conmutado suele ser la fuente de ruido más fuerte de una placa. Vea qué camino decide y qué aportan el filtro de entrada, el trazado, los flancos y un snubber.", // A switching converter is often the strongest noise source on a board. See which path decides, and what the input filter,
+  "1uc6cz9": "Tipo de convertidor", // Converter type
+  "1oeppf3": "Convertidor", // Converter
+  "4s26si": "Reductor (buck)", // Buck (step-down)
+  "101rfuf": "Elevador (boost)", // Boost (step-up)
+  "15exjop": "Tensión de entrada", // Input voltage
+  "huxg96": "Tensión de salida", // Output voltage
+  "1yjhxrd": "Corriente de salida", // Output current
+  "1cb3r49": "Frecuencia de conmutación", // Switching frequency
+  "pjggq5": "Tiempo de subida y bajada del interruptor", // Rise and fall time of the switch
+  "16opslv": "Inductor del convertidor", // Converter inductor
+  "48ep2w": "Rendimiento", // Efficiency
+  "wmkpts": "Condensadores cerámicos de entrada, nominal", // Ceramic input capacitors, nominal
+  "1g09148": "Condensadores de entrada", // Input capacitors
+  "efhuud": "Capacidad restante a la tensión de trabajo", // Capacitance left at the working voltage
+  "10c8mlv": "Las cerámicas X5R y X7R pierden capacidad con tensión continua, sobre todo en tamaños pequeños. Léala en la curva de polarización DC del componente. Se aplica a C<sub>in</sub> y al condensador del filtro.", // X5R and X7R ceramics lose capacitance under DC voltage, small sizes the most. Read it from the DC-bias curve of the part
+  "cy9ok5": "su resistencia serie", // their series resistance
+  "c6p8hw": "su inductancia serie", // their series inductance
+  "uko2gj": "Filtro de entrada", // Input filter
+  "1am47c9": "Montado", // Fitted
+  "deku7v": "Ninguno", // None
+  "b1jq8r": "Inductor del filtro", // Filter inductor
+  "158sgux": "Condensador cerámico del filtro, nominal", // Ceramic filter capacitor, nominal
+  "bxu5jz": "Condensador de amortiguamiento (electrolítico)", // Damping capacitor (electrolytic)
+  "cgf2zr": "su resistencia serie", // its series resistance
+  "1ls5c5y": "Resistencia del inductor del filtro", // Resistance of the filter inductor
+  "1iozt6f": "Capacidad del devanado del inductor del filtro", // Winding capacitance of the filter inductor
+  "11lusu3": "Bucle caliente, área", // Hot loop, area
+  "1woj3tr": "Trazado", // Layout
+  "g21jxe": "Bucle caliente, inductancia", // Hot loop, inductance
+  "1xp5y6l": "Capacidad en el nodo de conmutación", // Capacitance at the switch node
+  "1wo1iz3": "Bucle caliente, resistencia", // Hot loop, resistance
+  "15gutqr": "Capacidad parásita del nodo de conmutación al entorno", // Stray capacitance of the switch node to the surroundings
+  "2ykcht": "Snubber RC", // RC snubber
+  "4jcen2": "Snubber en el nodo de conmutación", // Snubber at the switch node
+  "kb2p84": "Condensador del snubber", // Snubber capacitor
+  "1jebwxr": "Resistencia del snubber", // Snubber resistor
+  "18j5iqy": "12 V a 3.3 V, 3 A, 500 kHz con filtro de entrada", // 12 V to 3.3 V, 3 A, 500 kHz with an input filter
+  "1tsjipi": "El mismo convertidor sin el filtro", // Same converter without the filter
+  "1nx4j0p": "Mal trazado: condensador de entrada lejos del interruptor", // Poor layout: input capacitor far from the switch
+  "1aoizcz": "24 V a 5 V, 2 A, 400 kHz", // 24 V to 5 V, 2 A, 400 kHz
+  "jauuoc": "Elevador: 5 V a 12 V, 1 A, 600 kHz", // Boost: 5 V to 12 V, 1 A, 600 kHz
+  "1t208rh": "Tres salidas de un convertidor", // Three ways out of a converter
+  "170frz2": "<b>Por la entrada.</b> Un convertidor reductor toma su corriente de los condensadores de entrada en pulsos. Los armónicos de estos pulsos crean una tensión de rizado en los condensadores, y esa tensión impulsa corriente hacia la línea de alimentación. Un convertidor elevador tiene el inductor en la entrada, así que toma una corriente suave con un pequeño rizado triangular.", // <b>Through the input.</b> A buck converter takes its current from the input capacitors in pulses. The harmonics of these
+  "fy3vqx": "<b>Desde el bucle caliente.</b> Es el bucle en el que la corriente salta en cada flanco: condensador de entrada, interruptor y diodo en un reductor; condensador de salida, diodo e interruptor en un elevador. Radia como un bucle pequeño, en proporción a su área.", // <b>From the hot loop.</b> This is the loop in which the current jumps at every edge: input capacitor, switch and diode i
+  "mkhifi": "<b>Desde el nodo de conmutación.</b> Su tensión salta toda la tensión de entrada (reductor) o de salida (elevador). Una capacidad parásita de una décima de picofaradio basta para impulsar corriente de modo común por los cables.", // <b>From the switch node.</b> Its voltage jumps by the full input (buck) or output (boost) voltage. A stray capacitance o
+  "8s4urx": "Oscilación", // Ringing
+  "10uq54w": "La inductancia L<sub>p</sub> del bucle caliente y la capacidad C<sub>sw</sub> del nodo de conmutación forman un circuito resonante. Cada flanco lo hace oscilar, y los armónicos cercanos a esta frecuencia aumentan:", // The inductance L<sub>p</sub> of the hot loop and the capacitance C<sub>sw</sub> of the switch node form a resonant circu
+  "60ldo0": "Y<sub>sw</sub> es la admitancia de C<sub>sw</sub> con el snubber en paralelo. La corriente del bucle es (V·Y<sub>sw</sub> + I)·H, con los trapecios de la tensión V y la corriente I conmutadas. Las dos partes se suman en amplitud, que es el caso más desfavorable.", // Y<sub>sw</sub> is the admittance of C<sub>sw</sub> with the snubber in parallel. The loop current is (V·Y<sub>sw</sub> +
+  "fmjky9": "¿Desestabiliza el filtro al convertidor?", // Will the filter upset the converter?
+  "33ylha": "Un convertidor con salida regulada toma menos corriente cuando sube su tensión de entrada. Para el filtro parece una resistencia negativa. Si la impedancia de salida Z<sub>o</sub> del filtro se le acerca, ambos oscilan:", // A converter with a regulated output draws less current when its input voltage rises. To the filter it looks like a negat
+  "1wb2czf": "Procure al menos 6 dB entre ambas, con la tensión de entrada más baja y a plena carga. El pico de Z<sub>o</sub> está donde el inductor del filtro resuena con los condensadores de entrada, y un condensador de amortiguamiento con algo de resistencia serie lo reduce.", // Aim for at least 6 dB between them at the lowest input voltage and full load. The peak of Z<sub>o</sub> is where the fil
+  "1l4i13": "Coloque el condensador de entrada (reductor) o el de salida (elevador) justo al lado del interruptor y del diodo, sobre un plano de masa sin cortes. Así el bucle caliente tiene menos área y menos inductancia.", // Place the input capacitor (buck) or the output capacitor (boost) right next to the switch and the diode, over an unbroke
+  "1dc653i": "Elija los condensadores cerámicos por la capacidad que queda a la tensión de trabajo. La mitad de la capacidad cuesta 6 dB en cada etapa del filtro.", // Choose ceramic capacitors by the capacitance that is left at the working voltage. Half the capacitance costs 6 dB in eac
+  "2ji1of": "Para amortiguar, empiece con C<sub>d</sub> de al menos cuatro veces la capacidad cerámica de entrada y una resistencia serie cercana a √(L<sub>f</sub>/C<sub>in</sub>). Un condensador electrolítico corriente suele tener ya esa resistencia.", // For damping, start with C<sub>d</sub> at least four times the ceramic input capacitance and a series resistance near √(L
+  "13ks284": "Para un snubber, empiece con R = √(L<sub>p</sub>/C<sub>sw</sub>) y un condensador de tres a cuatro veces C<sub>sw</sub>. Cuesta una potencia de C·V²·f.", // For a snubber, start with R = √(L<sub>p</sub>/C<sub>sw</sub>) and a capacitor of three to four times C<sub>sw</sub>. It 
+  "8m8x0k": "Mantenga pequeño el cobre del nodo de conmutación y conecte a él el extremo interior del devanado del inductor, no el exterior.", // Keep the copper of the switch node small, and connect the inner end of the inductor winding to it, not the outer end.
+  "1exoikv": "Esto es una estimación, con una incertidumbre de ±10 dB o más. El pulso de corriente del convertidor reductor se toma como plano. No se cuentan el campo que se acopla desde el bucle caliente o el inductor del convertidor directamente al filtro, la recuperación inversa del diodo, el reloj de espectro ensanchado ni los modos de carga baja. Cada armónico cuenta por su valor eficaz, como lo lee un receptor; la página de estimación de emisiones usa valores de pico, como el libro, lo que da 3 dB más.", // This is an estimate, uncertain by ±10 dB or more. The current pulse of the buck converter is taken as flat. The estimate
+  "1nhqkyx": "CISPR 32 y FCC Part 15 fijan límites conducidos para el puerto de red. En una entrada de continua sirven aquí como referencia. Los vehículos tienen sus propios límites (CISPR 25), que no están incluidos. Las dos ramas de la LISN son de 50 Ω // 50 µH, una en cada línea de alimentación.", // CISPR 32 and FCC Part 15 set conducted limits for the mains port. On a DC input they serve here as a yardstick. Vehicles
+  "17se59x": "Libro: 12.1.5 (fuentes conmutadas, bucle de alto di/dt), 10.2.1 (bucle y cable, ecs. 10.12, 10.13), ap. D.7 (trapecio). Oscilación, filtro y amortiguamiento: análisis de circuitos; el criterio de estabilidad es de Middlebrook.", // Book: 12.1.5 (switching supplies, high di/dt loop), 10.2.1 (loop and cable, eqs. 10.12, 10.13), App. D.7 (trapezoid). Ri
+  "1hubysr": "Convertidor con su filtro de entrada, el bucle caliente y el nodo de conmutación", // Converter with its input filter, the hot loop and the switch node
+  "12cbb4y": "bucle caliente", // hot loop
+  "crqh77": "nodo de conmutación", // switch node
+  "1tpvi0w": "snubber", // snubber
+  "1rxh2u9": "Conducido, # a #", // Conducted, # to #
+  "dolv7c": "Radiado, # a #", // Radiated, # to #
+  "10mmf5u": "Bucle caliente", // Hot loop
+  "1fpkpff": "Nodo de conmutación y cable", // Switch node and cable
+  "k349p0": "Límite radiado", // Radiated limit
+  "sw1jjq": "Flanco de subida en el nodo de conmutación", // Rising edge at the switch node
+  "78i57z": "Filtro frente a la entrada del convertidor", // Filter against the converter input
+  "hzse7s": "Impedancia de salida del filtro", // Output impedance of the filter
+  "czlxio": "Resistencia de entrada del convertidor (negativa)", // Input resistance of the converter (negative)
+  "1ebwd51": "Con el snubber", // With the snubber
+  "1b49frh": "lo fija el ruido radiado", // set by the radiated noise
+  "1niuyxc": "lo fija el ruido conducido", // set by the conducted noise
+  "n0f8uk": "Margen conducido", // Conducted margin
+  "18f2acb": "Margen radiado", // Radiated margin
+  "1y9dpa8": "a # (armónico #), sobre todo rizado de entrada", // at # (harmonic #), mostly input ripple
+  "w40mwm": "a # (armónico #), sobre todo modo común", // at # (harmonic #), mostly common mode
+  "1j01i8c": "a # (armónico #), sobre todo del bucle caliente", // at # (harmonic #), mostly from the hot loop
+  "co2t7d": "a # (armónico #), sobre todo del nodo de conmutación", // at # (harmonic #), mostly from the switch node
+  "19rueqw": "el nodo de conmutación alcanza #", // the switch node peaks at #
+  "gi7ajc": "Estabilidad con el filtro", // Filter stability
+  "1j070we": "R_in # frente al pico de Z_o, #; objetivo: # dB", // R_in # over the peak of Z_o, #; aim for # dB
+  "18ar1mo": "sin filtro", // no filter fitted
+  "n7ilce": "Corriente del condensador de entrada", // Input capacitor current
+  "1utkkzb": "valor eficaz; rizado #", // r.m.s.; ripple #
+  "1hc6xr0": "Snubber para probar", // Snubber to try
+  "9mqvk2": "costaría #", // would cost #
+  "1grmnnz": "Pérdida en el snubber", // Snubber loss
+  "fan5hq": "un buen valor inicial de R: #", // a good resistor to start with: #
+  "1fmupqv": "Un convertidor reductor necesita una salida por debajo de su tensión de entrada", // A buck converter needs an output below its input voltage
+  "r80apb": "Un convertidor elevador necesita una salida por encima de su tensión de entrada", // A boost converter needs an output above its input voltage
+  "xyf3g": "Los flancos no caben en el periodo de conmutación", // The edges do not fit in the switching period
+  "1sos7jv": "El filtro de entrada solo detiene lo que pasa por la entrada: el bucle caliente y el nodo de conmutación radian sin pasar por él.", // The input filter only stops what comes through the input: the hot loop and the switch node radiate past it.
+  "1gwrpav": "A 12 V estos condensadores cerámicos conservan solo la mitad de su capacidad. ¿Cuánto margen conducido vería si se fiara del valor nominal?", // At 12 V these ceramic capacitors keep only half of their capacitance. How much conducted margin would you see if you tru
+  "lpp0eu": "Unos 8 dB más, y nada de ello es real. Tome la capacidad de la curva de polarización DC del componente.", // About 8 dB more, and none of it real. Take the capacitance from the DC-bias curve of the part.
+  "5mwmdi": "Monte un snubber RC en el nodo de conmutación. ¿Cuánto gana el margen radiado?", // Fit an RC snubber at the switch node. How much does the radiated margin gain?
+  "9kzdbw": "Unos 10 dB, porque los peores armónicos están en la frecuencia de oscilación. El precio son 72 mW.", // About 10 dB, because the worst harmonics sit at the ringing frequency. The price is 72 mW.
+  "1sxlus8": "Quite el condensador de amortiguamiento para ahorrar. Las emisiones apenas cambian, pero ¿sigue siendo adecuado el filtro para el convertidor?", // Leave out the damping capacitor to save money. The emissions hardly change, but does the filter still suit the converter
+  "1pjdi12": "No. La resonancia del filtro supera ahora la resistencia de entrada del convertidor, y la alimentación puede empezar a oscilar.", // No. The resonance of the filter now rises above the input resistance of the converter, and the supply can start to oscil
 };

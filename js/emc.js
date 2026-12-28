@@ -623,6 +623,83 @@
     return { dm, cm };
   };
 
+  /* ---------- DC-DC converter, buck or boost (§12.1.5 in outline; circuit analysis) ----------
+     The switch and the diode are replaced by sources: a voltage trapezoid Vs(t) (0 … Vsw) behind the inductance L and resistance R of
+     the hot loop, feeding the switch node with its capacitance C (and an RC snubber), where a current trapezoid I(t) is drawn.
+     With Y = jωC + Ysnub, Z = R + jωL and H = 1/(1 + Z·Y):  I_loop = (Vs·Y + I)·H,  V_node = (Vs − Z·I)·H.
+     The phase between Vs and I depends on the switching details, so their parts are added in amplitude (worst case).
+     o in SI: {topo, Vin, Vout, Iout, fs, te, Lo, eta, Cin, esr, esl, flt, Lf, Rlf, Cwf, Cf, Cd, Rd, L, C, R, snub, Csn, Rsn, Cs, A (cm²), Lc, Zc, d, lim} */
+  E.dcdcOp = (o) => {
+    const buck = o.topo === 'buck', ok = buck ? o.Vout < o.Vin : o.Vout > o.Vin;
+    const D = buck ? o.Vout / o.Vin : 1 - o.Vin / o.Vout, Pin = (o.Vout * o.Iout) / o.eta, Iin = Pin / o.Vin;
+    const T = 1 / o.fs, dIL = buck ? (o.Vout * (1 - D) * T) / o.Lo : (o.Vin * D * T) / o.Lo;
+    const Isw = buck ? o.Iout : Iin, Vsw = buck ? o.Vin : o.Vout;
+    const w = E.trapezoid(o.fs, Math.min(Math.max(D, 0), 1), o.te, o.te, 1);
+    // current drawn from the input capacitors: the switch current (buck) or the triangular ripple of the inductor (boost)
+    const Irms = buck ? Isw * Math.sqrt(D * (1 - D) + sq(dIL / Isw) * D / 12) : dIL / Math.sqrt(12);
+    const ripple = buck ? (Isw * D * (1 - D) * T) / o.Cin : (dIL * T) / (8 * o.Cin);
+    return { buck, ok: ok && w.fits, D, Pin, Iin, dIL, Isw, Vsw, w, tri: { T, tr: D * T, th: 0, tf: (1 - D) * T, amp: dIL }, Irms, ripple, Rin: sq(o.Vin) / Pin };
+  };
+  const inv = (z) => TK.C.div([1, 0], z);
+  E.dcdcLoop = (o, f) => {
+    const c = TK.C, w = TAU * f, Z = [o.R, w * o.L];
+    let Y = [0, w * o.C];
+    if (o.snub) Y = c.add(Y, inv([o.Rsn, -1 / (w * o.Csn)]));
+    return { Y, Z, H: inv(c.add([1, 0], c.mul(Z, Y))) };
+  };
+  /* noise current at the input capacitors → voltage across one of the two LISN arms */
+  E.dcdcDM = (o, f, flt = o.flt) => {
+    const c = TK.C, w = TAU * f, Zl = E.lisnZ(f, 2), Yc = inv([o.esr, w * o.esl - 1 / (w * o.Cin)]);
+    if (!flt) return c.abs(inv(c.add(Yc, inv(Zl)))) / 2;
+    const Zs = zPar([o.Rlf, w * o.Lf], [0, -1 / (w * o.Cwf)]), Zp = zPar([o.esr, w * o.esl - 1 / (w * o.Cf)], Zl), branch = c.add(Zs, Zp);
+    let Y = c.add(Yc, inv(branch));
+    if (o.Cd > 0) Y = c.add(Y, inv([o.Rd, -1 / (w * o.Cd)]));
+    return (c.abs(inv(Y)) * c.abs(c.div(Zp, branch))) / 2;
+  };
+  /* output impedance of the input filter as the converter sees it, with a stiff supply */
+  E.dcdcZo = (o, f) => {
+    const c = TK.C, w = TAU * f;
+    let Y = c.add(inv([o.esr, w * o.esl - 1 / (w * o.Cin)]), inv([o.Rlf, w * o.Lf]));
+    if (o.Cd > 0) Y = c.add(Y, inv([o.Rd, -1 / (w * o.Cd)]));
+    return c.abs(inv(Y));
+  };
+  /* every harmonic from 150 kHz to 1 GHz, r.m.s. as a receiver reads it: conducted [dBµV] and radiated [dBµV/m] */
+  E.dcdc = (o) => {
+    const op = E.dcdcOp(o), c = TK.C, cond = [], rad = [];
+    if (!op.ok) return { op, cond, rad };
+    const rms = Math.SQRT1_2, N = Math.floor(1e9 / o.fs + 1e-9);
+    for (let n = Math.ceil(150e3 / o.fs - 1e-9); n <= N; n++) {
+      const f = n * o.fs, u = E.harmonic(op.w, n) * rms, k = E.dcdcLoop(o, f), h = c.abs(k.H);
+      const iL = u * (op.Vsw * c.abs(k.Y) + op.Isw) * h, vN = u * (op.Vsw + c.abs(k.Z) * op.Isw) * h;
+      const icm = (R) => vN / c.abs(c.add(R, [0, -1 / (TAU * f * o.Cs)]));
+      if (f <= 30e6) {
+        const Zc = E.lisnZ(f, 0.5), src = op.buck ? iL : E.harmonic(op.tri, n) * rms;
+        const cm = icm(Zc) * c.abs(Zc), dm = src * E.dcdcDM(o, f), raw = src * E.dcdcDM(o, f, false);
+        cond.push({ n, f, dm: E.dBuV(dm), cm: E.dBuV(cm), tot: E.dBuV(dm + cm), raw: E.dBuV(raw + cm), lim: E.condLimit(o.lim, f, 'av') });
+      }
+      if (f >= 30e6) {
+        const dm = E.eLoop(f, o.A, iL * 1e3, o.d), cm = E.eCable(f, o.Lc, icm([o.Zc, 0]) * 1e3, o.d);
+        rad.push({ n, f, dm: E.dBuV(dm), cm: E.dBuV(cm), tot: E.dBuV(Math.hypot(dm, cm)), lim: E.radLimit(o.lim, f, o.d) });
+      }
+    }
+    return { op, cond, rad };
+  };
+  /* the rising edge at the switch node, from rest and without load current (Runge–Kutta): {t, v, peak} */
+  E.dcdcEdge = (o, V, snub = o.snub) => {
+    const T0 = TAU * Math.sqrt(o.L * o.C), tau = snub ? (o.Rsn * o.C * o.Csn) / (o.C + o.Csn) : Infinity;
+    const dt = Math.min(T0 / 60, tau / 2, o.te / 20), W = Math.min(Math.max(8 * T0, 4 * o.te), 60000 * dt), N = Math.ceil(W / dt), keep = Math.max(1, Math.floor(N / 500));
+    const g = (t, [i, v, q]) => { const is = snub ? (v - q) / o.Rsn : 0; return [(V * Math.min(1, t / o.te) - v - o.R * i) / o.L, (i - is) / o.C, snub ? is / o.Csn : 0]; };
+    let s = [0, 0, 0], peak = 0;
+    const t = [0], v = [0], to = (a, b, h) => [a[0] + h * b[0], a[1] + h * b[1], a[2] + h * b[2]];
+    for (let k = 0; k < N; k++) {
+      const x = k * dt, k1 = g(x, s), k2 = g(x + dt / 2, to(s, k1, dt / 2)), k3 = g(x + dt / 2, to(s, k2, dt / 2)), k4 = g(x + dt, to(s, k3, dt));
+      s = s.map((y, j) => y + (dt / 6) * (k1[j] + 2 * k2[j] + 2 * k3[j] + k4[j]));
+      peak = Math.max(peak, s[1]);
+      if ((k + 1) % keep === 0) { t.push(x + dt); v.push(s[1]); }
+    }
+    return { t, v, peak };
+  };
+
   /* ---------- transient suppressors (§13.2.5, Tables 13.3–13.4) ---------- */
   /* source: 'surge' IEC 61000-4-5 combination wave (short-circuit shape 8/20 µs), 'ring' 0.5 µs – 100 kHz ring wave (IEEE C62.41) */
   const RING = { t1: 0.533e-6, t2: 9.788e-6, w: TAU * 1e5 };

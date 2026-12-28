@@ -1951,8 +1951,8 @@ TK_I18N.de = {
   "1tz8unq": "Er steigt um 20 dB. Heeresgeräte arbeiten neben den eigenen Funkantennen, deshalb ist ihr Grenzwert viel niedriger.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Montieren Sie es stattdessen außen an einem Hubschrauber, in 200 V/m. Wie viel mehr Schirmung braucht die Schaltung?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB mehr: Das Feld ist viermal so hoch wie die 50 V/m für Bodengeräte.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1a0ejl": "Version 1.8 · von E. Tozlu", // Version 1.8 · by E. Tozlu
-  "an6urq": "Ein kostenloser, browserbasierter Satz von Designrechnern für elektromagnetische Verträglichkeit, für Ingenieure, Konstrukteure und Studierende: dB- und Feldumrechnungen, zivile und militärische Emissionsgrenzwerte, das Spektrum von Takt- und Schaltflanken, Abschätzungen der Abstrahlung von Leiterplattenschleifen und Kabeln, zulässige Schleifenfläche und Leiterbahnlänge, Leiterplatten-Induktivität und Leitungsimpedanz, Abblockung, Übersprechen, LC-Filter, Ferrite, Schirmung, Lüftungsgitter mit den Resonanzen des Gehäuses, Nah- und Fernfelder, Feldeinkopplung in Kabel, das Spektrum einer gemessenen Wellenform, Netzfilter, Überspannungsschutz, Netzoberschwingungen, Ableitstrom und Flicker am Netz, ESD-, Burst- und Surge-Impulse, die Messkette, die Messzeit des Empfängers und die 80/80-Regel für die Serie. Alle Berechnungen laufen in Ihrem Browser, und jeder Rechner zeigt seine Gleichungen. Entwürfe lassen sich in einer Datei speichern und daraus öffnen. Jeder Rechner hat einen Teilen-Link und einen druckbaren Bericht, und die Oberfläche gibt es auf Englisch, Deutsch, Niederländisch, Türkisch und Spanisch.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
+  "1tf4f6e": "Version 1.9 · von E. Tozlu", // Version 1.9 · by E. Tozlu
+  "86m6ow": "Ein kostenloser, browserbasierter Satz von Designrechnern für elektromagnetische Verträglichkeit, für Ingenieure, Konstrukteure und Studierende: dB- und Feldumrechnungen, zivile und militärische Emissionsgrenzwerte, das Spektrum von Takt- und Schaltflanken, Abschätzungen der Abstrahlung von Leiterplattenschleifen und Kabeln, die Störungen von DC/DC-Wandlern, zulässige Schleifenfläche und Leiterbahnlänge, Leiterplatten-Induktivität und Leitungsimpedanz, Abblockung, Übersprechen, LC-Filter, Ferrite, Schirmung, Lüftungsgitter mit den Resonanzen des Gehäuses, Nah- und Fernfelder, Feldeinkopplung in Kabel, das Spektrum einer gemessenen Wellenform, Netzfilter, Überspannungsschutz, Netzoberschwingungen, Ableitstrom und Flicker am Netz, ESD-, Burst- und Surge-Impulse, die Messkette, die Messzeit des Empfängers und die 80/80-Regel für die Serie. Alle Berechnungen laufen in Ihrem Browser, und jeder Rechner zeigt seine Gleichungen. Entwürfe lassen sich in einer Datei speichern und daraus öffnen. Jeder Rechner hat einen Teilen-Link und einen druckbaren Bericht, und die Oberfläche gibt es auf Englisch, Deutsch, Niederländisch, Türkisch und Spanisch.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students
   "8cu8ky": "Die Modelle folgen der öffentlichen Literatur zum EMV-Entwurf, hauptsächlich <i>EMC for Product Designers</i>, 4. Auflage, von Tim Williams (Newnes/Elsevier, 2007). Abschnittsnummern beziehen sich auf dieses Buch. Die Grenzwertlinien stammen aus den aktuellen Ausgaben von CISPR 32 / EN 55032, FCC Part 15 und MIL-STD-461H. Abbildungen sind neu gezeichnet und der Text ist sinngemäß wiedergegeben. Nicht mit dem Autor, dem Verlag oder den Normungsgremien verbunden oder von ihnen unterstützt.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
   "yr0bru": "Wahrscheinlich über dem Grenzwert: Die Überschreitung ist größer als die Unsicherheit von ±# dB.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
   "lxynct": "Wahrscheinlich unter dem Grenzwert: Der Abstand ist größer als die Unsicherheit von ±# dB.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
@@ -1965,4 +1965,109 @@ TK_I18N.de = {
   "1dr8mv5": "Markiert", // Marked
   "il8y6e": "Rechner dieses Themas", // Calculators of this topic
   "u9hmxx": "Zum Inhalt springen", // Skip to the content
+  "1ynk7kh": "DC/DC-Wandler: Abwärts- und Aufwärtswandler", // DC-DC converter: buck and boost
+  "1tt3q6a": "DC/DC-Wandler", // DC-DC converter
+  "31g6lh": "Ein Abwärts- oder Aufwärtswandler im Vergleich mit den Grenzwerten: die Welligkeit, die durch das Eingangsfilter austritt, das Feld der heißen Schleife und des Schaltknotens, das Nachschwingen und sein Snubber und ob der Wandler mit dem Filter stabil bleibt.", // A buck or boost converter against the limits: the ripple that leaves through the input filter, the field of the hot loop
+  "1wg6oiw": "Ein Schaltwandler ist oft die stärkste Störquelle auf einer Leiterplatte. Sehen Sie, welcher Weg entscheidet und was Eingangsfilter, Layout, Flanken und Snubber jeweils bewirken.", // A switching converter is often the strongest noise source on a board. See which path decides, and what the input filter,
+  "1uc6cz9": "Wandlertyp", // Converter type
+  "1oeppf3": "Wandler", // Converter
+  "4s26si": "Abwärtswandler (Buck)", // Buck (step-down)
+  "101rfuf": "Aufwärtswandler (Boost)", // Boost (step-up)
+  "15exjop": "Eingangsspannung", // Input voltage
+  "huxg96": "Ausgangsspannung", // Output voltage
+  "1yjhxrd": "Ausgangsstrom", // Output current
+  "1cb3r49": "Schaltfrequenz", // Switching frequency
+  "pjggq5": "Anstiegs- und Abfallzeit des Schalters", // Rise and fall time of the switch
+  "16opslv": "Speicherdrossel des Wandlers", // Converter inductor
+  "48ep2w": "Wirkungsgrad", // Efficiency
+  "wmkpts": "Keramische Eingangskondensatoren, Nennwert", // Ceramic input capacitors, nominal
+  "1g09148": "Eingangskondensatoren", // Input capacitors
+  "efhuud": "Verbleibende Kapazität bei Betriebsspannung", // Capacitance left at the working voltage
+  "10c8mlv": "X5R- und X7R-Keramik verliert unter Gleichspannung Kapazität, kleine Bauformen am meisten. Lesen Sie den Wert aus der DC-Bias-Kurve des Bauteils ab. Er gilt für C<sub>in</sub> und für den Filterkondensator.", // X5R and X7R ceramics lose capacitance under DC voltage, small sizes the most. Read it from the DC-bias curve of the part
+  "cy9ok5": "ihr Serienwiderstand", // their series resistance
+  "c6p8hw": "ihre Serieninduktivität", // their series inductance
+  "uko2gj": "Eingangsfilter", // Input filter
+  "1am47c9": "Vorhanden", // Fitted
+  "deku7v": "Keiner", // None
+  "b1jq8r": "Filterdrossel", // Filter inductor
+  "158sgux": "Keramischer Filterkondensator, Nennwert", // Ceramic filter capacitor, nominal
+  "bxu5jz": "Dämpfungskondensator (Elko)", // Damping capacitor (electrolytic)
+  "cgf2zr": "sein Serienwiderstand", // its series resistance
+  "1ls5c5y": "Widerstand der Filterdrossel", // Resistance of the filter inductor
+  "1iozt6f": "Wicklungskapazität der Filterdrossel", // Winding capacitance of the filter inductor
+  "11lusu3": "Heiße Schleife, Fläche", // Hot loop, area
+  "1woj3tr": "Layout", // Layout
+  "g21jxe": "Heiße Schleife, Induktivität", // Hot loop, inductance
+  "1xp5y6l": "Kapazität am Schaltknoten", // Capacitance at the switch node
+  "1wo1iz3": "Heiße Schleife, Widerstand", // Hot loop, resistance
+  "15gutqr": "Streukapazität des Schaltknotens zur Umgebung", // Stray capacitance of the switch node to the surroundings
+  "2ykcht": "RC-Snubber", // RC snubber
+  "4jcen2": "Snubber am Schaltknoten", // Snubber at the switch node
+  "kb2p84": "Snubber-Kondensator", // Snubber capacitor
+  "1jebwxr": "Snubber-Widerstand", // Snubber resistor
+  "18j5iqy": "12 V auf 3.3 V, 3 A, 500 kHz mit Eingangsfilter", // 12 V to 3.3 V, 3 A, 500 kHz with an input filter
+  "1tsjipi": "Derselbe Wandler ohne Filter", // Same converter without the filter
+  "1nx4j0p": "Schlechtes Layout: Eingangskondensator weit vom Schalter", // Poor layout: input capacitor far from the switch
+  "1aoizcz": "24 V auf 5 V, 2 A, 400 kHz", // 24 V to 5 V, 2 A, 400 kHz
+  "jauuoc": "Aufwärtswandler: 5 V auf 12 V, 1 A, 600 kHz", // Boost: 5 V to 12 V, 1 A, 600 kHz
+  "1t208rh": "Drei Wege aus dem Wandler", // Three ways out of a converter
+  "170frz2": "<b>Durch den Eingang.</b> Ein Abwärtswandler entnimmt den Eingangskondensatoren seinen Strom in Pulsen. Die Harmonischen dieser Pulse erzeugen an den Kondensatoren eine Welligkeitsspannung, und diese treibt Strom in die Versorgungsleitung. Beim Aufwärtswandler liegt die Drossel am Eingang, daher zieht er einen glatten Strom mit einer kleinen dreieckförmigen Welligkeit.", // <b>Through the input.</b> A buck converter takes its current from the input capacitors in pulses. The harmonics of these
+  "fy3vqx": "<b>Von der heißen Schleife.</b> Das ist die Schleife, in der der Strom bei jeder Flanke springt: Eingangskondensator, Schalter und Diode beim Abwärtswandler, Ausgangskondensator, Diode und Schalter beim Aufwärtswandler. Sie strahlt als kleine Schleife, proportional zu ihrer Fläche.", // <b>From the hot loop.</b> This is the loop in which the current jumps at every edge: input capacitor, switch and diode i
+  "mkhifi": "<b>Vom Schaltknoten.</b> Seine Spannung springt um die volle Eingangsspannung (Abwärtswandler) oder Ausgangsspannung (Aufwärtswandler). Eine Streukapazität von einem Zehntel Pikofarad reicht, um Gleichtaktstrom über die Kabel zu treiben.", // <b>From the switch node.</b> Its voltage jumps by the full input (buck) or output (boost) voltage. A stray capacitance o
+  "8s4urx": "Nachschwingen", // Ringing
+  "10uq54w": "Die Induktivität L<sub>p</sub> der heißen Schleife und die Kapazität C<sub>sw</sub> des Schaltknotens bilden einen Schwingkreis. Jede Flanke regt ihn an, und die Harmonischen nahe dieser Frequenz werden angehoben:", // The inductance L<sub>p</sub> of the hot loop and the capacitance C<sub>sw</sub> of the switch node form a resonant circu
+  "60ldo0": "Y<sub>sw</sub> ist die Admittanz von C<sub>sw</sub> mit dem Snubber parallel. Der Schleifenstrom ist (V·Y<sub>sw</sub> + I)·H, mit den Trapezen der geschalteten Spannung V und des geschalteten Stroms I. Die beiden Anteile werden in der Amplitude addiert, das ist der ungünstigste Fall.", // Y<sub>sw</sub> is the admittance of C<sub>sw</sub> with the snubber in parallel. The loop current is (V·Y<sub>sw</sub> +
+  "fmjky9": "Stört das Filter den Wandler?", // Will the filter upset the converter?
+  "33ylha": "Ein Wandler mit geregeltem Ausgang zieht weniger Strom, wenn seine Eingangsspannung steigt. Für das Filter wirkt er wie ein negativer Widerstand. Kommt die Ausgangsimpedanz Z<sub>o</sub> des Filters in dessen Nähe, schwingen beide:", // A converter with a regulated output draws less current when its input voltage rises. To the filter it looks like a negat
+  "1wb2czf": "Streben Sie mindestens 6 dB Abstand an, bei niedrigster Eingangsspannung und voller Last. Die Spitze von Z<sub>o</sub> liegt dort, wo die Filterdrossel mit den Eingangskondensatoren in Resonanz ist. Ein Dämpfungskondensator mit etwas Serienwiderstand senkt sie.", // Aim for at least 6 dB between them at the lowest input voltage and full load. The peak of Z<sub>o</sub> is where the fil
+  "1l4i13": "Setzen Sie den Eingangskondensator (Abwärtswandler) oder den Ausgangskondensator (Aufwärtswandler) direkt neben Schalter und Diode, über eine durchgehende Massefläche. Das verkleinert Fläche und Induktivität der heißen Schleife.", // Place the input capacitor (buck) or the output capacitor (boost) right next to the switch and the diode, over an unbroke
+  "1dc653i": "Wählen Sie Keramikkondensatoren nach der Kapazität, die bei Betriebsspannung übrig bleibt. Die halbe Kapazität kostet 6 dB in jeder Filterstufe.", // Choose ceramic capacitors by the capacitance that is left at the working voltage. Half the capacitance costs 6 dB in eac
+  "2ji1of": "Beginnen Sie bei der Dämpfung mit C<sub>d</sub> von mindestens dem Vierfachen der keramischen Eingangskapazität und einem Serienwiderstand nahe √(L<sub>f</sub>/C<sub>in</sub>). Ein gewöhnlicher Elko bringt diesen Widerstand oft schon mit.", // For damping, start with C<sub>d</sub> at least four times the ceramic input capacitance and a series resistance near √(L
+  "13ks284": "Beginnen Sie beim Snubber mit R = √(L<sub>p</sub>/C<sub>sw</sub>) und einem Kondensator vom Drei- bis Vierfachen von C<sub>sw</sub>. Er kostet die Leistung C·V²·f.", // For a snubber, start with R = √(L<sub>p</sub>/C<sub>sw</sub>) and a capacitor of three to four times C<sub>sw</sub>. It 
+  "8m8x0k": "Halten Sie die Kupferfläche des Schaltknotens klein, und schließen Sie das innere Wicklungsende der Drossel an ihn an, nicht das äußere.", // Keep the copper of the switch node small, and connect the inner end of the inductor winding to it, not the outer end.
+  "1exoikv": "Dies ist eine Abschätzung mit einer Unsicherheit von ±10 dB oder mehr. Der Strompuls des Abwärtswandlers wird als flach angenommen. Nicht berücksichtigt sind das Feld, das von der heißen Schleife oder der Speicherdrossel direkt in das Filter einkoppelt, die Sperrverzögerung der Diode, Spread-Spectrum-Taktung und Betriebsarten bei kleiner Last. Jede Harmonische zählt mit ihrem Effektivwert, wie ein Empfänger ihn anzeigt; die Seite zur Emissionsabschätzung verwendet wie das Buch Spitzenwerte, das ergibt 3 dB mehr.", // This is an estimate, uncertain by ±10 dB or more. The current pulse of the buck converter is taken as flat. The estimate
+  "1nhqkyx": "CISPR 32 und FCC Part 15 legen leitungsgebundene Grenzwerte für den Netzanschluss fest. An einem Gleichspannungseingang dienen sie hier als Maßstab. Für Fahrzeuge gelten eigene Grenzwerte (CISPR 25), die nicht enthalten sind. Die beiden Zweige der Netznachbildung haben 50 Ω // 50 µH, einer in jeder Versorgungsleitung.", // CISPR 32 and FCC Part 15 set conducted limits for the mains port. On a DC input they serve here as a yardstick. Vehicles
+  "17se59x": "Buch: 12.1.5 (Schaltnetzteile, Schleife mit hohem di/dt), 10.2.1 (Schleife und Kabel, Gl. 10.12, 10.13), Anh. D.7 (Trapez). Nachschwingen, Filter und Dämpfung: Schaltungsanalyse; das Stabilitätskriterium stammt von Middlebrook.", // Book: 12.1.5 (switching supplies, high di/dt loop), 10.2.1 (loop and cable, eqs. 10.12, 10.13), App. D.7 (trapezoid). Ri
+  "1hubysr": "Wandler mit Eingangsfilter, heißer Schleife und Schaltknoten", // Converter with its input filter, the hot loop and the switch node
+  "12cbb4y": "heiße Schleife", // hot loop
+  "crqh77": "Schaltknoten", // switch node
+  "1tpvi0w": "Snubber", // snubber
+  "1rxh2u9": "Leitungsgebunden, # bis #", // Conducted, # to #
+  "dolv7c": "Gestrahlt, # bis #", // Radiated, # to #
+  "10mmf5u": "Heiße Schleife", // Hot loop
+  "1fpkpff": "Schaltknoten und Kabel", // Switch node and cable
+  "k349p0": "Grenzwert, gestrahlt", // Radiated limit
+  "sw1jjq": "Steigende Flanke am Schaltknoten", // Rising edge at the switch node
+  "78i57z": "Filter gegen den Wandlereingang", // Filter against the converter input
+  "hzse7s": "Ausgangsimpedanz des Filters", // Output impedance of the filter
+  "czlxio": "Eingangswiderstand des Wandlers (negativ)", // Input resistance of the converter (negative)
+  "1ebwd51": "Mit Snubber", // With the snubber
+  "1b49frh": "bestimmt durch die Abstrahlung", // set by the radiated noise
+  "1niuyxc": "bestimmt durch die leitungsgebundene Störung", // set by the conducted noise
+  "n0f8uk": "Abstand, leitungsgebunden", // Conducted margin
+  "18f2acb": "Abstand, gestrahlt", // Radiated margin
+  "1y9dpa8": "bei # (Harmonische #), vor allem Eingangswelligkeit", // at # (harmonic #), mostly input ripple
+  "w40mwm": "bei # (Harmonische #), vor allem Gleichtakt", // at # (harmonic #), mostly common mode
+  "1j01i8c": "bei # (Harmonische #), vor allem von der heißen Schleife", // at # (harmonic #), mostly from the hot loop
+  "co2t7d": "bei # (Harmonische #), vor allem vom Schaltknoten", // at # (harmonic #), mostly from the switch node
+  "19rueqw": "der Schaltknoten erreicht #", // the switch node peaks at #
+  "gi7ajc": "Stabilität mit Filter", // Filter stability
+  "1j070we": "R_in # zur Spitze von Z_o, #; Ziel: # dB", // R_in # over the peak of Z_o, #; aim for # dB
+  "18ar1mo": "kein Filter vorhanden", // no filter fitted
+  "n7ilce": "Strom im Eingangskondensator", // Input capacitor current
+  "1utkkzb": "Effektivwert; Welligkeit #", // r.m.s.; ripple #
+  "1hc6xr0": "Snubber zum Ausprobieren", // Snubber to try
+  "9mqvk2": "würde # kosten", // would cost #
+  "1grmnnz": "Verlust im Snubber", // Snubber loss
+  "fan5hq": "ein guter Startwert für R: #", // a good resistor to start with: #
+  "1fmupqv": "Ein Abwärtswandler braucht eine Ausgangsspannung unter der Eingangsspannung", // A buck converter needs an output below its input voltage
+  "r80apb": "Ein Aufwärtswandler braucht eine Ausgangsspannung über der Eingangsspannung", // A boost converter needs an output above its input voltage
+  "xyf3g": "Die Flanken passen nicht in die Schaltperiode", // The edges do not fit in the switching period
+  "1sos7jv": "Das Eingangsfilter hält nur auf, was durch den Eingang kommt: Die heiße Schleife und der Schaltknoten strahlen an ihm vorbei.", // The input filter only stops what comes through the input: the hot loop and the switch node radiate past it.
+  "1gwrpav": "Bei 12 V behalten diese Keramikkondensatoren nur die Hälfte ihrer Kapazität. Wie viel leitungsgebundenen Abstand sähen Sie, wenn Sie dem Nennwert vertrauten?", // At 12 V these ceramic capacitors keep only half of their capacitance. How much conducted margin would you see if you tru
+  "lpp0eu": "Etwa 8 dB mehr, und nichts davon ist echt. Nehmen Sie die Kapazität aus der DC-Bias-Kurve des Bauteils.", // About 8 dB more, and none of it real. Take the capacitance from the DC-bias curve of the part.
+  "5mwmdi": "Setzen Sie einen RC-Snubber an den Schaltknoten. Wie viel gewinnt der Abstand bei der Abstrahlung?", // Fit an RC snubber at the switch node. How much does the radiated margin gain?
+  "9kzdbw": "Etwa 10 dB, denn die schlimmsten Harmonischen liegen bei der Frequenz des Nachschwingens. Der Preis sind 72 mW.", // About 10 dB, because the worst harmonics sit at the ringing frequency. The price is 72 mW.
+  "1sxlus8": "Lassen Sie den Dämpfungskondensator weg, um Geld zu sparen. Die Emissionen ändern sich kaum, aber passt das Filter noch zum Wandler?", // Leave out the damping capacitor to save money. The emissions hardly change, but does the filter still suit the converter
+  "1pjdi12": "Nein. Die Resonanz des Filters steigt nun über den Eingangswiderstand des Wandlers, und die Versorgung kann anfangen zu schwingen.", // No. The resonance of the filter now rises above the input resistance of the converter, and the supply can start to oscil
 };

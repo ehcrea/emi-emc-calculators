@@ -18,10 +18,12 @@ const FONT_CSS = __FONT_CSS__;
 const NETWORK_TIMEOUT = 4000;
 const SCOPE = new URL('./', self.location).href;
 
-// Same-origin cache key: no query string, and ".../index.html" is stored as ".../".
+// Same-origin cache key: ".../index.html" is stored as ".../", and the query string is dropped
+// except for the version tag of a stylesheet or script: a page only gets the files it belongs to.
 function key(request) {
   const url = new URL(request.url);
-  return url.origin + url.pathname.replace(/\/index\.html$/, '/');
+  const v = /\.(css|js)$/.test(url.pathname) && url.searchParams.get('v');
+  return url.origin + url.pathname.replace(/\/index\.html$/, '/') + (v ? '?v=' + v : '');
 }
 
 async function cacheExternal(cache, url) {

@@ -1951,8 +1951,8 @@ TK_I18N.nl = {
   "1tz8unq": "Hij stijgt met 20 dB. Landmachtapparatuur werkt naast de eigen radioantennes, dus is de limiet daar veel lager.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Monteer het in plaats daarvan buiten op een helikopter, in 200 V/m. Hoeveel meer afscherming heeft de schakeling nodig?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB meer: het veld is vier keer zo hoog als de 50 V/m voor grondapparatuur.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1a0ejl": "Versie 1.8 · door E. Tozlu", // Version 1.8 · by E. Tozlu
-  "an6urq": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, civiele en militaire emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, overspraak, LC-filters, ferrieten, afscherming, ventilatieroosters met de resonanties van de behuizing, nabije en verre velden, koppeling van velden naar kabels, het spectrum van een gemeten golfvorm, netfilters, transiëntonderdrukkers, netharmonischen, lekstroom en flikker op het net, ESD-, burst- en surgepulsen, de meetketen, de scantijd van de ontvanger en de 80/80-regel voor productie. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
+  "1tf4f6e": "Versie 1.9 · door E. Tozlu", // Version 1.9 · by E. Tozlu
+  "86m6ow": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, civiele en militaire emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, de storing van DC-DC-omvormers, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, overspraak, LC-filters, ferrieten, afscherming, ventilatieroosters met de resonanties van de behuizing, nabije en verre velden, koppeling van velden naar kabels, het spectrum van een gemeten golfvorm, netfilters, transiëntonderdrukkers, netharmonischen, lekstroom en flikker op het net, ESD-, burst- en surgepulsen, de meetketen, de scantijd van de ontvanger en de 80/80-regel voor productie. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students
   "8cu8ky": "De modellen volgen de openbare literatuur over EMC-ontwerp, vooral <i>EMC for Product Designers</i>, 4e druk, door Tim Williams (Newnes/Elsevier, 2007). Paragraafnummers verwijzen naar dat boek. De limietlijnen komen uit de huidige edities van CISPR 32 / EN 55032, FCC Part 15 en MIL-STD-461H. Figuren zijn opnieuw getekend en de tekst is in eigen woorden weergegeven. Niet verbonden aan of goedgekeurd door de auteur, de uitgever of de normalisatie-instellingen.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
   "yr0bru": "Waarschijnlijk over de limiet: de overschrijding is groter dan de onzekerheid van ±# dB.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
   "lxynct": "Waarschijnlijk onder de limiet: de marge is groter dan de onzekerheid van ±# dB.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
@@ -1965,4 +1965,109 @@ TK_I18N.nl = {
   "1dr8mv5": "Gemarkeerd", // Marked
   "il8y6e": "Rekenmodules van dit onderwerp", // Calculators of this topic
   "u9hmxx": "Naar de inhoud", // Skip to the content
+  "1ynk7kh": "DC-DC-omvormer: buck en boost", // DC-DC converter: buck and boost
+  "1tt3q6a": "DC-DC-omvormer", // DC-DC converter
+  "31g6lh": "Een buck- of boostomvormer tegenover de limieten: de rimpel die door het ingangsfilter naar buiten komt, het veld van de hete lus en het schakelknooppunt, het naslingeren en de snubber, en of de omvormer met het filter stabiel blijft.", // A buck or boost converter against the limits: the ripple that leaves through the input filter, the field of the hot loop
+  "1wg6oiw": "Een schakelende omvormer is vaak de sterkste stoorbron op een print. Bekijk welk pad de doorslag geeft, en wat het ingangsfilter, de layout, de flanken en een snubber elk opleveren.", // A switching converter is often the strongest noise source on a board. See which path decides, and what the input filter,
+  "1uc6cz9": "Type omvormer", // Converter type
+  "1oeppf3": "Omvormer", // Converter
+  "4s26si": "Buck (verlagend)", // Buck (step-down)
+  "101rfuf": "Boost (verhogend)", // Boost (step-up)
+  "15exjop": "Ingangsspanning", // Input voltage
+  "huxg96": "Uitgangsspanning", // Output voltage
+  "1yjhxrd": "Uitgangsstroom", // Output current
+  "1cb3r49": "Schakelfrequentie", // Switching frequency
+  "pjggq5": "Stijg- en daaltijd van de schakelaar", // Rise and fall time of the switch
+  "16opslv": "Spoel van de omvormer", // Converter inductor
+  "48ep2w": "Rendement", // Efficiency
+  "wmkpts": "Keramische ingangscondensatoren, nominaal", // Ceramic input capacitors, nominal
+  "1g09148": "Ingangscondensatoren", // Input capacitors
+  "efhuud": "Overgebleven capaciteit bij de werkspanning", // Capacitance left at the working voltage
+  "10c8mlv": "X5R- en X7R-keramiek verliest capaciteit onder gelijkspanning, kleine maten het meest. Lees de waarde af uit de DC-biascurve van het onderdeel. Ze geldt voor C<sub>in</sub> en voor de filtercondensator.", // X5R and X7R ceramics lose capacitance under DC voltage, small sizes the most. Read it from the DC-bias curve of the part
+  "cy9ok5": "hun serieweerstand", // their series resistance
+  "c6p8hw": "hun serie-inductantie", // their series inductance
+  "uko2gj": "Ingangsfilter", // Input filter
+  "1am47c9": "Aanwezig", // Fitted
+  "deku7v": "Geen", // None
+  "b1jq8r": "Filterspoel", // Filter inductor
+  "158sgux": "Keramische filtercondensator, nominaal", // Ceramic filter capacitor, nominal
+  "bxu5jz": "Dempingscondensator (elektrolytisch)", // Damping capacitor (electrolytic)
+  "cgf2zr": "de serieweerstand ervan", // its series resistance
+  "1ls5c5y": "Weerstand van de filterspoel", // Resistance of the filter inductor
+  "1iozt6f": "Wikkelcapaciteit van de filterspoel", // Winding capacitance of the filter inductor
+  "11lusu3": "Hete lus, oppervlak", // Hot loop, area
+  "1woj3tr": "Layout", // Layout
+  "g21jxe": "Hete lus, inductantie", // Hot loop, inductance
+  "1xp5y6l": "Capaciteit op het schakelknooppunt", // Capacitance at the switch node
+  "1wo1iz3": "Hete lus, weerstand", // Hot loop, resistance
+  "15gutqr": "Strooicapaciteit van het schakelknooppunt naar de omgeving", // Stray capacitance of the switch node to the surroundings
+  "2ykcht": "RC-snubber", // RC snubber
+  "4jcen2": "Snubber op het schakelknooppunt", // Snubber at the switch node
+  "kb2p84": "Snubbercondensator", // Snubber capacitor
+  "1jebwxr": "Snubberweerstand", // Snubber resistor
+  "18j5iqy": "12 V naar 3.3 V, 3 A, 500 kHz met ingangsfilter", // 12 V to 3.3 V, 3 A, 500 kHz with an input filter
+  "1tsjipi": "Dezelfde omvormer zonder filter", // Same converter without the filter
+  "1nx4j0p": "Slechte layout: ingangscondensator ver van de schakelaar", // Poor layout: input capacitor far from the switch
+  "1aoizcz": "24 V naar 5 V, 2 A, 400 kHz", // 24 V to 5 V, 2 A, 400 kHz
+  "jauuoc": "Boost: 5 V naar 12 V, 1 A, 600 kHz", // Boost: 5 V to 12 V, 1 A, 600 kHz
+  "1t208rh": "Drie wegen uit een omvormer", // Three ways out of a converter
+  "170frz2": "<b>Door de ingang.</b> Een buckomvormer haalt zijn stroom in pulsen uit de ingangscondensatoren. De harmonischen van die pulsen geven een rimpelspanning over de condensatoren, en die spanning stuurt stroom de voedingslijn in. Een boostomvormer heeft zijn spoel aan de ingang en trekt dus een gladde stroom met een kleine driehoekige rimpel.", // <b>Through the input.</b> A buck converter takes its current from the input capacitors in pulses. The harmonics of these
+  "fy3vqx": "<b>Vanuit de hete lus.</b> Dit is de lus waarin de stroom bij elke flank springt: ingangscondensator, schakelaar en diode bij een buck, uitgangscondensator, diode en schakelaar bij een boost. Ze straalt als een kleine lus, evenredig met haar oppervlak.", // <b>From the hot loop.</b> This is the loop in which the current jumps at every edge: input capacitor, switch and diode i
+  "mkhifi": "<b>Vanuit het schakelknooppunt.</b> De spanning daar springt met de volle ingangsspanning (buck) of uitgangsspanning (boost). Een strooicapaciteit van een tiende picofarad is genoeg om common-modestroom door de kabels te sturen.", // <b>From the switch node.</b> Its voltage jumps by the full input (buck) or output (boost) voltage. A stray capacitance o
+  "8s4urx": "Naslingeren", // Ringing
+  "10uq54w": "De inductantie L<sub>p</sub> van de hete lus en de capaciteit C<sub>sw</sub> van het schakelknooppunt vormen een resonantiekring. Elke flank laat die naslingeren, en de harmonischen rond deze frequentie worden sterker:", // The inductance L<sub>p</sub> of the hot loop and the capacitance C<sub>sw</sub> of the switch node form a resonant circu
+  "60ldo0": "Y<sub>sw</sub> is de admittantie van C<sub>sw</sub> met de snubber parallel. De lusstroom is (V·Y<sub>sw</sub> + I)·H, met de trapezia van de geschakelde spanning V en stroom I. De twee delen worden in amplitude opgeteld, het ongunstigste geval.", // Y<sub>sw</sub> is the admittance of C<sub>sw</sub> with the snubber in parallel. The loop current is (V·Y<sub>sw</sub> +
+  "fmjky9": "Brengt het filter de omvormer uit balans?", // Will the filter upset the converter?
+  "33ylha": "Een omvormer met geregelde uitgang trekt minder stroom als zijn ingangsspanning stijgt. Voor het filter lijkt hij op een negatieve weerstand. Komt de uitgangsimpedantie Z<sub>o</sub> van het filter daarbij in de buurt, dan gaan de twee oscilleren:", // A converter with a regulated output draws less current when its input voltage rises. To the filter it looks like a negat
+  "1wb2czf": "Houd minstens 6 dB ertussen, bij de laagste ingangsspanning en volle belasting. De piek van Z<sub>o</sub> ligt waar de filterspoel resoneert met de ingangscondensatoren, en een dempingscondensator met wat serieweerstand verlaagt die.", // Aim for at least 6 dB between them at the lowest input voltage and full load. The peak of Z<sub>o</sub> is where the fil
+  "1l4i13": "Plaats de ingangscondensator (buck) of de uitgangscondensator (boost) direct naast de schakelaar en de diode, boven een ononderbroken massavlak. Zo worden zowel het oppervlak als de inductantie van de hete lus kleiner.", // Place the input capacitor (buck) or the output capacitor (boost) right next to the switch and the diode, over an unbroke
+  "1dc653i": "Kies keramische condensatoren op de capaciteit die bij de werkspanning overblijft. De helft van de capaciteit kost 6 dB in elke filtertrap.", // Choose ceramic capacitors by the capacitance that is left at the working voltage. Half the capacitance costs 6 dB in eac
+  "2ji1of": "Begin voor de demping met C<sub>d</sub> van minstens vier keer de keramische ingangscapaciteit en een serieweerstand rond √(L<sub>f</sub>/C<sub>in</sub>). Een gewone elektrolytische condensator heeft die weerstand vaak al.", // For damping, start with C<sub>d</sub> at least four times the ceramic input capacitance and a series resistance near √(L
+  "13ks284": "Begin voor een snubber met R = √(L<sub>p</sub>/C<sub>sw</sub>) en een condensator van drie tot vier keer C<sub>sw</sub>. Dat kost een vermogen van C·V²·f.", // For a snubber, start with R = √(L<sub>p</sub>/C<sub>sw</sub>) and a capacitor of three to four times C<sub>sw</sub>. It 
+  "8m8x0k": "Houd het koper van het schakelknooppunt klein, en sluit het binnenste wikkelingseinde van de spoel erop aan, niet het buitenste.", // Keep the copper of the switch node small, and connect the inner end of the inductor winding to it, not the outer end.
+  "1exoikv": "Dit is een schatting, met een onzekerheid van ±10 dB of meer. De stroompuls van de buckomvormer wordt als vlak beschouwd. Niet meegeteld zijn het veld dat vanuit de hete lus of de spoel van de omvormer rechtstreeks in het filter koppelt, de reverse recovery van de diode, spread-spectrumklokken en standen voor lage belasting. Elke harmonische telt met haar effectieve waarde, zoals een ontvanger die afleest; de pagina met de emissieschatting gebruikt net als het boek piekwaarden, en dat geeft 3 dB meer.", // This is an estimate, uncertain by ±10 dB or more. The current pulse of the buck converter is taken as flat. The estimate
+  "1nhqkyx": "CISPR 32 en FCC Part 15 stellen geleide limieten voor de netaansluiting. Op een gelijkspanningsingang dienen ze hier als maatstaf. Voertuigen hebben eigen limieten (CISPR 25), die niet zijn opgenomen. De twee LISN-takken zijn 50 Ω // 50 µH, één in elke voedingslijn.", // CISPR 32 and FCC Part 15 set conducted limits for the mains port. On a DC input they serve here as a yardstick. Vehicles
+  "17se59x": "Boek: 12.1.5 (schakelende voedingen, lus met hoge di/dt), 10.2.1 (lus en kabel, verg. 10.12, 10.13), bijl. D.7 (trapezium). Naslingeren, filter en demping: netwerkanalyse; het stabiliteitscriterium is van Middlebrook.", // Book: 12.1.5 (switching supplies, high di/dt loop), 10.2.1 (loop and cable, eqs. 10.12, 10.13), App. D.7 (trapezoid). Ri
+  "1hubysr": "Omvormer met ingangsfilter, hete lus en schakelknooppunt", // Converter with its input filter, the hot loop and the switch node
+  "12cbb4y": "hete lus", // hot loop
+  "crqh77": "schakelknooppunt", // switch node
+  "1tpvi0w": "snubber", // snubber
+  "1rxh2u9": "Geleid, # tot #", // Conducted, # to #
+  "dolv7c": "Gestraald, # tot #", // Radiated, # to #
+  "10mmf5u": "Hete lus", // Hot loop
+  "1fpkpff": "Schakelknooppunt en kabel", // Switch node and cable
+  "k349p0": "Gestraalde limiet", // Radiated limit
+  "sw1jjq": "Stijgende flank op het schakelknooppunt", // Rising edge at the switch node
+  "78i57z": "Filter tegenover de ingang van de omvormer", // Filter against the converter input
+  "hzse7s": "Uitgangsimpedantie van het filter", // Output impedance of the filter
+  "czlxio": "Ingangsweerstand van de omvormer (negatief)", // Input resistance of the converter (negative)
+  "1ebwd51": "Met de snubber", // With the snubber
+  "1b49frh": "bepaald door de gestraalde storing", // set by the radiated noise
+  "1niuyxc": "bepaald door de geleide storing", // set by the conducted noise
+  "n0f8uk": "Marge, geleid", // Conducted margin
+  "18f2acb": "Marge, gestraald", // Radiated margin
+  "1y9dpa8": "bij # (harmonische #), vooral ingangsrimpel", // at # (harmonic #), mostly input ripple
+  "w40mwm": "bij # (harmonische #), vooral common mode", // at # (harmonic #), mostly common mode
+  "1j01i8c": "bij # (harmonische #), vooral van de hete lus", // at # (harmonic #), mostly from the hot loop
+  "co2t7d": "bij # (harmonische #), vooral van het schakelknooppunt", // at # (harmonic #), mostly from the switch node
+  "19rueqw": "het schakelknooppunt piekt op #", // the switch node peaks at #
+  "gi7ajc": "Stabiliteit met filter", // Filter stability
+  "1j070we": "R_in # tegenover de piek van Z_o, #; streef naar # dB", // R_in # over the peak of Z_o, #; aim for # dB
+  "18ar1mo": "geen filter aanwezig", // no filter fitted
+  "n7ilce": "Stroom in de ingangscondensator", // Input capacitor current
+  "1utkkzb": "effectief; rimpel #", // r.m.s.; ripple #
+  "1hc6xr0": "Snubber om te proberen", // Snubber to try
+  "9mqvk2": "zou # kosten", // would cost #
+  "1grmnnz": "Verlies in de snubber", // Snubber loss
+  "fan5hq": "een goede beginwaarde voor R: #", // a good resistor to start with: #
+  "1fmupqv": "Een buckomvormer heeft een uitgang onder zijn ingangsspanning nodig", // A buck converter needs an output below its input voltage
+  "r80apb": "Een boostomvormer heeft een uitgang boven zijn ingangsspanning nodig", // A boost converter needs an output above its input voltage
+  "xyf3g": "De flanken passen niet in de schakelperiode", // The edges do not fit in the switching period
+  "1sos7jv": "Het ingangsfilter houdt alleen tegen wat door de ingang komt: de hete lus en het schakelknooppunt stralen eromheen.", // The input filter only stops what comes through the input: the hot loop and the switch node radiate past it.
+  "1gwrpav": "Bij 12 V houden deze keramische condensatoren maar de helft van hun capaciteit over. Hoeveel geleide marge zou je zien als je op de nominale waarde vertrouwde?", // At 12 V these ceramic capacitors keep only half of their capacitance. How much conducted margin would you see if you tru
+  "lpp0eu": "Ongeveer 8 dB meer, en niets daarvan is echt. Haal de capaciteit uit de DC-biascurve van het onderdeel.", // About 8 dB more, and none of it real. Take the capacitance from the DC-bias curve of the part.
+  "5mwmdi": "Plaats een RC-snubber op het schakelknooppunt. Hoeveel wint de gestraalde marge?", // Fit an RC snubber at the switch node. How much does the radiated margin gain?
+  "9kzdbw": "Ongeveer 10 dB, want de ergste harmonischen liggen op de frequentie van het naslingeren. De prijs is 72 mW.", // About 10 dB, because the worst harmonics sit at the ringing frequency. The price is 72 mW.
+  "1sxlus8": "Laat de dempingscondensator weg om geld te besparen. De emissies veranderen nauwelijks, maar past het filter nog bij de omvormer?", // Leave out the damping capacitor to save money. The emissions hardly change, but does the filter still suit the converter
+  "1pjdi12": "Nee. De resonantie van het filter komt nu boven de ingangsweerstand van de omvormer uit, en de voeding kan gaan oscilleren.", // No. The resonance of the filter now rises above the input resistance of the converter, and the supply can start to oscil
 };

@@ -1951,8 +1951,8 @@ TK_I18N.tr = {
   "1tz8unq": "20 dB yükselir. Kara Kuvvetleri donanımı kendi radyo antenlerinin yanında çalışır, bu yüzden sınırı çok daha düşüktür.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Bunun yerine bir helikopterin dışına, 200 V/m alana takın. Devre ne kadar daha fazla ekranlama ister?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB daha fazla: alan, kara donanımı için geçerli 50 V/m'nin dört katıdır.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1a0ejl": "Sürüm 1.8 · E. Tozlu", // Version 1.8 · by E. Tozlu
-  "an6urq": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, sivil ve askeri emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, karışma, LC filtreler, ferritler, ekranlama, kasa rezonanslarıyla havalandırma ızgaraları, yakın ve uzak alanlar, alandan kabloya kuplaj, ölçülen bir dalga biçiminin spektrumu, şebeke filtreleri, geçici olay bastırıcıları, şebeke harmonikleri, şebeke kaçak akımı ve kırpışma, ESD, burst ve surge darbeleri, ölçüm zinciri, alıcı tarama süresi ve üretim için 80/80 kuralı. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
+  "1tf4f6e": "Sürüm 1.9 · E. Tozlu", // Version 1.9 · by E. Tozlu
+  "86m6ow": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, sivil ve askeri emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, DC-DC dönüştürücülerin gürültüsü, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, karışma, LC filtreler, ferritler, ekranlama, kasa rezonanslarıyla havalandırma ızgaraları, yakın ve uzak alanlar, alandan kabloya kuplaj, ölçülen bir dalga biçiminin spektrumu, şebeke filtreleri, geçici olay bastırıcıları, şebeke harmonikleri, şebeke kaçak akımı ve kırpışma, ESD, burst ve surge darbeleri, ölçüm zinciri, alıcı tarama süresi ve üretim için 80/80 kuralı. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students
   "8cu8ky": "Modeller EMC tasarımı üzerine açık literatürü, esas olarak Tim Williams'ın <i>EMC for Product Designers</i> kitabının 4. baskısını (Newnes/Elsevier, 2007) izler. Bölüm numaraları bu kitaba atıfta bulunur. Sınır çizgileri CISPR 32 / EN 55032, FCC Part 15 ve MIL-STD-461H'nin güncel baskılarından alınmıştır. Şekiller yeniden çizilmiş ve metin yeniden ifade edilmiştir. Yazar, yayıncı veya standart kuruluşlarıyla bağlantılı değildir ve onlar tarafından onaylanmamıştır.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
   "yr0bru": "Büyük olasılıkla sınırın üstünde: aşım, ±# dB belirsizlikten büyük.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
   "lxynct": "Büyük olasılıkla sınırın altında: pay, ±# dB belirsizlikten büyük.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
@@ -1965,4 +1965,109 @@ TK_I18N.tr = {
   "1dr8mv5": "İşaretli", // Marked
   "il8y6e": "Bu konunun hesaplayıcıları", // Calculators of this topic
   "u9hmxx": "İçeriğe geç", // Skip to the content
+  "1ynk7kh": "DC-DC dönüştürücü: buck ve boost", // DC-DC converter: buck and boost
+  "1tt3q6a": "DC-DC dönüştürücü", // DC-DC converter
+  "31g6lh": "Bir buck veya boost dönüştürücü ve sınırlar: giriş filtresinden çıkan dalgalılık, sıcak döngünün ve anahtarlama düğümünün alanı, çınlama ve snubber devresi, ve filtreyle dönüştürücünün kararlı kalıp kalmadığı.", // A buck or boost converter against the limits: the ripple that leaves through the input filter, the field of the hot loop
+  "1wg6oiw": "Anahtarlamalı bir dönüştürücü çoğu zaman karttaki en güçlü gürültü kaynağıdır. Hangi yolun belirleyici olduğunu ve giriş filtresinin, yerleşimin, kenarların ve snubber devresinin ne sağladığını görün.", // A switching converter is often the strongest noise source on a board. See which path decides, and what the input filter,
+  "1uc6cz9": "Dönüştürücü türü", // Converter type
+  "1oeppf3": "Dönüştürücü", // Converter
+  "4s26si": "Buck (düşürücü)", // Buck (step-down)
+  "101rfuf": "Boost (yükseltici)", // Boost (step-up)
+  "15exjop": "Giriş gerilimi", // Input voltage
+  "huxg96": "Çıkış gerilimi", // Output voltage
+  "1yjhxrd": "Çıkış akımı", // Output current
+  "1cb3r49": "Anahtarlama frekansı", // Switching frequency
+  "pjggq5": "Anahtarın yükselme ve düşme süresi", // Rise and fall time of the switch
+  "16opslv": "Dönüştürücü bobini", // Converter inductor
+  "48ep2w": "Verim", // Efficiency
+  "wmkpts": "Seramik giriş kondansatörleri, anma değeri", // Ceramic input capacitors, nominal
+  "1g09148": "Giriş kondansatörleri", // Input capacitors
+  "efhuud": "Çalışma geriliminde kalan kapasite", // Capacitance left at the working voltage
+  "10c8mlv": "X5R ve X7R seramikler DC gerilim altında kapasite kaybeder, en çok da küçük kılıflar. Değeri parçanın DC-bias eğrisinden okuyun. C<sub>in</sub> ve filtre kondansatörü için geçerlidir.", // X5R and X7R ceramics lose capacitance under DC voltage, small sizes the most. Read it from the DC-bias curve of the part
+  "cy9ok5": "seri dirençleri", // their series resistance
+  "c6p8hw": "seri endüktansları", // their series inductance
+  "uko2gj": "Giriş filtresi", // Input filter
+  "1am47c9": "Var", // Fitted
+  "deku7v": "Yok", // None
+  "b1jq8r": "Filtre bobini", // Filter inductor
+  "158sgux": "Seramik filtre kondansatörü, anma değeri", // Ceramic filter capacitor, nominal
+  "bxu5jz": "Sönümleme kondansatörü (elektrolitik)", // Damping capacitor (electrolytic)
+  "cgf2zr": "seri direnci", // its series resistance
+  "1ls5c5y": "Filtre bobininin direnci", // Resistance of the filter inductor
+  "1iozt6f": "Filtre bobininin sargı kapasitesi", // Winding capacitance of the filter inductor
+  "11lusu3": "Sıcak döngü, alan", // Hot loop, area
+  "1woj3tr": "Yerleşim", // Layout
+  "g21jxe": "Sıcak döngü, endüktans", // Hot loop, inductance
+  "1xp5y6l": "Anahtarlama düğümündeki kapasite", // Capacitance at the switch node
+  "1wo1iz3": "Sıcak döngü, direnç", // Hot loop, resistance
+  "15gutqr": "Anahtarlama düğümünün çevreye kaçak kapasitesi", // Stray capacitance of the switch node to the surroundings
+  "2ykcht": "RC snubber", // RC snubber
+  "4jcen2": "Anahtarlama düğümünde snubber", // Snubber at the switch node
+  "kb2p84": "Snubber kondansatörü", // Snubber capacitor
+  "1jebwxr": "Snubber direnci", // Snubber resistor
+  "18j5iqy": "12 V’tan 3.3 V’a, 3 A, 500 kHz, giriş filtreli", // 12 V to 3.3 V, 3 A, 500 kHz with an input filter
+  "1tsjipi": "Aynı dönüştürücü, filtresiz", // Same converter without the filter
+  "1nx4j0p": "Kötü yerleşim: giriş kondansatörü anahtardan uzak", // Poor layout: input capacitor far from the switch
+  "1aoizcz": "24 V’tan 5 V’a, 2 A, 400 kHz", // 24 V to 5 V, 2 A, 400 kHz
+  "jauuoc": "Boost: 5 V’tan 12 V’a, 1 A, 600 kHz", // Boost: 5 V to 12 V, 1 A, 600 kHz
+  "1t208rh": "Dönüştürücüden çıkan üç yol", // Three ways out of a converter
+  "170frz2": "<b>Girişten.</b> Buck dönüştürücü akımını giriş kondansatörlerinden darbeler hâlinde çeker. Bu darbelerin harmonikleri kondansatörlerde bir dalgalılık gerilimi oluşturur ve bu gerilim besleme hattına akım sürer. Boost dönüştürücünün bobini giriştedir; bu yüzden küçük üçgen dalgalılığı olan düzgün bir akım çeker.", // <b>Through the input.</b> A buck converter takes its current from the input capacitors in pulses. The harmonics of these
+  "fy3vqx": "<b>Sıcak döngüden.</b> Bu, akımın her kenarda sıçradığı döngüdür: buck için giriş kondansatörü, anahtar ve diyot; boost için çıkış kondansatörü, diyot ve anahtar. Alanıyla orantılı olarak küçük bir döngü gibi ışır.", // <b>From the hot loop.</b> This is the loop in which the current jumps at every edge: input capacitor, switch and diode i
+  "mkhifi": "<b>Anahtarlama düğümünden.</b> Gerilimi, giriş (buck) veya çıkış (boost) geriliminin tamamı kadar sıçrar. Pikofaradın onda biri kadar bir kaçak kapasite, kablolar boyunca ortak mod akımı sürmeye yeter.", // <b>From the switch node.</b> Its voltage jumps by the full input (buck) or output (boost) voltage. A stray capacitance o
+  "8s4urx": "Çınlama", // Ringing
+  "10uq54w": "Sıcak döngünün endüktansı L<sub>p</sub> ile anahtarlama düğümünün kapasitesi C<sub>sw</sub> bir rezonans devresi oluşturur. Her kenar onu çınlatır ve bu frekansın yakınındaki harmonikler yükselir:", // The inductance L<sub>p</sub> of the hot loop and the capacitance C<sub>sw</sub> of the switch node form a resonant circu
+  "60ldo0": "Y<sub>sw</sub>, C<sub>sw</sub> ile ona paralel snubber devresinin admitansıdır. Döngü akımı (V·Y<sub>sw</sub> + I)·H olur; V ve I, anahtarlanan gerilimin ve akımın trapezleridir. İki parça genlik olarak toplanır; bu en kötü durumdur.", // Y<sub>sw</sub> is the admittance of C<sub>sw</sub> with the snubber in parallel. The loop current is (V·Y<sub>sw</sub> +
+  "fmjky9": "Filtre dönüştürücüyü bozar mı?", // Will the filter upset the converter?
+  "33ylha": "Çıkışı regüle edilen bir dönüştürücü, giriş gerilimi yükselince daha az akım çeker. Filtreye negatif bir direnç gibi görünür. Filtrenin çıkış empedansı Z<sub>o</sub> buna yaklaşırsa ikisi birlikte salınır:", // A converter with a regulated output draws less current when its input voltage rises. To the filter it looks like a negat
+  "1wb2czf": "En düşük giriş geriliminde ve tam yükte aralarında en az 6 dB hedefleyin. Z<sub>o</sub> tepesi, filtre bobininin giriş kondansatörleriyle rezonansa girdiği yerdedir; biraz seri dirençli bir sönümleme kondansatörü onu düşürür.", // Aim for at least 6 dB between them at the lowest input voltage and full load. The peak of Z<sub>o</sub> is where the fil
+  "1l4i13": "Giriş kondansatörünü (buck) veya çıkış kondansatörünü (boost), kesintisiz bir toprak düzleminin üzerinde, anahtar ile diyotun hemen yanına yerleştirin. Böylece sıcak döngünün hem alanı hem endüktansı küçülür.", // Place the input capacitor (buck) or the output capacitor (boost) right next to the switch and the diode, over an unbroke
+  "1dc653i": "Seramik kondansatörleri çalışma geriliminde kalan kapasiteye göre seçin. Kapasitenin yarıya inmesi her filtre katında 6 dB kaybettirir.", // Choose ceramic capacitors by the capacitance that is left at the working voltage. Half the capacitance costs 6 dB in eac
+  "2ji1of": "Sönümleme için C<sub>d</sub> değerini seramik giriş kapasitesinin en az dört katı, seri direnci de √(L<sub>f</sub>/C<sub>in</sub>) civarında seçerek başlayın. Sıradan bir elektrolitik kondansatörde bu direnç çoğu zaman zaten vardır.", // For damping, start with C<sub>d</sub> at least four times the ceramic input capacitance and a series resistance near √(L
+  "13ks284": "Snubber için R = √(L<sub>p</sub>/C<sub>sw</sub>) ve C<sub>sw</sub> değerinin üç-dört katı bir kondansatörle başlayın. Bedeli C·V²·f kadar güçtür.", // For a snubber, start with R = √(L<sub>p</sub>/C<sub>sw</sub>) and a capacitor of three to four times C<sub>sw</sub>. It 
+  "8m8x0k": "Anahtarlama düğümünün bakırını küçük tutun ve bobinin dış sargı ucunu değil, iç sargı ucunu bu düğüme bağlayın.", // Keep the copper of the switch node small, and connect the inner end of the inductor winding to it, not the outer end.
+  "1exoikv": "Bu, ±10 dB veya daha fazla belirsizliği olan bir tahmindir. Buck dönüştürücünün akım darbesi düz kabul edilir. Sıcak döngüden veya dönüştürücü bobininden doğrudan filtreye kuplajlanan alan, diyotun ters toparlanması, yayılı spektrum saat ve hafif yük modları hesaba katılmaz. Her harmonik, bir alıcının okuduğu gibi etkin değeriyle sayılır; emisyon tahmini sayfası kitaptaki gibi tepe değerleri kullanır ve bu 3 dB fazla verir.", // This is an estimate, uncertain by ±10 dB or more. The current pulse of the buck converter is taken as flat. The estimate
+  "1nhqkyx": "CISPR 32 ve FCC Part 15 iletilen emisyon sınırlarını şebeke bağlantısı için koyar. DC girişte burada bir ölçüt olarak kullanılırlar. Taşıtların kendi sınırları vardır (CISPR 25); bunlar dahil değildir. İki LISN kolu 50 Ω // 50 µH değerindedir, her besleme hattında bir tane.", // CISPR 32 and FCC Part 15 set conducted limits for the mains port. On a DC input they serve here as a yardstick. Vehicles
+  "17se59x": "Kitap: 12.1.5 (anahtarlamalı kaynaklar, yüksek di/dt döngüsü), 10.2.1 (döngü ve kablo, denk. 10.12, 10.13), Ek D.7 (trapez). Çınlama, filtre ve sönümleme: devre analizi; kararlılık ölçütü Middlebrook’a aittir.", // Book: 12.1.5 (switching supplies, high di/dt loop), 10.2.1 (loop and cable, eqs. 10.12, 10.13), App. D.7 (trapezoid). Ri
+  "1hubysr": "Giriş filtresi, sıcak döngüsü ve anahtarlama düğümüyle dönüştürücü", // Converter with its input filter, the hot loop and the switch node
+  "12cbb4y": "sıcak döngü", // hot loop
+  "crqh77": "anahtarlama düğümü", // switch node
+  "1tpvi0w": "snubber", // snubber
+  "1rxh2u9": "İletilen, # – #", // Conducted, # to #
+  "dolv7c": "Işınan, # – #", // Radiated, # to #
+  "10mmf5u": "Sıcak döngü", // Hot loop
+  "1fpkpff": "Anahtarlama düğümü ve kablo", // Switch node and cable
+  "k349p0": "Işınan emisyon sınırı", // Radiated limit
+  "sw1jjq": "Anahtarlama düğümünde yükselen kenar", // Rising edge at the switch node
+  "78i57z": "Filtre ve dönüştürücü girişi", // Filter against the converter input
+  "hzse7s": "Filtrenin çıkış empedansı", // Output impedance of the filter
+  "czlxio": "Dönüştürücünün giriş direnci (negatif)", // Input resistance of the converter (negative)
+  "1ebwd51": "Snubber ile", // With the snubber
+  "1b49frh": "ışınan gürültü belirliyor", // set by the radiated noise
+  "1niuyxc": "iletilen gürültü belirliyor", // set by the conducted noise
+  "n0f8uk": "İletilen emisyon payı", // Conducted margin
+  "18f2acb": "Işınan emisyon payı", // Radiated margin
+  "1y9dpa8": "# (harmonik #), çoğunlukla giriş dalgalılığı", // at # (harmonic #), mostly input ripple
+  "w40mwm": "# (harmonik #), çoğunlukla ortak mod", // at # (harmonic #), mostly common mode
+  "1j01i8c": "# (harmonik #), çoğunlukla sıcak döngüden", // at # (harmonic #), mostly from the hot loop
+  "co2t7d": "# (harmonik #), çoğunlukla anahtarlama düğümünden", // at # (harmonic #), mostly from the switch node
+  "19rueqw": "anahtarlama düğümü en çok # olur", // the switch node peaks at #
+  "gi7ajc": "Filtre kararlılığı", // Filter stability
+  "1j070we": "R_in # / Z_o tepesi #; hedef # dB", // R_in # over the peak of Z_o, #; aim for # dB
+  "18ar1mo": "filtre yok", // no filter fitted
+  "n7ilce": "Giriş kondansatörü akımı", // Input capacitor current
+  "1utkkzb": "etkin değer; dalgalılık #", // r.m.s.; ripple #
+  "1hc6xr0": "Denenecek snubber", // Snubber to try
+  "9mqvk2": "bedeli # olur", // would cost #
+  "1grmnnz": "Snubber kaybı", // Snubber loss
+  "fan5hq": "R için iyi bir başlangıç: #", // a good resistor to start with: #
+  "1fmupqv": "Buck dönüştürücünün çıkışı giriş geriliminin altında olmalıdır", // A buck converter needs an output below its input voltage
+  "r80apb": "Boost dönüştürücünün çıkışı giriş geriliminin üstünde olmalıdır", // A boost converter needs an output above its input voltage
+  "xyf3g": "Kenarlar anahtarlama periyoduna sığmıyor", // The edges do not fit in the switching period
+  "1sos7jv": "Giriş filtresi yalnızca girişten geleni durdurur: sıcak döngü ve anahtarlama düğümü onun yanından geçerek ışır.", // The input filter only stops what comes through the input: the hot loop and the switch node radiate past it.
+  "1gwrpav": "Bu seramik kondansatörler 12 V’ta kapasitelerinin yalnızca yarısını korur. Anma değerine güvenseydiniz iletilen emisyon payı ne kadar artardı?", // At 12 V these ceramic capacitors keep only half of their capacitance. How much conducted margin would you see if you tru
+  "lpp0eu": "Yaklaşık 8 dB fazla, ama hiçbiri gerçek değil. Kapasiteyi parçanın DC-bias eğrisinden alın.", // About 8 dB more, and none of it real. Take the capacitance from the DC-bias curve of the part.
+  "5mwmdi": "Anahtarlama düğümüne bir RC snubber ekleyin. Işınan emisyon payı ne kadar artar?", // Fit an RC snubber at the switch node. How much does the radiated margin gain?
+  "9kzdbw": "Yaklaşık 10 dB, çünkü en kötü harmonikler çınlama frekansındadır. Bedeli 72 mW.", // About 10 dB, because the worst harmonics sit at the ringing frequency. The price is 72 mW.
+  "1sxlus8": "Tasarruf için sönümleme kondansatörünü çıkarın. Emisyonlar neredeyse değişmez, ama filtre dönüştürücüye hâlâ uyuyor mu?", // Leave out the damping capacitor to save money. The emissions hardly change, but does the filter still suit the converter
+  "1pjdi12": "Hayır. Filtrenin rezonansı artık dönüştürücünün giriş direncinin üstüne çıkar ve besleme salınıma girebilir.", // No. The resonance of the filter now rises above the input resistance of the converter, and the supply can start to oscil
 };

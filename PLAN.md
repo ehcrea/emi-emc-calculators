@@ -148,7 +148,7 @@ An honest review of content and usability gave a ranked list; its first five poi
 4. CISPR 32 at 3 m: the tabulated 40/47 and 50/57 dBµV/m (`E.limitShift`), not 1/d from 10 m. Confirmed by several public sources that quote Table A.4; the standard itself was not at hand.
 5. Tour prompt: a line above the calculator in the page flow, not on the overview, instead of a box over the page.
 
-Still open from the review: DC-DC converters, ceramic capacitors under DC voltage, IEC 61000-4-3 and 4-6, CISPR 25 limits, and a comparison with real measurements.
+Still open from the review: IEC 61000-4-3 and 4-6, CISPR 25 limits, and a comparison with real measurements.
 
 ## Interface fixes (v1.8, built 2026-12-28)
 - Tabs: overview, checklist and report in the top bar; the calculators of the current topic in a row below it that scrolls away with the page. Up to 900 px the three top links are in the "All calculators" menu.
@@ -158,3 +158,13 @@ Still open from the review: DC-DC converters, ceramic capacitors under DC voltag
 - Correction to the review: the cards on the overview do fit; the cut-off cards came from a cropped screenshot.
 
 Small points still open: "I_n" as plain text in tables, and a decimal comma in the input fields (set by the browser) next to a point in the results.
+
+## Version tags (built 2026-12-28)
+Browsers keep files for 10 minutes, so a visitor who had just been on the site could get the new page with the old stylesheet and scripts. `tools/build-sw.js` now puts a tag (`?v=<hash>`) on every stylesheet and script in index.html, and the offline worker stores the files under their tag. Tested in headless Chrome with a 10-minute cache: the untagged site shows the fault, the tagged one does not, with and without the offline worker; all 24 calculators open with the server off.
+
+## DC-DC converter (v1.9, built 2026-12-28)
+`js/m-dcdc.js`, models `E.dcdc*` in js/emc.js. The book covers converters only in outline (12.1.5), so the model is circuit analysis, checked against a simulation in time (tests).
+- Buck and boost. Conducted: capacitor current through a damped input filter to two 50 Ω // 50 µH LISN arms, plus common mode through the stray capacitance of the switch node. Radiated: hot loop (eq. 10.12) and switch node with cable (eq. 10.13).
+- Ringing of hot-loop inductance with switch-node capacitance, RC snubber, ceramic capacitance left under DC voltage (one percentage, read by the user from the part's curve), filter stability (Middlebrook).
+- Harmonics count by r.m.s. value; the emission estimate page uses peak values like the book (3 dB more). The page says so.
+- Left out: CISPR 25 limits, coupling past the filter, reverse recovery, spread spectrum, a CE102 option, isolated converters, voltage-dependent capacitor curves on the decoupling page.

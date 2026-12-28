@@ -3,7 +3,7 @@
 {
   const E = TK.emc, TAU = 2 * Math.PI;
   TK.groups = [
-    { id: 'src', name: 'Sources and emissions', lead: 'From a clock edge to the field at the test antenna.', ids: ['spectrum', 'waveform', 'emission', 'fields'] },
+    { id: 'src', name: 'Sources and emissions', lead: 'From a clock edge to the field at the test antenna.', ids: ['spectrum', 'waveform', 'emission', 'dcdc', 'fields'] },
     { id: 'pcb', name: 'PCB layout', lead: 'Loops, tracks and capacitors: the cheapest place to solve a problem.', ids: ['budget', 'pcb', 'decouple', 'coupling'] },
     { id: 'filt', name: 'Filters and mains', lead: 'Keep noise off the cables, and stay within the rules of the mains port.', ids: ['filter', 'ferrite', 'mainsfilter', 'mains', 'harmonics'] },
     { id: 'imm', name: 'Shielding and immunity', lead: 'Keep fields in or out, and survive discharges and surges.', ids: ['shield', 'vent', 'fieldline', 'transient', 'suppressor'] },
@@ -21,6 +21,10 @@
     emission: { idea: 'Microamps on a cable radiate as much as milliamps in a loop on the board.', next: ['budget', 'ferrite', 'shield'], tries: [
       { q: 'Put the board in a case with 20 dB of shielding, but leave the cable as it is. How much does the worst margin improve?', set: { se: 20 }, ro: 'Worst margin to the limit', d: 0.7, a: 'Less than 1 dB. The cable leaves the shield and keeps radiating. Treat the stronger path first.' },
       { q: 'Halve the loop area. How much does the differential mode margin gain?', set: { A: 2 }, ro: 'Differential mode margin', d: 6, a: 'Half the area is 6 dB, at every frequency and at no cost. A ground plane under the track does far more than that.' }] },
+    dcdc: { idea: 'The input filter only stops what comes through the input: the hot loop and the switch node radiate past it.', next: ['decouple', 'filter', 'emission'], tries: [
+      { q: 'At 12 V these ceramic capacitors keep only half of their capacitance. How much conducted margin would you see if you trusted the nominal value?', set: { left: 100 }, ro: 'Conducted margin', d: 8.26, a: 'About 8 dB more, and none of it real. Take the capacitance from the DC-bias curve of the part.' },
+      { q: 'Fit an RC snubber at the switch node. How much does the radiated margin gain?', set: { snub: 'on' }, ro: 'Radiated margin', d: 9.82, a: 'About 10 dB, because the worst harmonics sit at the ringing frequency. The price is 72 mW.' },
+      { q: 'Leave out the damping capacitor to save money. The emissions hardly change, but does the filter still suit the converter?', set: { Cd: 0 }, ro: 'Filter stability', d: -37.8, a: 'No. The resonance of the filter now rises above the input resistance of the converter, and the supply can start to oscillate.' }] },
     fields: { idea: 'Close to a source the electric and magnetic fields go their own way; from about a sixth of a wavelength on they travel together as one wave.', next: ['units', 'shield', 'emission'], tries: [
       { q: 'Move ten times closer to the wire, from 3 m to 0.3 m. Does the field rise by 20 dB?', set: { r: 0.3 }, ro: 'Electric field', d: 50, a: 'It rises by about 50 dB. In the near field of a short wire the electric field falls with the cube of the distance, so the 1/r rule fails.' },
       { q: 'Now go ten times further away, to 30 m. What does the wave impedance become?', set: { r: 30 }, ro: 'Wave impedance', x: 1.266, a: '376 Ω, almost exactly the 377 Ω of free space: at this distance it is a plane wave.' }] },
@@ -36,7 +40,7 @@
     coupling: { idea: 'Crosstalk is made by change: it lasts as long as the edge and grows as the edge gets faster.', next: ['pcb', 'spectrum', 'fieldline'], tries: [
       { q: 'Make the edge twice as fast. What happens to the near-end crosstalk?', set: { tr: 1 }, ro: 'Near-end crosstalk', x: 2, a: 'It doubles: both the capacitive current and the inductive voltage follow the rate of change.' },
       { q: 'Lower the near-end resistor of the quiet line from 100 Ω to 10 Ω. What is left at the near end?', set: { RS2: 10 }, ro: 'Near-end crosstalk', x: 0.101, a: 'A tenth. But look at the far end: there the inductive part now dominates, and the pulse is larger than before.' }] },
-    filter: { idea: 'A filter has no attenuation of its own: it depends on the impedances on both sides.', next: ['ferrite', 'mainsfilter', 'decouple'], tries: [
+    filter: { idea: 'A filter has no attenuation of its own: it depends on the impedances on both sides.', next: ['ferrite', 'mainsfilter', 'dcdc'], tries: [
       { q: 'A catalogue promises 40 dB. Put the filter between 50 Ω and 50 Ω instead of 1 Ω and 1000 Ω. How much do you gain?', set: { Zs: 50, Zl: 50 }, ro: 'Catalogue filter in your circuit', d: 26.1, a: 'Only now do you get the 40 dB. Between 1 Ω and 1000 Ω the same filter gives 14 dB.' }] },
     ferrite: { idea: 'A ferrite adds a hundred ohms or so, which matters only where the circuit impedance is low.', next: ['filter', 'emission', 'mainsfilter'], tries: [
       { q: 'Loop the cable through the ferrite twice. What happens to its impedance?', set: { N: 2 }, ro: 'Impedance of the component', x: 4.17, a: 'About four times higher, since it grows with the square of the turns. The peak moves to a lower frequency at the same time.' },
@@ -91,6 +95,8 @@
   /* inputs left out of the short form: true = shown once it differs from its default, a function = shown when it applies */
   TK.more = {
     emission: { duty: true, nl: true, nHcm: true, loss: true, Zc: true, cap: true },
+    dcdc: { Lo: true, eta: true, esr: true, esl: true, Rlf: true, Cwf: true, Rp: true, Cs: true, Lc: true, Zc: true, d: true,
+      ...Object.fromEntries(['Lf', 'Cf', 'Cd', 'Rd'].map((k) => [k, (v) => v.flt === 'on'])), Csn: (v) => v.snub === 'on', Rsn: (v) => v.snub === 'on' },
     budget: { tr: (v) => v.fam === 'custom', dI: (v) => v.fam === 'custom', nHcm: true, loss: true, Zc: true, cap: true },
     spectrum: { unit: true, fmax: true, tr2: (v) => v.cmp === 'on', er: true, layer: true },
     pcb: { dc: true, rs: true, cd: true, ll: true },
@@ -144,6 +150,7 @@
     spectrum: ln('M10 58V38H24V58H38V38H52V58') + ln('M66 62H152', 'ai') + bars([46, 30, 22, 15, 10, 7, 4], 72, 11, 6, 'ap'),
     waveform: ln('M10 62H150', 'ad') + ln('M10 58H26L32 18C35 4 38 32 41 20S46 26 50 23H82L88 56C91 70 94 46 97 58S104 55 108 57H124L130 20C133 6 136 34 139 22S146 24 150 23', 'aa m-draw'),
     emission: box(12, 22, 44, 34) + ln('M20 48V34H36V48Z', 'aa') + ln('M56 46C74 46 74 60 100 60', 'ao') + `<g class="m-x">${arcs(66, 32, [12, 22, 32])}</g>` + ln('M130 62V26M118 26H142M122 18H138M126 34H134'),
+    dcdc: ln('M10 18H52M108 18H150M10 60H150M30 18V34M22 34H38M22 41H38M30 41V60') + ln('M52 18L70 8', 'aa') + ln('M74 18H84M80 18V34M72 34H88M80 34L72 46H88Z M80 46V60') + coil(84, 18, 3, 4) + `<g class="m-x">${ln('M40 28H68V52H40Z', 'ao')}</g>` + ln('M112 50V32H122V50H134V32H144V50', 'aa m-draw'),
     fields: ln('M80 10V62', 'ai') + ln('M80 36C100 4 138 14 138 36S100 68 80 36C60 4 22 14 22 36S60 68 80 36', 'aa m-draw') + dot(80, 36),
     budget: box(14, 10, 132, 52) + ln('M30 48V24H70V48Z', 'aa') + ln('M92 48V34H110V48Z', 'ao m-y') + ln('M30 55H70M92 55H110', 'ad'),
     pcb: box(14, 40, 132, 14, 'ab', 1) + box(14, 54, 132, 6, 'af', 1) + `<rect class="apo" x="62" y="33" width="36" height="7"/>` + `<g class="m-y">${ln('M56 40C40 20 120 20 104 40', 'ad')}${ln('M48 40C24 6 136 6 112 40', 'ad')}</g>`,

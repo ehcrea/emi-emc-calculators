@@ -10,11 +10,11 @@
  *   the cache.
  */
 'use strict';
-const CACHE = "emi-emc-calculators-7e88e6f7d2e2";
+const CACHE = "emi-emc-calculators-0c75ceff9dc2";
 const PREFIX = "emi-emc-calculators-";
 const FILES = [
-  "css/style.css",
-  "css/suite.css",
+  "css/style.css?v=b123f439",
+  "css/suite.css?v=b123f439",
   "icons/app-icon-180.png",
   "icons/app-icon-192.png",
   "icons/app-icon-512.png",
@@ -22,43 +22,44 @@ const FILES = [
   "icons/favicon-32.png",
   "icons/favicon.svg",
   "./",
-  "js/analytics.js",
-  "js/checklist.js",
-  "js/emc.js",
-  "js/help.js",
-  "js/i18n/de.js",
-  "js/i18n/es.js",
-  "js/i18n/nl.js",
-  "js/i18n/tr.js",
-  "js/learn.js",
-  "js/lib.js",
-  "js/m-budget.js",
-  "js/m-chain.js",
-  "js/m-coupling.js",
-  "js/m-decouple.js",
-  "js/m-emission.js",
-  "js/m-ferrite.js",
-  "js/m-fieldline.js",
-  "js/m-fields.js",
-  "js/m-filter.js",
-  "js/m-harmonics.js",
-  "js/m-limits.js",
-  "js/m-mains.js",
-  "js/m-mainsfilter.js",
-  "js/m-mil.js",
-  "js/m-pcb.js",
-  "js/m-sampling.js",
-  "js/m-scan.js",
-  "js/m-shield.js",
-  "js/m-spectrum.js",
-  "js/m-suppressor.js",
-  "js/m-transient.js",
-  "js/m-units.js",
-  "js/m-vent.js",
-  "js/m-waveform.js",
-  "js/pwa.js",
-  "js/scenes.js",
-  "js/suite.js",
+  "js/analytics.js?v=b123f439",
+  "js/checklist.js?v=b123f439",
+  "js/emc.js?v=b123f439",
+  "js/help.js?v=b123f439",
+  "js/i18n/de.js?v=b123f439",
+  "js/i18n/es.js?v=b123f439",
+  "js/i18n/nl.js?v=b123f439",
+  "js/i18n/tr.js?v=b123f439",
+  "js/learn.js?v=b123f439",
+  "js/lib.js?v=b123f439",
+  "js/m-budget.js?v=b123f439",
+  "js/m-chain.js?v=b123f439",
+  "js/m-coupling.js?v=b123f439",
+  "js/m-dcdc.js?v=b123f439",
+  "js/m-decouple.js?v=b123f439",
+  "js/m-emission.js?v=b123f439",
+  "js/m-ferrite.js?v=b123f439",
+  "js/m-fieldline.js?v=b123f439",
+  "js/m-fields.js?v=b123f439",
+  "js/m-filter.js?v=b123f439",
+  "js/m-harmonics.js?v=b123f439",
+  "js/m-limits.js?v=b123f439",
+  "js/m-mains.js?v=b123f439",
+  "js/m-mainsfilter.js?v=b123f439",
+  "js/m-mil.js?v=b123f439",
+  "js/m-pcb.js?v=b123f439",
+  "js/m-sampling.js?v=b123f439",
+  "js/m-scan.js?v=b123f439",
+  "js/m-shield.js?v=b123f439",
+  "js/m-spectrum.js?v=b123f439",
+  "js/m-suppressor.js?v=b123f439",
+  "js/m-transient.js?v=b123f439",
+  "js/m-units.js?v=b123f439",
+  "js/m-vent.js?v=b123f439",
+  "js/m-waveform.js?v=b123f439",
+  "js/pwa.js?v=b123f439",
+  "js/scenes.js?v=b123f439",
+  "js/suite.js?v=b123f439",
   "manifest.webmanifest"
 ];
 const EXTERNAL = ["https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"];
@@ -66,10 +67,12 @@ const FONT_CSS = ["https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min
 const NETWORK_TIMEOUT = 4000;
 const SCOPE = new URL('./', self.location).href;
 
-// Same-origin cache key: no query string, and ".../index.html" is stored as ".../".
+// Same-origin cache key: ".../index.html" is stored as ".../", and the query string is dropped
+// except for the version tag of a stylesheet or script: a page only gets the files it belongs to.
 function key(request) {
   const url = new URL(request.url);
-  return url.origin + url.pathname.replace(/\/index\.html$/, '/');
+  const v = /\.(css|js)$/.test(url.pathname) && url.searchParams.get('v');
+  return url.origin + url.pathname.replace(/\/index\.html$/, '/') + (v ? '?v=' + v : '');
 }
 
 async function cacheExternal(cache, url) {
