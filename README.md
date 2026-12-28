@@ -11,7 +11,7 @@ The models follow *EMC for Product Designers*, 4th edition (Tim Williams, Newnes
 | Module | Book | What it gives you |
 |---|---|---|
 | Units, fields and lines | D.1–D.3, 10.1.4, 6.5 | dBµV, dBm, V and W in any impedance; V/m, dBµV/m, A/m, T and W/m²; wavelength, near/far boundary λ/2π, Rayleigh distance; wave impedance against distance; VSWR, return loss and mismatch uncertainty |
-| Emission limits | 4.8, 6.4 | CISPR 32 / EN 55032 and FCC Part 15, Class A and B: radiated limits at any measuring distance (1/d), above 1 GHz average and peak; conducted QP and average limits on the mains port |
+| Emission limits | 4.8, 6.4 | CISPR 32 / EN 55032 and FCC Part 15, Class A and B: radiated limits at any measuring distance (CISPR tables at 3 m and 10 m, otherwise 1/d), above 1 GHz average and peak; conducted QP and average limits on the mains port |
 | Military limits: MIL-STD-461H | standard 5.5, 5.12, 5.18, 5.21 | RE102 and CE102 emission limits and RS103 and CS114 test levels for 13 platforms and three services, next to CISPR 32; margin of your equipment, and the shielding and cable filtering the test levels ask for |
 | Clock and switching spectrum | 12.1.1, D.7 | exact harmonics of a trapezoid with any duty cycle and unequal edges, the 20/40 dB-per-decade envelope, comparison with another edge time, critical line length |
 | Radiated emission estimate | 10.2.1, 12.1.2 | differential mode from a PCB loop and common mode from ground noise onto a cable, harmonic by harmonic against the limit; shielding and cable attenuation needed |
@@ -57,6 +57,8 @@ Examples of what is checked:
 
 - Section 10.2.1: a 10 cm² loop with 20 mA at 50 MHz gives 42 dBµV/m at 10 m, 12 dB over Class B; 20 µA of common-mode current on 1 m of cable gives 42 dBµV/m, 5 µA meets 30 dBµV/m.
 - Table 12.1 working: 74ALS at 30 MHz, the 5th harmonic is 3.83 mA at 150 MHz and the allowed loop area 1.395 cm². Table 12.2 working: 74HC at 10 MHz, I<sub>CM</sub> 2.8 µA, V<sub>N</sub> 4.18 mV, I(9) 0.826 mA, 8.95 nH, 3.19 cm. Every entry of both tables is reproduced within the book's rounding.
+- CISPR 32 limits at 3 m are the tabulated 40/47 (Class B) and 50/57 dBµV/m (Class A), not the 10 m limits plus 10.46 dB.
+- Stripline impedance (Wheeler 1978) agrees within 0.5 % with the exact zero-thickness solution for w/b from 0.05 to 3; the book's formula is 3 % low at w/b = 0.19 and 13 % low at 0.75.
 - Exact Fourier coefficients equal the book's formula for equal edges; unequal edges give even harmonics; a 1/3 duty cycle removes the 3rd; Fig. 12.1's 1 ns against 7 ns edges differ by 20·log 7 ≈ 17 dB in the envelope.
 - Appendix D.5.3: microstrip 130 Ω and stripline 74 Ω on 1.6 mm FR4 with a 0.3 mm track, 56 and 69 ps/cm; Table 12.3 critical lengths.
 - Appendix D.4: skin depth 66 µm in copper at 1 MHz, re-reflection −0.53 dB at t = δ, plane-wave reflection 108 dB; a λ/2 slot gives 0 dB and 100 holes cost 20 dB.

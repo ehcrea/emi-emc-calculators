@@ -25,7 +25,7 @@
   <div class="wrap">
     <a class="brand" href="#home" aria-label="Home">
       <img class="logo" src="icons/favicon.svg" width="30" height="30" alt="">
-      <span><b>EMI/EMC Design Calculators</b><small>Design for compatibility · v1.6</small></span>
+      <span><b>EMI/EMC Design Calculators</b><small>Design for compatibility · v1.7</small></span>
     </a>
     <button type="button" class="btn all-btn" id="all-open" data-i18n-title title="All calculators" aria-expanded="false" aria-controls="all"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1h5v5H1zM8 1h5v5H8zM1 8h5v5H1zM8 8h5v5H8z" fill="currentColor"/></svg><span data-i18n>All calculators</span></button>
     <nav class="nav" id="nav" aria-label="Modules"></nav>
@@ -40,7 +40,9 @@
   </div>
   <div class="all" id="all" hidden><div class="all-in"></div></div>
 </header>
+<button type="button" class="peek" id="peek" hidden></button>
 <main id="main">
+<div class="tour-offer" id="tour-offer" hidden role="region" aria-label="Guided tour" data-i18n-title title="Guided tour"><p data-i18n><b>New here?</b> A one-minute tour shows where everything is.</p><div class="tour-btns"><button type="button" class="btn" data-tour-dismiss data-i18n>No thanks</button><button type="button" class="btn" data-tour-start data-i18n>Take the tour</button></div></div>
   <section id="view-report" class="view" hidden>
     <div class="band head"><div class="wrap"><div class="head-row"><div><p class="ch"><b data-i18n>Report</b></p><h1 data-i18n>Combined report</h1></div>
       <div class="head-tools"><button class="btn" id="rep-print" data-i18n>Print report</button></div></div>
@@ -115,7 +117,7 @@
 
 <dialog class="about" id="about" aria-labelledby="about-title">
   <form method="dialog"><button class="btn btn-icon about-close" title="Close" aria-label="Close" data-i18n-title>✕</button></form>
-  <div class="about-head"><img src="icons/favicon.svg" alt=""><div><h2 id="about-title">EMI/EMC Design Calculators</h2><p data-i18n>Version 1.6 · by E. Tozlu</p></div></div>
+  <div class="about-head"><img src="icons/favicon.svg" alt=""><div><h2 id="about-title">EMI/EMC Design Calculators</h2><p data-i18n>Version 1.7 · by E. Tozlu</p></div></div>
   <p data-i18n>A free, browser-based set of design calculators for electromagnetic compatibility, for engineers, designers and students: dB and field conversions, commercial and military emission limits, the spectrum of clock and switching edges, radiated emission estimates from PCB loops and cables, allowed loop area and track length, PCB inductance and line impedance, decoupling, crosstalk, LC filters, ferrites, shielding, ventilation grilles with the resonances of the case, near and far fields, field-to-cable coupling, the spectrum of a measured waveform, mains filters, transient suppressors, mains harmonics, mains leakage and flicker, ESD, burst and surge pulses, the measurement chain, receiver scan time and the 80/80 production rule. All calculations run in your browser and every calculator shows its equations. Designs can be saved to and opened from a file. Every calculator has a share link and a printable report, and the interface is available in English, German, Dutch, Turkish and Spanish.</p>
   <p data-i18n>The models follow the public literature on EMC design, mainly <i>EMC for Product Designers</i>, 4th edition, by Tim Williams (Newnes/Elsevier, 2007). Section numbers refer to that book. Limit lines are taken from the current editions of CISPR 32 / EN 55032, FCC Part 15 and MIL-STD-461H. Figures are redrawn and the text is paraphrased. Not affiliated with or endorsed by the author, the publisher or the standards bodies.</p>
   <p data-i18n>Made by E. Tozlu. More engineering tools at <a href="https://tools.ehcrea.com" target="_blank" rel="noopener">tools.ehcrea.com</a> and <a href="https://ehcrea.com" target="_blank" rel="noopener">ehcrea.com</a>.</p>
@@ -124,7 +126,6 @@
   <p><button type="button" class="btn" data-tour-start data-i18n>Take the tour</button></p>
   <p class="about-meta" data-i18n>Results are design estimates from simplified models. Confirm a design with measurements and a compliance test.</p>
 </dialog>
-<div class="tour-offer" id="tour-offer" hidden role="region" aria-label="Guided tour" data-i18n-title title="Guided tour"><p data-i18n><b>New here?</b> A one-minute tour shows where everything is.</p><div class="tour-btns"><button type="button" class="btn" data-tour-dismiss data-i18n>No thanks</button><button type="button" class="btn on" data-tour-start data-i18n>Take the tour</button></div></div>
 <div class="tour" id="tour" hidden role="dialog" aria-labelledby="tour-h" aria-describedby="tour-body"><p class="tour-n" aria-live="polite"></p><h3 id="tour-h"></h3><div id="tour-body"></div>
   <div class="tour-btns"><button type="button" class="btn" data-tour-skip data-i18n>Skip the tour</button><span class="tour-sp"></span><button type="button" class="btn" data-tour-back data-i18n>Back</button><button type="button" class="btn on" data-tour-next data-i18n>Next</button></div></div>
 <div id="tour-steps" hidden>
@@ -238,7 +239,7 @@
   document.querySelector('[data-path-go]').addEventListener('click', e => { e.preventDefault(); document.getElementById('path').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
   // the example's results come from the modules themselves, worked out when the list comes into view
   const pathFill = () => { let i = 0; const one = () => { const s = TK.path[i]; const el = document.querySelector(`[data-ro="${i}"]`);
-    { const r = TK.roOf(s.id, s.set); el.innerHTML = s.ro.map(k => `${TK.td(k)}: <strong>${r[k] || '—'}</strong>`).join('<br>'); }
+    { const r = TK.capOf(s.id, s.set).show; el.innerHTML = s.ro.map(k => `${TK.td(k)}: <strong>${r[k] || '—'}</strong>`).join('<br>'); }
     if (++i < TK.path.length) setTimeout(one, 0); }; one(); };
   new IntersectionObserver((es, o) => { if (es.some(x => x.isIntersecting)) { o.disconnect(); pathFill(); } }, { rootMargin: '200px' }).observe(document.getElementById('path-list'));
   function mount(m) {
@@ -323,7 +324,7 @@
       try { if (m.init) m.init(box); m.update(TK.moduleValues(id), box); } catch (e) { console.error(e); }
       box.querySelectorAll('input,textarea,select,button:not(.csv)').forEach(x => { if (!x.closest('.inputs')) x.disabled = true; });
     }
-    document.getElementById('rep-meta').innerHTML = `<p>${t('Report')} · ${new Date().toLocaleString(TK.lang)} · EMI/EMC Design Calculators v1.6 · tools.ehcrea.com</p>`;
+    document.getElementById('rep-meta').innerHTML = `<p>${t('Report')} · ${new Date().toLocaleString(TK.lang)} · EMI/EMC Design Calculators v1.7 · tools.ehcrea.com</p>`;
     TK.tex(repOut);
   };
   document.getElementById('rep-all').addEventListener('click', () => repList.querySelectorAll('input').forEach(i => (i.checked = true)));
@@ -370,10 +371,10 @@
   // printed report: date, link back to these inputs, and the input values (the input panel is not printed)
   window.addEventListener('beforeprint', () => {
     const id = (location.hash || '').slice(1).split('?')[0];
-    if (id === 'checklist') ckView.querySelector('.ck-meta').innerHTML = `<p>${TK.esc(TK.check.get().name)}</p><p>${new Date().toLocaleString(TK.lang)} · EMI/EMC Design Calculators v1.6 · tools.ehcrea.com</p>`;
+    if (id === 'checklist') ckView.querySelector('.ck-meta').innerHTML = `<p>${TK.esc(TK.check.get().name)}</p><p>${new Date().toLocaleString(TK.lang)} · EMI/EMC Design Calculators v1.7 · tools.ehcrea.com</p>`;
     if (!mounted[id]) return;
     const link = location.origin + location.pathname + TK.shareHash(id);
-    mounted[id].querySelector('.print-meta').innerHTML = `<p>${t('Report')} · ${new Date().toLocaleString(TK.lang)} · EMI/EMC Design Calculators v1.6 · tools.ehcrea.com</p>
+    mounted[id].querySelector('.print-meta').innerHTML = `<p>${t('Report')} · ${new Date().toLocaleString(TK.lang)} · EMI/EMC Design Calculators v1.7 · tools.ehcrea.com</p>
       <h3>${t('Inputs')}</h3>${TK.inputsSummary(id)}<p class="note">${t('Open these inputs again:')} <a href="${TK.esc(link)}">${TK.esc(link.length > 90 ? link.slice(0, 90) + '…' : link)}</a></p>`;
   });
   route();
@@ -408,7 +409,34 @@
     document.addEventListener('keydown', (e) => { if (k >= 0 && e.key === 'Escape') stop(); });
     window.addEventListener('hashchange', () => { if (k >= 0 && location.hash !== '#spectrum') stop(); });
     let first = null; try { first = localStorage.getItem('emc:tour'); } catch (e) { /* private mode */ }
-    if (!first && !/\?s=/.test(location.hash) && !navigator.webdriver) setTimeout(() => { if (k < 0) offer.hidden = false; }, 1500);
+    if (!first && !/\?s=/.test(location.hash) && !navigator.webdriver) {
+      // a line above the calculator, in the page flow so it never covers anything; the overview has its own button
+      const place = () => { offer.hidden = !fresh || k >= 0 || !TK.byId[(location.hash || '').slice(1).split('?')[0]]; };
+      let fresh = true; offer.addEventListener('click', (e) => { if (e.target.closest('button')) { fresh = false; place(); } });
+      document.querySelectorAll('[data-tour-start]').forEach((b) => b.addEventListener('click', () => { fresh = false; place(); }));
+      window.addEventListener('hashchange', place); place();
+    }
+  }
+  // on narrow screens the main result stays in view while the inputs are being changed
+  {
+    const peek = document.getElementById('peek'), rail = document.querySelector('.rail'), narrow = matchMedia('(max-width:900px)');
+    let due = false, html = '';
+    const draw = () => {
+      due = false;
+      const sec = narrow.matches && [...document.querySelectorAll('.view')].find((v) => !v.hidden), ro = sec && sec.querySelector('.work .readouts'), inp = sec && sec.querySelector('.inputs');
+      const main = ro && (ro.querySelector('.ro.big') || ro.querySelector('.ro')), top = rail.offsetHeight;
+      const on = !!main && !!inp && main.getBoundingClientRect().bottom < top + 8 && inp.getBoundingClientRect().bottom > top + 90 && inp.getBoundingClientRect().top < innerHeight - 60;
+      peek.hidden = !on; if (!on) return;
+      peek.style.top = top + 'px';
+      peek.className = 'peek' + (main.classList.contains('warn') ? ' warn' : main.classList.contains('ok') ? ' ok' : '');
+      const now = `<span>${main.querySelector('span').innerHTML}</span><b>${main.querySelector('b').innerHTML}</b><i aria-hidden="true">↑</i>`;
+      if (now !== html) peek.innerHTML = html = now;
+    };
+    const ask = () => { if (!due) { due = true; requestAnimationFrame(draw); } };
+    window.addEventListener('scroll', ask, { passive: true }); window.addEventListener('resize', ask); window.addEventListener('hashchange', ask);
+    document.addEventListener('input', () => setTimeout(ask, 0)); document.addEventListener('change', () => setTimeout(ask, 0));
+    new MutationObserver((ms) => { if (ms.some((x) => x.target.classList && x.target.classList.contains('readouts'))) ask(); }).observe(document.getElementById('main'), { childList: true, subtree: true });
+    peek.addEventListener('click', () => { const v = [...document.querySelectorAll('.view')].find((x) => !x.hidden), r = v.querySelector('.work .readouts'); window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - rail.offsetHeight - 12, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
   }
   TK.hero(document.getElementById('hero-fig'), document.getElementById('hero-ctl'));
   // KaTeX loads deferred: render equations when ready

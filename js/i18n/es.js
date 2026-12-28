@@ -261,7 +261,7 @@ TK_I18N.es = {
   "9e6ce6": "Límites de emisión", // Emission limits
   "1765wbp": "Límites", // Limits
   "1t3ub16": "Límites de emisión radiada de CISPR 32 / EN 55032 y FCC Part 15, Clase A y B, a cualquier distancia de medida, y los límites conducidos en el puerto de red.", // Radiated limits of CISPR 32 / EN 55032 and FCC Part 15, Class A and B, at any measuring distance, and the conducted limits on the mains port.
-  "1g1rk3m": "Las líneas de límite con las que se mide cada producto. Los límites radiados se convierten a su distancia de medida con la regla 1/d que usan las normas.", // The limit lines every product is measured against. Radiated limits are converted to your measuring distance with the 1/d rule the standards use.
+  "1udvs5b": "Las líneas de límite con las que se mide cada producto. Los límites radiados se muestran para su distancia de medida: a 3 m y 10 m, los valores de las normas; a otras distancias, convertidos.", // The limit lines every product is measured against. Radiated limits are shown for your measuring distance: the values in 
   "he556p": "Normas", // Standards
   "1sbajif": "Radiada", // Radiated
   "gmo3ls": "Representar hasta", // Plot up to
@@ -273,7 +273,7 @@ TK_I18N.es = {
   "mkdb5h": "Qué significan los límites", // What the limits mean
   "4fw0i2": "Las emisiones radiadas se miden con una antena a una distancia fija del producto (3 m o 10 m), en un emplazamiento con un plano de suelo reflectante, variando la altura de la antena y girando el producto para encontrar el máximo. Por debajo de 1 GHz se usa el detector de cuasi-pico; por encima de 1 GHz, los detectores de promedio y de pico.", // Radiated emissions are measured with an antenna at a set distance from the product (3 m or 10 m), on a site with a reflecting ground plane, scanning the antenna height and turning the product to find the maximum. Below 1 GHz the quasi-peak detector is used; above 1 GHz the average and peak detectors.
   "qm6veq": "Las emisiones conducidas en el puerto de red se miden como una tensión sobre una red de estabilización de impedancia de línea (LISN) de 50 Ω / 50 µH entre 150 kHz y 30 MHz, con un límite de cuasi-pico y uno de promedio. El límite de Clase B entre 150 y 500 kHz cae linealmente con el logaritmo de la frecuencia.", // Conducted emissions on the mains port are measured as a voltage across a 50 Ω / 50 µH line impedance stabilisation network (LISN) between 150 kHz and 30 MHz, with a quasi-peak and an average limit. The Class B limit between 150 and 500 kHz falls linearly with the logarithm of frequency.
-  "l0omys": "La conversión 1/d es lo que permiten las normas para una medida a otra distancia. Supone campo lejano, por lo que es optimista cerca de un producto grande a bajas frecuencias.", // The 1/d conversion is what the standards allow for a measurement at another distance. It assumes the far field, so it is optimistic close to a large product at low frequencies.
+  "142ch6m": "CISPR 32 da sus límites por debajo de 1 GHz tanto para 10 m como para 3 m, y los valores a 3 m son 10 dB más altos, no los 10,5 dB de la fórmula. Esta página usa los valores de la tabla a 3 m y 10 m, una línea recta entre ellos y la fórmula 1/d para otras distancias y para los límites de la FCC. La fórmula supone campo lejano, por lo que es optimista cerca de un producto grande a bajas frecuencias.", // CISPR 32 lists its limits below 1 GHz for both 10 m and 3 m, and the 3 m values are a round 10 dB higher, not the 10.5 d
   "1ywxmxn": "Clase A y Clase B", // Class A and Class B
   "1koa619": "La Clase B es para equipos que pueden usarse en viviendas, cerca de receptores de radio y televisión; la Clase A es solo para locales comerciales e industriales y es unos 10 dB más permisiva. Las clases de la FCC cumplen el mismo papel en EE. UU.", // Class B is for equipment that may be used in homes, close to radio and TV receivers; Class A is for commercial and industrial places only, and is about 10 dB more relaxed. The FCC classes play the same role in the USA.
   "195ydw1": "Fuentes", // Sources
@@ -300,7 +300,7 @@ TK_I18N.es = {
   "smzfx": "Clase B conducida QP", // Class B conducted QP
   "2hk4xu": "solo #–#", // #–# only
   "iuv52a": "Corrección de distancia", // Distance correction
-  "dty49k": "de # a la distancia de medida", // from # to the measuring distance
+  "1tkfao0": "CISPR # por debajo de #, de # a la distancia de medida", // CISPR # below #, from # to the measuring distance
   "gyg2gp": "Radiada (por encima de #: promedio)", // Radiated (above #: average)
   "zz60yb": "Inductancia de PCB e impedancia de línea", // PCB inductance and line impedance
   "k2prt2": "PCB L y Z₀", // PCB L & Z₀
@@ -327,7 +327,7 @@ TK_I18N.es = {
   "10dfq97": "L en µH con la longitud l en metros; las relaciones solo necesitan l, d, D, w y t en la misma unidad:", // L in µH with the length l in metres; the ratios only need l, d, D, w and t in the same unit:
   "1vm1lzl": "La inductancia de un conductor depende sobre todo de su longitud y solo débilmente (logarítmicamente) de su anchura. Lo que ayuda es acercar la corriente de retorno: la inductancia mutua M de los caminos de ida y vuelta cancela la mayor parte de su autoinductancia. Un plano de masa lo hace para todas las pistas a la vez, porque la corriente de retorno circula por el plano justo debajo de la pista.", // A conductor's inductance depends mostly on its length and only weakly (logarithmically) on its width. What helps is bringing the return current close: the mutual inductance M of the go and return paths cancels most of their self inductance. A ground plane does this for every track at once, because the return current flows in the plane right under the track.
   "wa0igj": "Líneas en una PCB", // Lines on a PCB
-  "tdavmt": "La fórmula de microstrip se usa mucho pero pierde precisión con pistas anchas (w/h por encima de 2 aproximadamente) e impedancias bajas; para trabajos con impedancia controlada use un solucionador de campos. La fórmula de la pista es de Grover; las demás, del apéndice D del libro.", // The microstrip formula is widely used but loses accuracy for wide tracks (w/h above about 2) and low impedances; use a field solver for controlled-impedance work. The track formula is Grover's; the others are from Appendix D of the book.
+  "1ba0tis": "La fórmula de microstrip se usa mucho pero pierde precisión con pistas anchas (w/h por encima de 2 aproximadamente) e impedancias bajas; para trabajos con impedancia controlada use un solucionador de campos. La fórmula de stripline es de Wheeler (1978), para una pista centrada entre los planos; w′ es el ancho de la pista con una pequeña corrección por su espesor. Se mantiene dentro de un 0,5 % aproximadamente con pistas estrechas y anchas, mientras que la fórmula más corta del libro solo está pensada para las estrechas. La fórmula de la pista es de Grover; las demás, del apéndice D del libro.", // The microstrip formula is widely used but loses accuracy for wide tracks (w/h above about 2) and low impedances; use a f
   "3ukosz": "microstrip", // microstrip
   "mvj93f": "stripline", // stripline
   "1txhqye": "Regla práctica: unos 8 nH/cm (20 nH por pulgada) para un hilo o una pista aislados. A 100 MHz son 5 Ω por cm, así que 10 mA de corriente armónica dan 50 mV de ruido por cm de pista de masa.", // Rule of thumb: about 8 nH/cm (20 nH per inch) for an isolated wire or track. At 100 MHz that is 5 Ω per cm, so 10 mA of harmonic current gives 50 mV of noise per cm of ground track.
@@ -1607,7 +1607,7 @@ TK_I18N.es = {
   "okdyam": "Sustituya la lógica HC por la familia AC, más rápida, a los mismos 10 MHz. ¿Cuánta área de bucle queda?", // Replace HC logic with the faster AC family at the same 10 MHz. How much loop area is left?
   "1j5s5k8": "Una octava parte. El reloj es el mismo; los flancos más rápidos y la mayor corriente consumen el resto del presupuesto.", // One eighth. The clock is the same; the faster edges and the higher current take the rest o
   "jh0b7e": "Ensaye a 3 m en lugar de 10 m. La antena está más cerca: ¿hay que reducir el bucle?", // Test at 3 m instead of 10 m. The antenna is closer: must the loop get smaller?
-  "3yuu2y": "No. El campo es mayor a 3 m, pero el límite sube los mismos 10,5 dB.", // No. The field is higher at 3 m, but the limit is raised by the same 10.5 dB.
+  "1a49dw1": "Apenas: alrededor de un 5 %. A 3 m el campo es 10,5 dB mayor, y el límite sube casi lo mismo, 10 dB.", // Barely: by about 5 %. At 3 m the field is 10.5 dB higher, and the limit is raised by almost as much, 10 dB.
   "17008pp": "Por encima de unos kilohercios una pista es una inductancia, y la forma de hacerla pequeña es acercar la corriente de retorno.", // Above a few kilohertz a track is an inductor, and bringing the return current close is the
   "1ownvhs": "Haga la pista el doble de ancha. ¿Se reduce su inductancia a la mitad?", // Make the track twice as wide. Does its inductance halve?
   "1gvb3qx": "Solo baja un 10 %. La anchura entra a través de un logaritmo: un retorno cercano ayuda mucho más.", // It falls by only 10 %. Width enters through a logarithm: a close return path helps far mor
@@ -1670,7 +1670,7 @@ TK_I18N.es = {
   "d2maz1": "A la mitad de distancia, 24 cm.", // At half the distance, 24 cm.
   "fmf5qv": "Un límite no significa nada sin su distancia, su detector y su ancho de banda.", // A limit means nothing without its distance, its detector and its bandwidth.
   "wbgyfa": "Mida a 3 m en lugar de 10 m. ¿Cuánto cambia el límite de la clase B?", // Measure at 3 m instead of 10 m. How much does the Class B limit change?
-  "dxjofi": "Sube 10,5 dB, porque el campo cae con 1/distancia: 20·log(10/3).", // It rises by 10.5 dB, since the field falls as 1/distance: 20·log(10/3).
+  "8eoqqx": "Sube 10 dB. El campo cae con 1/distancia, lo que daría 20·log(10/3) = 10,5 dB, y CISPR 32 redondea sus límites a 3 m a 40 y 47 dBµV/m.", // It rises by 10 dB. The field falls as 1/distance, which would be 20·log(10/3) = 10.5 dB, and CISPR 32 rounds its 3 m lim
   "16brhry": "Solo se puede demostrar la conformidad si el ruido de fondo de toda la cadena está muy por debajo del límite.", // You can only prove compliance if the noise floor of the whole chain is well below the limi
   "gfpnom": "Añada un preamplificador de 20 dB en la antena. ¿Cuánto baja el ruido de fondo del sistema?", // Add a 20 dB preamplifier at the antenna. How far does the noise floor of the system drop?
   "1mh1hu2": "Casi 19 dB. El primer amplificador fija el ruido de la cadena, así que debe ir antes de la pérdida del cable. El campo sale ahora 20 dB más bajo, porque la lectura se ha mantenido y se resta la ganancia.", // Almost 19 dB. The first amplifier sets the noise of the chain, so it belongs before the ca
@@ -1689,14 +1689,14 @@ TK_I18N.es = {
   "1hdjngl": "¿Qué añade una ferrita en el cable?", // What does a ferrite on the cable add?
   "girovk": "El cable está peor cerca de 75 MHz. Dos vueltas por un manguito dan allí una atenuación útil.", // The cable is worst near 75 MHz. Two turns through a sleeve give useful attenuation there.
   "y8d4xz": "¿Pasa la nueva placa?", // Does the new board pass?
-  "nj26v9": "Con un bucle de 0,5 cm² sobre un plano, 3 mm de pista de masa y la ferrita, la estimación queda muy por debajo del límite.", // With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is we
+  "1i0p3om": "Con un bucle de 0,5 cm² sobre un plano, 3 mm de pista de masa y la ferrita, la estimación queda unos 10 dB por debajo del límite. Es tanto como su incertidumbre, así que mida pronto.", // With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is about 10 dB below the limit. Tha
   "p5dv07": "¿Puede verlo el ensayo?", // Can the test see it?
   "6k2u6i": "Compruebe el montaje: con un preamplificador, el ruido de fondo queda lo bastante por debajo del límite para fiarse de la lectura.", // Check the test setup: with a preamplifier the noise floor lies far enough below the limit 
   "y8ztz": "¿Pasará también la serie?", // Will the series pass too?
   "yn84pl": "Cinco unidades de producción tienen una dispersión de 2 dB. La regla 80/80 añade un margen para ella, y aún queda sitio.", // Five units from production spread by 2 dB. The 80/80 rule adds a margin for that spread, a
   "s5um74": "margen respecto al límite", // margin to the limit
   "k32v0n": "armónicos por encima del límite", // harmonics over the limit
-  "3eabrv": "Por encima del límite: los flancos rápidos llevan su energía demasiado arriba en el espectro.", // Over the limit: the fast edges carry their energy too far up the spectrum.
+  "1uj294q": "Sobre el papel, por encima del límite: los flancos rápidos llevan su energía demasiado arriba en el espectro.", // Over the limit on paper: the fast edges carry their energy too far up the spectrum.
   "1ljtao3": "Una placa con un cable radia hacia una antena de ensayo, y un receptor compara los armónicos de su reloj con el límite", // A circuit board with a cable radiates towards a test antenna, and a receiver sweeps the ha
   "1e4v4vs": "placa con un reloj de 25 MHz", // board with a 25 MHz clock
   "1tnnkwa": "cable de 1 m", // 1 m cable
@@ -1951,7 +1951,10 @@ TK_I18N.es = {
   "1tz8unq": "Sube 20 dB. Los equipos del Ejército de Tierra trabajan junto a sus propias antenas de radio, así que su límite es mucho más bajo.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Móntelo en el exterior de un helicóptero, en 200 V/m. ¿Cuánto blindaje más necesita el circuito?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB más: el campo es cuatro veces mayor que los 50 V/m para equipos de tierra.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1pojd2z": "Versión 1.6 · por E. Tozlu", // Version 1.6 · by E. Tozlu
+  "1biwv5c": "Versión 1.7 · por E. Tozlu", // Version 1.7 · by E. Tozlu
   "an6urq": "Un conjunto gratuito de calculadoras de diseño para compatibilidad electromagnética en el navegador, para ingenieros, diseñadores y estudiantes: conversiones de dB y de campo, límites de emisión civiles y militares, el espectro de flancos de reloj y conmutación, estimaciones de emisión radiada de bucles de PCB y cables, área de bucle y longitud de pista permitidas, inductancia de PCB e impedancia de línea, desacoplo, diafonía, filtros LC, ferritas, blindaje, rejillas de ventilación con las resonancias de la caja, campos cercano y lejano, acoplamiento de campo a cable, el espectro de una forma de onda medida, filtros de red, supresores de transitorios, armónicos de red, fuga y flicker en la red, pulsos de ESD, ráfagas y onda de choque, la cadena de medida, el tiempo de barrido del receptor y la regla 80/80 de producción. Todos los cálculos se ejecutan en su navegador y cada calculadora muestra sus ecuaciones. Los diseños pueden guardarse en un archivo y abrirse desde él. Cada calculadora tiene un enlace para compartir y un informe imprimible, y la interfaz está disponible en inglés, alemán, neerlandés, turco y español.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
   "8cu8ky": "Los modelos siguen la literatura pública sobre diseño CEM, principalmente <i>EMC for Product Designers</i>, 4.ª edición, de Tim Williams (Newnes/Elsevier, 2007). Los números de sección remiten a ese libro. Las líneas de límite proceden de las ediciones actuales de CISPR 32 / EN 55032, FCC Part 15 y MIL-STD-461H. Las figuras están redibujadas y el texto parafraseado. Sin afiliación ni respaldo del autor, la editorial ni los organismos de normalización.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
+  "yr0bru": "Probablemente por encima del límite: el exceso es mayor que la incertidumbre de ±# dB.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
+  "lxynct": "Probablemente por debajo del límite: el margen es mayor que la incertidumbre de ±# dB.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
+  "weei2r": "Demasiado justo para decidir: la estimación tiene una incertidumbre de ±# dB o más.", // Too close to call: the estimate is uncertain by ±# dB or more.
 };

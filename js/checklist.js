@@ -99,7 +99,7 @@
     if (!runs[x.c] || runs[x.c].key !== key) runs[x.c] = { key, r: TK.capOf(x.c, v) };
     const r = runs[x.c].r;
     const k = [x.ro, x.ro2].find((n) => n && r.ro[n]); // ro2: the same result under its name for another limit
-    return k ? { label: k, value: r.ro[k], warn: !!r.warn[k] } : null;
+    return k ? { label: k, value: r.show[k], warn: !!r.warn[k] } : null;
   };
 
   /* ---------- page ---------- */

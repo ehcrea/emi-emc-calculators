@@ -104,15 +104,21 @@
       qp: [[150e3, 500e3, 79, 79], [500e3, 30e6, 73, 73]], av: [[150e3, 500e3, 66, 66], [500e3, 30e6, 60, 60]] },
   });
   E.LIMIT_IDS = ['c32b', 'c32a', 'fccb', 'fcca'];
+  /* CISPR 32 tabulates its limits below 1 GHz at 10 m and at 3 m, and the 3 m values are a round 10 dB higher (Class B 40 and 47,
+     Class A 50 and 57 dBµV/m), not the 10.46 dB of 1/d. Between 3 and 10 m: a straight line in log d; elsewhere 1/d from the nearest table. */
+  E.limitShift = (id, d0, d) => {
+    if (d0 !== 10 || !id.startsWith('c32') || d >= 10) return 20 * log10(d0 / d);
+    return d <= 3 ? 10 + 20 * log10(3 / d) : (10 * log10(10 / d)) / log10(10 / 3);
+  };
   E.limitOptions = E.LIMIT_IDS.map((k) => [k, LIMITS[k].name]);
-  /* radiated limit at f, converted to distance d by 20·log(d₀/d) (far-field 1/d, as the standards do); null outside 30 MHz–6 GHz */
+  /* radiated limit at f, at distance d (E.limitShift); null outside 30 MHz–6 GHz */
   E.radLimit = (id, f, d = 10, peak) => {
     const L = LIMITS[id], rows = peak ? L.peak : L.rad;
     const r = rows.find((x) => f >= x[0] && f < x[1]) || (f === rows[rows.length - 1][1] ? rows[rows.length - 1] : null);
     if (!r) return null;
     // at a boundary the lower limit applies
     const prev = rows.find((x) => x[1] === f);
-    const v = prev ? Math.min(prev[2] + 20 * log10(prev[3] / d), r[2] + 20 * log10(r[3] / d)) : r[2] + 20 * log10(r[3] / d);
+    const v = prev ? Math.min(prev[2] + E.limitShift(id, prev[3], d), r[2] + E.limitShift(id, r[3], d)) : r[2] + E.limitShift(id, r[3], d);
     return v;
   };
   E.radDetector = (id, f) => { const r = LIMITS[id].rad.find((x) => f >= x[0] && f < x[1]) || LIMITS[id].rad[LIMITS[id].rad.length - 1]; return r[4]; };
@@ -131,7 +137,7 @@
     for (const r of peak ? LIMITS[id].peak : LIMITS[id].rad) {
       const a = Math.max(r[0], f0), b = Math.min(r[1], f1);
       if (a >= b) continue;
-      const v = r[2] + 20 * log10(r[3] / d);
+      const v = r[2] + E.limitShift(id, r[3], d);
       x.push(a, b); y.push(v, v);
     }
     return { x, y };
@@ -243,7 +249,14 @@
   E.LplaneReturn = (h, w) => 5e-7 * (h / w); // per metre, ≈ 5·(h/w) nH/cm (eq. 11.3)
   const FT = 0.3048;
   E.microstrip = (h, w, t, er) => ({ Z0: (87 / Math.sqrt(er + 1.41)) * Math.log((5.98 * h) / (0.8 * w + t)), tpd: (1.017e-9 * Math.sqrt(0.475 * er + 0.67)) / FT });
-  E.stripline = (b, w, t, er) => ({ Z0: (60 / Math.sqrt(er)) * Math.log((4 * b) / (0.67 * Math.PI * (0.8 * w + t))), tpd: (1.017e-9 * Math.sqrt(er)) / FT });
+  /* centred stripline: H. A. Wheeler, IEEE Trans. MTT-26 (1978), within 0.5 % of the exact solution for w/(b−t) < 10. The book's
+     60/√εr·ln(4b/(0.67π(0.8w+t))) only holds for narrow tracks, w/(b−t) below 0.35, and reads 10 % low at 0.8. */
+  E.stripline = (b, w, t, er) => {
+    const x = t / b, m = 2 / (1 + ((2 / 3) * x) / (1 - x));
+    const dw = t > 0 ? (((b - t) * x) / (Math.PI * (1 - x))) * (1 - 0.5 * Math.log(sq(x / (2 - x)) + Math.pow((0.0796 * x) / (w / b + 1.1 * x), m))) : 0;
+    const r = (b - t) / (w + dw), q = (8 / Math.PI) * r;
+    return { Z0: t < b ? (30 / Math.sqrt(er)) * Math.log(1 + (4 / Math.PI) * r * (q + Math.sqrt(q * q + 6.27))) : NaN, tpd: (1.017e-9 * Math.sqrt(er)) / FT };
+  };
   /* a line loaded with device capacitance CD per metre: Tpd' = Tpd·√(1 + CD/C0), Z0' = Z0/√(1 + CD/C0), C0 = Tpd/Z0 */
   E.loaded = (line, CDperM) => { const C0 = line.tpd / line.Z0, k = Math.sqrt(1 + CDperM / C0); return { Z0: line.Z0 / k, tpd: line.tpd * k, C0 }; };
   /* a line needs transmission-line treatment when 2·tpd·length > transition time (eq. 12.2) */

@@ -261,7 +261,7 @@ TK_I18N.nl = {
   "9e6ce6": "Emissielimieten", // Emission limits
   "1765wbp": "Limieten", // Limits
   "1t3ub16": "Limieten voor uitgestraalde emissie van CISPR 32 / EN 55032 en FCC Part 15, klasse A en B, op elke meetafstand, en de geleide limieten op de netaansluiting.", // Radiated limits of CISPR 32 / EN 55032 and FCC Part 15, Class A and B, at any measuring distance, and the conducted limits on the mains port.
-  "1g1rk3m": "De limietlijnen waartegen elk product wordt gemeten. Limieten voor straling worden met de 1/d-regel van de normen omgerekend naar uw meetafstand.", // The limit lines every product is measured against. Radiated limits are converted to your measuring distance with the 1/d rule the standards use.
+  "1udvs5b": "De limietlijnen waartegen elk product wordt gemeten. De limieten voor straling gelden voor je meetafstand: op 3 m en 10 m de waarden uit de normen, op andere afstanden omgerekend.", // The limit lines every product is measured against. Radiated limits are shown for your measuring distance: the values in 
   "he556p": "Normen", // Standards
   "1sbajif": "Uitgestraald", // Radiated
   "gmo3ls": "Weergeven tot", // Plot up to
@@ -273,7 +273,7 @@ TK_I18N.nl = {
   "mkdb5h": "Wat de limieten betekenen", // What the limits mean
   "4fw0i2": "Uitgestraalde emissies worden gemeten met een antenne op een vaste afstand van het product (3 m of 10 m), op een terrein met een reflecterend grondvlak, waarbij de antennehoogte wordt gevarieerd en het product wordt gedraaid om het maximum te vinden. Onder 1 GHz wordt de quasi-piekdetector gebruikt; boven 1 GHz de gemiddelde- en de piekdetector.", // Radiated emissions are measured with an antenna at a set distance from the product (3 m or 10 m), on a site with a reflecting ground plane, scanning the antenna height and turning the product to find the maximum. Below 1 GHz the quasi-peak detector is used; above 1 GHz the average and peak detectors.
   "qm6veq": "Geleide emissies op de netaansluiting worden gemeten als spanning over een 50 Ω / 50 µH netnabootsing (LISN) tussen 150 kHz en 30 MHz, met een quasi-piek- en een gemiddeldelimiet. De limiet van klasse B tussen 150 en 500 kHz daalt lineair met de logaritme van de frequentie.", // Conducted emissions on the mains port are measured as a voltage across a 50 Ω / 50 µH line impedance stabilisation network (LISN) between 150 kHz and 30 MHz, with a quasi-peak and an average limit. The Class B limit between 150 and 500 kHz falls linearly with the logarithm of frequency.
-  "l0omys": "De 1/d-omrekening is wat de normen toestaan voor een meting op een andere afstand. Ze veronderstelt het verre veld en is dus optimistisch dicht bij een groot product bij lage frequenties.", // The 1/d conversion is what the standards allow for a measurement at another distance. It assumes the far field, so it is optimistic close to a large product at low frequencies.
+  "142ch6m": "CISPR 32 geeft zijn limieten onder 1 GHz voor zowel 10 m als 3 m, en de waarden op 3 m liggen precies 10 dB hoger, niet de 10,5 dB van de formule. Deze pagina gebruikt op 3 m en 10 m de waarden uit de tabel, daartussen een rechte lijn, en de 1/d-formule voor andere afstanden en voor de FCC-limieten. De formule veronderstelt het verre veld en is dus optimistisch dicht bij een groot product bij lage frequenties.", // CISPR 32 lists its limits below 1 GHz for both 10 m and 3 m, and the 3 m values are a round 10 dB higher, not the 10.5 d
   "1ywxmxn": "Klasse A en klasse B", // Class A and Class B
   "1koa619": "Klasse B is voor apparatuur die in woningen kan worden gebruikt, dicht bij radio- en tv-ontvangers; klasse A is alleen voor commerciële en industriële plaatsen en is ongeveer 10 dB ruimer. De FCC-klassen spelen dezelfde rol in de VS.", // Class B is for equipment that may be used in homes, close to radio and TV receivers; Class A is for commercial and industrial places only, and is about 10 dB more relaxed. The FCC classes play the same role in the USA.
   "195ydw1": "Bronnen", // Sources
@@ -300,7 +300,7 @@ TK_I18N.nl = {
   "smzfx": "Klasse B geleid QP", // Class B conducted QP
   "2hk4xu": "alleen #–#", // #–# only
   "iuv52a": "Afstandscorrectie", // Distance correction
-  "dty49k": "van # naar de meetafstand", // from # to the measuring distance
+  "1tkfao0": "CISPR # onder #, van # naar de meetafstand", // CISPR # below #, from # to the measuring distance
   "gyg2gp": "Uitgestraald (boven #: gemiddelde)", // Radiated (above #: average)
   "zz60yb": "PCB-inductantie en lijnimpedantie", // PCB inductance and line impedance
   "k2prt2": "PCB L & Z₀", // PCB L & Z₀
@@ -327,7 +327,7 @@ TK_I18N.nl = {
   "10dfq97": "L in µH met de lengte l in meter; de verhoudingen hebben alleen l, d, D, w en t in dezelfde eenheid nodig:", // L in µH with the length l in metres; the ratios only need l, d, D, w and t in the same unit:
   "1vm1lzl": "De inductantie van een geleider hangt vooral af van zijn lengte en maar zwak (logaritmisch) van zijn breedte. Wat helpt is de retourstroom dichtbij brengen: de wederzijdse inductantie M van heen- en terugweg heft het grootste deel van hun eigeninductantie op. Een massavlak doet dat voor elk spoor tegelijk, omdat de retourstroom in het vlak direct onder het spoor loopt.", // A conductor's inductance depends mostly on its length and only weakly (logarithmically) on its width. What helps is bringing the return current close: the mutual inductance M of the go and return paths cancels most of their self inductance. A ground plane does this for every track at once, because the return current flows in the plane right under the track.
   "wa0igj": "Lijnen op een print", // Lines on a PCB
-  "tdavmt": "De microstripformule wordt veel gebruikt maar wordt onnauwkeurig voor brede sporen (w/h boven ongeveer 2) en lage impedanties; gebruik een veldsolver voor werk met gecontroleerde impedantie. De spoorformule is van Grover; de andere komen uit bijlage D van het boek.", // The microstrip formula is widely used but loses accuracy for wide tracks (w/h above about 2) and low impedances; use a field solver for controlled-impedance work. The track formula is Grover's; the others are from Appendix D of the book.
+  "1ba0tis": "De microstripformule wordt veel gebruikt maar wordt onnauwkeurig voor brede sporen (w/h boven ongeveer 2) en lage impedanties; gebruik een veldsolver voor werk met gecontroleerde impedantie. De striplineformule is van Wheeler (1978), voor een spoor midden tussen de vlakken; w′ is de spoorbreedte met een kleine correctie voor de dikte. Ze blijft voor smalle en brede sporen binnen ongeveer 0,5 %, terwijl de kortere formule uit het boek alleen voor smalle sporen bedoeld is. De spoorformule is van Grover; de andere komen uit bijlage D van het boek.", // The microstrip formula is widely used but loses accuracy for wide tracks (w/h above about 2) and low impedances; use a f
   "3ukosz": "microstrip", // microstrip
   "mvj93f": "stripline", // stripline
   "1txhqye": "Vuistregel: ongeveer 8 nH/cm (20 nH per inch) voor een losse draad of een los spoor. Op 100 MHz is dat 5 Ω per cm, dus 10 mA harmonische stroom geeft 50 mV ruis per cm massaspoor.", // Rule of thumb: about 8 nH/cm (20 nH per inch) for an isolated wire or track. At 100 MHz that is 5 Ω per cm, so 10 mA of harmonic current gives 50 mV of noise per cm of ground track.
@@ -1607,7 +1607,7 @@ TK_I18N.nl = {
   "okdyam": "Vervang HC-logica door de snellere AC-familie bij dezelfde 10 MHz. Hoeveel lusoppervlak blijft er over?", // Replace HC logic with the faster AC family at the same 10 MHz. How much loop area is left?
   "1j5s5k8": "Een achtste. De klok is gelijk; de snellere flanken en de hogere stroom nemen de rest van het budget.", // One eighth. The clock is the same; the faster edges and the higher current take the rest o
   "jh0b7e": "Test op 3 m in plaats van 10 m. De antenne staat dichterbij: moet de lus kleiner worden?", // Test at 3 m instead of 10 m. The antenna is closer: must the loop get smaller?
-  "3yuu2y": "Nee. Het veld is op 3 m hoger, maar de limiet ligt dezelfde 10,5 dB hoger.", // No. The field is higher at 3 m, but the limit is raised by the same 10.5 dB.
+  "1a49dw1": "Nauwelijks: ongeveer 5 %. Op 3 m is het veld 10,5 dB hoger, en de limiet ligt bijna evenveel hoger, 10 dB.", // Barely: by about 5 %. At 3 m the field is 10.5 dB higher, and the limit is raised by almost as much, 10 dB.
   "17008pp": "Boven enkele kilohertz is een spoor een spoel, en je maakt die klein door de retourstroom dichtbij te brengen.", // Above a few kilohertz a track is an inductor, and bringing the return current close is the
   "1ownvhs": "Maak het spoor twee keer zo breed. Halveert de inductantie?", // Make the track twice as wide. Does its inductance halve?
   "1gvb3qx": "Die daalt maar 10 %. De breedte telt logaritmisch mee: een retourpad dichtbij helpt veel meer.", // It falls by only 10 %. Width enters through a logarithm: a close return path helps far mor
@@ -1670,7 +1670,7 @@ TK_I18N.nl = {
   "d2maz1": "Op de helft van de afstand, 24 cm.", // At half the distance, 24 cm.
   "fmf5qv": "Een limiet zegt niets zonder zijn afstand, zijn detector en zijn bandbreedte.", // A limit means nothing without its distance, its detector and its bandwidth.
   "wbgyfa": "Meet op 3 m in plaats van 10 m. Hoeveel verandert de limiet voor klasse B?", // Measure at 3 m instead of 10 m. How much does the Class B limit change?
-  "dxjofi": "Die stijgt 10,5 dB, omdat het veld daalt met 1/afstand: 20·log(10/3).", // It rises by 10.5 dB, since the field falls as 1/distance: 20·log(10/3).
+  "8eoqqx": "Die stijgt 10 dB. Het veld daalt met 1/afstand, dat zou 20·log(10/3) = 10,5 dB zijn, en CISPR 32 rondt zijn limieten op 3 m af op 40 en 47 dBµV/m.", // It rises by 10 dB. The field falls as 1/distance, which would be 20·log(10/3) = 10.5 dB, and CISPR 32 rounds its 3 m lim
   "16brhry": "Je kunt conformiteit alleen aantonen als de ruisvloer van de hele keten ruim onder de limiet ligt.", // You can only prove compliance if the noise floor of the whole chain is well below the limi
   "gfpnom": "Zet een voorversterker van 20 dB bij de antenne. Hoeveel daalt de ruisvloer van het systeem?", // Add a 20 dB preamplifier at the antenna. How far does the noise floor of the system drop?
   "1mh1hu2": "Bijna 19 dB. De eerste versterker bepaalt de ruis van de keten, dus die hoort vóór het kabelverlies. Het veld is nu 20 dB lager, omdat de aflezing gelijk bleef en de versterking eraf gaat.", // Almost 19 dB. The first amplifier sets the noise of the chain, so it belongs before the ca
@@ -1689,14 +1689,14 @@ TK_I18N.nl = {
   "1hdjngl": "Wat voegt een ferriet op de kabel toe?", // What does a ferrite on the cable add?
   "girovk": "De kabel is het slechtst rond 75 MHz. Twee windingen door een huls geven daar bruikbare demping.", // The cable is worst near 75 MHz. Two turns through a sleeve give useful attenuation there.
   "y8d4xz": "Slaagt de nieuwe print?", // Does the new board pass?
-  "nj26v9": "Met een lus van 0,5 cm² boven een massavlak, 3 mm massaspoor en het ferriet ligt de schatting ruim onder de limiet.", // With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is we
+  "1i0p3om": "Met een lus van 0,5 cm² boven een massavlak, 3 mm massaspoor en het ferriet ligt de schatting ongeveer 10 dB onder de limiet. Dat is even groot als de onzekerheid, dus meet vroeg.", // With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is about 10 dB below the limit. Tha
   "p5dv07": "Kan de meetopstelling het zien?", // Can the test see it?
   "6k2u6i": "Controleer de meetopstelling: met een voorversterker ligt de ruisvloer ver genoeg onder de limiet om de aflezing te vertrouwen.", // Check the test setup: with a preamplifier the noise floor lies far enough below the limit 
   "y8ztz": "Slaagt de serie ook?", // Will the series pass too?
   "yn84pl": "Vijf exemplaren uit productie hebben een spreiding van 2 dB. De 80/80-regel telt daar een marge voor op, en er is nog ruimte over.", // Five units from production spread by 2 dB. The 80/80 rule adds a margin for that spread, a
   "s5um74": "marge tot de limiet", // margin to the limit
   "k32v0n": "harmonischen over de limiet", // harmonics over the limit
-  "3eabrv": "Over de limiet: de snelle flanken brengen hun energie te ver omhoog in het spectrum.", // Over the limit: the fast edges carry their energy too far up the spectrum.
+  "1uj294q": "Op papier over de limiet: de snelle flanken brengen hun energie te ver omhoog in het spectrum.", // Over the limit on paper: the fast edges carry their energy too far up the spectrum.
   "1ljtao3": "Een print met een kabel straalt naar een testantenne, en een ontvanger vergelijkt de harmonischen van de klok met de limiet", // A circuit board with a cable radiates towards a test antenna, and a receiver sweeps the ha
   "1e4v4vs": "print met een klok van 25 MHz", // board with a 25 MHz clock
   "1tnnkwa": "1 m kabel", // 1 m cable
@@ -1951,7 +1951,10 @@ TK_I18N.nl = {
   "1tz8unq": "Hij stijgt met 20 dB. Landmachtapparatuur werkt naast de eigen radioantennes, dus is de limiet daar veel lager.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Monteer het in plaats daarvan buiten op een helikopter, in 200 V/m. Hoeveel meer afscherming heeft de schakeling nodig?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB meer: het veld is vier keer zo hoog als de 50 V/m voor grondapparatuur.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1pojd2z": "Versie 1.6 · door E. Tozlu", // Version 1.6 · by E. Tozlu
+  "1biwv5c": "Versie 1.7 · door E. Tozlu", // Version 1.7 · by E. Tozlu
   "an6urq": "Een gratis set ontwerpcalculators in de browser voor elektromagnetische compatibiliteit, voor ingenieurs, ontwerpers en studenten: dB- en veldomrekeningen, civiele en militaire emissielimieten, het spectrum van klok- en schakelflanken, schattingen van de straling van lussen op de print en kabels, toegestaan lusoppervlak en spoorlengte, PCB-inductantie en lijnimpedantie, ontkoppeling, overspraak, LC-filters, ferrieten, afscherming, ventilatieroosters met de resonanties van de behuizing, nabije en verre velden, koppeling van velden naar kabels, het spectrum van een gemeten golfvorm, netfilters, transiëntonderdrukkers, netharmonischen, lekstroom en flikker op het net, ESD-, burst- en surgepulsen, de meetketen, de scantijd van de ontvanger en de 80/80-regel voor productie. Alle berekeningen draaien in uw browser en elke calculator toont zijn vergelijkingen. Ontwerpen kunnen in een bestand worden opgeslagen en daaruit worden geopend. Elke calculator heeft een deellink en een afdrukbaar rapport, en de interface is beschikbaar in het Engels, Duits, Nederlands, Turks en Spaans.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
   "8cu8ky": "De modellen volgen de openbare literatuur over EMC-ontwerp, vooral <i>EMC for Product Designers</i>, 4e druk, door Tim Williams (Newnes/Elsevier, 2007). Paragraafnummers verwijzen naar dat boek. De limietlijnen komen uit de huidige edities van CISPR 32 / EN 55032, FCC Part 15 en MIL-STD-461H. Figuren zijn opnieuw getekend en de tekst is in eigen woorden weergegeven. Niet verbonden aan of goedgekeurd door de auteur, de uitgever of de normalisatie-instellingen.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
+  "yr0bru": "Waarschijnlijk over de limiet: de overschrijding is groter dan de onzekerheid van ±# dB.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
+  "lxynct": "Waarschijnlijk onder de limiet: de marge is groter dan de onzekerheid van ±# dB.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
+  "weei2r": "Te dichtbij voor een uitspraak: de schatting is ±# dB of meer onzeker.", // Too close to call: the estimate is uncertain by ±# dB or more.
 };

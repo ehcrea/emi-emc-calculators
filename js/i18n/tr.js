@@ -261,7 +261,7 @@ TK_I18N.tr = {
   "9e6ce6": "Emisyon sınırları", // Emission limits
   "1765wbp": "Sınırlar", // Limits
   "1t3ub16": "CISPR 32 / EN 55032 ve FCC Part 15'in Sınıf A ve B ışınım sınırları, herhangi bir ölçüm mesafesinde, ve şebeke girişindeki iletim sınırları.", // Radiated limits of CISPR 32 / EN 55032 and FCC Part 15, Class A and B, at any measuring distance, and the conducted limits on the mains port.
-  "1g1rk3m": "Her ürünün karşısında ölçüldüğü sınır çizgileri. Işınım sınırları, standartların kullandığı 1/d kuralıyla sizin ölçüm mesafenize çevrilir.", // The limit lines every product is measured against. Radiated limits are converted to your measuring distance with the 1/d rule the standards use.
+  "1udvs5b": "Her ürünün karşısında ölçüldüğü sınır çizgileri. Işınım sınırları ölçüm mesafenize göre gösterilir: 3 m ve 10 m için standartlardaki değerler, diğer mesafeler için çevrilmiş değerler.", // The limit lines every product is measured against. Radiated limits are shown for your measuring distance: the values in 
   "he556p": "Standartlar", // Standards
   "1sbajif": "Işınım", // Radiated
   "gmo3ls": "Şuraya kadar çiz", // Plot up to
@@ -273,7 +273,7 @@ TK_I18N.tr = {
   "mkdb5h": "Sınırlar ne anlama gelir", // What the limits mean
   "4fw0i2": "Işınım emisyonları, üründen belirli bir mesafede (3 m veya 10 m) bir antenle, yansıtıcı bir zemin düzlemine sahip bir alanda ölçülür; en yüksek değeri bulmak için anten yüksekliği taranır ve ürün döndürülür. 1 GHz'in altında yarı tepe dedektörü, 1 GHz'in üzerinde ortalama ve tepe dedektörleri kullanılır.", // Radiated emissions are measured with an antenna at a set distance from the product (3 m or 10 m), on a site with a reflecting ground plane, scanning the antenna height and turning the product to find the maximum. Below 1 GHz the quasi-peak detector is used; above 1 GHz the average and peak detectors.
   "qm6veq": "Şebeke girişindeki iletim emisyonları, 150 kHz ile 30 MHz arasında 50 Ω / 50 µH'lik bir hat empedansı dengeleme şebekesi (LISN) üzerindeki gerilim olarak, bir yarı tepe ve bir ortalama sınırıyla ölçülür. 150 ile 500 kHz arasındaki Sınıf B sınırı frekansın logaritmasıyla doğrusal olarak düşer.", // Conducted emissions on the mains port are measured as a voltage across a 50 Ω / 50 µH line impedance stabilisation network (LISN) between 150 kHz and 30 MHz, with a quasi-peak and an average limit. The Class B limit between 150 and 500 kHz falls linearly with the logarithm of frequency.
-  "l0omys": "1/d dönüşümü, standartların başka bir mesafedeki ölçüm için izin verdiği şeydir. Uzak alanı varsayar, bu yüzden düşük frekanslarda büyük bir ürüne yakınken iyimserdir.", // The 1/d conversion is what the standards allow for a measurement at another distance. It assumes the far field, so it is optimistic close to a large product at low frequencies.
+  "142ch6m": "CISPR 32, 1 GHz altındaki sınırlarını hem 10 m hem 3 m için verir; 3 m değerleri formülün verdiği 10,5 dB değil, tam 10 dB daha yüksektir. Bu sayfa 3 m ve 10 m için tablodaki değerleri, ikisinin arasında düz bir çizgiyi, diğer mesafeler ve FCC sınırları için ise 1/d formülünü kullanır. Formül uzak alanı varsayar, bu yüzden düşük frekanslarda büyük bir ürüne yakınken iyimserdir.", // CISPR 32 lists its limits below 1 GHz for both 10 m and 3 m, and the 3 m values are a round 10 dB higher, not the 10.5 d
   "1ywxmxn": "Sınıf A ve Sınıf B", // Class A and Class B
   "1koa619": "Sınıf B, evlerde, radyo ve TV alıcılarına yakın kullanılabilecek cihazlar içindir; Sınıf A yalnızca ticari ve endüstriyel yerler içindir ve yaklaşık 10 dB daha gevşektir. FCC sınıfları ABD'de aynı rolü oynar.", // Class B is for equipment that may be used in homes, close to radio and TV receivers; Class A is for commercial and industrial places only, and is about 10 dB more relaxed. The FCC classes play the same role in the USA.
   "195ydw1": "Kaynaklar", // Sources
@@ -300,7 +300,7 @@ TK_I18N.tr = {
   "smzfx": "Sınıf B iletim QP", // Class B conducted QP
   "2hk4xu": "yalnızca #–#", // #–# only
   "iuv52a": "Mesafe düzeltmesi", // Distance correction
-  "dty49k": "#'den ölçüm mesafesine", // from # to the measuring distance
+  "1tkfao0": "CISPR #, # altında, #'den ölçüm mesafesine", // CISPR # below #, from # to the measuring distance
   "gyg2gp": "Işınım (# üzerinde: ortalama)", // Radiated (above #: average)
   "zz60yb": "PCB endüktansı ve hat empedansı", // PCB inductance and line impedance
   "k2prt2": "PCB L & Z₀", // PCB L & Z₀
@@ -327,7 +327,7 @@ TK_I18N.tr = {
   "10dfq97": "L µH cinsinden, uzunluk l metre cinsinden; oranlar için yalnızca l, d, D, w ve t aynı birimde olmalıdır:", // L in µH with the length l in metres; the ratios only need l, d, D, w and t in the same unit:
   "1vm1lzl": "Bir iletkenin endüktansı esas olarak uzunluğuna, genişliğine ise yalnızca zayıf (logaritmik) olarak bağlıdır. İşe yarayan, dönüş akımını yaklaştırmaktır: gidiş ve dönüş yollarının karşılıklı endüktansı M, öz endüktanslarının çoğunu iptal eder. Bir toprak düzlemi bunu her yol için aynı anda yapar, çünkü dönüş akımı düzlemde yolun hemen altından akar.", // A conductor's inductance depends mostly on its length and only weakly (logarithmically) on its width. What helps is bringing the return current close: the mutual inductance M of the go and return paths cancels most of their self inductance. A ground plane does this for every track at once, because the return current flows in the plane right under the track.
   "wa0igj": "PCB üzerindeki hatlar", // Lines on a PCB
-  "tdavmt": "Microstrip formülü yaygın kullanılır ama geniş yollarda (w/h yaklaşık 2'nin üzerinde) ve düşük empedanslarda doğruluğunu yitirir; kontrollü empedans çalışmaları için bir alan çözücü kullanın. Yol formülü Grover'ındır; diğerleri kitabın D ekinden alınmıştır.", // The microstrip formula is widely used but loses accuracy for wide tracks (w/h above about 2) and low impedances; use a field solver for controlled-impedance work. The track formula is Grover's; the others are from Appendix D of the book.
+  "1ba0tis": "Microstrip formülü yaygın kullanılır ama geniş yollarda (w/h yaklaşık 2'nin üzerinde) ve düşük empedanslarda doğruluğunu yitirir; kontrollü empedans çalışmaları için bir alan çözücü kullanın. Stripline formülü Wheeler'ındır (1978) ve düzlemlerin tam ortasındaki yol içindir; w′, kalınlık için küçük bir düzeltme eklenmiş yol genişliğidir. Dar ve geniş yollarda yaklaşık % 0,5 içinde kalır; kitaptaki daha kısa formül ise yalnızca dar yollar içindir. Yol formülü Grover'ındır; diğerleri kitabın D ekinden alınmıştır.", // The microstrip formula is widely used but loses accuracy for wide tracks (w/h above about 2) and low impedances; use a f
   "3ukosz": "microstrip", // microstrip
   "mvj93f": "stripline", // stripline
   "1txhqye": "Pratik kural: yalıtılmış bir tel veya yol için yaklaşık 8 nH/cm (inç başına 20 nH). 100 MHz'de bu cm başına 5 Ω demektir; dolayısıyla 10 mA harmonik akım, toprak yolunun her cm'sinde 50 mV gürültü verir.", // Rule of thumb: about 8 nH/cm (20 nH per inch) for an isolated wire or track. At 100 MHz that is 5 Ω per cm, so 10 mA of harmonic current gives 50 mV of noise per cm of ground track.
@@ -1607,7 +1607,7 @@ TK_I18N.tr = {
   "okdyam": "HC lojiği aynı 10 MHz'te daha hızlı AC ailesiyle değiştirin. Ne kadar döngü alanı kalır?", // Replace HC logic with the faster AC family at the same 10 MHz. How much loop area is left?
   "1j5s5k8": "Sekizde biri. Saat aynıdır; bütçenin geri kalanını daha hızlı kenarlar ve daha yüksek akım alır.", // One eighth. The clock is the same; the faster edges and the higher current take the rest o
   "jh0b7e": "10 m yerine 3 m'de test edin. Anten daha yakın: döngü küçülmeli mi?", // Test at 3 m instead of 10 m. The antenna is closer: must the loop get smaller?
-  "3yuu2y": "Hayır. 3 m'de alan daha yüksektir, ama sınır da aynı 10,5 dB kadar yükselir.", // No. The field is higher at 3 m, but the limit is raised by the same 10.5 dB.
+  "1a49dw1": "Çok az: yaklaşık % 5. 3 m'de alan 10,5 dB daha yüksektir, sınır da neredeyse o kadar, 10 dB yükselir.", // Barely: by about 5 %. At 3 m the field is 10.5 dB higher, and the limit is raised by almost as much, 10 dB.
   "17008pp": "Birkaç kilohertzin üstünde bir yol endüktanstır ve onu küçültmenin yolu dönüş akımını yakına getirmektir.", // Above a few kilohertz a track is an inductor, and bringing the return current close is the
   "1ownvhs": "Yolu iki kat genişletin. Endüktansı yarıya iner mi?", // Make the track twice as wide. Does its inductance halve?
   "1gvb3qx": "Yalnızca % 10 azalır. Genişlik logaritmayla girer: yakın bir dönüş yolu çok daha fazla yardımcı olur.", // It falls by only 10 %. Width enters through a logarithm: a close return path helps far mor
@@ -1670,7 +1670,7 @@ TK_I18N.tr = {
   "d2maz1": "Yarı uzaklıkta, 24 cm'de.", // At half the distance, 24 cm.
   "fmf5qv": "Bir sınır; uzaklığı, dedektörü ve bant genişliği olmadan hiçbir şey ifade etmez.", // A limit means nothing without its distance, its detector and its bandwidth.
   "wbgyfa": "10 m yerine 3 m'de ölçün. B sınıfı sınırı ne kadar değişir?", // Measure at 3 m instead of 10 m. How much does the Class B limit change?
-  "dxjofi": "10,5 dB yükselir, çünkü alan 1/uzaklık ile azalır: 20·log(10/3).", // It rises by 10.5 dB, since the field falls as 1/distance: 20·log(10/3).
+  "8eoqqx": "10 dB yükselir. Alan 1/uzaklık ile azalır, bu 20·log(10/3) = 10,5 dB ederdi; CISPR 32 ise 3 m sınırlarını 40 ve 47 dBµV/m olarak yuvarlar.", // It rises by 10 dB. The field falls as 1/distance, which would be 20·log(10/3) = 10.5 dB, and CISPR 32 rounds its 3 m lim
   "16brhry": "Uygunluğu ancak tüm zincirin gürültü tabanı sınırın epey altındaysa kanıtlayabilirsiniz.", // You can only prove compliance if the noise floor of the whole chain is well below the limi
   "gfpnom": "Antene 20 dB'lik bir ön yükselteç ekleyin. Sistemin gürültü tabanı ne kadar iner?", // Add a 20 dB preamplifier at the antenna. How far does the noise floor of the system drop?
   "1mh1hu2": "Neredeyse 19 dB. Zincirin gürültüsünü ilk yükselteç belirler, bu yüzden yeri kablo kaybından öncedir. Okuma aynı tutulup kazanç çıkarıldığı için alan şimdi 20 dB daha düşük görünür.", // Almost 19 dB. The first amplifier sets the noise of the chain, so it belongs before the ca
@@ -1689,14 +1689,14 @@ TK_I18N.tr = {
   "1hdjngl": "Kablodaki bir ferrit ne ekler?", // What does a ferrite on the cable add?
   "girovk": "Kablo 75 MHz civarında en kötüdür. Bir ferrit halkadan geçen iki sarım orada işe yarar bir zayıflatma sağlar.", // The cable is worst near 75 MHz. Two turns through a sleeve give useful attenuation there.
   "y8d4xz": "Yeni kart geçer mi?", // Does the new board pass?
-  "nj26v9": "Düzlem üzerinde 0,5 cm² döngü, 3 mm toprak yolu ve ferrit ile tahmin sınırın epey altındadır.", // With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is we
+  "1i0p3om": "Düzlem üzerinde 0,5 cm² döngü, 3 mm toprak yolu ve ferrit ile tahmin sınırın yaklaşık 10 dB altındadır. Bu, tahminin belirsizliği kadardır; bu yüzden erkenden ölçüm yapın.", // With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is about 10 dB below the limit. Tha
   "p5dv07": "Test bunu görebilir mi?", // Can the test see it?
   "6k2u6i": "Test düzeneğini denetleyin: bir ön yükselteçle gürültü tabanı, okumaya güvenecek kadar sınırın altındadır.", // Check the test setup: with a preamplifier the noise floor lies far enough below the limit 
   "y8ztz": "Seri de geçer mi?", // Will the series pass too?
   "yn84pl": "Üretimden alınan beş birimin dağılımı 2 dB. 80/80 kuralı bu dağılım için bir pay ekler ve hâlâ yer kalır.", // Five units from production spread by 2 dB. The 80/80 rule adds a margin for that spread, a
   "s5um74": "sınıra kalan pay", // margin to the limit
   "k32v0n": "sınırın üstündeki harmonikler", // harmonics over the limit
-  "3eabrv": "Sınırın üstünde: hızlı kenarlar enerjilerini spektrumda fazla yukarı taşıyor.", // Over the limit: the fast edges carry their energy too far up the spectrum.
+  "1uj294q": "Kâğıt üzerinde sınırın üstünde: hızlı kenarlar enerjilerini spektrumda fazla yukarı taşıyor.", // Over the limit on paper: the fast edges carry their energy too far up the spectrum.
   "1ljtao3": "Kablolu bir devre kartı test antenine doğru ışıma yapar ve bir alıcı saatin harmoniklerini sınırla karşılaştırır", // A circuit board with a cable radiates towards a test antenna, and a receiver sweeps the ha
   "1e4v4vs": "25 MHz saatli kart", // board with a 25 MHz clock
   "1tnnkwa": "1 m kablo", // 1 m cable
@@ -1951,7 +1951,10 @@ TK_I18N.tr = {
   "1tz8unq": "20 dB yükselir. Kara Kuvvetleri donanımı kendi radyo antenlerinin yanında çalışır, bu yüzden sınırı çok daha düşüktür.", // It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is fa
   "qnre0q": "Bunun yerine bir helikopterin dışına, 200 V/m alana takın. Devre ne kadar daha fazla ekranlama ister?", // Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circui
   "m4de5c": "12 dB daha fazla: alan, kara donanımı için geçerli 50 V/m'nin dört katıdır.", // 12 dB more: the field is four times higher than the 50 V/m for ground equipment.
-  "1pojd2z": "Sürüm 1.6 · E. Tozlu", // Version 1.6 · by E. Tozlu
+  "1biwv5c": "Sürüm 1.7 · E. Tozlu", // Version 1.7 · by E. Tozlu
   "an6urq": "Mühendisler, tasarımcılar ve öğrenciler için ücretsiz, tarayıcı tabanlı bir elektromanyetik uyumluluk tasarım hesaplayıcıları seti: dB ve alan dönüşümleri, sivil ve askeri emisyon sınırları, saat ve anahtarlama kenarlarının spektrumu, PCB döngülerinden ve kablolardan ışınım emisyonu tahminleri, izin verilen döngü alanı ve yol uzunluğu, PCB endüktansı ve hat empedansı, dekuplaj, karışma, LC filtreler, ferritler, ekranlama, kasa rezonanslarıyla havalandırma ızgaraları, yakın ve uzak alanlar, alandan kabloya kuplaj, ölçülen bir dalga biçiminin spektrumu, şebeke filtreleri, geçici olay bastırıcıları, şebeke harmonikleri, şebeke kaçak akımı ve kırpışma, ESD, burst ve surge darbeleri, ölçüm zinciri, alıcı tarama süresi ve üretim için 80/80 kuralı. Tüm hesaplamalar tarayıcınızda çalışır ve her hesaplayıcı denklemlerini gösterir. Tasarımlar bir dosyaya kaydedilip oradan açılabilir. Her hesaplayıcının bir paylaşım bağlantısı ve yazdırılabilir bir raporu vardır; arayüz İngilizce, Almanca, Felemenkçe, Türkçe ve İspanyolca olarak kullanılabilir.", // A free, browser-based set of design calculators for electromagnetic compatibility, for eng
   "8cu8ky": "Modeller EMC tasarımı üzerine açık literatürü, esas olarak Tim Williams'ın <i>EMC for Product Designers</i> kitabının 4. baskısını (Newnes/Elsevier, 2007) izler. Bölüm numaraları bu kitaba atıfta bulunur. Sınır çizgileri CISPR 32 / EN 55032, FCC Part 15 ve MIL-STD-461H'nin güncel baskılarından alınmıştır. Şekiller yeniden çizilmiş ve metin yeniden ifade edilmiştir. Yazar, yayıncı veya standart kuruluşlarıyla bağlantılı değildir ve onlar tarafından onaylanmamıştır.", // The models follow the public literature on EMC design, mainly <i>EMC for Product Designers
+  "yr0bru": "Büyük olasılıkla sınırın üstünde: aşım, ±# dB belirsizlikten büyük.", // Likely over the limit: the excess is larger than the ±# dB uncertainty.
+  "lxynct": "Büyük olasılıkla sınırın altında: pay, ±# dB belirsizlikten büyük.", // Likely under the limit: the margin is larger than the ±# dB uncertainty.
+  "weei2r": "Karar vermek için çok yakın: tahminin belirsizliği ±# dB veya daha fazla.", // Too close to call: the estimate is uncertain by ±# dB or more.
 };

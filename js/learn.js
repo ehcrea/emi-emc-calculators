@@ -26,7 +26,7 @@
       { q: 'Now go ten times further away, to 30 m. What does the wave impedance become?', set: { r: 30 }, ro: 'Wave impedance', x: 1.266, a: '376 Ω, almost exactly the 377 Ω of free space: at this distance it is a plane wave.' }] },
     budget: { idea: 'A faster logic family shrinks the loop area and ground track you may use, even at the same clock frequency.', next: ['pcb', 'emission', 'decouple'], tries: [
       { q: 'Replace HC logic with the faster AC family at the same 10 MHz. How much loop area is left?', set: { fam: 'ac' }, ro: 'Allowed loop area', x: 0.1246, a: 'One eighth. The clock is the same; the faster edges and the higher current take the rest of the budget.' },
-      { q: 'Test at 3 m instead of 10 m. The antenna is closer: must the loop get smaller?', set: { d: 3 }, ro: 'Allowed loop area', same: true, a: 'No. The field is higher at 3 m, but the limit is raised by the same 10.5 dB.' }] },
+      { q: 'Test at 3 m instead of 10 m. The antenna is closer: must the loop get smaller?', set: { d: 3 }, ro: 'Allowed loop area', x: 0.95, a: 'Barely: by about 5 %. At 3 m the field is 10.5 dB higher, and the limit is raised by almost as much, 10 dB.' }] },
     pcb: { idea: 'Above a few kilohertz a track is an inductor, and bringing the return current close is the way to make it a small one.', next: ['decouple', 'coupling', 'budget'], tries: [
       { q: 'Make the track twice as wide. Does its inductance halve?', set: { w: 0.6 }, ro: 'Track inductance', x: 0.897, a: 'It falls by only 10 %. Width enters through a logarithm: a close return path helps far more.' },
       { q: 'Move the ground plane closer, 0.4 mm below the wire instead of 1.6 mm. What happens to the inductance over the plane?', set: { hp: 0.4 }, ro: 'Over a ground plane', x: 0.4563, a: 'It more than halves, because the return current now flows right next to the wire.' }] },
@@ -65,7 +65,7 @@
     units: { idea: 'The boundary between near and far field moves with frequency: half the wavelength, half the distance.', next: ['limits', 'fields', 'chain'], tries: [
       { q: 'Go from 100 MHz to 200 MHz. Where does the far field begin now?', set: { f: 200 }, ro: 'Near/far boundary', x: 0.5, a: 'At half the distance, 24 cm.' }] },
     limits: { idea: 'A limit means nothing without its distance, its detector and its bandwidth.', next: ['chain', 'mil', 'emission'], tries: [
-      { q: 'Measure at 3 m instead of 10 m. How much does the Class B limit change?', set: { d: 3 }, ro: 'Class B radiated', d: 10.5, a: 'It rises by 10.5 dB, since the field falls as 1/distance: 20·log(10/3).' }] },
+      { q: 'Measure at 3 m instead of 10 m. How much does the Class B limit change?', set: { d: 3 }, ro: 'Class B radiated', d: 10, a: 'It rises by 10 dB. The field falls as 1/distance, which would be 20·log(10/3) = 10.5 dB, and CISPR 32 rounds its 3 m limits to 40 and 47 dBµV/m.' }] },
     mil: { idea: 'The same equipment can meet the limit on one platform and miss it by 20 dB on another, so settle the platform first.', next: ['shield', 'mainsfilter', 'fieldline'], tries: [
       { q: 'The unit moves from an Army vehicle to an Air Force ground site. How much does the RE102 limit change?', set: { svc: 'af' }, ro: 'RE102 limit', d: 20, a: 'It rises by 20 dB. Army equipment works next to its own radio antennas, so its limit is far lower.' },
       { q: 'Mount it outside a helicopter instead, in 200 V/m. How much more shielding does the circuit need?', set: { plat: 'helx' }, ro: 'Shielding needed', d: 12, a: '12 dB more: the field is four times higher than the 50 V/m for ground equipment.' }] },
@@ -83,7 +83,7 @@
     { id: 'emission', q: 'What reaches the test antenna?', d: 'The first layout has a 4 cm² loop, 2 cm of ground track and a 1 m cable. It is over the Class B limit, through both paths.', set: {}, ro: ['Worst margin to the limit'] },
     { id: 'budget', q: 'What layout is allowed?', d: 'Turn the question around: how large may the loop and the ground track be for this clock?', set: { fam: 'custom', tr: 2, dI: 30, fclk: 25 }, ro: ['Allowed loop area', 'Allowed ground track'] },
     { id: 'ferrite', q: 'What does a ferrite on the cable add?', d: 'The cable is worst near 75 MHz. Two turns through a sleeve give useful attenuation there.', set: { N: 2, f: 75 }, ro: ['Attenuation'] },
-    { id: 'emission', q: 'Does the new board pass?', d: 'With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is well below the limit.', set: { A: 0.5, trk: 0.3, cma: 9.5 }, ro: ['Worst margin to the limit'] },
+    { id: 'emission', q: 'Does the new board pass?', d: 'With a 0.5 cm² loop over a plane, 3 mm of ground track and the ferrite, the estimate is about 10 dB below the limit. That is as large as its uncertainty, so measure early.', set: { A: 0.5, trk: 0.3, cma: 9.5 }, ro: ['Worst margin to the limit'] },
     { id: 'chain', q: 'Can the test see it?', d: 'Check the test setup: with a preamplifier the noise floor lies far enough below the limit to trust the reading.', set: { f: 225, G: 20, V: 20.5 }, ro: ['Margin to the limit', 'System noise floor'] },
     { id: 'sampling', q: 'Will the series pass too?', d: 'Five units from production spread by 2 dB. The 80/80 rule adds a margin for that spread, and there is still room.', set: { n: 5, X: 20.5, S: 2, L: 30 }, ro: ['X + k·S', 'Highest mean that passes'] },
   ];
@@ -97,11 +97,11 @@
       g.innerHTML = '<div class="readouts"></div>' + (m.layout || '');
       if (m.init) try { m.init(g); } catch (e) { console.error(e); }
     }
-    const cap = { plots: {}, ro: {}, warn: {} }, was = TK._cap;
+    const cap = { plots: {}, ro: {}, show: {}, warn: {} }, was = TK._cap;
     TK._cap = cap;
     try { m.update({ ...TK.moduleDefaults(id), ...vals }, ghosts[id]); } catch (e) { console.error(e); } finally { TK._cap = was; }
     const plain = (o) => Object.fromEntries(Object.entries(o).map(([k, x]) => [k.replace(/\s/g, ' '), x])); // plain spaces in the labels
-    return { ro: plain(cap.ro), warn: plain(cap.warn) };
+    return { ro: plain(cap.ro), show: plain(cap.show), warn: plain(cap.warn) };
   };
   TK.roOf = (id, vals) => TK.capOf(id, vals).ro;
   /* example inputs replace the user's own: keep those until the user takes them back or keeps the example */
@@ -152,8 +152,8 @@
   /* ---------- live hero: a receiver sweeps the harmonics of a clock, and the edge time decides which ones pass ---------- */
   const HB = TK.heroCfg = { f0: 25, duty: 50, dI: 30, A: 1.5, nl: 1, trk: 0.5, nHcm: 2.8, loss: 20, Lc: 1, Zc: 150, cap: 'cap', lim: 'c32b', d: 10, se: 0, cma: 0 };
   TK.heroSim = (tr) => { const r = TK.emission({ ...HB, tr, tf: tr }); return { tr, m: r.tot.m, over: r.over, f: r.tot.r.f, rows: r.rows, w: r.w }; };
-  TK.heroVerdict = (s) => (s.m < 0 ? 'Over the limit: the fast edges carry their energy too far up the spectrum.'
-    : s.m < 6 ? 'Under the limit on paper, but with less margin than the uncertainty of the estimate.'
+  TK.heroVerdict = (s) => (s.m < 0 ? 'Over the limit on paper: the fast edges carry their energy too far up the spectrum.'
+    : s.m < 10 ? 'Under the limit on paper, but with less margin than the uncertainty of the estimate.'
       : s.tr > 10 ? 'Very quiet, but the edges now take up a large part of the clock period.' : 'A good compromise: clean edges, and margin for the test.');
   TK.hero = (host, ctl) => {
     const t = TK.t, td = TK.td, D = 9, x0 = 46, x1 = 588, yb = 318, yt = 178, lo = -10, hi = 50;
@@ -197,8 +197,8 @@
     const upd = () => {
       s = TK.heroSim(trOf(+slider.value));
       val.textContent = TK.si(s.tr * 1e-9, 's', 2);
-      out.className = 'hero-out ' + (s.m < 0 ? 'bad' : s.m >= 6 ? 'good' : '');
-      out.innerHTML = `<b>${TK.num(s.m, 2)} dB</b><span>${t('margin to the limit')}</span><b>${s.over}</b><span>${t('harmonics over the limit')}</span><p>${t(TK.heroVerdict(s))}</p>`;
+      out.className = 'hero-out ' + (s.m < 0 ? 'bad' : s.m >= 10 ? 'good' : '');
+      out.innerHTML = `<b>${TK.dBr(s.m)}</b><span>${t('margin to the limit')}</span><b>${s.over}</b><span>${t('harmonics over the limit')}</span><p>${t(TK.heroVerdict(s))}</p>`;
       draw();
     };
     slider.addEventListener('input', upd);

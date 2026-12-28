@@ -525,13 +525,17 @@
   };
 
   /* readouts: [{label, value(string), sub, big, warn}] */
-  TK.tRO = (r) => ({ ...r, label: r.noT ? r.label : TK.td(r.label), sub: r.sub && (r.rawSub ? r.sub : TK.td(r.sub)), value: typeof r.value === 'string' && /[A-Za-z]{2}/.test(r.value.replace(/<[^>]*>/g, '')) ? TK.td(r.value) : r.value });
+  /* whole numbers for estimates: "≈ −11 dB" */
+  TK.int = (x) => String(Math.round(x) || 0).replace('-', '−');
+  TK.dBr = (x) => `≈ ${TK.int(x)} dB`;
+  /* r.exact: the unrounded value behind a rounded one, for the experiments, which compare two designs; r.verdict: a line in plain words */
+  TK.tRO = (r) => ({ ...r, verdict: r.verdict && TK.td(r.verdict), label: r.noT ? r.label : TK.td(r.label), sub: r.sub && (r.rawSub ? r.sub : TK.td(r.sub)), value: typeof r.value === 'string' && /[A-Za-z]{2}/.test(r.value.replace(/<[^>]*>/g, '')) ? TK.td(r.value) : r.value });
   TK.readouts = (host, list) => {
-    if (TK._cap) { const w = (TK._cap.warn = TK._cap.warn || {}); list.forEach((r) => { TK._cap.ro[r.label] = TK.tRO(r).value; w[r.label] = !!r.warn; }); return; }
+    if (TK._cap) { const w = (TK._cap.warn = TK._cap.warn || {}); const sh = (TK._cap.show = TK._cap.show || {}); list.forEach((r) => { sh[r.label] = TK.tRO(r).value; TK._cap.ro[r.label] = r.exact || sh[r.label]; w[r.label] = !!r.warn; }); return; }
     const R = TK._ref || [];
     host.innerHTML = list.map((r0) => { const r = TK.tRO(r0);
-      const refs = R.map((cap, k) => { const rv = cap.ro[r0.label]; return rv != null ? `<small class="refv r${k}">${TK.refName(k, R.length)}: ${rv}</small>` : ''; }).join('');
-      return `<div class="ro${r.big ? ' big' : ''}${r.wide ? ' wide' : ''}${r.warn ? ' warn' : ''}${r.ok ? ' ok' : ''}"><span>${r.label}</span><b>${r.value}</b>${r.sub ? `<small>${r.sub}</small>` : ''}${refs}</div>`; }).join('');
+      const refs = R.map((cap, k) => { const rv = (cap.show || cap.ro)[r0.label]; return rv != null ? `<small class="refv r${k}">${TK.refName(k, R.length)}: ${rv}</small>` : ''; }).join('');
+      return `<div class="ro${r.big ? ' big' : ''}${r.wide ? ' wide' : ''}${r.warn ? ' warn' : ''}${r.ok ? ' ok' : ''}"><span>${r.label}</span><b>${r.value}</b>${r.verdict ? `<em>${r.verdict}</em>` : ''}${r.sub ? `<small>${r.sub}</small>` : ''}${refs}</div>`; }).join('');
   };
   /* reference designs (up to 3): the module runs again on a detached copy for each stored set of inputs;
      plots then show their curves dashed and readouts their values (TK._ref = [capture, …]) */

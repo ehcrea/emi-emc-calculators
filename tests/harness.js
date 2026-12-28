@@ -94,9 +94,9 @@ function load(initial) {
     if (m.init) m.init(el);
     captured = [];
     m.update({ ...v }, el);
-    const ro = {}, sub = {};
-    for (const r of captured) { ro[r.label] = r.value; sub[r.label] = r.sub || ''; }
-    return { ro, sub, list: captured, el, v };
+    const ro = {}, show = {}, sub = {};
+    for (const r of captured) { ro[r.label] = r.exact || r.value; show[r.label] = r.value; sub[r.label] = r.sub || ''; }
+    return { ro, show, sub, list: captured, el, v };
   }
   return { TK, ctx, run, values, localStorage };
 }

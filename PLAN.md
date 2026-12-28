@@ -139,3 +139,13 @@ Decisions: nothing is ticked automatically, because a calculator result does not
 Eight new modules: Near and far field (`fields`), Field to cable (`fieldline`), Waveform spectrum (`waveform`), Mains filter (`mainsfilter`), Suppressors (`suppressor`), Harmonics (`harmonics`), Scan time (`scan`), 80/80 rule (`sampling`). Models in `js/emc.js`; tests in `tests/calc.test.js`; all strings translated (DE, NL, TR, ES). 23 modules in all.
 
 Left out on purpose: short-term flicker (Pst, needs a flickermeter model); the common mode of a cable over a ground plane in the field-to-cable page (same model with height in place of b); Class C limits below 25 W; fluctuating-harmonic rules.
+
+## Review fixes (v1.7, built 2026-12-28)
+An honest review of content and usability gave a ranked list; its first five points are fixed here:
+1. Phones: results, then inputs, then experiments and charts; the main result stays under the top bar (`#peek`) while the inputs are on screen.
+2. Emission estimate: whole dB ("≈ −11 dB") and a verdict against the ±10 dB uncertainty. `exact` on a readout keeps the unrounded value for the experiments.
+3. Stripline: Wheeler (1978) instead of the book's narrow-track formula, which read 10 % low for the default track.
+4. CISPR 32 at 3 m: the tabulated 40/47 and 50/57 dBµV/m (`E.limitShift`), not 1/d from 10 m. Confirmed by several public sources that quote Table A.4; the standard itself was not at hand.
+5. Tour prompt: a line above the calculator in the page flow, not on the overview, instead of a box over the page.
+
+Still open from the review: DC-DC converters, ceramic capacitors under DC voltage, IEC 61000-4-3 and 4-6, CISPR 25 limits, a comparison with real measurements, a simple mode for calculators with many inputs, tabs that do not fit, MHz on the axes, text descriptions of charts and announcing results to screen readers.

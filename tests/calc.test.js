@@ -117,9 +117,14 @@ test('Emission module: halving the loop area lowers the differential mode by 6 d
 });
 
 /* ---------------- limits ---------------- */
-test('Limits: CISPR 32 and FCC 15 values, the 1/d conversion and the lower limit at a step', () => {
+test('Limits: CISPR 32 and FCC 15 values, the CISPR 3 m table, the 1/d conversion and the lower limit at a step', () => {
   close(E.radLimit('c32b', 100e6, 10), 30, 1e-9); close(E.radLimit('c32b', 500e6, 10), 37, 1e-9);
-  close(E.radLimit('c32a', 100e6, 10), 40, 1e-9); close(E.radLimit('c32b', 100e6, 3), 30 + 20 * Math.log10(10 / 3), 1e-9, '10 m → 3 m');
+  close(E.radLimit('c32a', 100e6, 10), 40, 1e-9); 
+  // CISPR 32 tabulates 3 m as well: 40/47 (B) and 50/57 (A), 10 dB above 10 m; in between a steady curve, elsewhere 1/d
+  assert.deepEqual([['c32b', 1e8], ['c32b', 5e8], ['c32a', 1e8], ['c32a', 5e8]].map(([id, f]) => +E.radLimit(id, f, 3).toFixed(9)), [40, 47, 50, 57]);
+  close(E.radLimit('c32b', 1e8, 9.9999), 30, 1e-3); close(E.radLimit('c32b', 1e8, 3.0001), 40, 1e-3); close(E.radLimit('c32b', 1e8, 1), 40 + 20 * Math.log10(3), 1e-9);
+  close(E.radLimit('c32b', 1e8, 30), 30 - 20 * Math.log10(3), 1e-9); close(E.radLimit('fcca', 3e8, 3), 46.4 + 20 * Math.log10(10 / 3), 1e-9, 'FCC by 1/d');
+  assert.equal(E.radCurve('c32b', 3).y[0], 40, 'the plotted curve uses the same rule');
   close(E.radLimit('c32b', 230e6, 10), 30, 1e-9, 'lower limit at 230 MHz');
   close(E.radLimit('fccb', 50e6, 3), 40, 1e-9); close(E.radLimit('fccb', 100e6, 3), 43.5, 1e-9); close(E.radLimit('fcca', 300e6, 10), 46.4, 1e-9);
   close(E.radLimit('c32b', 2e9, 3), 50, 1e-9, 'average above 1 GHz'); close(E.radLimit('c32b', 2e9, 3, true), 70, 1e-9, 'peak above 1 GHz');
@@ -128,8 +133,8 @@ test('Limits: CISPR 32 and FCC 15 values, the 1/d conversion and the lower limit
   close(E.condLimit('c32b', Math.sqrt(150e3 * 500e3), 'qp'), 61, 1e-9, 'falls linearly with log f');
   close(E.condLimit('c32a', 1e6, 'av'), 60, 1e-9);
   const { ro } = h.run('limits', null, { d: 3, f: 100 });
-  close(dB(ro['Class B radiated']), 40.46, 0.05, 'module');
-  close(dB(ro['Distance correction']), 10.46, 0.05, 'distance correction');
+  close(dB(ro['Class B radiated']), 40, 0.05, 'module');
+  close(dB(ro['Distance correction']), 10, 0.05, 'distance correction');
 });
 
 /* ---------------- MIL-STD-461H ---------------- */
@@ -190,7 +195,11 @@ test('Units: 0 dBm = 107 dBµV in 50 Ω, E = H + 51.5 dB, near/far boundary λ/2
 /* ---------------- PCB (D.5) ---------------- */
 test('PCB, book D.5.3: microstrip 130 Ω and stripline 74 Ω on 1.6 mm FR4 with a 0.3 mm track; delay 56 and 69 ps/cm', () => {
   near(E.microstrip(1.6e-3, 0.3e-3, 35e-6, 4.2).Z0, 130, 0.01, 'microstrip, 35 µm copper');
-  near(E.stripline(1.6e-3, 0.3e-3, 0, 4.2).Z0, 74, 0.01, 'stripline');
+  near(E.stripline(1.6e-3, 0.3e-3, 0, 4.2).Z0, 74, 0.04, 'stripline, the book formula reads 3 % low here');
+  // against the exact zero-thickness stripline (Cohn, elliptic integrals), from narrow to wide tracks
+  const K = (k) => { let a = 1, g = Math.sqrt(1 - k * k); for (let i = 0; i < 40; i++) [a, g] = [(a + g) / 2, Math.sqrt(a * g)]; return Math.PI / 2 / a; };
+  for (const w of [0.05, 0.3, 0.75, 1.25, 3]) { const k = 1 / Math.cosh((Math.PI * w) / 2); near(E.stripline(1, w, 0, 4.2).Z0, ((30 * Math.PI) / Math.sqrt(4.2)) * K(k) / K(Math.sqrt(1 - k * k)), 0.005, 'w/b = ' + w); }
+  near(E.stripline(0.4e-3, 0.3e-3, 35e-6, 4.2).Z0, 33.1, 0.01, 'thick wide track, Cohn: 33.1 Ω');
   near(E.microstrip(1, 1, 0, 4.2).tpd, 56e-12 / 1e-2, 0.03, 'microstrip delay');
   near(E.stripline(1, 1, 0, 4.2).tpd, 69e-12 / 1e-2, 0.03, 'stripline delay');
   const { ro } = h.run('pcb', 'Book D.5.3');
@@ -584,7 +593,11 @@ test('Worked example: the seven steps fit together', () => {
 test('Hero: margin against edge time', () => {
   const T = load().TK, m = [0.5, 1, 2, 4, 8, 12].map((x) => T.heroSim(x).m);
   assert.ok(m[0] < 0 && m[5] > 6, `${m}`); for (let i = 1; i < m.length; i++) assert.ok(m[i] > m[i - 1], 'slower edges are quieter');
-  assert.match(T.heroVerdict(T.heroSim(0.6)), /Over/); assert.match(T.heroVerdict(T.heroSim(9)), /good compromise/);
+  assert.match(T.heroVerdict(T.heroSim(0.6)), /Over/); assert.match(T.heroVerdict(T.heroSim(9.8)), /good compromise/);
+  assert.match(T.heroVerdict(T.heroSim(8)), /less margin than the uncertainty/);
+  // estimates are shown in whole dB with a verdict; experiments still compare the unrounded values
+  const e = h.run('emission'); assert.equal(e.show['Worst margin to the limit'], '≈ −11 dB'); assert.match(e.list[0].verdict, /^Likely over/);
+  assert.match(h.run('emission', null, { A: 0.5, trk: 0.3, cma: 9.5 }).list[0].verdict, /^Too close/); assert.match(h.run('emission', null, { A: 0.1, trk: 0.05, se: 20, cma: 20 }).list[0].verdict, /^Likely under/);
 });
 
 test('Scenes: the harmonics add up to the pulse, and every scene runs in all its modes', () => {

@@ -73,17 +73,18 @@
       });
       // table of the worst harmonics
       const worst = [...r.rows].sort((a, b) => (b.tot - b.lim) - (a.tot - a.lim)).slice(0, 8);
-      const db = (x) => (isFinite(x) ? TK.num(x, 3) : '—');
+      const db = (x) => (isFinite(x) ? TK.int(x) : '—');
       el.querySelector('#em-tab').innerHTML = TK.tHTML(`<table class="t"><thead><tr><th>Harmonic</th><th>Frequency</th><th>I_n [mA]</th><th>DM [dBµV/m]</th><th>CM [dBµV/m]</th><th>I_CM</th><th>Limit</th><th>Margin [dB]</th></tr></thead><tbody>${worst.map((q) => `<tr><td class="n">${q.n}</td><td class="n">${TK.si(q.f, 'Hz')}</td><td class="n">${TK.num(q.I, 3)}</td><td class="n">${db(q.dm)}</td><td class="n">${db(q.cm)}</td><td class="n">${q.icm > 0 ? TK.si(q.icm, 'A') : '—'}</td><td class="n">${TK.num(q.lim, 3)}</td><td class="n"${q.tot > q.lim ? ' style="color:var(--warn)"' : ''}>${db(q.lim - q.tot)}</td></tr>`).join('')}</tbody></table><p class="note">The eight harmonics closest to (or furthest over) the limit, 30 MHz–1 GHz. Margin = limit − total field; negative means over the limit.</p>`, true);
-      const mg = (x) => (x.m < Infinity ? `${TK.num(x.m, 3)} dB` : '—');
+      const mg = (x) => (x.m < Infinity ? TK.dBr(x.m) : '—'), ex = (x) => (x.m < Infinity ? `${TK.num(x.m, 3)} dB` : '—');
+      const verdict = (m) => (!(m < Infinity) ? '' : Math.round(m) < -10 ? 'Likely over the limit: the excess is larger than the ±10 dB uncertainty.' : Math.round(m) <= 10 ? 'Too close to call: the estimate is uncertain by ±10 dB or more.' : 'Likely under the limit: the margin is larger than the ±10 dB uncertainty.');
       const at = (x) => (x.r ? `at ${TK.si(x.r.f, 'Hz')} (harmonic ${x.r.n})` : 'no harmonics between 30 MHz and 1 GHz');
       const fLoop = E.c0 / (4 * 4 * Math.sqrt(v.A * 1e-4)), fCab = E.c0 / (4 * v.Lc);
       TK.readouts(el.querySelector('.readouts'), [
-        { label: 'Worst margin to the limit', value: r.w.fits ? mg(r.tot) : '—', big: true, warn: r.tot.m < 0, ok: r.tot.m >= 6, sub: r.w.fits ? `${at(r.tot)} · ${r.over} harmonics over the limit` : 'The edges do not fit in the clock period' },
-        { label: 'Differential mode margin', value: mg(r.dm), warn: r.dm.m < 0, sub: `${at(r.dm)}; the loop counts as small up to ${TK.si(fLoop, 'Hz')}` },
-        { label: 'Common mode margin', value: mg(r.cm), warn: r.cm.m < 0, sub: r.cm.r && r.cm.r.icm > 0 ? `${at(r.cm)}, I_CM = ${TK.si(r.cm.r.icm, 'A')}; cable λ/4 at ${TK.si(fCab, 'Hz')}` : 'no ground track between circuit and cable' },
-        { label: 'Shielding needed', value: r.dm.m < 0 ? `${TK.num(-r.dm.m, 3)} dB` : '0 dB', sub: 'for the differential mode, before any safety margin' },
-        { label: 'Cable attenuation needed', value: r.cm.m < 0 ? `${TK.num(-r.cm.m, 3)} dB` : '0 dB', sub: 'for the common mode, before any safety margin' },
+        { label: 'Worst margin to the limit', value: r.w.fits ? mg(r.tot) : '—', exact: r.w.fits ? ex(r.tot) : '—', verdict: r.w.fits ? verdict(r.tot.m) : '', big: true, warn: r.tot.m < 0, ok: Math.round(r.tot.m) > 10, sub: r.w.fits ? `${at(r.tot)} · ${r.over} harmonics over the limit` : 'The edges do not fit in the clock period' },
+        { label: 'Differential mode margin', value: mg(r.dm), exact: ex(r.dm), warn: r.dm.m < 0, sub: `${at(r.dm)}; the loop counts as small up to ${TK.si(fLoop, 'Hz')}` },
+        { label: 'Common mode margin', value: mg(r.cm), exact: ex(r.cm), warn: r.cm.m < 0, sub: r.cm.r && r.cm.r.icm > 0 ? `${at(r.cm)}, I_CM = ${TK.si(r.cm.r.icm, 'A')}; cable λ/4 at ${TK.si(fCab, 'Hz')}` : 'no ground track between circuit and cable' },
+        { label: 'Shielding needed', value: r.dm.m < 0 ? TK.dBr(-r.dm.m) : '0 dB', exact: r.dm.m < 0 ? `${TK.num(-r.dm.m, 3)} dB` : '0 dB', sub: 'for the differential mode, before any safety margin' },
+        { label: 'Cable attenuation needed', value: r.cm.m < 0 ? TK.dBr(-r.cm.m) : '0 dB', exact: r.cm.m < 0 ? `${TK.num(-r.cm.m, 3)} dB` : '0 dB', sub: 'for the common mode, before any safety margin' },
       ]);
     },
   });

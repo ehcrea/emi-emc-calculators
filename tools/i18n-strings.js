@@ -45,6 +45,7 @@ function strings() {
     for (const d of m.inputs) if (d.options) for (const o of d.options) runs.push([null, { [d.id]: o[0] }]);
     // texts that only some combinations show: outside a requirement's range, over the limit, not specified
     if (m.id === 'mil') runs.push([null, { f: 0.005 }], [null, { f: 0.1 }], [null, { f: 30000 }], [null, { Em: 90 }], [null, { plat: 'shb', svc: 'af', f: 10 }]);
+    if (m.id === 'emission') runs.push([null, { A: 0.1, trk: 0.05, se: 20, cma: 20 }]); // the verdict of a quiet design
     for (const [p, over] of runs) h.run(m.id, p, over);
   }
   // the learning layer: groups, main ideas, experiments, worked example, and the hero over its whole range
